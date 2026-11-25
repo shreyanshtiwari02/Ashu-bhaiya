@@ -1,0 +1,1162 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GS Paper II Notes</title>
+<style>
+:root{
+  --ink:#1b1f2a; --muted:#5b6475; --line:#e3e7ef; --paper:#ffffff;
+  --hi:#7a2e0e;               /* Hindi text tone */
+  --u2:#0f766e; --u2s:#e6f6f4; /* unit ii teal */
+  --u3:#4338ca; --u3s:#eef0ff; /* unit iii indigo */
+  --u4:#15803d; --u4s:#eaf7ee; /* unit iv green */
+  --u6:#b45309; --u6s:#fff4e5; /* unit vi amber */
+  --u7:#be123c; --u7s:#fff0f3; /* unit vii rose */
+  --acc:var(--u3); --accs:var(--u3s);
+}
+@page{ size:A4; margin:14mm 13mm 16mm 13mm; }
+*{ box-sizing:border-box; }
+html,body{ background:var(--paper); color:var(--ink); }
+body{ margin:0; font-family:"Mukta","Noto Sans Devanagari",sans-serif; font-size:11.2pt; line-height:1.42; }
+h1,h2,h3,h4{ font-family:"Poppins","Mukta",sans-serif; margin:0; line-height:1.2; }
+.hi{ color:var(--hi); font-family:"Mukta","Noto Sans Devanagari",sans-serif; }
+.en{ color:var(--ink); }
+b,strong{ font-weight:700; }
+.page-break{ break-before:page; }
+
+/* ---------- cover ---------- */
+.cover{ height:267mm; position:relative; border-radius:16px; overflow:hidden; color:#fff;
+  background: radial-gradient(circle at 85% 10%, #f59e0b55 0, transparent 35%),
+              radial-gradient(circle at 10% 90%, #10b98155 0, transparent 40%),
+              linear-gradient(140deg,#1e1b4b 0%,#312e81 45%,#0f766e 100%);
+  padding:22mm 18mm; display:flex; flex-direction:column; }
+.cover .tag{ display:inline-block; background:#ffffff22; border:1px solid #ffffff55; padding:4px 12px; border-radius:99px; font-size:10pt; letter-spacing:.5px; }
+.cover h1{ font-size:34pt; font-weight:800; margin-top:16mm; }
+.cover h1 .hi{ color:#fde68a; display:block; font-size:28pt; font-family:"Mukta"; font-weight:800; margin-top:4px; }
+.cover .sub{ font-size:13pt; margin-top:8mm; opacity:.95; }
+.cover .sub .hi{ color:#fde68a; }
+.chips{ display:flex; flex-wrap:wrap; gap:8px; margin-top:12mm; }
+.chip{ background:#ffffff1a; border:1px solid #ffffff44; border-radius:12px; padding:8px 12px; font-size:10.5pt; width:calc(50% - 4px); }
+.chip b{ font-family:Poppins; font-size:12pt; display:block; }
+.chip .hi{ color:#fde68a; }
+.cover .foot{ margin-top:auto; font-size:10pt; opacity:.85; display:flex; justify-content:space-between; }
+
+/* ---------- unit banners ---------- */
+.unit{ border-radius:14px; padding:14px 18px; color:#fff; margin:0 0 12px; background:var(--acc); position:relative; overflow:hidden; }
+.unit::after{ content:""; position:absolute; right:-40px; top:-40px; width:160px; height:160px; border-radius:50%; background:#ffffff1f; }
+.unit .no{ font-family:Poppins; font-weight:800; font-size:11pt; opacity:.9; letter-spacing:1px; }
+.unit h2{ font-size:19pt; font-weight:800; margin-top:2px; }
+.unit .hi{ color:#fff7d6; font-size:15pt; font-weight:700; display:block; }
+.unit .syl{ font-size:9.8pt; margin-top:6px; opacity:.95; }
+
+.u2{ --acc:var(--u2); --accs:var(--u2s); }
+.u3{ --acc:var(--u3); --accs:var(--u3s); }
+.u4{ --acc:var(--u4); --accs:var(--u4s); }
+.u6{ --acc:var(--u6); --accs:var(--u6s); }
+.u7{ --acc:var(--u7); --accs:var(--u7s); }
+.u0{ --acc:#334155; --accs:#f1f5f9; }
+
+h3.t{ font-size:13.5pt; color:var(--acc); border-bottom:2px solid var(--acc); padding-bottom:3px; margin:14px 0 7px; break-after:avoid; }
+h3.t .hi{ color:var(--acc); opacity:.85; font-weight:700; }
+h4.s{ font-size:11.5pt; color:var(--ink); margin:9px 0 4px; break-after:avoid; }
+h4.s::before{ content:"▸ "; color:var(--acc); }
+h4.s .hi{ font-weight:700; }
+
+/* bilingual point list */
+ul.bl{ margin:3px 0 6px; padding-left:16px; }
+ul.bl > li{ margin:0 0 4px; break-inside:avoid; }
+ul.bl > li::marker{ color:var(--acc); }
+ul.bl > li > .en, ul.bl > li > .hi, .bi > .en, .bi > .hi{ display:block; }
+ul.bl > li > .hi, .bi > .hi{ font-size:10.6pt; }
+.bi{ margin:3px 0 7px; }
+
+/* boxes */
+.box{ border-radius:10px; padding:8px 12px; margin:8px 0; break-inside:avoid; border:1px solid var(--line); background:#fafbfd; }
+.box .lbl{ font-family:Poppins; font-size:8.8pt; font-weight:700; letter-spacing:.6px; text-transform:uppercase; display:inline-block; padding:1px 8px; border-radius:99px; margin-bottom:4px; }
+.box.tip{ background:#fffbea; border-color:#fde68a; } .box.tip .lbl{ background:#f59e0b; color:#fff; }
+.box.pyq{ background:var(--accs); border-color:transparent; border-left:4px solid var(--acc); }
+.box.pyq .lbl{ background:var(--acc); color:#fff; }
+.box.trick{ background:#f3e8ff; border-color:#e9d5ff; } .box.trick .lbl{ background:#9333ea; color:#fff; }
+.box.ca{ background:#ecfeff; border-color:#a5f3fc; } .box.ca .lbl{ background:#0891b2; color:#fff; }
+.box p{ margin:2px 0; }
+
+/* tables */
+table{ width:100%; border-collapse:collapse; margin:6px 0 9px; font-size:10.2pt; break-inside:auto; }
+th{ background:var(--acc); color:#fff; text-align:left; padding:5px 7px; font-family:Poppins; font-weight:600; font-size:9.6pt; }
+td{ border-bottom:1px solid var(--line); padding:4px 7px; vertical-align:top; }
+tr{ break-inside:avoid; }
+tr:nth-child(even) td{ background:#f8fafc; }
+td .hi{ display:block; font-size:9.8pt; }
+.formula{ font-family:"Poppins"; background:#fff; border:1px dashed var(--acc); border-radius:8px; padding:4px 10px; display:inline-block; margin:3px 0; font-size:10.5pt; }
+
+/* PYQ solved cards */
+.q{ border:1px solid var(--line); border-radius:12px; padding:9px 12px 8px; margin:0 0 9px; break-inside:avoid; background:#fff; position:relative; }
+.q .meta{ display:flex; gap:6px; align-items:center; margin-bottom:4px; flex-wrap:wrap; }
+.q .num{ font-family:Poppins; font-weight:800; color:#fff; background:#334155; border-radius:8px; padding:1px 8px; font-size:9.5pt; }
+.q .tagu{ font-size:8.6pt; font-weight:700; border-radius:99px; padding:1px 8px; color:#fff; font-family:Poppins; }
+.tagu.t2{ background:var(--u2);} .tagu.t3{ background:var(--u3);} .tagu.t4{ background:var(--u4);} .tagu.t6{ background:var(--u6);} .tagu.t7{ background:var(--u7);} .tagu.tx{ background:#64748b; }
+.q .qe{ font-weight:600; } .q .qh{ color:var(--hi); font-size:10.5pt; }
+.q .ans{ margin-top:4px; background:#ecfdf5; border-radius:8px; padding:4px 9px; font-size:10.3pt; }
+.q .ans b.k{ color:#047857; }
+.q .why{ font-size:10pt; color:var(--muted); margin-top:3px; }
+.q .why .hi{ color:var(--hi); }
+.opts{ font-size:10pt; margin:2px 0 0; color:#334155; }
+.opts span{ margin-right:12px; display:inline-block; }
+
+.grid2{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.mini{ border:1px solid var(--line); border-radius:10px; padding:7px 10px; break-inside:avoid; background:#fff; }
+.mini h5{ margin:0 0 3px; font-family:Poppins; font-size:10.3pt; color:var(--acc); }
+.mini p{ margin:1px 0; font-size:10.2pt; }
+.small{ font-size:9.6pt; color:var(--muted); }
+.toc{ border:1px solid var(--line); border-radius:14px; padding:12px 16px; }
+.toc .row{ display:flex; gap:12px; padding:7px 0; border-bottom:1px dashed var(--line); align-items:flex-start; }
+.toc .row:last-child{ border-bottom:0; }
+.toc .pill{ min-width:44px; text-align:center; color:#fff; border-radius:8px; font-family:Poppins; font-weight:800; padding:2px 0; }
+ol.oneliners{ padding-left:20px; margin:4px 0; }
+ol.oneliners li{ margin-bottom:3px; break-inside:avoid; }
+ol.oneliners li .hi{ display:block; font-size:10.3pt; }
+</style>
+</head>
+<body>
+<!-- ================= COVER ================= -->
+<section class="cover">
+  <div><span class="tag">GENERAL STUDIES · PAPER II · PART "A" &nbsp;|&nbsp; सामान्य अध्ययन · प्रश्नपत्र II · भाग "क"</span></div>
+  <h1>Science, Technology, Environment &amp; Energy
+    <span class="hi">विज्ञान, प्रौद्योगिकी, पर्यावरण एवं ऊर्जा</span></h1>
+  <div class="sub">Bilingual theory notes built from the previous-year paper (26-page PYQ set, 27 questions) + topics likely to come next.<br>
+    <span class="hi">पिछले वर्ष के प्रश्नपत्र (26 पेज, 27 प्रश्न) पर आधारित द्विभाषी नोट्स + आगे आने वाले संभावित टॉपिक्स।</span></div>
+  <div class="chips">
+    <div class="chip"><b>ii · Science &amp; Tech in Daily Life</b>विज्ञान एवं प्रौद्योगिकी का विकास और दैनिक जीवन पर प्रभाव</div>
+    <div class="chip"><b>iii · IT, Space, AI, Robotics, Nano, Bio, IPR</b>सूचना प्रौद्योगिकी, अंतरिक्ष, AI, रोबोटिक्स, नैनो, बायो, बौद्धिक संपदा</div>
+    <div class="chip"><b>iv · Conservation, Pollution &amp; EIA</b>संरक्षण, प्रदूषण, क्षरण एवं पर्यावरण प्रभाव आकलन</div>
+    <div class="chip"><b>vi · New Tech: RS, GIS, GPS in Policing, Transport…</b>नवीन तकनीकी: रिमोट सेंसिंग, GIS, GPS — पुलिसिंग, यातायात, नियोजन, गृह व खेल</div>
+    <div class="chip"><b>vii · Conventional &amp; Non-conventional Energy</b>परम्परागत एवं गैर-परम्परागत ऊर्जा संसाधन, नवीन ऊर्जा</div>
+    <div class="chip"><b>★ All 27 PYQs solved + 43 expected MCQs</b>27 हल प्रश्न + 43 संभावित प्रश्न + वन-लाइनर रिवीज़न</div>
+  </div>
+  <div class="foot"><span>Made for Ashu Bhaiya · आशु भैया के लिए</span><span>Updated: Nov 2026</span></div>
+</section>
+
+<!-- ================= HOW TO USE + MAP ================= -->
+<section class="page-break u0">
+  <div class="unit" style="background:#334155"><div class="no">START HERE · शुरुआत यहाँ से</div>
+    <h2>How the paper asks · प्रश्न कैसे पूछे जाते हैं</h2></div>
+
+  <div class="bi"><span class="en">The previous paper is <b>MCQ-based and concept-driven</b>. It does not ask "define X"; it asks <b>why</b> something works (escape velocity, plasmids, nano-friction) and <b>which concept</b> fits a situation (regulatory gap, digital divide, rational agent). So every topic below gives: core idea → key terms → facts/schemes → exam angle.</span>
+  <span class="hi">पिछला प्रश्नपत्र <b>बहुविकल्पीय (MCQ) और कॉन्सेप्ट-आधारित</b> है। इसमें "X की परिभाषा दें" नहीं, बल्कि <b>"क्यों"</b> (पलायन वेग, प्लास्मिड, नैनो-घर्षण) और <b>"कौन-सा सिद्धांत"</b> किसी स्थिति पर लागू होता है (नियामक अंतर, डिजिटल विभाजन, रेशनल एजेंट) पूछा जाता है। इसलिए हर टॉपिक में: मूल विचार → मुख्य शब्द → तथ्य/योजनाएँ → परीक्षा दृष्टिकोण दिया गया है।</span></div>
+
+  <h3 class="t" style="--acc:#334155">PYQ → Syllabus map · प्रश्न-टॉपिक मानचित्र</h3>
+  <table style="--acc:#334155">
+    <tr><th style="width:14%">Point</th><th>Questions that came · जो प्रश्न आए</th><th style="width:12%">Count</th></tr>
+    <tr><td><b>ii</b> Science in daily life</td><td>Escape velocity (mass ×4), Weightlessness of astronauts, Optical fibre → TIR, Digital divide, Regulatory gap<span class="hi">पलायन वेग, भारहीनता, ऑप्टिकल फाइबर → पूर्ण आंतरिक परावर्तन, डिजिटल विभाजन, नियामक अंतर</span></td><td>5</td></tr>
+    <tr><td><b>iii</b> IT / AI / Robotics / Nano / Bio</td><td>Cyber criminals, Two's complement, DB normalization, AI rational agent, Dijkstra, Jacobian matrix, Nano friction (S/V ratio), Lithography, Nano drug delivery, Hind-II, Restriction enzyme function, Plasmid vectors, Selectable marker, CRISPR-Cas9, Social media in counter-insurgency<span class="hi">साइबर अपराधी, टू'ज़ कॉम्प्लिमेंट, नॉर्मलाइज़ेशन, रेशनल एजेंट, डाइक्स्ट्रा, जैकोबियन, नैनो-घर्षण, लिथोग्राफी, नैनो ड्रग डिलीवरी, हिंड-II, प्रतिबंध एंजाइम, प्लास्मिड, मार्कर जीन, CRISPR</span></td><td>15</td></tr>
+    <tr><td><b>iv</b> Environment / EIA</td><td>Zero Liquid Discharge, Eutrophication root cause, Degraded watershed, Data centres &amp; crypto → carbon/climate, MoEFCC (EIA clearance)<span class="hi">शून्य तरल निर्वहन, सुपोषण, जलग्रहण क्षेत्र, डेटा सेंटर → कार्बन फुटप्रिंट, पर्यावरण मंत्रालय</span></td><td>5</td></tr>
+    <tr><td><b>vi</b> New tech applications</td><td>GPS segments (no "independent segment")<span class="hi">GPS के खंड</span></td><td>1</td></tr>
+    <tr><td><b>vii</b> Energy</td><td>Green hydrogen – everyday impact for citizens<span class="hi">ग्रीन हाइड्रोजन – नागरिकों पर प्रभाव</span></td><td>1</td></tr>
+  </table>
+
+  <div class="box tip"><span class="lbl">Strategy · रणनीति</span>
+    <p class="en"><b>Point iii carries more than half the weight.</b> Inside it, biotech (5 Qs) and computers/AI/robotics (6 Qs) dominate. The questions are at a B.Sc./engineering-intro level, so read the "How it works" parts carefully, not just the facts.</p>
+    <p class="hi"><b>बिंदु iii से आधे से अधिक प्रश्न।</b> इसमें बायोटेक (5) और कंप्यूटर/AI/रोबोटिक्स (6) सबसे अधिक। स्तर B.Sc./इंजीनियरिंग-परिचय जैसा है, इसलिए केवल तथ्य नहीं, "कैसे काम करता है" भाग ध्यान से पढ़ें।</p></div>
+
+  <h3 class="t" style="--acc:#334155">Contents · विषय-सूची</h3>
+  <div class="toc">
+    <div class="row"><span class="pill" style="background:var(--u2)">ii</span><div>Science &amp; Technology — development &amp; impact on daily life<br><span class="hi">विज्ञान एवं प्रौद्योगिकी — विकास और दैनिक जीवन पर प्रभाव</span></div></div>
+    <div class="row"><span class="pill" style="background:var(--u3)">iii</span><div>Computers &amp; IT · Cyber security · AI · Robotics · Nanotech · Biotech · Space · IPR<br><span class="hi">कंप्यूटर व IT · साइबर सुरक्षा · AI · रोबोटिक्स · नैनो · बायो · अंतरिक्ष · बौद्धिक संपदा अधिकार</span></div></div>
+    <div class="row"><span class="pill" style="background:var(--u4)">iv</span><div>Conservation · Pollution &amp; degradation · Climate · EIA<br><span class="hi">संरक्षण · प्रदूषण व क्षरण · जलवायु · पर्यावरण प्रभाव आकलन</span></div></div>
+    <div class="row"><span class="pill" style="background:var(--u6)">vi</span><div>ICT, Remote Sensing, GIS, GPS, Bio &amp; Nano — in policing, transport, spatial planning, home &amp; sports<br><span class="hi">ICT, सुदूर संवेदन, GIS, GPS — पुलिसिंग, यातायात, स्थानिक नियोजन, गृह एवं क्रीड़ा में</span></div></div>
+    <div class="row"><span class="pill" style="background:var(--u7)">vii</span><div>Conventional &amp; non-conventional energy, green hydrogen, nuclear, storage<br><span class="hi">परम्परागत व गैर-परम्परागत ऊर्जा, ग्रीन हाइड्रोजन, परमाणु, भंडारण</span></div></div>
+    <div class="row"><span class="pill" style="background:#334155">★</span><div>All 27 PYQs solved · 43 expected MCQs · One-liner revision<br><span class="hi">सभी 27 प्रश्न हल · 43 संभावित प्रश्न · वन-लाइनर रिवीज़न</span></div></div>
+  </div>
+</section>
+<!-- ================= UNIT ii ================= -->
+<section class="page-break u2">
+  <div class="unit"><div class="no">POINT ii · बिंदु ii</div>
+    <h2>Science &amp; Technology: Development and Impact on Daily Life</h2>
+    <span class="hi">विज्ञान एवं प्रौद्योगिकी का विकास और रोजमर्रा के जीवन पर प्रभाव</span>
+    <div class="syl">PYQs: escape velocity · weightlessness · optical fibre · digital divide · regulatory gap</div></div>
+
+  <h3 class="t">1. Science vs Technology · विज्ञान बनाम प्रौद्योगिकी</h3>
+  <ul class="bl">
+    <li><span class="en"><b>Science</b> = systematic knowledge of <i>why</i> nature behaves as it does (observation → hypothesis → experiment → theory).</span>
+        <span class="hi"><b>विज्ञान</b> = प्रकृति "क्यों" ऐसे व्यवहार करती है, इसका व्यवस्थित ज्ञान (अवलोकन → परिकल्पना → प्रयोग → सिद्धांत)।</span></li>
+    <li><span class="en"><b>Technology</b> = application of that knowledge to solve practical problems (<i>how</i>). Science gives the law of TIR; technology gives the optical fibre.</span>
+        <span class="hi"><b>प्रौद्योगिकी</b> = उसी ज्ञान का व्यावहारिक समस्याओं पर उपयोग ("कैसे")। विज्ञान ने पूर्ण आंतरिक परावर्तन का नियम दिया, प्रौद्योगिकी ने ऑप्टिकल फाइबर।</span></li>
+    <li><span class="en"><b>Daily-life impact areas:</b> health (vaccines, diagnostics, telemedicine), agriculture (HYV seeds, drip irrigation, drones), communication (mobile, internet, UPI), transport (EVs, FASTag, metro), energy (LED, rooftop solar), governance (Aadhaar, DigiLocker, DBT), security (CCTV, forensics).</span>
+        <span class="hi"><b>दैनिक जीवन पर प्रभाव:</b> स्वास्थ्य (टीके, जाँच, टेलीमेडिसिन), कृषि (उन्नत बीज, ड्रिप सिंचाई, ड्रोन), संचार (मोबाइल, इंटरनेट, UPI), परिवहन (EV, FASTag, मेट्रो), ऊर्जा (LED, रूफटॉप सोलर), शासन (आधार, डिजीलॉकर, DBT), सुरक्षा (CCTV, फॉरेंसिक)।</span></li>
+  </ul>
+
+  <h3 class="t">2. Physics behind everyday technology · रोजमर्रा की तकनीक के पीछे भौतिकी</h3>
+  <h4 class="s">Gravitation, escape velocity &amp; orbits <span class="hi">· गुरुत्वाकर्षण, पलायन वेग और कक्षा</span></h4>
+  <div class="formula">Escape velocity  v<sub>e</sub> = √(2GM / R) = √(2gR) &nbsp;·&nbsp; Orbital velocity v<sub>o</sub> = √(GM / R) &nbsp;·&nbsp; v<sub>e</sub> = √2 × v<sub>o</sub></div>
+  <ul class="bl">
+    <li><span class="en"><b>Escape velocity</b> = minimum speed needed to leave a planet's gravity without further propulsion. Earth: <b>11.2 km/s</b>; Moon: ~2.38 km/s. It does <b>not</b> depend on the mass of the object thrown.</span>
+        <span class="hi"><b>पलायन वेग</b> = वह न्यूनतम वेग जिससे कोई वस्तु ग्रह के गुरुत्व से बाहर निकल जाए। पृथ्वी: <b>11.2 किमी/से</b>; चंद्रमा: ~2.38 किमी/से। यह फेंकी गई वस्तु के द्रव्यमान पर निर्भर <b>नहीं</b> करता।</span></li>
+    <li><span class="en"><b>Rule:</b> v<sub>e</sub> ∝ √M (R constant). Mass ×4 → v<sub>e</sub> ×2. Mass ×9 → ×3. If R is halved (M same) → v<sub>e</sub> ×√2.</span>
+        <span class="hi"><b>नियम:</b> R स्थिर हो तो v<sub>e</sub> ∝ √M। द्रव्यमान 4 गुना → पलायन वेग 2 गुना; 9 गुना → 3 गुना। R आधा → √2 गुना।</span></li>
+    <li><span class="en"><b>Orbital velocity</b> near Earth ≈ <b>7.9 km/s</b>. Geostationary orbit: ~<b>35,786 km</b> above equator, period 24 h (communication/weather satellites).</span>
+        <span class="hi">पृथ्वी के पास <b>कक्षीय वेग</b> ≈ <b>7.9 किमी/से</b>। भू-स्थिर कक्षा: भूमध्य रेखा से ~<b>35,786 किमी</b>, आवर्तकाल 24 घंटे (संचार/मौसम उपग्रह)।</span></li>
+    <li><span class="en"><b>Weightlessness</b> in orbit is <b>not</b> due to absence of gravity (at ISS height, gravity is still ~90% of surface value). Astronaut and spacecraft are both in <b>continuous free fall</b> towards Earth, so there is no normal reaction force → apparent weight = 0.</span>
+        <span class="hi">कक्षा में <b>भारहीनता</b> गुरुत्व न होने से <b>नहीं</b> होती (ISS की ऊँचाई पर गुरुत्व ~90% रहता है)। अंतरिक्ष यात्री और यान दोनों पृथ्वी की ओर <b>लगातार मुक्त पतन</b> में हैं, इसलिए कोई अभिलंब प्रतिक्रिया नहीं → आभासी भार = 0।</span></li>
+  </ul>
+
+  <h4 class="s">Light in daily life <span class="hi">· दैनिक जीवन में प्रकाश</span></h4>
+  <table>
+    <tr><th>Phenomenon · परिघटना</th><th>Everyday example · उदाहरण</th></tr>
+    <tr><td><b>Total Internal Reflection (TIR)</b><span class="hi">पूर्ण आंतरिक परावर्तन</span></td><td>Optical fibre (internet, endoscopy), sparkle of diamond, mirage<span class="hi">ऑप्टिकल फाइबर, हीरे की चमक, मरीचिका</span></td></tr>
+    <tr><td>Refraction · अपवर्तन</td><td>Lenses, spectacles, pencil looks bent in water<span class="hi">लेंस, चश्मा, पानी में पेंसिल मुड़ी दिखना</span></td></tr>
+    <tr><td>Scattering (Rayleigh) · प्रकीर्णन</td><td>Blue sky, red sunset, red danger signals<span class="hi">नीला आकाश, लाल सूर्यास्त, लाल खतरे के संकेत</span></td></tr>
+    <tr><td>Dispersion · वर्ण-विक्षेपण</td><td>Rainbow, prism<span class="hi">इंद्रधनुष, प्रिज़्म</span></td></tr>
+    <tr><td>Tyndall effect · टिंडल प्रभाव</td><td>Beam of light in a dusty room / fog<span class="hi">धूल भरे कमरे या कोहरे में प्रकाश की किरण</span></td></tr>
+  </table>
+  <ul class="bl">
+    <li><span class="en"><b>How an optical fibre works:</b> a glass <b>core</b> with higher refractive index is wrapped in <b>cladding</b> with lower index. Light hitting the boundary at an angle greater than the <b>critical angle</b> is totally reflected back, so it travels kilometres with very little loss. Uses: broadband (BharatNet), endoscopy, sensors.</span>
+        <span class="hi"><b>ऑप्टिकल फाइबर कैसे काम करता है:</b> अधिक अपवर्तनांक वाला काँच का <b>कोर</b>, कम अपवर्तनांक वाली <b>क्लैडिंग</b> से घिरा होता है। <b>क्रांतिक कोण</b> से बड़े कोण पर टकराने वाला प्रकाश पूरी तरह वापस परावर्तित होता है, इसलिए कम क्षति के साथ किलोमीटरों तक जाता है। उपयोग: ब्रॉडबैंड (भारतनेट), एंडोस्कोपी, सेंसर।</span></li>
+  </ul>
+
+  <h4 class="s">Chemistry &amp; biology at home <span class="hi">· घर में रसायन और जीवविज्ञान</span></h4>
+  <div class="grid2">
+    <div class="mini"><h5>Common compounds · सामान्य यौगिक</h5>
+      <p>Baking soda – NaHCO₃ · Washing soda – Na₂CO₃·10H₂O · Bleaching powder – CaOCl₂ · Plaster of Paris – CaSO₄·½H₂O · Common salt – NaCl</p>
+      <p class="hi">बेकिंग सोडा, धावन सोडा, विरंजक चूर्ण, प्लास्टर ऑफ पेरिस, साधारण नमक</p></div>
+    <div class="mini"><h5>pH in life · जीवन में pH</h5>
+      <p>Pure water 7 · Blood ~7.4 · Stomach acid ~1.5–2 · Acid rain &lt; 5.6 · Antacid = weak base (Mg(OH)₂)</p>
+      <p class="hi">शुद्ध जल 7 · रक्त ~7.4 · आमाशय अम्ल ~2 · अम्ल वर्षा pH 5.6 से कम · एंटासिड = दुर्बल क्षार</p></div>
+    <div class="mini"><h5>Vaccines &amp; antibiotics · टीके और एंटीबायोटिक</h5>
+      <p>Vaccine trains immunity (memory cells). mRNA vaccines carry instructions for a viral protein. Overuse of antibiotics → <b>AMR</b> (antimicrobial resistance).</p>
+      <p class="hi">टीका प्रतिरक्षा को प्रशिक्षित करता है। mRNA टीका वायरल प्रोटीन बनाने का निर्देश देता है। एंटीबायोटिक के अति-प्रयोग से <b>AMR</b> (रोगाणुरोधी प्रतिरोध)।</p></div>
+    <div class="mini"><h5>Electricity at home · घर में विद्युत</h5>
+      <p>Fuse/MCB work on heating effect; earthing prevents shock; LED is ~80–90% more efficient than incandescent bulb; India supply 220–230 V, 50 Hz.</p>
+      <p class="hi">फ्यूज/MCB ऊष्मीय प्रभाव पर; अर्थिंग से झटके से बचाव; LED साधारण बल्ब से ~80–90% अधिक दक्ष; भारत में 220–230 V, 50 Hz।</p></div>
+  </div>
+
+  <h3 class="t">3. Concepts on technology &amp; society · प्रौद्योगिकी और समाज की अवधारणाएँ</h3>
+  <table>
+    <tr><th style="width:26%">Concept · अवधारणा</th><th>Meaning · अर्थ</th></tr>
+    <tr><td><b>Digital divide</b><span class="hi">डिजिटल विभाजन</span></td><td>Gap between people who <b>have access</b> to digital technology (devices, internet, skills) and those who do not — rural/urban, rich/poor, men/women, young/old.<span class="hi">डिजिटल तकनीक (उपकरण, इंटरनेट, कौशल) तक <b>पहुँच रखने वालों</b> और न रखने वालों के बीच का अंतर — ग्रामीण/शहरी, अमीर/गरीब, पुरुष/महिला, युवा/वृद्ध।</span></td></tr>
+    <tr><td><b>Regulatory gap / Pacing problem</b><span class="hi">नियामक अंतर</span></td><td>Technology spreads fast but laws and policies <b>lag behind</b> (e.g., deepfakes, crypto, drones before Drone Rules 2021, AI).<span class="hi">तकनीक तेज़ी से फैलती है पर नियम-कानून <b>पीछे रह जाते हैं</b> (जैसे डीपफेक, क्रिप्टो, AI)।</span></td></tr>
+    <tr><td><b>Technological determinism</b><span class="hi">तकनीकी नियतिवाद</span></td><td>Belief that technology itself drives social change and culture.<span class="hi">यह मान्यता कि तकनीक स्वयं समाज और संस्कृति में बदलाव लाती है।</span></td></tr>
+    <tr><td><b>Dual-use technology</b><span class="hi">द्वि-उपयोगी तकनीक</span></td><td>Same tech can serve civilian and military/criminal use (drones, AI, gene editing, encryption).<span class="hi">एक ही तकनीक नागरिक और सैन्य/आपराधिक दोनों उपयोगों में (ड्रोन, AI, जीन एडिटिंग)।</span></td></tr>
+    <tr><td><b>Leapfrogging</b><span class="hi">छलांग लगाना</span></td><td>Skipping an older stage of technology (India went straight to mobile internet &amp; UPI without wide card/landline use).<span class="hi">पुरानी तकनीक का चरण छोड़ना (भारत सीधे मोबाइल इंटरनेट और UPI पर पहुँचा)।</span></td></tr>
+    <tr><td><b>Network latency vs redundancy</b><span class="hi">विलंबता बनाम अतिरेक</span></td><td>Latency = delay in data transfer; redundancy = backup hardware for reliability. (Both appeared as wrong options.)<span class="hi">विलंबता = डेटा पहुँचने में देरी; अतिरेक = विश्वसनीयता हेतु बैकअप हार्डवेयर।</span></td></tr>
+  </table>
+
+  <h3 class="t">4. India's S&amp;T ecosystem · भारत का विज्ञान-प्रौद्योगिकी तंत्र</h3>
+  <ul class="bl">
+    <li><span class="en"><b>Digital Public Infrastructure (DPI) – "India Stack":</b> Aadhaar (identity) · UPI (payments, NPCI, 2016) · DigiLocker (documents) · CoWIN · ONDC (e-commerce) · Account Aggregator · ABDM (health ID).</span>
+        <span class="hi"><b>डिजिटल सार्वजनिक अवसंरचना – "इंडिया स्टैक":</b> आधार (पहचान) · UPI (भुगतान, NPCI, 2016) · डिजीलॉकर · CoWIN · ONDC · अकाउंट एग्रीगेटर · ABDM (स्वास्थ्य ID)।</span></li>
+    <li><span class="en"><b>Anusandhan National Research Foundation (ANRF)</b> – ANRF Act 2023, apex body to fund and steer research. <b>RDI Scheme</b> (2025) – ₹1 lakh crore fund for private-sector research &amp; innovation.</span>
+        <span class="hi"><b>अनुसंधान नेशनल रिसर्च फाउंडेशन</b> – ANRF अधिनियम 2023, अनुसंधान को वित्त व दिशा देने वाली शीर्ष संस्था। <b>RDI योजना</b> (2025) – निजी क्षेत्र के अनुसंधान हेतु ₹1 लाख करोड़ का कोष।</span></li>
+    <li><span class="en"><b>National Missions:</b> National Quantum Mission (2023, ₹6,003 cr) · IndiaAI Mission (2024, ₹10,372 cr) · India Semiconductor Mission (2021) · National Green Hydrogen Mission (2023) · Deep Ocean Mission (2021, Samudrayaan/"Matsya-6000").</span>
+        <span class="hi"><b>राष्ट्रीय मिशन:</b> राष्ट्रीय क्वांटम मिशन (2023) · इंडिया AI मिशन (2024) · भारत सेमीकंडक्टर मिशन (2021) · राष्ट्रीय ग्रीन हाइड्रोजन मिशन (2023) · डीप ओशन मिशन (2021, समुद्रयान/"मत्स्य-6000")।</span></li>
+    <li><span class="en"><b>Health-tech:</b> e-Sanjeevani (telemedicine), Ayushman Bharat Digital Mission, indigenous vaccines (Covaxin), TB-free India with AI-based X-ray screening.</span>
+        <span class="hi"><b>स्वास्थ्य-तकनीक:</b> ई-संजीवनी (टेलीमेडिसिन), आयुष्मान भारत डिजिटल मिशन, स्वदेशी टीके (कोवैक्सिन), AI आधारित X-ray से टीबी जाँच।</span></li>
+  </ul>
+
+  <div class="box pyq"><span class="lbl">PYQ angle · प्रश्न का दृष्टिकोण</span>
+    <p class="en">Expect "which concept describes this situation" questions: digital divide, regulatory gap, dual-use, technological determinism, leapfrogging, filter bubble, surveillance capitalism, algorithmic bias.</p>
+    <p class="hi">"कौन-सी अवधारणा इस स्थिति को दर्शाती है" जैसे प्रश्न अपेक्षित: डिजिटल विभाजन, नियामक अंतर, द्वि-उपयोग, तकनीकी नियतिवाद, लीपफ्रॉगिंग, फ़िल्टर बबल, एल्गोरिथमिक पूर्वाग्रह।</p></div>
+
+  <div class="box trick"><span class="lbl">Memory trick · याद रखने की ट्रिक</span>
+    <p class="en">"<b>√ rules escape</b>": escape velocity goes with the <b>square root</b> of mass. 4 → 2, 9 → 3, 16 → 4.</p>
+    <p class="hi">"<b>वर्गमूल का खेल</b>": पलायन वेग द्रव्यमान के <b>वर्गमूल</b> के अनुपात में बदलता है। 4 → 2, 9 → 3, 16 → 4।</p></div>
+</section>
+<!-- ================= UNIT iii (A) ================= -->
+<section class="page-break u3">
+  <div class="unit"><div class="no">POINT iii · बिंदु iii — MOST IMPORTANT · सबसे महत्वपूर्ण</div>
+    <h2>IT, Space, Computers, Robotics, Nano, Bio, AI &amp; IPR</h2>
+    <span class="hi">सूचना प्रौद्योगिकी, अंतरिक्ष, कंप्यूटर, रोबोटिक्स, नैनो, जैव-प्रौद्योगिकी, AI एवं बौद्धिक संपदा अधिकार</span>
+    <div class="syl">15 of 27 PYQs came from here · 27 में से 15 प्रश्न यहीं से</div></div>
+
+  <!-- ===== COMPUTERS ===== -->
+  <h3 class="t">A. Computer fundamentals · कंप्यूटर के मूल तत्व</h3>
+  <h4 class="s">Number systems &amp; two's complement <span class="hi">· संख्या पद्धति और टू'ज़ कॉम्प्लिमेंट</span></h4>
+  <ul class="bl">
+    <li><span class="en">Binary (base 2), Octal (8), Decimal (10), Hexadecimal (16: 0–9, A–F). 1 byte = 8 bits; 1 KB = 1024 bytes; nibble = 4 bits.</span>
+        <span class="hi">द्विआधारी (आधार 2), अष्टाधारी (8), दशमलव (10), षोडशाधारी (16: 0–9, A–F)। 1 बाइट = 8 बिट; 1 KB = 1024 बाइट; निबल = 4 बिट।</span></li>
+    <li><span class="en"><b>Signed integers</b> are stored in <b>two's complement</b>. The leftmost bit (MSB) is the sign bit: 0 = positive, 1 = negative. An 8-bit system holds −128 to +127.</span>
+        <span class="hi"><b>चिह्नित पूर्णांक</b> <b>टू'ज़ कॉम्प्लिमेंट</b> में रखे जाते हैं। सबसे बाएँ का बिट (MSB) चिह्न बिट है: 0 = धनात्मक, 1 = ऋणात्मक। 8-बिट में −128 से +127 तक।</span></li>
+    <li><span class="en"><b>To decode a negative number:</b> invert all bits, add 1, put a minus sign.</span>
+        <span class="hi"><b>ऋणात्मक संख्या पढ़ने का तरीका:</b> सभी बिट उलटें, 1 जोड़ें, ऋण चिह्न लगाएँ।</span></li>
+  </ul>
+  <div class="box pyq"><span class="lbl">PYQ worked example · हल उदाहरण</span>
+    <p><b>11110110</b> → MSB = 1 so negative · invert → 00001001 · +1 → 00001010 = 10 · <b>Answer = −10</b></p>
+    <p class="hi">MSB = 1 अतः ऋणात्मक · उलटें → 00001001 · +1 → 00001010 = 10 · <b>उत्तर = −10</b>. Shortcut: unsigned value − 256 = 246 − 256 = −10.</p></div>
+
+  <h4 class="s">Hardware, software &amp; networks <span class="hi">· हार्डवेयर, सॉफ्टवेयर और नेटवर्क</span></h4>
+  <div class="grid2">
+    <div class="mini"><h5>CPU &amp; memory · सीपीयू और मेमोरी</h5>
+      <p>CPU = ALU + Control Unit + registers. Speed: Registers &gt; Cache &gt; RAM &gt; SSD &gt; HDD. RAM volatile; ROM non-volatile. NAND &amp; NOR = universal gates.</p>
+      <p class="hi">CPU = ALU + नियंत्रण इकाई + रजिस्टर। गति: रजिस्टर &gt; कैश &gt; RAM &gt; SSD &gt; HDD। RAM अस्थायी, ROM स्थायी। NAND व NOR सार्वभौमिक गेट।</p></div>
+    <div class="mini"><h5>Software · सॉफ्टवेयर</h5>
+      <p>System s/w (OS, drivers) vs Application s/w. Compiler translates whole program at once; interpreter line by line. Open source = code freely available (Linux, BOSS – Indian OS).</p>
+      <p class="hi">सिस्टम बनाम एप्लिकेशन सॉफ्टवेयर। कंपाइलर पूरा प्रोग्राम एक साथ, इंटरप्रेटर पंक्ति-दर-पंक्ति अनुवाद। ओपन सोर्स (Linux, BOSS – भारतीय OS)।</p></div>
+    <div class="mini"><h5>Networks · नेटवर्क</h5>
+      <p>PAN &lt; LAN &lt; MAN &lt; WAN. OSI = 7 layers (Physical, Data link, Network, Transport, Session, Presentation, Application). IPv4 = 32-bit, IPv6 = 128-bit. HTTPS port 443.</p>
+      <p class="hi">OSI मॉडल में 7 परतें। IPv4 = 32-बिट, IPv6 = 128-बिट। HTTPS पोर्ट 443। ट्रिक: "<b>P</b>lease <b>D</b>o <b>N</b>ot <b>T</b>hrow <b>S</b>ausage <b>P</b>izza <b>A</b>way"।</p></div>
+    <div class="mini"><h5>Cloud &amp; emerging · क्लाउड और उभरती तकनीक</h5>
+      <p>IaaS / PaaS / SaaS. Edge computing = processing near the data source. Blockchain = distributed, tamper-proof ledger. Quantum computer uses qubits (superposition, entanglement).</p>
+      <p class="hi">IaaS / PaaS / SaaS। एज कंप्यूटिंग = डेटा स्रोत के पास प्रोसेसिंग। ब्लॉकचेन = वितरित, छेड़छाड़-रोधी बही। क्वांटम कंप्यूटर क्यूबिट (सुपरपोज़िशन, एंटैंगलमेंट)।</p></div>
+  </div>
+
+  <h4 class="s">Databases &amp; normalization <span class="hi">· डेटाबेस और नॉर्मलाइज़ेशन</span></h4>
+  <ul class="bl">
+    <li><span class="en"><b>Normalization</b> (E.F. Codd) organises tables to <b>eliminate data redundancy</b> (duplicate data) and avoid insertion/update/deletion anomalies.</span>
+        <span class="hi"><b>नॉर्मलाइज़ेशन</b> (ई.एफ. कॉड) तालिकाओं को इस तरह व्यवस्थित करता है कि <b>डेटा पुनरावृत्ति (रिडंडेंसी) समाप्त</b> हो और इन्सर्ट/अपडेट/डिलीट विसंगतियाँ न हों।</span></li>
+    <li><span class="en"><b>1NF</b> – atomic (single) values; <b>2NF</b> – 1NF + no partial dependency on part of a composite key; <b>3NF</b> – 2NF + no transitive dependency; <b>BCNF</b> – every determinant is a candidate key.</span>
+        <span class="hi"><b>1NF</b> – परमाणु मान; <b>2NF</b> – आंशिक निर्भरता नहीं; <b>3NF</b> – संक्रामी (ट्रांज़िटिव) निर्भरता नहीं; <b>BCNF</b> – हर निर्धारक एक कैंडिडेट की।</span></li>
+    <li><span class="en"><b>Keys:</b> Primary key (unique + not null), Foreign key (links two tables), Candidate key. <b>Denormalization</b> deliberately adds redundancy for faster reads (opposite of normalization).</span>
+        <span class="hi"><b>कुंजियाँ:</b> प्राथमिक कुंजी (अद्वितीय + शून्य नहीं), विदेशी कुंजी (दो तालिकाएँ जोड़ती है)। <b>डीनॉर्मलाइज़ेशन</b> तेज़ पढ़ने हेतु जानबूझकर रिडंडेंसी जोड़ना।</span></li>
+  </ul>
+
+  <!-- ===== CYBER ===== -->
+  <h3 class="t">B. Cyber security · साइबर सुरक्षा</h3>
+  <table>
+    <tr><th style="width:25%">Cyber actor · साइबर एक्टर</th><th>Motive · उद्देश्य</th></tr>
+    <tr><td><b>Cyber criminals</b><span class="hi">साइबर अपराधी</span></td><td><b>Financial/commercial gain</b> – bank hacking, phishing, ransomware, UPI fraud<span class="hi"><b>आर्थिक लाभ</b> – बैंक हैकिंग, फ़िशिंग, रैनसमवेयर, UPI धोखाधड़ी</span></td></tr>
+    <tr><td><b>Hacktivists</b><span class="hi">हैक्टिविस्ट</span></td><td>Political/social cause – website defacement, DDoS, leaks<span class="hi">राजनीतिक/सामाजिक उद्देश्य – वेबसाइट बिगाड़ना, DDoS, लीक</span></td></tr>
+    <tr><td><b>State-sponsored / espionage actors (APT)</b><span class="hi">राज्य-प्रायोजित/जासूसी</span></td><td>Steal secrets, long-term covert access to govt/defence networks<span class="hi">गोपनीय जानकारी चुराना, सरकारी/रक्षा नेटवर्क में दीर्घकालिक गुप्त पहुँच</span></td></tr>
+    <tr><td><b>Cyber terrorists</b><span class="hi">साइबर आतंकवादी</span></td><td>Create fear, attack critical infrastructure (power grid, dams)<span class="hi">भय फैलाना, महत्वपूर्ण अवसंरचना पर हमला (बिजली ग्रिड, बाँध)</span></td></tr>
+    <tr><td><b>Insiders / Script kiddies</b><span class="hi">अंदरूनी / नौसिखिए</span></td><td>Grudge or misuse of access / thrill, using ready-made tools<span class="hi">द्वेष या पहुँच का दुरुपयोग / रोमांच हेतु तैयार टूल्स का प्रयोग</span></td></tr>
+  </table>
+  <div class="grid2">
+    <div class="mini"><h5>Malware · मैलवेयर</h5>
+      <p><b>Virus</b> needs a host file · <b>Worm</b> self-replicates over networks · <b>Trojan</b> disguised as useful program · <b>Ransomware</b> encrypts data and demands ransom (WannaCry 2017; AIIMS Delhi 2022) · Spyware, Keylogger, Rootkit, Botnet.</p>
+      <p class="hi">वायरस को होस्ट फाइल चाहिए · वर्म स्वयं फैलता है · ट्रोजन उपयोगी प्रोग्राम के भेष में · रैनसमवेयर डेटा एन्क्रिप्ट कर फिरौती माँगता है (AIIMS दिल्ली 2022)।</p></div>
+    <div class="mini"><h5>Attacks · हमले</h5>
+      <p>Phishing (email) · Vishing (voice) · Smishing (SMS) · DDoS · SQL injection · Man-in-the-middle · Zero-day · SIM swap · <b>"Digital arrest"</b> scam (fake police/CBI video call).</p>
+      <p class="hi">फ़िशिंग · विशिंग (कॉल) · स्मिशिंग (SMS) · DDoS · SQL इंजेक्शन · ज़ीरो-डे · सिम स्वैप · <b>"डिजिटल अरेस्ट"</b> ठगी (नकली पुलिस/CBI वीडियो कॉल)।</p></div>
+  </div>
+  <h4 class="s">Laws &amp; institutions <span class="hi">· कानून एवं संस्थाएँ</span></h4>
+  <ul class="bl">
+    <li><span class="en"><b>IT Act 2000</b> (amended 2008): Sec 43 (damage to computer – compensation) · 66 (hacking) · 66C (identity theft) · 66D (cheating by personation) · 66E (privacy) · <b>66F (cyber terrorism – up to life)</b> · 67 (obscene content) · 69A (blocking websites) · 70B (CERT-In). Sec 66A struck down in <i>Shreya Singhal</i> (2015).</span>
+        <span class="hi"><b>IT अधिनियम 2000</b>: धारा 43 (क्षतिपूर्ति) · 66 (हैकिंग) · 66C (पहचान चोरी) · 66D (छद्म रूप में धोखा) · 66E (निजता) · <b>66F (साइबर आतंकवाद – आजीवन कारावास तक)</b> · 67 (अश्लील सामग्री) · 69A (वेबसाइट ब्लॉक) · 70B (CERT-In)। धारा 66A श्रेया सिंघल (2015) में रद्द।</span></li>
+    <li><span class="en"><b>DPDP Act 2023</b> – Digital Personal Data Protection; Data Protection Board; penalties up to ₹250 crore; Rules framed in 2025.</span>
+        <span class="hi"><b>DPDP अधिनियम 2023</b> – डिजिटल व्यक्तिगत डेटा संरक्षण; डेटा संरक्षण बोर्ड; ₹250 करोड़ तक जुर्माना; नियम 2025 में बने।</span></li>
+    <li><span class="en"><b>CERT-In</b> (2004, MeitY) – national nodal agency for cyber incidents; must be reported within <b>6 hours</b>. <b>NCIIPC</b> protects critical information infrastructure. <b>I4C</b> (Indian Cyber Crime Coordination Centre, MHA) runs <b>cybercrime.gov.in</b> and helpline <b>1930</b>.</span>
+        <span class="hi"><b>CERT-In</b> (2004) – साइबर घटनाओं की नोडल एजेंसी; घटना <b>6 घंटे</b> में रिपोर्ट करनी होती है। <b>NCIIPC</b> महत्वपूर्ण सूचना अवसंरचना की सुरक्षा। <b>I4C</b> (गृह मंत्रालय) – <b>cybercrime.gov.in</b> एवं हेल्पलाइन <b>1930</b>।</span></li>
+  </ul>
+  <div class="box pyq"><span class="lbl">PYQ · Social media in counter-insurgency · आतंकवाद-विरोधी अभियानों में सोशल मीडिया</span>
+    <p class="en">✔ Enables community policing through public participation · ✔ Gives early-warning signals by monitoring grievance trends · ✘ Does <b>NOT</b> eliminate the need for intelligence agencies (it only supplements them). Also: risk of radicalisation, fake news, propaganda; tools – OSINT, social media monitoring cells.</p>
+    <p class="hi">✔ जनभागीदारी से सामुदायिक पुलिसिंग · ✔ शिकायतों के रुझान देखकर प्रारंभिक चेतावनी · ✘ खुफिया एजेंसियों की आवश्यकता समाप्त <b>नहीं</b> करता (केवल पूरक है)। जोखिम: कट्टरपंथ, फेक न्यूज़, दुष्प्रचार।</p></div>
+
+  <!-- ===== AI ===== -->
+  <h3 class="t">C. Artificial Intelligence · कृत्रिम बुद्धिमत्ता</h3>
+  <ul class="bl">
+    <li><span class="en"><b>AI</b> = machines performing tasks needing human intelligence (learning, reasoning, perception, language). Term coined by <b>John McCarthy (1956, Dartmouth)</b>. <b>Turing Test</b> (Alan Turing, 1950) checks if a machine's conversation is indistinguishable from a human's.</span>
+        <span class="hi"><b>AI</b> = मशीनों द्वारा मानव-बुद्धि वाले कार्य (सीखना, तर्क, पहचान, भाषा)। शब्द <b>जॉन मैकार्थी (1956)</b> ने दिया। <b>ट्यूरिंग टेस्ट</b> (1950) – क्या मशीन की बातचीत मनुष्य से अलग पहचानी न जा सके।</span></li>
+    <li><span class="en"><b>Intelligent agent</b> perceives its environment through <b>sensors</b> and acts through <b>actuators</b>. A <b>rational agent</b> selects the action that <b>maximises expected performance measure</b> given its percepts and knowledge. Designed using <b>PEAS</b> (Performance, Environment, Actuators, Sensors).</span>
+        <span class="hi"><b>इंटेलिजेंट एजेंट</b> <b>सेंसर</b> से वातावरण समझता है और <b>एक्चुएटर</b> से कार्य करता है। <b>रेशनल (तर्कसंगत) एजेंट</b> वह कार्य चुनता है जो <b>अपेक्षित प्रदर्शन माप को अधिकतम</b> करे। डिज़ाइन: <b>PEAS</b>।</span></li>
+  </ul>
+  <table>
+    <tr><th style="width:28%">Agent type · एजेंट प्रकार</th><th>Works on · आधार</th></tr>
+    <tr><td>Simple reflex</td><td>Condition → action rules, current percept only (thermostat)<span class="hi">केवल वर्तमान स्थिति पर नियम (थर्मोस्टेट)</span></td></tr>
+    <tr><td>Model-based reflex</td><td>Keeps an internal model of the world<span class="hi">दुनिया का आंतरिक मॉडल रखता है</span></td></tr>
+    <tr><td>Goal-based</td><td>Chooses actions that reach a goal (navigation)<span class="hi">लक्ष्य तक पहुँचने वाले कार्य चुनता है</span></td></tr>
+    <tr><td>Utility-based</td><td>Chooses the "best/happiest" outcome among many<span class="hi">अनेक में से सर्वोत्तम परिणाम चुनता है</span></td></tr>
+    <tr><td>Learning agent</td><td>Improves performance from experience<span class="hi">अनुभव से प्रदर्शन सुधारता है</span></td></tr>
+  </table>
+  <div class="grid2">
+    <div class="mini"><h5>Machine Learning types · ML के प्रकार</h5>
+      <p><b>Supervised</b> – labelled data (spam filter) · <b>Unsupervised</b> – find patterns/clusters (customer groups) · <b>Reinforcement</b> – reward &amp; penalty (game-playing, robots).</p>
+      <p class="hi">पर्यवेक्षित – लेबल वाला डेटा · अपर्यवेक्षित – पैटर्न/समूह खोजना · सुदृढ़ीकरण – इनाम और दंड से सीखना।</p></div>
+    <div class="mini"><h5>Search methods · खोज विधियाँ</h5>
+      <p>BFS, DFS (uninformed) · <b>Greedy search</b> picks what looks best now · <b>A*</b> = cost so far + heuristic (optimal) · Logical inference = deriving conclusions from rules.</p>
+      <p class="hi">BFS, DFS · लालची खोज – अभी सबसे अच्छा दिखने वाला चुनती है · A* = अब तक की लागत + अनुमान · तार्किक निष्कर्ष = नियमों से निष्कर्ष।</p></div>
+    <div class="mini"><h5>Deep learning &amp; GenAI · डीप लर्निंग</h5>
+      <p>Neural networks with many layers. CNN – images; RNN/Transformer – language. <b>Generative AI / LLMs</b> create text, images, code. Risks: deepfakes, hallucination, bias, privacy.</p>
+      <p class="hi">अनेक परतों वाले न्यूरल नेटवर्क। CNN – चित्र; ट्रांसफ़ॉर्मर – भाषा। जनरेटिव AI – पाठ, चित्र बनाता है। जोखिम: डीपफेक, भ्रम (हैलुसिनेशन), पूर्वाग्रह।</p></div>
+    <div class="mini"><h5>India &amp; AI · भारत और AI</h5>
+      <p><b>IndiaAI Mission</b> (Mar 2024, ₹10,372 cr): GPU compute, foundation models, AIKosh datasets. <b>BHASHINI</b> – AI translation in Indian languages. <b>AI Impact Summit</b>, New Delhi, Feb 2026. Nobel 2024: Physics – Hopfield &amp; Hinton (neural nets); Chemistry – Hassabis, Jumper (AlphaFold) &amp; Baker.</p>
+      <p class="hi"><b>इंडिया AI मिशन</b> (2024) – GPU, स्वदेशी फाउंडेशन मॉडल। <b>भाषिणी</b> – भारतीय भाषाओं में AI अनुवाद। नोबेल 2024 – AI से जुड़े कार्यों को।</p></div>
+  </div>
+
+  <!-- ===== ROBOTICS ===== -->
+  <h3 class="t">D. Robotics · रोबोटिक्स</h3>
+  <ul class="bl">
+    <li><span class="en">Word "robot" – Karel Čapek's play <i>R.U.R.</i> (1920). <b>Asimov's Three Laws</b> (1942): don't harm humans; obey humans; protect itself (in that priority).</span>
+        <span class="hi">"रोबोट" शब्द – कारेल चापेक के नाटक R.U.R. (1920) से। <b>असिमोव के तीन नियम</b>: मनुष्य को हानि नहीं; आदेश मानना; स्वयं की रक्षा।</span></li>
+    <li><span class="en"><b>Components:</b> sensors (camera, LiDAR, IMU) · controller (brain) · <b>actuators</b> (motors that move joints) · <b>end-effector</b> (gripper/tool) · power supply. <b>Degrees of freedom (DOF)</b> = number of independent movements; human arm ~7.</span>
+        <span class="hi"><b>घटक:</b> सेंसर · नियंत्रक · <b>एक्चुएटर</b> (जोड़ों को चलाने वाली मोटर) · <b>एंड-इफ़ेक्टर</b> (ग्रिपर/औज़ार) · ऊर्जा स्रोत। <b>स्वतंत्रता की कोटियाँ (DOF)</b> = स्वतंत्र गतियों की संख्या।</span></li>
+    <li><span class="en"><b>Forward kinematics</b>: joint angles → position of end-effector. <b>Inverse kinematics</b>: desired position → joint angles. <b>Jacobian matrix</b> relates <b>joint velocities to end-effector (Cartesian) velocities</b> (also joint torques ↔ end-effector forces). Where det(J) = 0 the robot is at a <b>singularity</b>.</span>
+        <span class="hi"><b>फॉरवर्ड काइनेमेटिक्स</b>: जोड़ों के कोण → एंड-इफ़ेक्टर की स्थिति। <b>इनवर्स</b>: वांछित स्थिति → कोण। <b>जैकोबियन मैट्रिक्स</b> <b>जोड़ों के वेग को एंड-इफ़ेक्टर के वेग</b> से जोड़ता है। det(J) = 0 पर <b>सिंगुलैरिटी</b>।</span></li>
+    <li><span class="en"><b>SLAM</b> (Simultaneous Localisation and Mapping) – robot builds a map while locating itself (self-driving cars, drones).</span>
+        <span class="hi"><b>SLAM</b> – रोबोट एक साथ नक्शा बनाता है और अपनी स्थिति जानता है (स्वचालित कार, ड्रोन)।</span></li>
+  </ul>
+  <table>
+    <tr><th style="width:30%">Graph algorithm · एल्गोरिदम</th><th>Used for · उपयोग</th></tr>
+    <tr><td><b>Dijkstra's</b> (1956)</td><td><b>Shortest path</b> from one node to all others, non-negative weights → <b>robot path planning, Google Maps</b><span class="hi">एक नोड से सबसे छोटा पथ → रोबोट पथ नियोजन, नेविगेशन</span></td></tr>
+    <tr><td>A* (A-star)</td><td>Dijkstra + heuristic; faster goal-directed path finding<span class="hi">डाइक्स्ट्रा + अनुमान; तेज़ पथ खोज</span></td></tr>
+    <tr><td>Bellman-Ford</td><td>Shortest path even with negative weights<span class="hi">ऋणात्मक भार के साथ भी</span></td></tr>
+    <tr><td>Floyd-Warshall</td><td>Shortest paths between <b>all pairs</b> of nodes<span class="hi">सभी नोड-युग्मों के बीच</span></td></tr>
+    <tr><td>Kruskal's, Prim's</td><td><b>Minimum spanning tree</b> (cheapest way to connect all nodes – cables, roads), not shortest path<span class="hi">न्यूनतम विस्तारित वृक्ष – सभी नोड सबसे कम लागत में जोड़ना</span></td></tr>
+    <tr><td>RRT, PRM</td><td>Sampling-based planning in complex/high-DOF spaces<span class="hi">जटिल स्थानों में नमूना-आधारित योजना</span></td></tr>
+  </table>
+  <div class="box ca"><span class="lbl">India · भारत</span>
+    <p class="en"><b>Daksh</b> (DRDO) – remotely operated robot for bomb disposal · <b>Vyommitra</b> – ISRO's half-humanoid for Gaganyaan · robotic surgery in AIIMS · <b>Bandicoot</b> robot for manual-scavenging-free sewer cleaning.</p>
+    <p class="hi"><b>दक्ष</b> (DRDO) – बम निष्क्रिय करने वाला रोबोट · <b>व्योममित्र</b> – गगनयान हेतु ISRO की ह्यूमनॉइड · <b>बैंडिकूट</b> – सीवर सफ़ाई रोबोट।</p></div>
+</section>
+<!-- ================= UNIT iii (B) ================= -->
+<section class="page-break u3">
+  <!-- ===== NANO ===== -->
+  <h3 class="t" style="margin-top:0">E. Nanotechnology · नैनो-प्रौद्योगिकी</h3>
+  <ul class="bl">
+    <li><span class="en"><b>Nanoscale</b> = <b>1–100 nanometres</b> (1 nm = 10⁻⁹ m; a human hair is ~80,000 nm wide). Idea: <b>Richard Feynman</b>, "There's Plenty of Room at the Bottom" (1959). Term "nanotechnology": <b>Norio Taniguchi</b> (1974).</span>
+        <span class="hi"><b>नैनो स्केल</b> = <b>1–100 नैनोमीटर</b> (1 nm = 10⁻⁹ मीटर)। विचार: <b>रिचर्ड फ़ाइनमैन</b> (1959)। शब्द: <b>नोरियो तानिगुची</b> (1974)।</span></li>
+    <li><span class="en"><b>Why nano is different:</b> (1) very high <b>surface-area-to-volume ratio</b> → more atoms on the surface → higher reactivity, strength, catalysis; (2) <b>quantum effects</b> → colour, conductivity, magnetism change with size (gold nanoparticles look red).</span>
+        <span class="hi"><b>नैनो अलग क्यों:</b> (1) बहुत अधिक <b>सतह क्षेत्र-से-आयतन अनुपात</b> → सतह पर अधिक परमाणु → अधिक अभिक्रियाशीलता, मज़बूती; (2) <b>क्वांटम प्रभाव</b> → आकार बदलने से रंग, चालकता बदलती है (सोने के नैनोकण लाल दिखते हैं)।</span></li>
+    <li><span class="en"><b>Friction &amp; wear in nanodevices</b> (MEMS/NEMS) are more critical because of the high surface-to-volume ratio – surface forces (adhesion, van der Waals, friction) dominate over inertia. Study of this = <b>nanotribology</b>.</span>
+        <span class="hi"><b>नैनो उपकरणों में घर्षण और घिसाव</b> अधिक गंभीर हैं क्योंकि <b>सतह-से-आयतन अनुपात</b> बहुत अधिक होता है – सतही बल (आसंजन, वान डर वाल्स) जड़त्व पर हावी रहते हैं। अध्ययन = <b>नैनोट्राइबोलॉजी</b>।</span></li>
+  </ul>
+  <table>
+    <tr><th style="width:22%">Approach · विधि</th><th>Techniques · तकनीकें</th></tr>
+    <tr><td><b>Top-down</b><span class="hi">ऊपर से नीचे</span></td><td>Bulk material cut down to nano size: <b>Lithography</b> (photo/electron-beam – used for chips &amp; nanoparticles), ball milling, etching<span class="hi">बड़े पदार्थ को काटकर नैनो बनाना: <b>लिथोग्राफी</b> (फोटो/इलेक्ट्रॉन-बीम), बॉल मिलिंग, एचिंग</span></td></tr>
+    <tr><td><b>Bottom-up</b><span class="hi">नीचे से ऊपर</span></td><td>Built atom-by-atom: chemical vapour deposition (CVD), sol-gel, self-assembly, green synthesis using plant extracts<span class="hi">परमाणु-दर-परमाणु निर्माण: CVD, सॉल-जेल, स्व-संयोजन, पौधों के अर्क से हरित संश्लेषण</span></td></tr>
+  </table>
+  <p class="small">Sedimentation, filtration, distillation are separation methods, not nano-fabrication methods. · अवसादन, छानना, आसवन पृथक्करण विधियाँ हैं, नैनो-निर्माण नहीं।</p>
+  <div class="grid2">
+    <div class="mini"><h5>Nano-materials · नैनो-पदार्थ</h5>
+      <p>Fullerene C₆₀ (1985) · Carbon nanotubes (Iijima, 1991) · <b>Graphene</b> (2004; Nobel 2010 – Geim &amp; Novoselov) · <b>Quantum dots</b> (Nobel Chemistry 2023) – QLED TVs, bio-imaging.</p>
+      <p class="hi">फुलरीन · कार्बन नैनोट्यूब · ग्राफीन (एक परमाणु मोटी कार्बन परत, सबसे मज़बूत) · क्वांटम डॉट्स (नोबेल 2023)।</p></div>
+    <div class="mini"><h5>Medicine · चिकित्सा</h5>
+      <p><b>Targeted drug delivery:</b> nanoparticles <b>increase drug solubility</b> and <b>enable site-specific delivery</b> (e.g., only to cancer cells) → lower dose, fewer side-effects. Also nano-diagnostics, nano-silver dressings.</p>
+      <p class="hi"><b>लक्षित दवा वितरण:</b> नैनोकण <b>दवा की घुलनशीलता बढ़ाते</b> हैं और <b>विशिष्ट स्थान</b> (जैसे केवल कैंसर कोशिका) तक दवा पहुँचाते हैं → कम खुराक, कम दुष्प्रभाव।</p></div>
+    <div class="mini"><h5>Daily life · दैनिक जीवन</h5>
+      <p>ZnO/TiO₂ nanoparticles in sunscreen · self-cleaning glass · stain-resistant fabric · nano-urea &amp; nano-DAP (IFFCO) · water filters · lighter, stronger sports gear.</p>
+      <p class="hi">सनस्क्रीन में ZnO/TiO₂ · स्वयं-साफ़ होने वाला काँच · दाग-रोधी कपड़ा · नैनो यूरिया (IFFCO) · जल फ़िल्टर · खेल उपकरण।</p></div>
+    <div class="mini"><h5>India &amp; risks · भारत और जोखिम</h5>
+      <p><b>Nano Mission</b> (2007, DST). Risks: <b>nanotoxicity</b> (particles cross cell membranes, lungs), environmental persistence, lack of regulation.</p>
+      <p class="hi"><b>नैनो मिशन</b> (2007, DST)। जोखिम: <b>नैनो-विषाक्तता</b>, पर्यावरण में स्थायित्व, नियमन की कमी।</p></div>
+  </div>
+
+  <!-- ===== BIOTECH ===== -->
+  <h3 class="t">F. Biotechnology &amp; Genetic Engineering · जैव-प्रौद्योगिकी एवं आनुवंशिक अभियांत्रिकी</h3>
+  <div class="box tip"><span class="lbl">5 PYQs came from here · यहाँ से 5 प्रश्न</span>
+    <p class="en">Learn the <b>tools of rDNA technology</b> as a story: cut (restriction enzyme) → carry (vector/plasmid) → paste (ligase) → insert into host → select (marker gene) → multiply (PCR/cloning).</p>
+    <p class="hi"><b>rDNA तकनीक</b> को कहानी की तरह याद करें: काटो (प्रतिबंध एंजाइम) → ले जाओ (वेक्टर/प्लास्मिड) → चिपकाओ (लाइगेज़) → मेज़बान में डालो → चुनो (मार्कर जीन) → बढ़ाओ (PCR/क्लोनिंग)।</p></div>
+  <table>
+    <tr><th style="width:23%">Tool · उपकरण</th><th>Role · भूमिका</th></tr>
+    <tr><td><b>Restriction endonuclease</b> ("molecular scissors")<span class="hi">प्रतिबंध एंडोन्यूक्लिएज़ ("आण्विक कैंची")</span></td><td>Cuts DNA at a <b>specific recognition sequence</b> (usually <b>palindromic</b>, e.g., EcoRI: GAATTC). Produces "sticky ends". <b>First one isolated: Hind II</b> (1970, Hamilton Smith, from <i>Haemophilus influenzae</i>). Nobel 1978 – Arber, Nathans, Smith. Naming: EcoRI = <i>E</i>scherichia <i>co</i>li strain <i>R</i>Y13, first enzyme (I).<span class="hi">DNA को <b>विशिष्ट पहचान अनुक्रम</b> (प्रायः <b>पैलिंड्रोमिक</b>) पर काटता है, "चिपचिपे सिरे" बनाता है। <b>पहला खोजा गया: हिंड-II</b> (1970)।</span></td></tr>
+    <tr><td>Exonuclease<span class="hi">एक्सोन्यूक्लिएज़</span></td><td>Removes nucleotides from the <b>ends</b> of DNA (endonuclease cuts <b>within</b>).<span class="hi">DNA के <b>सिरों</b> से न्यूक्लियोटाइड हटाता है (एंडो – <b>अंदर</b> से काटता है)।</span></td></tr>
+    <tr><td><b>DNA ligase</b> ("molecular glue")<span class="hi">DNA लाइगेज़ ("आण्विक गोंद")</span></td><td>Joins the cut DNA fragments → recombinant DNA.<span class="hi">कटे DNA टुकड़ों को जोड़ता है → पुनर्योगज DNA।</span></td></tr>
+    <tr><td><b>Vector – Plasmid</b><span class="hi">वाहक – प्लास्मिड</span></td><td>Small, circular, extra-chromosomal DNA in bacteria that <b>replicates independently</b> (has its own <b>ori</b> – origin of replication), so the inserted gene is copied many times. Easy to isolate, has cloning sites &amp; selectable markers. Example: <b>pBR322</b>. Other vectors: bacteriophage, Ti plasmid (<i>Agrobacterium</i> – plants), retrovirus (animals).<span class="hi">जीवाणु में छोटा, वृत्ताकार, गुणसूत्र-बाह्य DNA जो <b>स्वतंत्र रूप से प्रतिकृति</b> बनाता है (स्वयं का <b>ori</b>), इसलिए डाला गया जीन कई बार कॉपी होता है। उदाहरण: <b>pBR322</b>। पौधों हेतु Ti प्लास्मिड।</span></td></tr>
+    <tr><td><b>Selectable marker</b><span class="hi">चयन योग्य मार्कर</span></td><td>Helps <b>identify cells that have taken up the foreign DNA</b> (transformants) and eliminate others – usually <b>antibiotic-resistance genes</b> (ampicillin, tetracycline). Alternative: <b>blue-white screening</b> (lacZ gene, insertional inactivation – recombinants are white).<span class="hi"><b>बाहरी DNA ग्रहण करने वाली कोशिकाओं की पहचान</b> करता है – प्रायः <b>एंटीबायोटिक-प्रतिरोधी जीन</b>। विकल्प: <b>नीली-सफ़ेद जाँच</b> (पुनर्योगज सफ़ेद)।</span></td></tr>
+    <tr><td><b>PCR</b> (Kary Mullis, 1983)<span class="hi">पॉलीमरेज़ शृंखला अभिक्रिया</span></td><td>Makes millions of copies of DNA; uses heat-stable <b>Taq polymerase</b>. Steps: denaturation → annealing → extension. Used in COVID RT-PCR, forensics.<span class="hi">DNA की लाखों प्रतियाँ बनाता है; ताप-स्थिर <b>Taq पॉलीमरेज़</b>। चरण: विकृतीकरण → एनीलिंग → विस्तार।</span></td></tr>
+    <tr><td>Gel electrophoresis<span class="hi">जेल वैद्युतकण संचलन</span></td><td>Separates DNA fragments by size (DNA is negative → moves to anode).<span class="hi">आकार के अनुसार DNA टुकड़े अलग करना (DNA ऋणावेशित → एनोड की ओर)।</span></td></tr>
+  </table>
+  <h4 class="s">CRISPR-Cas9 &amp; genome editing <span class="hi">· CRISPR-Cas9 और जीनोम संपादन</span></h4>
+  <ul class="bl">
+    <li><span class="en"><b>CRISPR-Cas9</b> is a <b>genome-editing tool derived from the bacterial (adaptive) immune system</b> against viruses. A <b>guide RNA</b> leads the <b>Cas9 enzyme</b> ("genetic scissors") to the exact DNA spot, which it cuts; the cell's repair then deletes/changes/inserts genes. Nobel Chemistry 2020 – <b>Jennifer Doudna &amp; Emmanuelle Charpentier</b>.</span>
+        <span class="hi"><b>CRISPR-Cas9</b> <b>जीवाणुओं की प्रतिरक्षा प्रणाली से प्राप्त जीनोम-संपादन उपकरण</b> है। <b>गाइड RNA</b>, <b>Cas9 एंजाइम</b> को DNA के सटीक स्थान तक ले जाता है जहाँ वह काटता है; फिर कोशिका की मरम्मत से जीन हटाया/बदला जाता है। नोबेल 2020 – डूडना व शारपेंतिए।</span></li>
+    <li><span class="en"><b>India:</b> world's first genome-edited rice varieties released by ICAR (May 2025) – <b>DRR Dhan 100 (Kamala)</b> and <b>Pusa DST Rice 1</b>. SDN-1 &amp; SDN-2 genome editing (no foreign DNA) exempted from GM rules (2022).</span>
+        <span class="hi"><b>भारत:</b> ICAR ने विश्व की पहली जीनोम-संपादित धान किस्में जारी कीं (मई 2025) – <b>DRR धान 100 (कमला)</b> और <b>पूसा DST राइस 1</b>। SDN-1 व SDN-2 (बिना बाहरी DNA) GM नियमों से मुक्त (2022)।</span></li>
+  </ul>
+  <div class="grid2">
+    <div class="mini"><h5>GM crops · GM फसलें</h5>
+      <p><b>Bt cotton</b> (2002) – only GM crop commercially grown in India; Bt gene from <i>Bacillus thuringiensis</i> kills bollworm. <b>GM mustard DMH-11</b> – environmental release approved by <b>GEAC</b> (2022). Golden rice – Vitamin A.</p>
+      <p class="hi"><b>Bt कपास</b> (2002) – भारत की एकमात्र व्यावसायिक GM फसल। <b>GM सरसों DMH-11</b> – GEAC की स्वीकृति (2022)। गोल्डन राइस – विटामिन A।</p></div>
+    <div class="mini"><h5>Policy &amp; missions · नीति</h5>
+      <p><b>GEAC</b> (under MoEFCC) approves GM organisms. <b>BioE3 Policy</b> (2024) – Biotechnology for Economy, Environment &amp; Employment. <b>Genome India Project</b> – 10,000 Indian genomes sequenced (data released 2025).</p>
+      <p class="hi"><b>GEAC</b> (पर्यावरण मंत्रालय) GM स्वीकृति देती है। <b>BioE3 नीति</b> (2024)। <b>जीनोम इंडिया परियोजना</b> – 10,000 भारतीय जीनोम।</p></div>
+    <div class="mini"><h5>Forensics · फॉरेंसिक</h5>
+      <p><b>DNA fingerprinting</b> – Alec Jeffreys (1984), uses VNTRs. Father in India: <b>Lalji Singh</b>; <b>CDFD Hyderabad</b>. Used in rape/murder cases, paternity, disaster victim identification.</p>
+      <p class="hi"><b>DNA फिंगरप्रिंटिंग</b> – एलेक जेफ़्रीज़ (1984), VNTR पर आधारित। भारत में जनक – <b>लालजी सिंह</b>; <b>CDFD हैदराबाद</b>।</p></div>
+    <div class="mini"><h5>Other applications · अन्य</h5>
+      <p>Recombinant insulin (first rDNA drug, 1982) · vaccines (Hepatitis B) · gene therapy (first: ADA deficiency, 1990) · stem cells · cloning (Dolly sheep 1996) · biofuels · bioremediation (oil-eating bacteria).</p>
+      <p class="hi">पुनर्योगज इंसुलिन · टीके · जीन थेरेपी · स्टेम सेल · क्लोनिंग (डॉली 1996) · जैव ईंधन · जैव-उपचार।</p></div>
+  </div>
+
+  <!-- ===== SPACE ===== -->
+  <h3 class="t">G. Space technology · अंतरिक्ष प्रौद्योगिकी</h3>
+  <table>
+    <tr><th style="width:22%">Mission · मिशन</th><th>Key facts · मुख्य तथ्य</th></tr>
+    <tr><td><b>Chandrayaan-3</b></td><td>Soft landing near lunar <b>south pole</b>, 23 Aug 2023 ("Shiv Shakti point"); India 4th to soft-land, 1st near south pole. 23 Aug = National Space Day.<span class="hi">चंद्रमा के <b>दक्षिणी ध्रुव</b> के पास सॉफ्ट लैंडिंग, 23 अगस्त 2023; 23 अगस्त = राष्ट्रीय अंतरिक्ष दिवस।</span></td></tr>
+    <tr><td><b>Aditya-L1</b></td><td>First Indian solar observatory, at Lagrange point L1 (~1.5 million km); launched Sep 2023, halo orbit Jan 2024.<span class="hi">पहली सौर वेधशाला, L1 बिंदु (~15 लाख किमी) पर।</span></td></tr>
+    <tr><td><b>SpaDeX</b></td><td>Space docking experiment – India became the <b>4th country</b> to dock in space (Jan 2025).<span class="hi">अंतरिक्ष डॉकिंग – भारत <b>चौथा देश</b> (जनवरी 2025)।</span></td></tr>
+    <tr><td><b>NISAR</b></td><td>NASA–ISRO SAR satellite (L &amp; S band), launched July 2025 on GSLV-F16; maps earthquakes, glaciers, crops, all-weather.<span class="hi">NASA–ISRO रडार उपग्रह (जुलाई 2025); भूकंप, हिमनद, फसल निगरानी।</span></td></tr>
+    <tr><td><b>Axiom-4</b></td><td>Group Captain <b>Shubhanshu Shukla</b> – first Indian to visit the ISS (June–July 2025).<span class="hi">शुभांशु शुक्ला – ISS जाने वाले पहले भारतीय (2025)।</span></td></tr>
+    <tr><td><b>Gaganyaan</b> &amp; beyond</td><td>Human spaceflight programme (uncrewed tests with Vyommitra first). <b>Bharatiya Antariksh Station</b> by 2035; Indian on the Moon by 2040; Chandrayaan-4 (sample return) &amp; Venus Orbiter Mission approved (2024).<span class="hi">मानव अंतरिक्ष उड़ान। <b>भारतीय अंतरिक्ष स्टेशन</b> 2035 तक; 2040 तक चंद्रमा पर भारतीय।</span></td></tr>
+  </table>
+  <ul class="bl">
+    <li><span class="en"><b>Launch vehicles:</b> PSLV (workhorse, polar/SSO) · GSLV (cryogenic, GTO) · <b>LVM3</b> (heaviest, Chandrayaan-3) · SSLV (small satellites) · NGLV (next-gen, reusable). ISRO founded 1969 (Vikram Sarabhai); <b>IN-SPACe</b> authorises private players; Indian Space Policy 2023.</span>
+        <span class="hi"><b>प्रक्षेपण यान:</b> PSLV · GSLV (क्रायोजेनिक) · <b>LVM3</b> (सबसे भारी) · SSLV (छोटे उपग्रह) · NGLV (पुनः प्रयोज्य)। ISRO 1969 (विक्रम साराभाई); <b>IN-SPACe</b> निजी कंपनियों को अनुमति देता है।</span></li>
+    <li><span class="en"><b>Orbits:</b> LEO (160–2,000 km; ISS ~400 km, remote sensing) · MEO (GPS ~20,200 km) · GEO (35,786 km) · Sun-synchronous polar orbit (same local time each pass – imaging).</span>
+        <span class="hi"><b>कक्षाएँ:</b> निम्न (LEO) · मध्यम (MEO – GPS) · भू-स्थिर (GEO, 35,786 किमी) · सूर्य-तुल्यकालिक ध्रुवीय कक्षा (प्रतिचित्रण हेतु)।</span></li>
+  </ul>
+
+  <!-- ===== IPR ===== -->
+  <h3 class="t">H. Intellectual Property Rights (IPR) · बौद्धिक संपदा अधिकार</h3>
+  <table>
+    <tr><th>Type · प्रकार</th><th>Protects · क्या संरक्षित</th><th style="width:22%">Term in India · अवधि</th></tr>
+    <tr><td><b>Patent</b> · पेटेंट</td><td>New, inventive, industrially useful invention<span class="hi">नया, आविष्कारशील, औद्योगिक रूप से उपयोगी आविष्कार</span></td><td>20 years · 20 वर्ष</td></tr>
+    <tr><td><b>Copyright</b> · कॉपीराइट</td><td>Literary, artistic, music, software code, films<span class="hi">साहित्य, कला, संगीत, सॉफ्टवेयर कोड, फ़िल्म</span></td><td>Life of author + 60 yrs</td></tr>
+    <tr><td><b>Trademark</b> · ट्रेडमार्क</td><td>Brand name, logo, symbol<span class="hi">ब्रांड नाम, लोगो</span></td><td>10 yrs, renewable</td></tr>
+    <tr><td><b>Geographical Indication</b> · भौगोलिक संकेतक</td><td>Product tied to a region (Darjeeling tea – India's first GI, 2004)<span class="hi">क्षेत्र विशेष से जुड़ा उत्पाद (दार्जिलिंग चाय – पहला GI)</span></td><td>10 yrs, renewable</td></tr>
+    <tr><td><b>Industrial design</b> · औद्योगिक डिज़ाइन</td><td>Shape, pattern, look of a product<span class="hi">उत्पाद का आकार, स्वरूप</span></td><td>10 + 5 = 15 yrs</td></tr>
+    <tr><td>Plant variety · पौध किस्म</td><td>New plant varieties &amp; farmers' rights (PPV&amp;FR Act 2001)<span class="hi">नई पौध किस्में और किसान अधिकार</span></td><td>15–18 yrs</td></tr>
+  </table>
+  <ul class="bl">
+    <li><span class="en"><b>Patents Act 1970</b>; <b>Section 3(d)</b> bars "evergreening" (minor changes to known drugs) – upheld in <i>Novartis (Glivec)</i> case 2013. <b>Compulsory licence</b> – first granted to Natco for Bayer's Nexavar (2012). <b>National IPR Policy 2016</b> ("Creative India, Innovative India"). International: <b>WIPO</b> (Geneva), <b>TRIPS</b> (WTO).</span>
+        <span class="hi"><b>पेटेंट अधिनियम 1970</b>; <b>धारा 3(d)</b> "एवरग्रीनिंग" रोकती है – नोवार्टिस मामला 2013। <b>अनिवार्य लाइसेंस</b> – पहला Natco को (2012)। <b>राष्ट्रीय IPR नीति 2016</b>। अंतरराष्ट्रीय: WIPO, TRIPS।</span></li>
+    <li><span class="en"><b>Traditional Knowledge Digital Library (TKDL)</b>, CSIR (2001) – prevents bio-piracy (e.g., turmeric &amp; neem patents revoked in the 1990s).</span>
+        <span class="hi"><b>पारंपरिक ज्ञान डिजिटल पुस्तकालय (TKDL)</b> – जैव-चोरी रोकता है (हल्दी व नीम पेटेंट रद्द हुए)।</span></li>
+  </ul>
+</section>
+<!-- ================= UNIT iv ================= -->
+<section class="page-break u4">
+  <div class="unit"><div class="no">POINT iv · बिंदु iv</div>
+    <h2>Conservation, Pollution &amp; Degradation, EIA</h2>
+    <span class="hi">संरक्षण, पर्यावरण प्रदूषण और क्षरण, पर्यावरण प्रभाव का आकलन</span>
+    <div class="syl">PYQs: ZLD · eutrophication · watershed · data centres &amp; climate · MoEFCC/EIA</div></div>
+
+  <h3 class="t">1. Pollution — types, causes, control · प्रदूषण — प्रकार, कारण, नियंत्रण</h3>
+  <h4 class="s">Air pollution <span class="hi">· वायु प्रदूषण</span></h4>
+  <ul class="bl">
+    <li><span class="en"><b>AQI</b> (2014) uses 8 pollutants: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃, Pb. PM2.5 (≤2.5 µm) enters deep into lungs and blood – most harmful.</span>
+        <span class="hi"><b>AQI</b> (2014) में 8 प्रदूषक: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃, Pb। PM2.5 फेफड़ों और रक्त तक पहुँचता है – सर्वाधिक हानिकारक।</span></li>
+    <li><span class="en"><b>NCAP</b> (National Clean Air Programme, 2019) – target: 40% cut in PM10 by 2025-26 in 130 non-attainment cities. <b>GRAP</b> – Graded Response Action Plan for Delhi-NCR. Stubble burning → Happy Seeder, Pusa bio-decomposer.</span>
+        <span class="hi"><b>NCAP</b> (2019) – 130 शहरों में PM10 में 40% कमी (2025-26 तक)। <b>GRAP</b> – दिल्ली-NCR हेतु क्रमिक कार्य योजना। पराली → हैप्पी सीडर, पूसा बायो-डीकंपोज़र।</span></li>
+    <li><span class="en"><b>Acid rain</b> – SO₂ &amp; NOx form sulphuric/nitric acid (pH &lt; 5.6); damages Taj Mahal ("marble cancer"). <b>Smog</b> – classical (smoke+fog, SO₂) vs photochemical (NOx + hydrocarbons + sunlight → ozone, PAN).</span>
+        <span class="hi"><b>अम्ल वर्षा</b> – SO₂ व NOx से (pH 5.6 से कम); ताजमहल को क्षति ("मार्बल कैंसर")। <b>स्मॉग</b> – पारंपरिक बनाम प्रकाश-रासायनिक (ओज़ोन, PAN)।</span></li>
+  </ul>
+  <h4 class="s">Water pollution &amp; eutrophication <span class="hi">· जल प्रदूषण और सुपोषण</span></h4>
+  <ul class="bl">
+    <li><span class="en"><b>BOD</b> (Biochemical Oxygen Demand) – oxygen used by microbes to decompose organic matter; <b>higher BOD = more pollution</b>. <b>COD</b> – total chemically oxidisable matter. <b>DO</b> (dissolved oxygen) – fish need &gt; 4–5 mg/L.</span>
+        <span class="hi"><b>BOD</b> – जैविक पदार्थ विघटन में सूक्ष्मजीवों द्वारा प्रयुक्त ऑक्सीजन; <b>अधिक BOD = अधिक प्रदूषण</b>। <b>DO</b> – घुलित ऑक्सीजन; मछलियों को 4–5 mg/L से अधिक चाहिए।</span></li>
+    <li><span class="en"><b>Eutrophication</b>: excess <b>nutrients – nitrogen &amp; phosphorus</b> (fertiliser runoff, sewage, detergents) → <b>algal bloom</b> → algae die &amp; decompose → BOD ↑, DO ↓ → fish death, "dead zones". Human-caused = cultural eutrophication.</span>
+        <span class="hi"><b>सुपोषण (यूट्रोफिकेशन)</b>: अतिरिक्त <b>पोषक तत्व – नाइट्रोजन व फॉस्फोरस</b> (उर्वरक बहाव, सीवेज, डिटर्जेंट) → <b>शैवाल प्रस्फुटन</b> → शैवाल सड़ते हैं → BOD बढ़ता, DO घटता → मछलियाँ मरती हैं।</span></li>
+    <li><span class="en"><b>Root-cause solution = cut nutrient input at source</b>: treat sewage (STPs), control fertiliser use, buffer strips/wetlands around lakes, phosphate-free detergents. Removing algae, aeration, deeper dams or adding fish only treat <b>symptoms</b>.</span>
+        <span class="hi"><b>मूल समाधान = स्रोत पर पोषक तत्वों का प्रवाह रोकना</b>: सीवेज उपचार, उर्वरक नियंत्रण, झील के चारों ओर बफ़र पट्टी/आर्द्रभूमि, फॉस्फेट-मुक्त डिटर्जेंट। शैवाल हटाना, वातन, बाँध ऊँचा करना केवल <b>लक्षणों</b> का उपचार।</span></li>
+    <li><span class="en">Other: <b>biomagnification</b> (DDT, mercury concentrate up the food chain) · Minamata (mercury) · Itai-itai (cadmium) · Blue baby syndrome (nitrates) · Fluorosis (fluoride) · arsenic in Ganga plains.</span>
+        <span class="hi">अन्य: <b>जैव-आवर्धन</b> (DDT, पारा) · मिनामाता (पारा) · इटाई-इटाई (कैडमियम) · ब्लू बेबी सिंड्रोम (नाइट्रेट) · फ्लोरोसिस · आर्सेनिक।</span></li>
+  </ul>
+  <div class="box pyq"><span class="lbl">PYQ · Zero Liquid Discharge (ZLD) · शून्य तरल निर्वहन</span>
+    <p class="en">In ZLD, all wastewater is treated (RO, evaporators, crystallisers) and <b>reused inside the plant</b>; only solid salts remain. It supports conservation by (1) <b>reducing fresh-water withdrawal</b> and (2) <b>preventing polluted effluent from entering rivers/groundwater</b>. CPCB pushes ZLD for distilleries, textiles, tanneries, pulp &amp; paper (also under Namami Gange).</p>
+    <p class="hi">ZLD में सारा अपशिष्ट जल उपचारित कर <b>संयंत्र में ही पुनः प्रयोग</b> होता है; केवल ठोस लवण बचते हैं। लाभ: (1) <b>ताज़े जल की निकासी कम</b>, (2) <b>प्रदूषित जल नदियों/भूजल में नहीं जाता</b>। CPCB द्वारा डिस्टिलरी, वस्त्र, चर्म उद्योग में अनिवार्य।</p></div>
+
+  <h4 class="s">Solid, plastic, e-waste &amp; noise <span class="hi">· ठोस, प्लास्टिक, ई-कचरा और ध्वनि</span></h4>
+  <div class="grid2">
+    <div class="mini"><h5>Waste rules · अपशिष्ट नियम</h5>
+      <p>Solid Waste Mgmt Rules 2016 · <b>Single-use plastic ban</b> from 1 July 2022 · Plastic Waste Mgmt Rules with <b>EPR</b> (Extended Producer Responsibility) · E-Waste Rules 2022 · Battery Waste Rules 2022.</p>
+      <p class="hi">ठोस अपशिष्ट नियम 2016 · <b>एकल-उपयोग प्लास्टिक प्रतिबंध</b> 1 जुलाई 2022 · <b>EPR</b> – उत्पादक की विस्तारित ज़िम्मेदारी · ई-कचरा नियम 2022।</p></div>
+    <div class="mini"><h5>Noise · ध्वनि</h5>
+      <p>Noise Rules 2000. Day limits: industrial 75 dB, commercial 65, residential 55, <b>silence zone 50 dB</b> (100 m around hospitals, courts, schools). Loudspeakers banned 10 pm–6 am.</p>
+      <p class="hi">ध्वनि नियम 2000। दिन में: औद्योगिक 75, वाणिज्यिक 65, आवासीय 55, <b>शांत क्षेत्र 50 dB</b>। रात 10 से सुबह 6 लाउडस्पीकर प्रतिबंधित।</p></div>
+  </div>
+
+  <h3 class="t">2. Land &amp; water degradation · भूमि और जल क्षरण</h3>
+  <ul class="bl">
+    <li><span class="en"><b>Desertification</b> = land degradation in dry areas (UNCCD, 1994). ~30% of India's land is degraded; target to <b>restore 26 million ha by 2030</b>. Causes: overgrazing, deforestation, salinity from over-irrigation, erosion.</span>
+        <span class="hi"><b>मरुस्थलीकरण</b> = शुष्क क्षेत्रों में भूमि क्षरण (UNCCD)। भारत की ~30% भूमि क्षरित; <b>2030 तक 2.6 करोड़ हेक्टेयर</b> बहाली का लक्ष्य।</span></li>
+    <li><span class="en"><b>Integrated Watershed Management</b> – for a watershed suffering from <b>both pollution and reduced water flow</b>, treat it as one unit "<b>ridge to valley</b>": control pollution at source + increase recharge (afforestation, contour bunding, check dams, percolation tanks, restoring wetlands &amp; riparian buffers) + community participation. Schemes: <b>WDC-PMKSY 2.0</b>, Atal Bhujal Yojana, Jal Shakti Abhiyan "Catch the Rain", Mission Amrit Sarovar. Model villages: Ralegan Siddhi, Hiware Bazar.</span>
+        <span class="hi"><b>एकीकृत जलग्रहण (वाटरशेड) प्रबंधन</b> – <b>प्रदूषण और कम जल प्रवाह</b> दोनों से जूझ रहे जलग्रहण क्षेत्र को एक इकाई मानकर "<b>रिज से घाटी</b>" तक: स्रोत पर प्रदूषण नियंत्रण + पुनर्भरण बढ़ाना (वनीकरण, समोच्च बाँध, चेक डैम, आर्द्रभूमि बहाली) + सामुदायिक भागीदारी। योजनाएँ: WDC-PMKSY 2.0, अटल भूजल, "कैच द रेन", अमृत सरोवर।</span></li>
+  </ul>
+
+  <h3 class="t">3. Climate change &amp; global issues · जलवायु परिवर्तन और वैश्विक मुद्दे</h3>
+  <table>
+    <tr><th style="width:24%">Issue · मुद्दा</th><th>Cause → Global response · कारण → वैश्विक प्रयास</th></tr>
+    <tr><td><b>Climate change</b><span class="hi">जलवायु परिवर्तन</span></td><td>GHGs: CO₂, CH₄, N₂O, HFCs. UNFCCC (1992) → Kyoto (1997) → <b>Paris Agreement (2015)</b>: keep warming well below 2 °C, aim 1.5 °C. COP30 – Belém, Brazil (2025).<span class="hi">ग्रीनहाउस गैसें। UNFCCC → क्योटो → <b>पेरिस समझौता (2015)</b>: 2 °C से नीचे, 1.5 °C का प्रयास।</span></td></tr>
+    <tr><td><b>Ozone depletion</b><span class="hi">ओज़ोन क्षरण</span></td><td>CFCs, halons → <b>Montreal Protocol (1987)</b> (most successful treaty); <b>Kigali Amendment (2016)</b> phases down HFCs.<span class="hi">CFC → <b>मॉन्ट्रियल प्रोटोकॉल (1987)</b>; <b>किगाली संशोधन (2016)</b> – HFC में कमी।</span></td></tr>
+    <tr><td><b>Data centres &amp; crypto</b><span class="hi">डेटा सेंटर व क्रिप्टो</span></td><td>Huge electricity use (mostly fossil-based) → <b>carbon footprint &amp; climate change</b>; also water for cooling and e-waste. Bitcoin uses energy-heavy Proof-of-Work; Ethereum moved to Proof-of-Stake (2022, ~99.9% less energy). Fix: green data centres, renewable PPAs, liquid cooling.<span class="hi">भारी बिजली खपत → <b>कार्बन फुटप्रिंट और जलवायु परिवर्तन</b>; शीतलन हेतु जल, ई-कचरा। समाधान: हरित डेटा सेंटर, नवीकरणीय ऊर्जा।</span></td></tr>
+  </table>
+  <div class="box ca"><span class="lbl">India's climate commitments · भारत की प्रतिबद्धताएँ</span>
+    <p class="en"><b>Panchamrit</b> (COP26, Glasgow 2021) &amp; updated NDC (2022): reduce emission intensity of GDP by <b>45% by 2030</b> (vs 2005) · <b>50% of installed power capacity from non-fossil sources by 2030</b> – <b>achieved in 2025</b>, five years early · 500 GW non-fossil capacity by 2030 · <b>Net zero by 2070</b> · Mission <b>LiFE</b> (Lifestyle for Environment) · Green Credit Programme (2023) · Carbon Credit Trading Scheme (2023).</p>
+    <p class="hi"><b>पंचामृत</b> व NDC: 2030 तक उत्सर्जन तीव्रता <b>45% कम</b> · <b>2030 तक 50% स्थापित बिजली क्षमता गैर-जीवाश्म</b> – <b>2025 में ही प्राप्त</b> · 500 GW · <b>2070 तक नेट ज़ीरो</b> · मिशन <b>LiFE</b> · ग्रीन क्रेडिट कार्यक्रम।</p></div>
+
+  <h3 class="t">4. Conservation · संरक्षण</h3>
+  <div class="grid2">
+    <div class="mini"><h5>In-situ (on site) · स्व-स्थाने</h5>
+      <p>National parks, wildlife sanctuaries, biosphere reserves, tiger reserves, community reserves, sacred groves, Ramsar wetlands (India 90+ sites).</p>
+      <p class="hi">राष्ट्रीय उद्यान, वन्यजीव अभयारण्य, जैवमंडल आरक्षित क्षेत्र, बाघ अभयारण्य, पवित्र उपवन, रामसर स्थल।</p></div>
+    <div class="mini"><h5>Ex-situ (off site) · बाह्य-स्थाने</h5>
+      <p>Zoos, botanical gardens, seed banks (Svalbard; NBPGR Delhi), gene banks, cryopreservation, captive breeding.</p>
+      <p class="hi">चिड़ियाघर, वनस्पति उद्यान, बीज बैंक, जीन बैंक, हिमीकृत संरक्षण, बंदी प्रजनन।</p></div>
+  </div>
+  <table>
+    <tr><th>Law / Project · कानून / परियोजना</th><th style="width:14%">Year</th><th>Note · टिप्पणी</th></tr>
+    <tr><td>Wildlife (Protection) Act</td><td>1972</td><td>Schedules simplified to 4 in 2022 amendment<span class="hi">2022 संशोधन में 4 अनुसूचियाँ</span></td></tr>
+    <tr><td>Water Act / Air Act</td><td>1974 / 1981</td><td>Created CPCB &amp; SPCBs<span class="hi">CPCB व राज्य बोर्ड बने</span></td></tr>
+    <tr><td>Forest (Conservation) Act → Van (Sanrakshan Evam Samvardhan) Adhiniyam</td><td>1980 / 2023</td><td>Diversion of forest land needs Centre's approval<span class="hi">वन भूमि परिवर्तन हेतु केंद्र की अनुमति</span></td></tr>
+    <tr><td><b>Environment (Protection) Act</b></td><td>1986</td><td>Umbrella law after Bhopal gas tragedy (1984); basis of EIA notification<span class="hi">भोपाल त्रासदी के बाद "छत्र कानून"; EIA का आधार</span></td></tr>
+    <tr><td>Biological Diversity Act</td><td>2002</td><td>NBA (Chennai), SBBs, BMCs; access &amp; benefit sharing<span class="hi">राष्ट्रीय जैवविविधता प्राधिकरण, लाभ-साझेदारी</span></td></tr>
+    <tr><td>National Green Tribunal Act</td><td>2010</td><td>NGT – disposes environment cases<span class="hi">राष्ट्रीय हरित अधिकरण</span></td></tr>
+    <tr><td>Project Tiger / Elephant / Cheetah</td><td>1973 / 1992 / 2022</td><td>Cheetahs reintroduced at Kuno (MP)<span class="hi">कूनो (म.प्र.) में चीता पुनर्वास</span></td></tr>
+  </table>
+
+  <h3 class="t">5. Environmental Impact Assessment (EIA) · पर्यावरण प्रभाव आकलन</h3>
+  <ul class="bl">
+    <li><span class="en"><b>EIA</b> = study of the likely environmental and social effects of a proposed project <b>before</b> it is approved, so that harm can be avoided or mitigated. Legal basis: <b>EIA Notification 2006</b> (first 1994) under the <b>Environment (Protection) Act 1986</b>, issued by <b>MoEFCC</b>.</span>
+        <span class="hi"><b>EIA</b> = किसी प्रस्तावित परियोजना के संभावित पर्यावरणीय व सामाजिक प्रभावों का <b>स्वीकृति से पहले</b> अध्ययन, ताकि हानि टाली या कम की जा सके। आधार: <b>EIA अधिसूचना 2006</b> (पहली 1994), <b>पर्यावरण संरक्षण अधिनियम 1986</b> के अंतर्गत, <b>पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय (MoEFCC)</b> द्वारा।</span></li>
+    <li><span class="en"><b>Category A</b> projects (large) – appraised by Expert Appraisal Committee, <b>clearance by MoEFCC</b> (Centre). <b>Category B</b> – by <b>SEIAA</b> (state); B1 needs full EIA, B2 exempt.</span>
+        <span class="hi"><b>श्रेणी A</b> (बड़ी परियोजनाएँ) – विशेषज्ञ समिति द्वारा मूल्यांकन, <b>स्वीकृति MoEFCC</b> (केंद्र) से। <b>श्रेणी B</b> – राज्य स्तर पर <b>SEIAA</b>; B1 में पूर्ण EIA, B2 छूट।</span></li>
+  </ul>
+  <div class="box trick"><span class="lbl">EIA stages · EIA के चरण — "S S P A D M"</span>
+    <p class="en"><b>S</b>creening (is EIA needed?) → <b>S</b>coping (which impacts to study; ToR) → <b>P</b>ublic consultation / hearing → <b>A</b>ppraisal (by EAC/SEAC) → <b>D</b>ecision (grant/reject EC) → <b>M</b>onitoring (post-clearance compliance).</p>
+    <p class="hi"><b>स्क्रीनिंग</b> (EIA आवश्यक?) → <b>स्कोपिंग</b> (कौन-से प्रभाव) → <b>जन-सुनवाई</b> → <b>मूल्यांकन</b> → <b>निर्णय</b> (पर्यावरण मंज़ूरी) → <b>निगरानी</b>।</p></div>
+  <ul class="bl">
+    <li><span class="en"><b>Issues:</b> poor-quality/copy-paste reports, consultants paid by project proponent, weak public hearings, <b>post-facto clearances</b> (Draft EIA 2020 controversy; repeatedly challenged in the Supreme Court), weak monitoring, no cumulative impact study.</span>
+        <span class="hi"><b>समस्याएँ:</b> घटिया/नकल रिपोर्ट, परियोजना-प्रस्तावक से भुगतान पाने वाले सलाहकार, कमज़ोर जन-सुनवाई, <b>कार्योत्तर (पोस्ट-फैक्टो) मंज़ूरी</b> विवाद, कमज़ोर निगरानी, संचयी प्रभाव का अध्ययन नहीं।</span></li>
+    <li><span class="en"><b>Related tools:</b> Strategic Environmental Assessment (SEA – for policies/plans), Cumulative EIA, Social Impact Assessment (Land Acquisition Act 2013), Life Cycle Assessment, carrying capacity studies (Himalayan towns like Joshimath).</span>
+        <span class="hi"><b>संबंधित उपकरण:</b> रणनीतिक पर्यावरण आकलन (SEA), संचयी EIA, सामाजिक प्रभाव आकलन, जीवन-चक्र आकलन, वहन क्षमता अध्ययन (जोशीमठ जैसे हिमालयी नगर)।</span></li>
+  </ul>
+</section>
+<!-- ================= UNIT vi ================= -->
+<section class="page-break u6">
+  <div class="unit"><div class="no">POINT vi · बिंदु vi</div>
+    <h2>New Technologies &amp; their Applications</h2>
+    <span class="hi">नवीन तकनीकी: ICT, सुदूर संवेदन, अंतरिक्ष तकनीक, GIS, GPS, जैव व नैनो — पुलिसिंग, यातायात, स्थानिक नियोजन, गृह एवं क्रीड़ा में अनुप्रयोग</span>
+    <div class="syl">PYQ: GPS segments · Expect more on policing tech, GIS &amp; remote sensing · पुलिस तकनीक, GIS और रिमोट सेंसिंग पर अधिक प्रश्न अपेक्षित</div></div>
+
+  <h3 class="t">1. Remote Sensing · सुदूर संवेदन</h3>
+  <ul class="bl">
+    <li><span class="en"><b>Remote sensing</b> = collecting information about an object/area <b>without physical contact</b>, using reflected or emitted electromagnetic radiation, from satellites, aircraft or drones.</span>
+        <span class="hi"><b>सुदूर संवेदन</b> = बिना भौतिक संपर्क के, परावर्तित या उत्सर्जित विद्युत-चुंबकीय विकिरण से, उपग्रह/विमान/ड्रोन द्वारा किसी क्षेत्र की जानकारी प्राप्त करना।</span></li>
+    <li><span class="en"><b>Passive</b> sensors use sunlight (optical, thermal cameras) – need daylight &amp; clear sky. <b>Active</b> sensors send their own energy – <b>RADAR/SAR</b> (works through clouds, at night) and <b>LiDAR</b> (laser – 3D terrain, forest height).</span>
+        <span class="hi"><b>निष्क्रिय</b> सेंसर सूर्य-प्रकाश पर निर्भर (दिन व साफ़ आकाश चाहिए)। <b>सक्रिय</b> सेंसर स्वयं ऊर्जा भेजते हैं – <b>रडार/SAR</b> (बादल व रात में भी) और <b>LiDAR</b> (लेज़र – 3D भू-भाग)।</span></li>
+    <li><span class="en"><b>Four resolutions:</b> Spatial (smallest object seen, e.g., 0.25 m) · Spectral (number of bands) · Temporal (revisit time) · Radiometric (brightness levels).</span>
+        <span class="hi"><b>चार विभेदन:</b> स्थानिक (सबसे छोटी वस्तु) · स्पेक्ट्रल (बैंड की संख्या) · कालिक (पुनः आगमन समय) · रेडियोमीट्रिक (चमक के स्तर)।</span></li>
+    <li><span class="en"><b>India:</b> IRS-1A (1988) first; Cartosat (mapping), Resourcesat (agriculture), Oceansat, <b>RISAT/EOS-04</b> (radar, border surveillance), <b>NISAR</b> (2025). <b>NRSC</b> Hyderabad; <b>Bhuvan</b> – ISRO's geoportal.</span>
+        <span class="hi"><b>भारत:</b> IRS-1A (1988) पहला; कार्टोसैट (मानचित्रण), रिसोर्ससैट (कृषि), ओशनसैट, <b>RISAT/EOS-04</b> (रडार, सीमा निगरानी), <b>NISAR</b>। <b>NRSC</b> हैदराबाद; <b>भुवन</b> – ISRO जियोपोर्टल।</span></li>
+  </ul>
+
+  <h3 class="t">2. GIS · भौगोलिक सूचना प्रणाली</h3>
+  <ul class="bl">
+    <li><span class="en"><b>GIS</b> captures, stores, analyses and displays <b>location-linked (spatial) data</b> as layers (roads, police stations, crime points, population). Components: hardware, software, data, people, methods.</span>
+        <span class="hi"><b>GIS</b> <b>स्थान से जुड़े (स्थानिक) डेटा</b> को परतों (सड़क, थाने, अपराध स्थल, जनसंख्या) के रूप में संग्रह, विश्लेषण व प्रदर्शन करता है। घटक: हार्डवेयर, सॉफ्टवेयर, डेटा, लोग, विधियाँ।</span></li>
+    <li><span class="en"><b>Data models:</b> <b>Vector</b> (points, lines, polygons – boundaries, roads) vs <b>Raster</b> (grid of pixels – satellite images, elevation). <b>Analysis:</b> overlay, buffer (e.g., 500 m around a school), network analysis (shortest route), hotspot analysis.</span>
+        <span class="hi"><b>डेटा मॉडल:</b> <b>वेक्टर</b> (बिंदु, रेखा, बहुभुज) बनाम <b>रास्टर</b> (पिक्सेल ग्रिड – उपग्रह चित्र)। <b>विश्लेषण:</b> ओवरले, बफ़र (स्कूल के 500 मीटर), नेटवर्क विश्लेषण, हॉटस्पॉट।</span></li>
+    <li><span class="en"><b>India:</b> <b>PM Gati Shakti</b> National Master Plan (2021) – GIS platform for infrastructure · <b>SVAMITVA</b> (2020) – drone survey, property cards for rural homes · National Geospatial Policy 2022 · <b>ULPIN / Bhu-Aadhaar</b> – 14-digit land parcel ID · GIS-based master plans under AMRUT.</span>
+        <span class="hi"><b>भारत:</b> <b>पीएम गति शक्ति</b> (2021) – अवसंरचना हेतु GIS प्लेटफ़ॉर्म · <b>स्वामित्व</b> (2020) – ड्रोन सर्वे से ग्रामीण संपत्ति कार्ड · राष्ट्रीय भू-स्थानिक नीति 2022 · <b>ULPIN / भू-आधार</b> – 14 अंकों की भूखंड पहचान।</span></li>
+  </ul>
+
+  <h3 class="t">3. GPS &amp; GNSS · वैश्विक स्थिति-निर्धारण प्रणाली</h3>
+  <table>
+    <tr><th style="width:22%">GPS segment · खंड</th><th>What it is · क्या है</th></tr>
+    <tr><td><b>Space segment</b><span class="hi">अंतरिक्ष खंड</span></td><td>24+ (≈31 active) satellites in 6 orbital planes at ~20,200 km (MEO), each with atomic clocks broadcasting time &amp; position.<span class="hi">~20,200 किमी पर 6 कक्षीय तलों में 24+ उपग्रह, परमाणु घड़ियों के साथ।</span></td></tr>
+    <tr><td><b>Control segment</b><span class="hi">नियंत्रण खंड</span></td><td>Ground master control &amp; monitoring stations that track satellites, correct orbits &amp; clocks.<span class="hi">ज़मीनी नियंत्रण व निगरानी केंद्र जो कक्षा और घड़ी सुधारते हैं।</span></td></tr>
+    <tr><td><b>User segment</b><span class="hi">उपयोगकर्ता खंड</span></td><td>Receivers in phones, cars, ships, aircraft, police vehicles.<span class="hi">फ़ोन, वाहन, जहाज़, विमान, पुलिस वाहनों में रिसीवर।</span></td></tr>
+    <tr><td colspan="2"><b>✘ There is no "independent segment"</b> — this was the PYQ answer. · <b>"स्वतंत्र खंड" कोई नहीं है</b> — यही प्रश्न का उत्तर था।</td></tr>
+  </table>
+  <ul class="bl">
+    <li><span class="en">Position is found by <b>trilateration</b>: distance = speed of light × signal travel time. <b>Minimum 4 satellites</b> needed for a 3D fix (3 for position + 1 to correct receiver clock error).</span>
+        <span class="hi">स्थिति <b>त्रिपार्श्वन (ट्राइलेटरेशन)</b> से: दूरी = प्रकाश की गति × सिग्नल समय। 3D स्थिति हेतु <b>न्यूनतम 4 उपग्रह</b> (3 स्थिति + 1 घड़ी त्रुटि सुधार)।</span></li>
+  </ul>
+  <table>
+    <tr><th>System · प्रणाली</th><th>Country · देश</th><th>Type</th></tr>
+    <tr><td>GPS</td><td>USA</td><td>Global</td></tr>
+    <tr><td>GLONASS</td><td>Russia</td><td>Global</td></tr>
+    <tr><td>Galileo</td><td>European Union</td><td>Global (civilian)</td></tr>
+    <tr><td>BeiDou</td><td>China</td><td>Global</td></tr>
+    <tr><td><b>NavIC (IRNSS)</b></td><td><b>India</b> – 7-satellite constellation; covers India + ~1,500 km around<span class="hi">भारत + ~1,500 किमी क्षेत्र</span></td><td>Regional</td></tr>
+    <tr><td>QZSS</td><td>Japan</td><td>Regional</td></tr>
+    <tr><td><b>GAGAN</b></td><td>India (ISRO + AAI) – satellite-based augmentation for aviation accuracy<span class="hi">विमानन हेतु सटीकता बढ़ाने वाली प्रणाली</span></td><td>SBAS</td></tr>
+  </table>
+
+  <h3 class="t">4. Applications in policing · पुलिसिंग में अनुप्रयोग</h3>
+  <table>
+    <tr><th style="width:27%">Technology / Platform</th><th>Use · उपयोग</th></tr>
+    <tr><td><b>CCTNS</b> (NCRB, 2009)</td><td>Crime &amp; Criminal Tracking Network &amp; Systems – links all police stations; online FIR, criminal records<span class="hi">सभी थानों को जोड़ने वाला नेटवर्क; ऑनलाइन FIR, अपराधी रिकॉर्ड</span></td></tr>
+    <tr><td><b>ICJS</b></td><td>Inter-operable Criminal Justice System – connects police, courts, prisons, forensics, prosecution<span class="hi">पुलिस, न्यायालय, जेल, फॉरेंसिक, अभियोजन को जोड़ता है</span></td></tr>
+    <tr><td><b>NAFIS</b>, AFRS</td><td>National Automated Fingerprint Identification System; facial recognition<span class="hi">राष्ट्रीय स्वचालित फिंगरप्रिंट पहचान; चेहरा पहचान</span></td></tr>
+    <tr><td><b>ERSS – Dial 112</b></td><td>Single emergency number; GPS-tracked vehicles dispatched to caller's location<span class="hi">एकल आपात नंबर; GPS से निकटतम वाहन भेजना</span></td></tr>
+    <tr><td><b>GIS crime mapping</b></td><td>Hotspot analysis, beat planning, predictive policing<span class="hi">अपराध हॉटस्पॉट, बीट योजना, पूर्वानुमान आधारित पुलिसिंग</span></td></tr>
+    <tr><td>Drones, body-worn cameras, ANPR</td><td>Crowd control, border/forest surveillance, evidence, number-plate recognition<span class="hi">भीड़ नियंत्रण, सीमा निगरानी, साक्ष्य, नंबर-प्लेट पहचान</span></td></tr>
+    <tr><td>DNA &amp; digital forensics</td><td>DNA profiling, mobile/computer forensics, CDR &amp; tower-dump analysis<span class="hi">DNA प्रोफ़ाइलिंग, मोबाइल/कंप्यूटर फॉरेंसिक, CDR विश्लेषण</span></td></tr>
+    <tr><td>NATGRID, I4C, Sahyog portal</td><td>Intelligence data integration; cyber-crime coordination; takedown requests to platforms<span class="hi">खुफिया डेटा एकीकरण; साइबर अपराध समन्वय</span></td></tr>
+  </table>
+  <div class="box ca"><span class="lbl">New criminal laws (from 1 July 2024) · नए आपराधिक कानून</span>
+    <p class="en">BNS, BNSS &amp; BSA replaced IPC, CrPC &amp; Evidence Act. Tech provisions: <b>e-FIR &amp; Zero FIR</b> · <b>mandatory videography</b> of search &amp; seizure · <b>forensic team visit compulsory</b> for offences punishable with 7+ years · electronic records = documents/primary evidence · trials &amp; summons via electronic means · <b>eSakshya</b> app for recording evidence.</p>
+    <p class="hi">BNS, BNSS व BSA ने IPC, CrPC व साक्ष्य अधिनियम का स्थान लिया। तकनीकी प्रावधान: <b>ई-FIR व ज़ीरो FIR</b> · तलाशी-ज़ब्ती की <b>अनिवार्य वीडियोग्राफी</b> · 7 वर्ष+ सज़ा वाले अपराधों में <b>फॉरेंसिक टीम अनिवार्य</b> · इलेक्ट्रॉनिक रिकॉर्ड = दस्तावेज़ · <b>ई-साक्ष्य</b> ऐप।</p></div>
+  <div class="box trick"><span class="lbl">SMART Police · स्मार्ट पुलिस (2014)</span>
+    <p class="en"><b>S</b>trict &amp; Sensitive · <b>M</b>odern &amp; Mobile · <b>A</b>lert &amp; Accountable · <b>R</b>eliable &amp; Responsive · <b>T</b>echno-savvy &amp; Trained.</p>
+    <p class="hi">सख़्त व संवेदनशील · आधुनिक व गतिशील · सतर्क व जवाबदेह · विश्वसनीय व उत्तरदायी · तकनीक-कुशल व प्रशिक्षित।</p></div>
+
+  <h3 class="t">5. Transport · यातायात</h3>
+  <ul class="bl">
+    <li><span class="en"><b>Intelligent Transport Systems (ITS):</b> adaptive traffic signals, ANPR cameras, <b>e-challan</b>, <b>FASTag</b> (RFID toll), satellite-based (GNSS) tolling, <b>VAHAN &amp; SARATHI</b> (vehicle &amp; licence databases), AIS-140 GPS trackers + panic buttons in public vehicles.</span>
+        <span class="hi"><b>बुद्धिमान परिवहन प्रणाली:</b> अनुकूली सिग्नल, ANPR कैमरा, <b>ई-चालान</b>, <b>FASTag</b> (RFID टोल), उपग्रह आधारित टोल, <b>वाहन व सारथी</b> डेटाबेस, सार्वजनिक वाहनों में GPS ट्रैकर व पैनिक बटन।</span></li>
+    <li><span class="en"><b>Railways:</b> <b>Kavach</b> – indigenous automatic train protection (anti-collision) · Vande Bharat · bullet train (Mumbai–Ahmedabad). <b>Aviation:</b> <b>DigiYatra</b> (facial recognition boarding), GAGAN. <b>EVs:</b> PM E-DRIVE (2024), PLI for batteries.</span>
+        <span class="hi"><b>रेलवे:</b> <b>कवच</b> – स्वदेशी टक्कर-रोधी प्रणाली · वंदे भारत · बुलेट ट्रेन। <b>विमानन:</b> <b>डिजीयात्रा</b> (चेहरा पहचान)। <b>EV:</b> पीएम ई-ड्राइव (2024)।</span></li>
+    <li><span class="en"><b>Drones:</b> Drone Rules 2021 (liberalised), Digital Sky platform, colour zones (green/yellow/red), Drone Shakti, Namo Drone Didi.</span>
+        <span class="hi"><b>ड्रोन:</b> ड्रोन नियम 2021, डिजिटल स्काई, हरा/पीला/लाल क्षेत्र, ड्रोन शक्ति, नमो ड्रोन दीदी।</span></li>
+  </ul>
+
+  <h3 class="t">6. Spatial planning · स्थानिक नियोजन</h3>
+  <ul class="bl">
+    <li><span class="en">Satellite images + GIS + GPS are used for <b>master plans</b>, land-use mapping, Smart Cities' Integrated Command &amp; Control Centres, <b>digital twins</b> of cities, disaster mapping (flood, landslide zones), urban heat islands, encroachment detection, and land records (DILRMP).</span>
+        <span class="hi">उपग्रह चित्र + GIS + GPS से <b>मास्टर प्लान</b>, भूमि-उपयोग मानचित्र, स्मार्ट सिटी कमांड सेंटर, शहरों के <b>डिजिटल ट्विन</b>, आपदा मानचित्रण (बाढ़, भूस्खलन), अतिक्रमण पहचान, भू-अभिलेख (DILRMP)।</span></li>
+  </ul>
+
+  <h3 class="t">7. Home &amp; Sports · गृह एवं क्रीड़ा</h3>
+  <div class="grid2">
+    <div class="mini"><h5>Home · गृह</h5>
+      <p><b>IoT smart homes</b> (smart meters, CCTV, voice assistants), induction &amp; microwave cooking, LED (UJALA scheme), RO/UV purifiers, rooftop solar, nano-silver antibacterial products, probiotic foods (biotech), home-security apps.</p>
+      <p class="hi"><b>IoT स्मार्ट घर</b> (स्मार्ट मीटर, CCTV, वॉइस असिस्टेंट), इंडक्शन व माइक्रोवेव, LED (उजाला योजना), RO/UV, रूफटॉप सोलर, नैनो-सिल्वर उत्पाद, प्रोबायोटिक भोजन।</p></div>
+    <div class="mini"><h5>Sports · खेल</h5>
+      <p><b>Hawk-Eye</b> &amp; DRS (cricket, tennis), <b>VAR</b> (football), UltraEdge/Snickometer, GPS vests &amp; wearables (player load), biomechanics &amp; video analytics, carbon-fibre/nano-material equipment, <b>anti-doping</b> (NADA India, WADA), Khelo India, e-sports.</p>
+      <p class="hi"><b>हॉक-आई</b> व DRS, <b>VAR</b> (फुटबॉल), अल्ट्राएज, GPS वेस्ट व वियरेबल, बायोमैकेनिक्स, कार्बन-फाइबर/नैनो उपकरण, <b>डोपिंग-रोधी</b> (NADA, WADA), खेलो इंडिया।</p></div>
+  </div>
+
+  <div class="box pyq"><span class="lbl">Likely question angles · संभावित प्रश्न-दृष्टिकोण</span>
+    <p class="en">Which sensor works at night/through clouds (SAR) · minimum satellites for a GPS fix (4) · which is India's regional system (NavIC) · vector vs raster · what CCTNS / ICJS / ERSS do · which tech is used for line calls in tennis (Hawk-Eye) · Kavach purpose.</p>
+    <p class="hi">रात/बादलों में कौन-सा सेंसर (SAR) · GPS हेतु न्यूनतम उपग्रह (4) · भारत की क्षेत्रीय प्रणाली (NavIC) · वेक्टर बनाम रास्टर · CCTNS/ICJS/ERSS का कार्य · टेनिस में लाइन कॉल (हॉक-आई) · कवच का उद्देश्य।</p></div>
+</section>
+<!-- ================= UNIT vii ================= -->
+<section class="page-break u7">
+  <div class="unit"><div class="no">POINT vii · बिंदु vii</div>
+    <h2>Conventional &amp; Non-conventional Energy</h2>
+    <span class="hi">परम्परागत और गैर-परम्परागत ऊर्जा संसाधन, नवकरणीय ऊर्जा एवं नवाचार</span>
+    <div class="syl">PYQ: green hydrogen — everyday impact for citizens · ग्रीन हाइड्रोजन — नागरिकों पर प्रभाव</div></div>
+
+  <h3 class="t">1. Classification · वर्गीकरण</h3>
+  <table>
+    <tr><th style="width:24%">Basis · आधार</th><th>Conventional · परम्परागत</th><th>Non-conventional · गैर-परम्परागत</th></tr>
+    <tr><td>Examples · उदाहरण</td><td>Coal, petroleum, natural gas, large hydro, fuelwood<span class="hi">कोयला, पेट्रोलियम, प्राकृतिक गैस, बड़ी जल-विद्युत, जलावन</span></td><td>Solar, wind, small hydro (&lt;25 MW), biomass/biogas, geothermal, tidal, wave, hydrogen<span class="hi">सौर, पवन, लघु जल-विद्युत, बायोमास, भूतापीय, ज्वारीय, तरंग, हाइड्रोजन</span></td></tr>
+    <tr><td>Renewability · नवीकरणीयता</td><td>Mostly exhaustible<span class="hi">अधिकांश समाप्य</span></td><td>Renewable, replenished naturally<span class="hi">नवीकरणीय</span></td></tr>
+    <tr><td>Pollution · प्रदूषण</td><td>High CO₂, SO₂, particulates<span class="hi">अधिक</span></td><td>Low / near zero in operation<span class="hi">कम / लगभग शून्य</span></td></tr>
+    <tr><td>Reliability · विश्वसनीयता</td><td>Dispatchable (24×7 baseload)<span class="hi">चौबीसों घंटे</span></td><td>Intermittent (sun/wind) → needs storage &amp; grid balancing<span class="hi">रुक-रुक कर → भंडारण आवश्यक</span></td></tr>
+  </table>
+
+  <h3 class="t">2. Conventional energy · परम्परागत ऊर्जा</h3>
+  <ul class="bl">
+    <li><span class="en"><b>Coal</b> – still the backbone: generates roughly <b>70%+ of India's electricity</b>. Grades by carbon: <b>Anthracite</b> (best, ~90%) &gt; Bituminous &gt; Lignite (brown coal) &gt; Peat. Jharkhand, Odisha, Chhattisgarh lead reserves. Clean-coal tech: supercritical boilers, FGD for SO₂, coal gasification mission (100 MT by 2030).</span>
+        <span class="hi"><b>कोयला</b> – भारत की <b>70% से अधिक बिजली</b> कोयले से। कार्बन के आधार पर: <b>एन्थ्रेसाइट</b> (सर्वोत्तम) &gt; बिटुमिनस &gt; लिग्नाइट &gt; पीट। स्वच्छ-कोयला तकनीक: सुपरक्रिटिकल बॉयलर, FGD, कोयला गैसीकरण।</span></li>
+    <li><span class="en"><b>Oil &amp; gas</b> – India imports ~85% of crude oil; Mumbai High, Assam, KG basin. Strategic Petroleum Reserves at Visakhapatnam, Mangaluru, Padur. Target: gas share 15% of energy mix by 2030; City Gas Distribution, CNG/PNG.</span>
+        <span class="hi"><b>तेल व गैस</b> – ~85% कच्चा तेल आयात; मुंबई हाई, असम, KG बेसिन। सामरिक तेल भंडार: विशाखापत्तनम, मंगलुरु, पादुर। 2030 तक गैस की हिस्सेदारी 15%।</span></li>
+    <li><span class="en"><b>Nuclear</b> – Homi Bhabha's <b>three-stage programme</b>: (1) PHWR with natural uranium → (2) <b>Fast Breeder Reactors</b> using plutonium (PFBR 500 MW, Kalpakkam) → (3) <b>Thorium</b>-based reactors (India has large thorium in monazite sands of Kerala). <b>Nuclear Energy Mission</b> (Budget 2025): ₹20,000 cr for <b>Small Modular Reactors</b>; target <b>100 GW nuclear by 2047</b>.</span>
+        <span class="hi"><b>परमाणु</b> – होमी भाभा का <b>त्रि-चरणीय कार्यक्रम</b>: (1) प्राकृतिक यूरेनियम से PHWR → (2) प्लूटोनियम से <b>फ़ास्ट ब्रीडर</b> (कलपक्कम) → (3) <b>थोरियम</b> आधारित (केरल की मोनाज़ाइट रेत)। <b>परमाणु ऊर्जा मिशन</b> (2025): <b>छोटे मॉड्यूलर रिएक्टर</b>; 2047 तक 100 GW।</span></li>
+  </ul>
+
+  <h3 class="t">3. Non-conventional / renewable energy · गैर-परम्परागत / नवीकरणीय ऊर्जा</h3>
+  <table>
+    <tr><th style="width:18%">Source · स्रोत</th><th>How it works &amp; India facts · कार्यप्रणाली व भारत के तथ्य</th></tr>
+    <tr><td><b>Solar</b><span class="hi">सौर</span></td><td>Photovoltaic (PV) cells convert light → electricity (photoelectric effect, silicon). Solar thermal concentrates heat. <b>Largest RE source</b> in India. Rajasthan &amp; Gujarat lead; Bhadla (Rajasthan) one of the largest parks; floating solar at Omkareshwar. <b>PM Surya Ghar Muft Bijli Yojana</b> (Feb 2024) – rooftop solar for 1 crore homes, up to 300 units free/month. <b>PM-KUSUM</b> – solar pumps for farmers. <b>International Solar Alliance</b> (2015, HQ Gurugram) · OSOWOG.<span class="hi">PV सेल प्रकाश → बिजली। भारत का <b>सबसे बड़ा नवीकरणीय स्रोत</b>। भड़ला (राजस्थान), ओंकारेश्वर तैरता सोलर। <b>पीएम सूर्य घर</b> – 1 करोड़ घर, 300 यूनिट/माह मुफ़्त। <b>पीएम-कुसुम</b> – किसानों हेतु सोलर पंप। <b>अंतरराष्ट्रीय सौर गठबंधन</b> (मुख्यालय गुरुग्राम)।</span></td></tr>
+    <tr><td><b>Wind</b><span class="hi">पवन</span></td><td>Wind turbines; Tamil Nadu (Muppandal), Gujarat, Karnataka lead. Offshore wind potential off Gujarat &amp; Tamil Nadu coasts. Hybrid wind-solar policy 2018.<span class="hi">तमिलनाडु (मुप्पंदल), गुजरात, कर्नाटक अग्रणी; अपतटीय पवन क्षमता।</span></td></tr>
+    <tr><td><b>Bio-energy</b><span class="hi">जैव-ऊर्जा</span></td><td>Biogas (methane from cow dung) – GOBARdhan · Compressed Biogas – SATAT · <b>Ethanol blending: E20 (20%) achieved in 2025</b> · 2G ethanol from crop stubble (Panipat refinery) · Sustainable Aviation Fuel.<span class="hi">बायोगैस (मीथेन) – गोबरधन · SATAT · <b>E20 पेट्रोल (20% एथेनॉल) 2025 में प्राप्त</b> · पराली से 2G एथेनॉल (पानीपत)।</span></td></tr>
+    <tr><td><b>Small hydro</b><span class="hi">लघु जल-विद्युत</span></td><td>Up to 25 MW, run-of-river, ideal for hilly states.<span class="hi">25 MW तक, पहाड़ी राज्यों हेतु उपयुक्त।</span></td></tr>
+    <tr><td><b>Geothermal</b><span class="hi">भूतापीय</span></td><td>Earth's internal heat; <b>Puga valley (Ladakh)</b>, Manikaran (HP), Tattapani (Chhattisgarh).<span class="hi">पृथ्वी की आंतरिक ऊष्मा; पूगा घाटी (लद्दाख), मणिकरण।</span></td></tr>
+    <tr><td><b>Tidal &amp; wave</b><span class="hi">ज्वारीय व तरंग</span></td><td>Tidal range sites: Gulf of Khambhat &amp; Gulf of Kutch (Gujarat), Sundarbans. Ocean Thermal Energy Conversion (OTEC) – Kavaratti (Lakshadweep) desalination.<span class="hi">खंभात व कच्छ की खाड़ी, सुंदरबन; OTEC – कवरत्ती।</span></td></tr>
+  </table>
+  <div class="box ca"><span class="lbl">Targets &amp; status · लक्ष्य व स्थिति</span>
+    <p class="en"><b>500 GW non-fossil capacity by 2030</b> · <b>50% non-fossil share of installed capacity reached in 2025</b> (5 years ahead of NDC target) · India is among the top 4 globally in installed RE, wind and solar capacity · Net zero 2070.</p>
+    <p class="hi"><b>2030 तक 500 GW गैर-जीवाश्म क्षमता</b> · <b>स्थापित क्षमता में 50% गैर-जीवाश्म हिस्सेदारी 2025 में</b> (लक्ष्य से 5 वर्ष पहले) · नवीकरणीय, पवन, सौर क्षमता में भारत विश्व के शीर्ष 4 में · 2070 तक नेट ज़ीरो।</p></div>
+
+  <h3 class="t">4. Hydrogen — the fuel of the future · हाइड्रोजन — भविष्य का ईंधन</h3>
+  <table>
+    <tr><th style="width:18%">Colour · रंग</th><th>Produced from · उत्पादन स्रोत</th></tr>
+    <tr><td><b style="color:#15803d">Green</b> · हरा</td><td><b>Electrolysis of water using renewable electricity</b> → zero carbon<span class="hi">नवीकरणीय बिजली से जल का विद्युत-अपघटन → शून्य कार्बन</span></td></tr>
+    <tr><td><b style="color:#475569">Grey</b> · धूसर</td><td>Natural gas by steam methane reforming; CO₂ released (most common today)<span class="hi">प्राकृतिक गैस से; CO₂ उत्सर्जन (आज सबसे आम)</span></td></tr>
+    <tr><td><b style="color:#1d4ed8">Blue</b> · नीला</td><td>Like grey, but CO₂ captured &amp; stored (CCS)<span class="hi">धूसर जैसा, पर CO₂ पकड़ कर भंडारित</span></td></tr>
+    <tr><td><b>Brown/Black</b>, Pink, Turquoise</td><td>Coal gasification / Nuclear-powered electrolysis / Methane pyrolysis (solid carbon by-product)<span class="hi">कोयला / परमाणु ऊर्जा / मीथेन पायरोलिसिस</span></td></tr>
+  </table>
+  <ul class="bl">
+    <li><span class="en"><b>National Green Hydrogen Mission</b> (approved Jan 2023, ₹19,744 crore): produce <b>5 MMT green hydrogen per year by 2030</b>, ~125 GW associated RE, <b>SIGHT</b> programme (incentives for electrolysers &amp; production), green hydrogen hubs, ~6 lakh jobs, cut ~50 MMT CO₂/year and ₹1 lakh crore fossil imports.</span>
+        <span class="hi"><b>राष्ट्रीय ग्रीन हाइड्रोजन मिशन</b> (जनवरी 2023, ₹19,744 करोड़): <b>2030 तक 50 लाख टन प्रतिवर्ष</b>, ~125 GW नवीकरणीय, <b>SIGHT</b> कार्यक्रम, ग्रीन हाइड्रोजन हब, ~6 लाख रोज़गार, ~5 करोड़ टन CO₂ कमी।</span></li>
+    <li><span class="en"><b>Uses:</b> fertiliser (green ammonia), refineries, steel (replacing coking coal), <b>fuel-cell vehicles</b> (only water vapour emitted – hydrogen buses in Leh, Delhi; hydrogen train trials), shipping, long-duration storage.</span>
+        <span class="hi"><b>उपयोग:</b> उर्वरक (ग्रीन अमोनिया), रिफाइनरी, इस्पात, <b>फ्यूल-सेल वाहन</b> (केवल जलवाष्प उत्सर्जन – लेह, दिल्ली में हाइड्रोजन बसें; हाइड्रोजन ट्रेन परीक्षण), जहाज़रानी, भंडारण।</span></li>
+  </ul>
+  <div class="box pyq"><span class="lbl">PYQ · Green hydrogen – long-term everyday impact on citizens</span>
+    <p class="en">✔ <b>Cleaner air &amp; lower pollution-related illness</b> · ✔ less dependence on imported oil/gas → <b>energy security</b>, stable fuel prices · ✔ green jobs · ✔ cleaner public transport. ✘ It does <b>not</b> eliminate renewable energy (it <i>needs</i> renewables), does not increase coal dependence or diesel consumption — those were the wrong options.</p>
+    <p class="hi">✔ <b>स्वच्छ वायु, प्रदूषण-जनित रोगों में कमी</b> · ✔ आयातित तेल/गैस पर निर्भरता कम → <b>ऊर्जा सुरक्षा</b> · ✔ हरित रोज़गार · ✔ स्वच्छ सार्वजनिक परिवहन। ✘ यह नवीकरणीय ऊर्जा को समाप्त <b>नहीं</b> करता (उसी पर निर्भर है), न कोयला या डीज़ल पर निर्भरता बढ़ाता है।</p></div>
+
+  <h3 class="t">5. Storage, efficiency &amp; innovations · भंडारण, दक्षता और नवाचार</h3>
+  <div class="grid2">
+    <div class="mini"><h5>Storage · भंडारण</h5>
+      <p>Lithium-ion batteries; <b>sodium-ion</b> (cheaper, abundant); solid-state batteries; <b>pumped hydro storage</b>; Battery Energy Storage Systems (BESS) with Viability Gap Funding; PLI for Advanced Chemistry Cells. Lithium found in J&amp;K (Reasi). National Critical Mineral Mission (2025).</p>
+      <p class="hi">लिथियम-आयन; <b>सोडियम-आयन</b> (सस्ती); सॉलिड-स्टेट बैटरी; <b>पंप्ड हाइड्रो</b>; BESS हेतु VGF; ACC हेतु PLI। राष्ट्रीय महत्वपूर्ण खनिज मिशन (2025)।</p></div>
+    <div class="mini"><h5>Efficiency · दक्षता</h5>
+      <p><b>Energy Conservation Act 2001</b> (amended 2022 – carbon market) · <b>BEE</b> star labels · <b>UJALA</b> LED scheme · PAT (Perform, Achieve &amp; Trade) for industries · ECBC for buildings · <b>National Energy Conservation Day – 14 December</b>.</p>
+      <p class="hi"><b>ऊर्जा संरक्षण अधिनियम 2001</b> · <b>BEE</b> स्टार लेबल · <b>उजाला</b> LED · PAT योजना · भवन ऊर्जा संहिता · <b>राष्ट्रीय ऊर्जा संरक्षण दिवस – 14 दिसंबर</b>।</p></div>
+    <div class="mini"><h5>Innovations · नवाचार</h5>
+      <p><b>Perovskite</b> &amp; bifacial solar cells · <b>agrivoltaics</b> (farming under panels) · floating solar · <b>smart grids</b> &amp; smart meters · vehicle-to-grid (V2G) · <b>Small Modular Reactors</b> · nuclear <b>fusion</b> (ITER, France – India is a member) · green steel &amp; green ammonia.</p>
+      <p class="hi"><b>पेरोव्स्काइट</b> सोलर सेल · <b>एग्रीवोल्टेइक्स</b> (पैनल के नीचे खेती) · तैरता सोलर · <b>स्मार्ट ग्रिड</b> · V2G · <b>SMR</b> · नाभिकीय <b>संलयन</b> (ITER – भारत सदस्य)।</p></div>
+    <div class="mini"><h5>Physics link · भौतिकी संबंध</h5>
+      <p>Solar cell → photoelectric effect (Einstein, Nobel 1921) · Nuclear reactor → <b>fission</b>, moderator (heavy water/graphite), control rods (cadmium/boron) · Sun → <b>fusion</b> of hydrogen into helium.</p>
+      <p class="hi">सोलर सेल → प्रकाश-विद्युत प्रभाव · रिएक्टर → <b>विखंडन</b>, मंदक (भारी जल), नियंत्रक छड़ें (कैडमियम/बोरॉन) · सूर्य → हाइड्रोजन का <b>संलयन</b>।</p></div>
+  </div>
+</section>
+<!-- ================= PYQ SOLVED ================= -->
+<section class="page-break u0">
+  <div class="unit" style="background:linear-gradient(120deg,#1e1b4b,#334155)"><div class="no">PREVIOUS YEAR PAPER · पिछले वर्ष का प्रश्नपत्र</div>
+    <h2>All PYQs — Solved &amp; Explained</h2>
+    <span class="hi">सभी प्रश्न — हल एवं व्याख्या सहित</span>
+    <div class="syl">Same order as the scanned PDF · स्कैन PDF के क्रम में · Tag = syllabus point</div></div>
+
+  <div class="q"><div class="meta"><span class="num">1</span><span class="tagu t3">iii · Cyber</span></div>
+    <div class="qe">Which type of cyber actor seeks commercial gain by hacking banks and financial institutions, and through phishing scams and ransomware?</div>
+    <div class="qh">किस प्रकार का साइबर एक्टर बैंकों को हैक करके, फ़िशिंग और रैनसमवेयर के ज़रिए व्यावसायिक लाभ कमाना चाहता है?</div>
+    <div class="ans">✔ <b class="k">Cyber criminals · साइबर अपराधी</b></div>
+    <div class="why">Motive = money. Hacktivists → ideology; espionage actors → secrets; cyber terrorists → fear. <span class="hi">उद्देश्य = धन। हैक्टिविस्ट → विचारधारा; जासूस → गोपनीय सूचना; आतंकवादी → भय।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">2</span><span class="tagu t3">iii · Nano</span></div>
+    <div class="qe">Why are problems of friction and wear more critical in nanodevices?</div>
+    <div class="qh">नैनो डिवाइस में घर्षण और घिसाव की समस्याएँ अधिक गंभीर क्यों होती हैं?</div>
+    <div class="ans">✔ <b class="k">High surface-to-volume ratio · उच्च सतह-से-आयतन अनुपात</b></div>
+    <div class="why">At nanoscale, surface forces (adhesion, friction) dominate over bulk/inertial forces. <span class="hi">नैनो स्तर पर सतही बल (आसंजन, घर्षण) आयतनी बलों पर हावी होते हैं।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">3</span><span class="tagu t2">ii · Tech &amp; society</span></div>
+    <div class="qe">In discussions on science policy, the "digital divide" refers to:</div>
+    <div class="qh">विज्ञान नीति के संदर्भ में "डिजिटल विभाजन" किस मुद्दे को संदर्भित करता है?</div>
+    <div class="ans">✔ <b class="k">Gap between people who have access to digital technologies and those who do not · डिजिटल तकनीकों तक पहुँच रखने वाले और न रखने वाले लोगों के बीच अंतर</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">4</span><span class="tagu t3">iii · AI</span></div>
+    <div class="qe">Which AI concept ensures an intelligent agent selects actions that maximise expected performance according to a performance measure?</div>
+    <div class="qh">AI में कौन-सा सिद्धांत सुनिश्चित करता है कि एजेंट ऐसे कार्य चुने जो प्रदर्शन माप के अनुसार अपेक्षित प्रदर्शन को अधिकतम करें?</div>
+    <div class="opts"><span>Greedy search</span><span>Supervised learning</span><span>Logical inference</span><span>Rational agent model</span></div>
+    <div class="ans">✔ <b class="k">Rational agent model · तर्कसंगत (रेशनल) एजेंट मॉडल</b></div>
+    <div class="why">Definition of rationality in AI (Russell &amp; Norvig). <span class="hi">AI में तर्कसंगतता की यही परिभाषा है।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">5</span><span class="tagu t4">iv · Environment</span></div>
+    <div class="qe">An industry adopts a "zero liquid discharge" system where all wastewater is treated and reused within the plant. How does this support environmental conservation?</div>
+    <div class="qh">एक उद्योग "ज़ीरो लिक्विड डिस्चार्ज" अपनाता है जहाँ सारा अपशिष्ट जल उपचारित कर पुनः उपयोग होता है। यह पर्यावरण संरक्षण में कैसे सहायक है?</div>
+    <div class="ans">✔ <b class="k">Conserves fresh water and prevents polluted effluent from entering rivers/soil · ताज़ा जल बचाता है और प्रदूषित जल को नदियों/मिट्टी में जाने से रोकता है</b></div>
+    <div class="why">Wrong options: dumping sludge in open fields, releasing treated water into rivers. <span class="hi">गलत विकल्प: कीचड़ खुले खेतों में डालना, नदियों में पानी छोड़ना।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">6</span><span class="tagu t2">ii · Tech &amp; society</span></div>
+    <div class="qe">Which issue arises when a technology spreads rapidly but regulations and policies lag behind its development?</div>
+    <div class="qh">जब कोई तकनीक तेज़ी से फैलती है लेकिन नियम और नीतियाँ पीछे रह जाती हैं, तो कौन-सी समस्या उत्पन्न होती है?</div>
+    <div class="opts"><span>Network latency</span><span>Hardware redundancy</span><span>Technological determinism</span><span>Regulatory gap</span></div>
+    <div class="ans">✔ <b class="k">Regulatory gap · नियामक अंतर</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">7</span><span class="tagu t4">iv · Water pollution</span></div>
+    <div class="qe">Which action best addresses the root cause of eutrophication in freshwater lakes?</div>
+    <div class="qh">मीठे पानी की झीलों में सुपोषण के मूल कारण को दूर करने के लिए कौन-सा उपाय सबसे उपयुक्त है?</div>
+    <div class="opts"><span>Higher dams</span><span>More fish species tolerant of low oxygen</span><span>Regularly removing algae</span><span class="small">(4th option cut in scan · चौथा विकल्प स्कैन में कटा)</span></div>
+    <div class="ans">✔ <b class="k">Reduce nutrient (nitrogen &amp; phosphorus) runoff from agriculture and sewage · कृषि और सीवेज से पोषक तत्वों का प्रवाह कम करना</b></div>
+    <div class="why">Root cause = nutrients; others treat only symptoms. <span class="hi">मूल कारण = पोषक तत्व; बाकी उपाय केवल लक्षणों पर।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">8</span><span class="tagu t3">iii · Biotech</span></div>
+    <div class="qe">The first restriction endonuclease enzyme was ____.</div>
+    <div class="qh">पहला प्रतिबंध (रेस्ट्रिक्शन) एंडोन्यूक्लिएज़ एंजाइम ____ था।</div>
+    <div class="opts"><span>Hae-III</span><span>Bam-I</span><span>EcoRI</span><span>Hind-II</span></div>
+    <div class="ans">✔ <b class="k">Hind-II · हिंड-II</b> (1970, Hamilton Smith)</div></div>
+
+  <div class="q"><div class="meta"><span class="num">9</span><span class="tagu t3">iii · Biotech</span></div>
+    <div class="qe">Main role of selectable marker genes in recombinant DNA technology?</div>
+    <div class="qh">रिकॉम्बिनेंट DNA तकनीक में चयन योग्य मार्कर जीनों की मुख्य भूमिका?</div>
+    <div class="ans">✔ <b class="k">To identify cells that have taken up foreign DNA · उन कोशिकाओं की पहचान जिन्होंने बाहरी DNA ग्रहण किया है</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">10</span><span class="tagu t3">iii · Biotech</span></div>
+    <div class="qe">Which best describes the CRISPR-Cas9 system?</div>
+    <div class="qh">CRISPR-Cas9 सिस्टम का सबसे अच्छा वर्णन कौन-सा है?</div>
+    <div class="ans">✔ <b class="k">A genome-editing tool derived from bacterial immune systems · जीवाणुओं की प्रतिरक्षा प्रणाली से प्राप्त जीनोम संपादन उपकरण</b></div>
+    <div class="why">Not protein purification, not DNA sequencing, not virus detection. <span class="hi">यह प्रोटीन शुद्धिकरण, अनुक्रमण या वायरस जाँच विधि नहीं है।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">11</span><span class="tagu t7">vii · Energy</span></div>
+    <div class="qe">Promotion of green hydrogen aims to reduce dependence on fossil fuels. In the long term, the everyday impact for citizens could include:</div>
+    <div class="qh">ग्रीन हाइड्रोजन का उद्देश्य जीवाश्म ईंधन पर निर्भरता कम करना है। लंबे समय में नागरिकों पर रोज़ाना प्रभाव में शामिल हो सकता है:</div>
+    <div class="opts"><span>Elimination of renewable energy</span><span>Higher dependence on coal</span><span>Increase in diesel consumption</span><span class="small">(4th option cut in scan · चौथा विकल्प स्कैन में कटा)</span></div>
+    <div class="ans">✔ <b class="k">Cleaner air and reduced pollution (with energy security) · स्वच्छ वायु और कम प्रदूषण</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">12</span><span class="tagu t3">iii · Biotech</span></div>
+    <div class="qe">In recombinant DNA technology, the primary function of a restriction endonuclease is to:</div>
+    <div class="qh">रिकॉम्बिनेंट DNA टेक्नोलॉजी में रेस्ट्रिक्शन एंडोन्यूक्लिएज़ का मुख्य काम है:</div>
+    <div class="ans">✔ <b class="k">Cut DNA at specific recognition (palindromic) sequences · DNA को विशिष्ट पहचान अनुक्रमों पर काटना</b></div>
+    <div class="why">Joining = ligase; copying = polymerase. <span class="hi">जोड़ना = लाइगेज़; प्रतिलिपि = पॉलीमरेज़।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">13</span><span class="tagu t2">ii · Physics</span></div>
+    <div class="qe">If the radius of a planet remains constant but its mass becomes four times larger, the escape velocity will:</div>
+    <div class="qh">यदि ग्रह की त्रिज्या स्थिर रहे और द्रव्यमान चार गुना हो जाए, तो पलायन वेग:</div>
+    <div class="ans">✔ <b class="k">Become twice · दोगुना हो जाएगा</b></div>
+    <div class="why">v<sub>e</sub> = √(2GM/R) ∝ √M → √4 = 2. (Candidate marked "four times" — a common trap.) <span class="hi">√4 = 2। "चार गुना" आम गलती है।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">14</span><span class="tagu t3">iii · Computers</span></div>
+    <div class="qe">A computer uses two's complement for signed integers. If an 8-bit system stores 11110110, what decimal value does it represent?</div>
+    <div class="qh">8-बिट प्रणाली में टू'ज़ कॉम्प्लिमेंट के अनुसार 11110110 का दशमलव मान?</div>
+    <div class="ans">✔ <b class="k">−10</b></div>
+    <div class="why">Invert → 00001001, +1 → 00001010 = 10, sign negative. Or 246 − 256 = −10. <span class="hi">उलटें, 1 जोड़ें, ऋण चिह्न लगाएँ।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">15</span><span class="tagu t4">iv · Climate</span></div>
+    <div class="qe">Which global environmental issue is most closely linked with the increasing energy consumption of large data centres and cryptocurrency mining?</div>
+    <div class="qh">बड़े डेटा सेंटर और क्रिप्टो माइनिंग की बढ़ती ऊर्जा खपत से सबसे अधिक जुड़ा वैश्विक पर्यावरणीय मुद्दा?</div>
+    <div class="opts"><span>Desertification</span><span>Ozone layer depletion</span><span>Acid rain</span><span>Carbon footprint &amp; climate change</span></div>
+    <div class="ans">✔ <b class="k">Carbon footprint and climate change · कार्बन फुटप्रिंट और जलवायु परिवर्तन</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">16</span><span class="tagu t3">iii · IT &amp; security</span></div>
+    <div class="qe">Social media in counter-insurgency: (1) enables community policing through public participation; (2) assists early warning by monitoring grievance trends; (3) eliminates the need for intelligence agencies. Which is/are correct?</div>
+    <div class="qh">आतंकवाद-विरोधी अभियानों में सोशल मीडिया: (1) सामुदायिक पुलिसिंग (2) प्रारंभिक चेतावनी (3) खुफिया एजेंसियों की आवश्यकता समाप्त। कौन-से सही?</div>
+    <div class="ans">✔ <b class="k">1 and 2 only · केवल 1 और 2</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">17</span><span class="tagu t4">iv · Watershed</span></div>
+    <div class="qe">Which strategy most directly supports sustainable management of a degraded watershed suffering from both pollution and reduced water flow?</div>
+    <div class="qh">प्रदूषण और कम जल प्रवाह से जूझ रहे क्षरित जलग्रहण क्षेत्र के सतत प्रबंधन हेतु सबसे प्रत्यक्ष रणनीति?</div>
+    <div class="ans">✔ <b class="k">Integrated watershed management – source pollution control + recharge (afforestation, check dams, wetlands) with community participation · एकीकृत जलग्रहण प्रबंधन</b></div>
+    <div class="why">Options were not visible in the scan; pick the one that tackles <b>both</b> problems together. <span class="hi">स्कैन में विकल्प नहीं दिखे; वह विकल्प चुनें जो <b>दोनों</b> समस्याओं को एक साथ हल करे।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">18</span><span class="tagu t3">iii · Robotics</span></div>
+    <div class="qe">In robotics path planning, the algorithm widely used to find the shortest path between nodes in a graph is:</div>
+    <div class="qh">रोबोटिक्स पाथ प्लानिंग में ग्राफ़ में नोड्स के बीच सबसे छोटा पथ खोजने वाला एल्गोरिदम:</div>
+    <div class="opts"><span>Kruskal's</span><span>Prim's</span><span>Floyd-Warshall</span><span>Dijkstra's</span></div>
+    <div class="ans">✔ <b class="k">Dijkstra's algorithm · डाइक्स्ट्रा एल्गोरिदम</b></div>
+    <div class="why">Kruskal &amp; Prim → minimum spanning tree. <span class="hi">क्रुस्कल व प्रिम → न्यूनतम विस्तारित वृक्ष।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">19</span><span class="tagu t2">ii · Physics</span></div>
+    <div class="qe">In ray optics, optical fibres utilise the phenomenon of ____ for transmission.</div>
+    <div class="qh">ऑप्टिकल फाइबर संचरण के लिए ____ की घटना का उपयोग करते हैं।</div>
+    <div class="ans">✔ <b class="k">Total internal reflection · पूर्ण आंतरिक परावर्तन</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">20</span><span class="tagu t3">iii · Biotech</span></div>
+    <div class="qe">In genetic engineering, plasmids are widely used as vectors mainly because they:</div>
+    <div class="qh">जेनेटिक इंजीनियरिंग में प्लास्मिड का वेक्टर के रूप में उपयोग मुख्यतः इसलिए होता है क्योंकि वे:</div>
+    <div class="ans">✔ <b class="k">Can replicate independently of the host chromosome (have their own origin of replication) · मेज़बान गुणसूत्र से स्वतंत्र रूप से प्रतिकृति बना सकते हैं</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">21</span><span class="tagu t3">iii · Computers</span></div>
+    <div class="qe">In software engineering, the primary goal of normalization in database design is to:</div>
+    <div class="qh">डेटाबेस डिज़ाइन में नॉर्मलाइज़ेशन का प्राथमिक लक्ष्य:</div>
+    <div class="ans">✔ <b class="k">Eliminate data redundancy · डेटा की पुनरावृत्ति (रिडंडेंसी) समाप्त करना</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">22</span><span class="tagu t6">vi · GPS</span></div>
+    <div class="qe">Which of the following is NOT a segment of the Global Positioning System?</div>
+    <div class="qh">इनमें से कौन-सा GPS का खंड नहीं है?</div>
+    <div class="opts"><span>Control</span><span>Independent</span><span>User</span><span>Space</span></div>
+    <div class="ans">✔ <b class="k">Independent segment · स्वतंत्र खंड</b></div></div>
+
+  <div class="q"><div class="meta"><span class="num">23</span><span class="tagu t4">iv · EIA</span></div>
+    <div class="qe">(Question partly cut in scan) — answer shown: Ministry of Environment, Forest and Climate Change.</div>
+    <div class="qh">(प्रश्न स्कैन में कटा) — उत्तर: पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय।</div>
+    <div class="ans">✔ <b class="k">MoEFCC</b> — nodal ministry for EIA Notification 2006 &amp; environmental clearance of Category-A projects</div></div>
+
+  <div class="q"><div class="meta"><span class="num">24</span><span class="tagu t3">iii · Nano</span></div>
+    <div class="qe">Nanoparticles used for targeted drug delivery are advantageous primarily because they:</div>
+    <div class="qh">टारगेटेड ड्रग डिलीवरी में नैनोपार्टिकल्स मुख्य रूप से फ़ायदेमंद हैं क्योंकि वे:</div>
+    <div class="ans">✔ <b class="k">Increase drug solubility and enable site-specific delivery · दवा की घुलनशीलता बढ़ाते और विशिष्ट स्थान पर पहुँचाते हैं</b></div>
+    <div class="why">They don't stop drug metabolism or replace all conventional methods. <span class="hi">वे सभी पारंपरिक विधियों का स्थान नहीं लेते।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">25</span><span class="tagu t3">iii · Nano</span></div>
+    <div class="qe">Which technique is commonly used for the fabrication of nanoparticles?</div>
+    <div class="qh">नैनोकणों के निर्माण के लिए आमतौर पर किस तकनीक का उपयोग होता है?</div>
+    <div class="opts"><span>Lithography</span><span>Sedimentation</span><span>Filtration</span><span>Distillation</span></div>
+    <div class="ans">✔ <b class="k">Lithography · लिथोग्राफी</b> (top-down method)</div></div>
+
+  <div class="q"><div class="meta"><span class="num">26</span><span class="tagu t2">ii · Physics/Space</span></div>
+    <div class="qe">Which best explains why astronauts experience weightlessness in orbit?</div>
+    <div class="qh">अंतरिक्ष यात्रियों को कक्षा में भारहीनता का अनुभव क्यों होता है?</div>
+    <div class="ans">✔ <b class="k">They are in continuous free fall toward Earth · वे लगातार पृथ्वी की ओर मुक्त पतन में हैं</b></div>
+    <div class="why">"No gravity in space" is the trap (candidate picked it). <span class="hi">"अंतरिक्ष में गुरुत्व नहीं" – यह जाल है।</span></div></div>
+
+  <div class="q"><div class="meta"><span class="num">27</span><span class="tagu t3">iii · Robotics</span></div>
+    <div class="qe">In robotics, the Jacobian matrix is primarily used to relate:</div>
+    <div class="qh">रोबोटिक्स में जैकोबियन मैट्रिक्स मुख्य रूप से किन्हें जोड़ता है?</div>
+    <div class="opts"><span>Workspace ↔ configuration space</span><span>Joint torques ↔ actuator currents</span><span>Joint positions ↔ joint velocities</span><span class="small">(4th option cut in scan · चौथा विकल्प स्कैन में कटा)</span></div>
+    <div class="ans">✔ <b class="k">Joint velocities to end-effector velocities · जोड़ों के वेग से एंड-इफ़ेक्टर के वेग</b></div></div>
+</section>
+<!-- ================= EXPECTED MCQs ================= -->
+<section class="page-break u0">
+  <div class="unit" style="background:linear-gradient(120deg,#7c2d12,#be123c)"><div class="no">PRACTICE · अभ्यास</div>
+    <h2>Expected MCQs (same pattern as PYQs)</h2>
+    <span class="hi">संभावित प्रश्न — पिछले प्रश्नपत्र की शैली में</span>
+    <div class="syl">Answer + one-line reason under each · हर प्रश्न के नीचे उत्तर और एक पंक्ति का कारण</div></div>
+  <div class="q"><div class="meta"><span class="num">1</span><span class="tagu t2">ii</span></div>
+    <div class="qe">If the radius of a planet is halved and its mass stays the same, its escape velocity becomes:</div><div class="qh">यदि ग्रह की त्रिज्या आधी हो जाए और द्रव्यमान वही रहे, तो पलायन वेग:</div>
+    <div class="opts"><span>(A) Half</span><span>(B) Same</span><span>(C) √2 times</span><span>(D) Four times</span></div>
+    <div class="ans">✔ <b class="k">(C) √2 times</b> — <span class="small">v ∝ √(1/R) → √2.</span> <span class="hi small">v ∝ √(1/R) → √2 गुना।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">2</span><span class="tagu t2">ii</span></div>
+    <div class="qe">The blue colour of the sky is due to:</div><div class="qh">आकाश का नीला रंग किस कारण है?</div>
+    <div class="opts"><span>(A) Reflection</span><span>(B) Rayleigh scattering</span><span>(C) Total internal reflection</span><span>(D) Diffraction</span></div>
+    <div class="ans">✔ <b class="k">(B) Rayleigh scattering</b> — <span class="small">Shorter (blue) wavelengths scatter most.</span> <span class="hi small">छोटी (नीली) तरंगदैर्ध्य सर्वाधिक प्रकीर्णित।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">3</span><span class="tagu t2">ii</span></div>
+    <div class="qe">&#x27;Pacing problem&#x27; in technology governance is another name for:</div><div class="qh">प्रौद्योगिकी शासन में &#x27;पेसिंग प्रॉब्लम&#x27; किसका दूसरा नाम है?</div>
+    <div class="opts"><span>(A) Digital divide</span><span>(B) Regulatory gap</span><span>(C) Leapfrogging</span><span>(D) Brain drain</span></div>
+    <div class="ans">✔ <b class="k">(B) Regulatory gap</b> — <span class="small">Law moves slower than technology.</span> <span class="hi small">कानून तकनीक से धीमा चलता है।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">4</span><span class="tagu t2">ii</span></div>
+    <div class="qe">A technology that can be used for both civilian and military purposes is called:</div><div class="qh">नागरिक और सैन्य दोनों उद्देश्यों में प्रयुक्त होने वाली तकनीक कहलाती है:</div>
+    <div class="opts"><span>(A) Disruptive</span><span>(B) Dual-use</span><span>(C) Frugal</span><span>(D) Open-source</span></div>
+    <div class="ans">✔ <b class="k">(B) Dual-use</b> — <span class="small">E.g., drones, AI, encryption.</span> <span class="hi small">जैसे ड्रोन, AI, एन्क्रिप्शन।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">5</span><span class="tagu t3">iii</span></div>
+    <div class="qe">In an 8-bit two&#x27;s complement system, the range of numbers is:</div><div class="qh">8-बिट टू&#x27;ज़ कॉम्प्लिमेंट में संख्याओं की सीमा:</div>
+    <div class="opts"><span>(A) 0 to 255</span><span>(B) −127 to +127</span><span>(C) −128 to +127</span><span>(D) −256 to +255</span></div>
+    <div class="ans">✔ <b class="k">(C) −128 to +127</b> — <span class="small">−2⁷ to 2⁷−1.</span> <span class="hi small">−2⁷ से 2⁷−1 तक।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">6</span><span class="tagu t3">iii</span></div>
+    <div class="qe">Which normal form removes transitive dependency?</div><div class="qh">कौन-सा नॉर्मल फ़ॉर्म संक्रामी निर्भरता हटाता है?</div>
+    <div class="opts"><span>(A) 1NF</span><span>(B) 2NF</span><span>(C) 3NF</span><span>(D) 4NF</span></div>
+    <div class="ans">✔ <b class="k">(C) 3NF</b> — <span class="small">3NF = 2NF + no transitive dependency.</span> <span class="hi small">3NF = 2NF + कोई संक्रामी निर्भरता नहीं।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">7</span><span class="tagu t3">iii</span></div>
+    <div class="qe">Which malware spreads across networks by itself without attaching to a host file?</div><div class="qh">कौन-सा मैलवेयर बिना होस्ट फ़ाइल के नेटवर्क पर स्वयं फैलता है?</div>
+    <div class="opts"><span>(A) Virus</span><span>(B) Worm</span><span>(C) Trojan</span><span>(D) Adware</span></div>
+    <div class="ans">✔ <b class="k">(B) Worm</b> — <span class="small">Virus needs a host; worm self-replicates.</span> <span class="hi small">वायरस को होस्ट चाहिए; वर्म स्वयं फैलता है।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">8</span><span class="tagu t3">iii</span></div>
+    <div class="qe">Cyber incidents must be reported to CERT-In within:</div><div class="qh">साइबर घटनाओं की सूचना CERT-In को कितने समय में देनी होती है?</div>
+    <div class="opts"><span>(A) 1 hour</span><span>(B) 6 hours</span><span>(C) 24 hours</span><span>(D) 72 hours</span></div>
+    <div class="ans">✔ <b class="k">(B) 6 hours</b> — <span class="small">CERT-In directions, 2022.</span> <span class="hi small">CERT-In निर्देश, 2022।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">9</span><span class="tagu t3">iii</span></div>
+    <div class="qe">Section 66F of the IT Act, 2000 deals with:</div><div class="qh">IT अधिनियम 2000 की धारा 66F संबंधित है:</div>
+    <div class="opts"><span>(A) Identity theft</span><span>(B) Cyber terrorism</span><span>(C) Obscenity</span><span>(D) Blocking of websites</span></div>
+    <div class="ans">✔ <b class="k">(B) Cyber terrorism</b> — <span class="small">Punishment up to life imprisonment.</span> <span class="hi small">आजीवन कारावास तक दंड।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">10</span><span class="tagu t3">iii</span></div>
+    <div class="qe">National cyber-crime helpline number is:</div><div class="qh">राष्ट्रीय साइबर अपराध हेल्पलाइन नंबर:</div>
+    <div class="opts"><span>(A) 112</span><span>(B) 1098</span><span>(C) 1930</span><span>(D) 181</span></div>
+    <div class="ans">✔ <b class="k">(C) 1930</b> — <span class="small">Run by I4C, MHA.</span> <span class="hi small">I4C, गृह मंत्रालय द्वारा।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">11</span><span class="tagu t3">iii</span></div>
+    <div class="qe">An AI agent that learns from rewards and penalties uses:</div><div class="qh">इनाम और दंड से सीखने वाला AI एजेंट किसका उपयोग करता है?</div>
+    <div class="opts"><span>(A) Supervised learning</span><span>(B) Unsupervised learning</span><span>(C) Reinforcement learning</span><span>(D) Rule-based expert system</span></div>
+    <div class="ans">✔ <b class="k">(C) Reinforcement learning</b> — <span class="small">Trial-and-error with rewards.</span> <span class="hi small">इनाम-दंड से प्रयास-त्रुटि।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">12</span><span class="tagu t3">iii</span></div>
+    <div class="qe">PEAS in AI agent design stands for:</div><div class="qh">AI एजेंट डिज़ाइन में PEAS का अर्थ:</div>
+    <div class="opts"><span>(A) Program, Environment, Agent, System</span><span>(B) Performance, Environment, Actuators, Sensors</span><span>(C) Perception, Execution, Action, Search</span><span>(D) Planning, Evaluation, Analysis, Search</span></div>
+    <div class="ans">✔ <b class="k">(B) Performance, Environment, Actuators, Sensors</b> — <span class="small">Framework to specify an agent&#x27;s task.</span> <span class="hi small">एजेंट के कार्य को परिभाषित करने का ढाँचा।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">13</span><span class="tagu t3">iii</span></div>
+    <div class="qe">Kruskal&#x27;s and Prim&#x27;s algorithms are used to find:</div><div class="qh">क्रुस्कल और प्रिम एल्गोरिदम किसके लिए हैं?</div>
+    <div class="opts"><span>(A) Shortest path</span><span>(B) Minimum spanning tree</span><span>(C) Maximum flow</span><span>(D) Sorting</span></div>
+    <div class="ans">✔ <b class="k">(B) Minimum spanning tree</b> — <span class="small">Connect all nodes at minimum total cost.</span> <span class="hi small">सभी नोड न्यूनतम लागत में जोड़ना।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">14</span><span class="tagu t3">iii</span></div>
+    <div class="qe">In robotics, finding joint angles for a desired end-effector position is called:</div><div class="qh">वांछित एंड-इफ़ेक्टर स्थिति हेतु जोड़ों के कोण ज्ञात करना कहलाता है:</div>
+    <div class="opts"><span>(A) Forward kinematics</span><span>(B) Inverse kinematics</span><span>(C) Dynamics</span><span>(D) SLAM</span></div>
+    <div class="ans">✔ <b class="k">(B) Inverse kinematics</b> — <span class="small">Position → joint angles.</span> <span class="hi small">स्थिति → कोण।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">15</span><span class="tagu t3">iii</span></div>
+    <div class="qe">A robot is at a &#x27;singularity&#x27; when the determinant of its Jacobian is:</div><div class="qh">जब जैकोबियन का सारणिक ___ हो तो रोबोट &#x27;सिंगुलैरिटी&#x27; पर होता है:</div>
+    <div class="opts"><span>(A) 1</span><span>(B) Zero</span><span>(C) Infinite</span><span>(D) Negative</span></div>
+    <div class="ans">✔ <b class="k">(B) Zero</b> — <span class="small">It loses a degree of freedom.</span> <span class="hi small">एक स्वतंत्रता कोटि खो देता है।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">16</span><span class="tagu t3">iii</span></div>
+    <div class="qe">Which is a bottom-up method of making nanomaterials?</div><div class="qh">नैनो-पदार्थ बनाने की &#x27;बॉटम-अप&#x27; विधि कौन-सी है?</div>
+    <div class="opts"><span>(A) Ball milling</span><span>(B) Lithography</span><span>(C) Chemical vapour deposition</span><span>(D) Etching</span></div>
+    <div class="ans">✔ <b class="k">(C) Chemical vapour deposition</b> — <span class="small">Builds atom by atom.</span> <span class="hi small">परमाणु-दर-परमाणु निर्माण।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">17</span><span class="tagu t3">iii</span></div>
+    <div class="qe">The Nobel Prize in Chemistry 2023 was awarded for:</div><div class="qh">रसायन नोबेल 2023 किसके लिए दिया गया?</div>
+    <div class="opts"><span>(A) CRISPR</span><span>(B) Quantum dots</span><span>(C) Graphene</span><span>(D) Lithium-ion batteries</span></div>
+    <div class="ans">✔ <b class="k">(B) Quantum dots</b> — <span class="small">Bawendi, Brus, Ekimov.</span> <span class="hi small">बावेंडी, ब्रूस, एकिमोव।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">18</span><span class="tagu t3">iii</span></div>
+    <div class="qe">DNA ligase is known as:</div><div class="qh">DNA लाइगेज़ को कहते हैं:</div>
+    <div class="opts"><span>(A) Molecular scissors</span><span>(B) Molecular glue</span><span>(C) Molecular taxi</span><span>(D) Molecular marker</span></div>
+    <div class="ans">✔ <b class="k">(B) Molecular glue</b> — <span class="small">It joins DNA fragments.</span> <span class="hi small">यह DNA टुकड़ों को जोड़ता है।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">19</span><span class="tagu t3">iii</span></div>
+    <div class="qe">Taq polymerase used in PCR is obtained from:</div><div class="qh">PCR में प्रयुक्त Taq पॉलीमरेज़ प्राप्त होता है:</div>
+    <div class="opts"><span>(A) E. coli</span><span>(B) Thermus aquaticus</span><span>(C) Agrobacterium</span><span>(D) Bacillus thuringiensis</span></div>
+    <div class="ans">✔ <b class="k">(B) Thermus aquaticus</b> — <span class="small">Heat-stable enzyme from a hot-spring bacterium.</span> <span class="hi small">गर्म झरने के जीवाणु का ताप-स्थिर एंजाइम।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">20</span><span class="tagu t3">iii</span></div>
+    <div class="qe">In blue-white screening, recombinant colonies appear:</div><div class="qh">नीली-सफ़ेद जाँच में पुनर्योगज कॉलोनियाँ दिखती हैं:</div>
+    <div class="opts"><span>(A) Blue</span><span>(B) White</span><span>(C) Red</span><span>(D) Colourless and dead</span></div>
+    <div class="ans">✔ <b class="k">(B) White</b> — <span class="small">Insert inactivates the lacZ gene.</span> <span class="hi small">इन्सर्ट lacZ जीन को निष्क्रिय करता है।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">21</span><span class="tagu t3">iii</span></div>
+    <div class="qe">India&#x27;s first genome-edited rice varieties (2025) include:</div><div class="qh">भारत की पहली जीनोम-संपादित धान किस्में (2025):</div>
+    <div class="opts"><span>(A) Pusa Basmati 1121</span><span>(B) DRR Dhan 100 (Kamala)</span><span>(C) Golden Rice</span><span>(D) IR-8</span></div>
+    <div class="ans">✔ <b class="k">(B) DRR Dhan 100 (Kamala)</b> — <span class="small">Released by ICAR along with Pusa DST Rice 1.</span> <span class="hi small">ICAR द्वारा, पूसा DST राइस 1 के साथ।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">22</span><span class="tagu t3">iii</span></div>
+    <div class="qe">Which body approves the release of GM crops in India?</div><div class="qh">भारत में GM फसलों की स्वीकृति कौन देता है?</div>
+    <div class="opts"><span>(A) ICAR</span><span>(B) GEAC</span><span>(C) FSSAI</span><span>(D) DBT</span></div>
+    <div class="ans">✔ <b class="k">(B) GEAC</b> — <span class="small">Under MoEFCC.</span> <span class="hi small">पर्यावरण मंत्रालय के अधीन।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">23</span><span class="tagu t3">iii</span></div>
+    <div class="qe">India became the 4th country to achieve space docking through:</div><div class="qh">भारत किस मिशन से अंतरिक्ष डॉकिंग करने वाला चौथा देश बना?</div>
+    <div class="opts"><span>(A) Aditya-L1</span><span>(B) SpaDeX</span><span>(C) Gaganyaan G1</span><span>(D) NISAR</span></div>
+    <div class="ans">✔ <b class="k">(B) SpaDeX</b> — <span class="small">January 2025.</span> <span class="hi small">जनवरी 2025।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">24</span><span class="tagu t3">iii</span></div>
+    <div class="qe">Under the Indian Patents Act, Section 3(d) prevents:</div><div class="qh">भारतीय पेटेंट अधिनियम की धारा 3(d) रोकती है:</div>
+    <div class="opts"><span>(A) Compulsory licensing</span><span>(B) Evergreening of patents</span><span>(C) Copyright violation</span><span>(D) GI misuse</span></div>
+    <div class="ans">✔ <b class="k">(B) Evergreening of patents</b> — <span class="small">Upheld in Novartis case, 2013.</span> <span class="hi small">नोवार्टिस मामला 2013।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">25</span><span class="tagu t4">iv</span></div>
+    <div class="qe">Higher BOD in a water body indicates:</div><div class="qh">जलाशय में अधिक BOD दर्शाता है:</div>
+    <div class="opts"><span>(A) Cleaner water</span><span>(B) More organic pollution</span><span>(C) More dissolved oxygen</span><span>(D) Lower temperature</span></div>
+    <div class="ans">✔ <b class="k">(B) More organic pollution</b> — <span class="small">Microbes use more O₂ to decompose waste.</span> <span class="hi small">अपघटन में अधिक ऑक्सीजन खपत।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">26</span><span class="tagu t4">iv</span></div>
+    <div class="qe">The Kigali Amendment to the Montreal Protocol deals with:</div><div class="qh">मॉन्ट्रियल प्रोटोकॉल का किगाली संशोधन संबंधित है:</div>
+    <div class="opts"><span>(A) CFCs</span><span>(B) HFCs</span><span>(C) CO₂</span><span>(D) Methane</span></div>
+    <div class="ans">✔ <b class="k">(B) HFCs</b> — <span class="small">HFCs are potent greenhouse gases.</span> <span class="hi small">HFC शक्तिशाली ग्रीनहाउस गैसें।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">27</span><span class="tagu t4">iv</span></div>
+    <div class="qe">Environmental clearance for Category-B projects is granted by:</div><div class="qh">श्रेणी-B परियोजनाओं को पर्यावरण मंज़ूरी देता है:</div>
+    <div class="opts"><span>(A) MoEFCC</span><span>(B) CPCB</span><span>(C) SEIAA</span><span>(D) NGT</span></div>
+    <div class="ans">✔ <b class="k">(C) SEIAA</b> — <span class="small">State Environment Impact Assessment Authority.</span> <span class="hi small">राज्य पर्यावरण प्रभाव आकलन प्राधिकरण।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">28</span><span class="tagu t4">iv</span></div>
+    <div class="qe">The first step of EIA, deciding whether a project needs EIA, is:</div><div class="qh">EIA का पहला चरण, जिसमें तय होता है कि EIA आवश्यक है या नहीं:</div>
+    <div class="opts"><span>(A) Scoping</span><span>(B) Screening</span><span>(C) Appraisal</span><span>(D) Monitoring</span></div>
+    <div class="ans">✔ <b class="k">(B) Screening</b> — <span class="small">Then scoping → public hearing → appraisal.</span> <span class="hi small">फिर स्कोपिंग → जन-सुनवाई → मूल्यांकन।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">29</span><span class="tagu t4">iv</span></div>
+    <div class="qe">The Environment (Protection) Act, 1986 was enacted after:</div><div class="qh">पर्यावरण संरक्षण अधिनियम 1986 किस घटना के बाद बना?</div>
+    <div class="opts"><span>(A) Chernobyl disaster</span><span>(B) Bhopal gas tragedy</span><span>(C) Minamata disease</span><span>(D) Stockholm conference only</span></div>
+    <div class="ans">✔ <b class="k">(B) Bhopal gas tragedy</b> — <span class="small">Bhopal, December 1984.</span> <span class="hi small">भोपाल, दिसंबर 1984।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">30</span><span class="tagu t4">iv</span></div>
+    <div class="qe">Biomagnification is most associated with:</div><div class="qh">जैव-आवर्धन सबसे अधिक जुड़ा है:</div>
+    <div class="opts"><span>(A) Biodegradable waste</span><span>(B) DDT and mercury</span><span>(C) Oxygen</span><span>(D) Nitrogen gas</span></div>
+    <div class="ans">✔ <b class="k">(B) DDT and mercury</b> — <span class="small">Concentration rises up the food chain.</span> <span class="hi small">खाद्य शृंखला में ऊपर सांद्रता बढ़ती है।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">31</span><span class="tagu t6">vi</span></div>
+    <div class="qe">Which remote-sensing sensor can image through clouds and at night?</div><div class="qh">कौन-सा सेंसर बादलों में और रात में भी चित्र ले सकता है?</div>
+    <div class="opts"><span>(A) Optical camera</span><span>(B) Synthetic Aperture Radar (SAR)</span><span>(C) Thermal infrared only</span><span>(D) Multispectral scanner</span></div>
+    <div class="ans">✔ <b class="k">(B) Synthetic Aperture Radar (SAR)</b> — <span class="small">Active microwave sensor.</span> <span class="hi small">सक्रिय माइक्रोवेव सेंसर।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">32</span><span class="tagu t6">vi</span></div>
+    <div class="qe">Minimum number of satellites needed for a 3-D GPS position fix:</div><div class="qh">3-D GPS स्थिति हेतु न्यूनतम उपग्रह:</div>
+    <div class="opts"><span>(A) 2</span><span>(B) 3</span><span>(C) 4</span><span>(D) 6</span></div>
+    <div class="ans">✔ <b class="k">(C) 4</b> — <span class="small">3 for position + 1 for clock error.</span> <span class="hi small">3 स्थिति + 1 घड़ी त्रुटि।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">33</span><span class="tagu t6">vi</span></div>
+    <div class="qe">NavIC is:</div><div class="qh">NavIC है:</div>
+    <div class="opts"><span>(A) A global system of the EU</span><span>(B) India&#x27;s regional navigation satellite system</span><span>(C) Japan&#x27;s regional system</span><span>(D) An aviation radar</span></div>
+    <div class="ans">✔ <b class="k">(B) India&#x27;s regional navigation satellite system</b> — <span class="small">7 satellites; India + ~1,500 km.</span> <span class="hi small">7 उपग्रह; भारत + ~1,500 किमी।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">34</span><span class="tagu t6">vi</span></div>
+    <div class="qe">In GIS, a road network is best stored as:</div><div class="qh">GIS में सड़क नेटवर्क को सबसे उपयुक्त रूप में रखा जाता है:</div>
+    <div class="opts"><span>(A) Raster grid</span><span>(B) Vector lines</span><span>(C) Spectral bands</span><span>(D) Point cloud only</span></div>
+    <div class="ans">✔ <b class="k">(B) Vector lines</b> — <span class="small">Vector = points, lines, polygons.</span> <span class="hi small">वेक्टर = बिंदु, रेखा, बहुभुज।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">35</span><span class="tagu t6">vi</span></div>
+    <div class="qe">CCTNS is implemented by:</div><div class="qh">CCTNS को कौन लागू करता है?</div>
+    <div class="opts"><span>(A) CBI</span><span>(B) NCRB</span><span>(C) NIA</span><span>(D) IB</span></div>
+    <div class="ans">✔ <b class="k">(B) NCRB</b> — <span class="small">Links all police stations across India.</span> <span class="hi small">देश के सभी थानों को जोड़ता है।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">36</span><span class="tagu t6">vi</span></div>
+    <div class="qe">&#x27;Kavach&#x27; in Indian Railways is:</div><div class="qh">भारतीय रेलवे में &#x27;कवच&#x27; है:</div>
+    <div class="opts"><span>(A) A ticketing app</span><span>(B) An automatic train protection (anti-collision) system</span><span>(C) A security force</span><span>(D) A freight corridor</span></div>
+    <div class="ans">✔ <b class="k">(B) An automatic train protection (anti-collision) system</b> — <span class="small">Indigenous, developed by RDSO.</span> <span class="hi small">स्वदेशी, RDSO द्वारा।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">37</span><span class="tagu t6">vi</span></div>
+    <div class="qe">Under BNSS, forensic team visit to the crime scene is mandatory for offences punishable with:</div><div class="qh">BNSS के तहत किन अपराधों में फॉरेंसिक टीम का घटनास्थल पर जाना अनिवार्य है?</div>
+    <div class="opts"><span>(A) Any punishment</span><span>(B) 3 years or more</span><span>(C) 7 years or more</span><span>(D) Only death penalty</span></div>
+    <div class="ans">✔ <b class="k">(C) 7 years or more</b> — <span class="small">Effective 1 July 2024.</span> <span class="hi small">1 जुलाई 2024 से लागू।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">38</span><span class="tagu t7">vii</span></div>
+    <div class="qe">Green hydrogen is produced by:</div><div class="qh">ग्रीन हाइड्रोजन का उत्पादन होता है:</div>
+    <div class="opts"><span>(A) Steam methane reforming</span><span>(B) Coal gasification</span><span>(C) Electrolysis of water using renewable power</span><span>(D) Nuclear fission</span></div>
+    <div class="ans">✔ <b class="k">(C) Electrolysis of water using renewable power</b> — <span class="small">Zero-carbon route.</span> <span class="hi small">शून्य-कार्बन मार्ग।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">39</span><span class="tagu t7">vii</span></div>
+    <div class="qe">Target of the National Green Hydrogen Mission by 2030:</div><div class="qh">2030 तक राष्ट्रीय ग्रीन हाइड्रोजन मिशन का लक्ष्य:</div>
+    <div class="opts"><span>(A) 1 MMT/year</span><span>(B) 5 MMT/year</span><span>(C) 10 MMT/year</span><span>(D) 50 MMT/year</span></div>
+    <div class="ans">✔ <b class="k">(B) 5 MMT/year</b> — <span class="small">₹19,744 crore outlay (2023).</span> <span class="hi small">₹19,744 करोड़ (2023)।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">40</span><span class="tagu t7">vii</span></div>
+    <div class="qe">The third stage of India&#x27;s nuclear programme is based on:</div><div class="qh">भारत के परमाणु कार्यक्रम का तीसरा चरण आधारित है:</div>
+    <div class="opts"><span>(A) Natural uranium</span><span>(B) Plutonium</span><span>(C) Thorium</span><span>(D) Deuterium</span></div>
+    <div class="ans">✔ <b class="k">(C) Thorium</b> — <span class="small">Large thorium reserves (monazite sands).</span> <span class="hi small">मोनाज़ाइट रेत में विशाल थोरियम।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">41</span><span class="tagu t7">vii</span></div>
+    <div class="qe">Puga valley is famous for which energy source?</div><div class="qh">पूगा घाटी किस ऊर्जा स्रोत के लिए प्रसिद्ध है?</div>
+    <div class="opts"><span>(A) Tidal</span><span>(B) Geothermal</span><span>(C) Wind</span><span>(D) Solar thermal</span></div>
+    <div class="ans">✔ <b class="k">(B) Geothermal</b> — <span class="small">Ladakh.</span> <span class="hi small">लद्दाख।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">42</span><span class="tagu t7">vii</span></div>
+    <div class="qe">Highest-grade coal with maximum carbon content is:</div><div class="qh">सर्वाधिक कार्बन वाला उच्चतम श्रेणी का कोयला:</div>
+    <div class="opts"><span>(A) Peat</span><span>(B) Lignite</span><span>(C) Bituminous</span><span>(D) Anthracite</span></div>
+    <div class="ans">✔ <b class="k">(D) Anthracite</b> — <span class="small">~90% carbon.</span> <span class="hi small">~90% कार्बन।</span></div></div>
+  <div class="q"><div class="meta"><span class="num">43</span><span class="tagu t7">vii</span></div>
+    <div class="qe">Headquarters of the International Solar Alliance:</div><div class="qh">अंतरराष्ट्रीय सौर गठबंधन का मुख्यालय:</div>
+    <div class="opts"><span>(A) New Delhi</span><span>(B) Gurugram</span><span>(C) Paris</span><span>(D) Abu Dhabi</span></div>
+    <div class="ans">✔ <b class="k">(B) Gurugram</b> — <span class="small">Launched 2015 by India &amp; France.</span> <span class="hi small">2015, भारत व फ़्रांस द्वारा।</span></div></div>
+</section>
+<section class="page-break u0">
+  <div class="unit" style="background:linear-gradient(120deg,#0f766e,#4338ca)"><div class="no">LAST-DAY REVISION · अंतिम दिन का रिवीज़न</div>
+    <h2>30 One-liners to remember</h2><span class="hi">याद रखने योग्य 30 वन-लाइनर</span></div>
+  <ol class="oneliners">
+    <li><span class="en">Escape velocity of Earth = 11.2 km/s; orbital velocity ≈ 7.9 km/s.</span><span class="hi">पृथ्वी का पलायन वेग 11.2 किमी/से; कक्षीय वेग ≈ 7.9 किमी/से।</span></li>
+    <li><span class="en">Weightlessness = continuous free fall, not absence of gravity.</span><span class="hi">भारहीनता = निरंतर मुक्त पतन, गुरुत्व का अभाव नहीं।</span></li>
+    <li><span class="en">Optical fibre works on total internal reflection; core index &gt; cladding index.</span><span class="hi">ऑप्टिकल फाइबर – पूर्ण आंतरिक परावर्तन; कोर का अपवर्तनांक क्लैडिंग से अधिक।</span></li>
+    <li><span class="en">Digital divide = gap in access to digital technology.</span><span class="hi">डिजिटल विभाजन = डिजिटल तकनीक तक पहुँच का अंतर।</span></li>
+    <li><span class="en">Regulatory gap = law lags behind fast-spreading technology.</span><span class="hi">नियामक अंतर = कानून तेज़ तकनीक से पीछे।</span></li>
+    <li><span class="en">Two&#x27;s complement: invert bits + 1; 11110110 = −10.</span><span class="hi">टू&#x27;ज़ कॉम्प्लिमेंट: बिट उलटें + 1; 11110110 = −10।</span></li>
+    <li><span class="en">Normalization eliminates data redundancy (E.F. Codd).</span><span class="hi">नॉर्मलाइज़ेशन डेटा रिडंडेंसी हटाता है (ई.एफ. कॉड)।</span></li>
+    <li><span class="en">Cyber criminals → money; hacktivists → cause; APTs → espionage; cyber terrorists → fear.</span><span class="hi">साइबर अपराधी → धन; हैक्टिविस्ट → उद्देश्य; APT → जासूसी; आतंकवादी → भय।</span></li>
+    <li><span class="en">Rational agent maximises expected performance measure.</span><span class="hi">रेशनल एजेंट अपेक्षित प्रदर्शन माप अधिकतम करता है।</span></li>
+    <li><span class="en">Dijkstra → shortest path; Kruskal/Prim → minimum spanning tree; Floyd-Warshall → all pairs.</span><span class="hi">डाइक्स्ट्रा → सबसे छोटा पथ; क्रुस्कल/प्रिम → न्यूनतम विस्तारित वृक्ष; फ़्लॉयड-वॉर्शल → सभी युग्म।</span></li>
+    <li><span class="en">Jacobian maps joint velocities to end-effector velocities.</span><span class="hi">जैकोबियन: जोड़ों के वेग → एंड-इफ़ेक्टर के वेग।</span></li>
+    <li><span class="en">Nanoscale = 1–100 nm; key property = high surface-to-volume ratio.</span><span class="hi">नैनो स्केल = 1–100 nm; मुख्य गुण = उच्च सतह-आयतन अनुपात।</span></li>
+    <li><span class="en">Lithography = top-down nano-fabrication; CVD/sol-gel = bottom-up.</span><span class="hi">लिथोग्राफी = टॉप-डाउन; CVD/सॉल-जेल = बॉटम-अप।</span></li>
+    <li><span class="en">First restriction enzyme = Hind II (1970).</span><span class="hi">पहला प्रतिबंध एंजाइम = हिंड II (1970)।</span></li>
+    <li><span class="en">Restriction enzyme cuts; ligase joins; plasmid carries; marker selects; PCR copies.</span><span class="hi">प्रतिबंध एंजाइम काटता; लाइगेज़ जोड़ता; प्लास्मिड ले जाता; मार्कर चुनता; PCR प्रतियाँ बनाता।</span></li>
+    <li><span class="en">Plasmids are good vectors because they self-replicate (own ori).</span><span class="hi">प्लास्मिड अच्छे वाहक – स्वयं प्रतिकृति (स्वयं का ori)।</span></li>
+    <li><span class="en">CRISPR-Cas9 = genome editor from bacterial immune system; Nobel 2020.</span><span class="hi">CRISPR-Cas9 = जीवाणु प्रतिरक्षा से जीनोम संपादक; नोबेल 2020।</span></li>
+    <li><span class="en">Bt cotton (2002) = only commercial GM crop in India; GEAC approves GMOs.</span><span class="hi">Bt कपास (2002) = एकमात्र व्यावसायिक GM फसल; GEAC स्वीकृति देती है।</span></li>
+    <li><span class="en">Chandrayaan-3 landed 23 Aug 2023 near lunar south pole → National Space Day.</span><span class="hi">चंद्रयान-3: 23 अगस्त 2023, दक्षिणी ध्रुव → राष्ट्रीय अंतरिक्ष दिवस।</span></li>
+    <li><span class="en">Patent 20 yrs; copyright life + 60 yrs; trademark &amp; GI 10 yrs renewable.</span><span class="hi">पेटेंट 20 वर्ष; कॉपीराइट जीवन + 60 वर्ष; ट्रेडमार्क व GI 10 वर्ष (नवीनीकरण योग्य)।</span></li>
+    <li><span class="en">Eutrophication root cause = excess N &amp; P; fix = cut nutrient inflow.</span><span class="hi">सुपोषण का मूल कारण = अतिरिक्त N व P; समाधान = पोषक प्रवाह रोकना।</span></li>
+    <li><span class="en">ZLD = all wastewater treated and reused; saves water, no effluent discharge.</span><span class="hi">ZLD = सारा अपशिष्ट जल उपचारित व पुनः उपयोग।</span></li>
+    <li><span class="en">Data centres &amp; crypto mining → carbon footprint and climate change.</span><span class="hi">डेटा सेंटर व क्रिप्टो माइनिंग → कार्बन फुटप्रिंट व जलवायु परिवर्तन।</span></li>
+    <li><span class="en">EIA Notification 2006 under EP Act 1986; Category A → MoEFCC, Category B → SEIAA.</span><span class="hi">EIA अधिसूचना 2006 (EP अधिनियम 1986); A → MoEFCC, B → SEIAA।</span></li>
+    <li><span class="en">EIA stages: Screening → Scoping → Public hearing → Appraisal → Decision → Monitoring.</span><span class="hi">EIA चरण: स्क्रीनिंग → स्कोपिंग → जन-सुनवाई → मूल्यांकन → निर्णय → निगरानी।</span></li>
+    <li><span class="en">GPS segments = space, control, user (no &#x27;independent&#x27; segment); min 4 satellites.</span><span class="hi">GPS खंड = अंतरिक्ष, नियंत्रण, उपयोगकर्ता; न्यूनतम 4 उपग्रह।</span></li>
+    <li><span class="en">SAR/radar = active sensor, works at night and through clouds.</span><span class="hi">SAR/रडार = सक्रिय सेंसर, रात व बादलों में भी।</span></li>
+    <li><span class="en">CCTNS (NCRB) links police stations; ICJS links police-courts-prisons-forensics.</span><span class="hi">CCTNS (NCRB) थानों को जोड़ता; ICJS पुलिस-न्यायालय-जेल-फॉरेंसिक को।</span></li>
+    <li><span class="en">Green hydrogen = electrolysis with renewable power; mission target 5 MMT by 2030.</span><span class="hi">ग्रीन हाइड्रोजन = नवीकरणीय बिजली से विद्युत-अपघटन; 2030 तक 50 लाख टन।</span></li>
+    <li><span class="en">India crossed 50% non-fossil installed capacity in 2025; net zero by 2070.</span><span class="hi">भारत ने 2025 में 50% गैर-जीवाश्म स्थापित क्षमता पार की; नेट ज़ीरो 2070।</span></li>
+  </ol>
+  <div class="box tip" style="margin-top:12px"><span class="lbl">All the best · शुभकामनाएँ</span>
+    <p class="en">Read the "why" behind every answer — this paper rewards understanding over rote facts.</p>
+    <p class="hi">हर उत्तर के पीछे का "क्यों" समझें — यह प्रश्नपत्र रटने से अधिक समझ को पुरस्कृत करता है।</p></div>
+</section>
+</body>
+</html>
