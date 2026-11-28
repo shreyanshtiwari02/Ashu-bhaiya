@@ -1,0 +1,113 @@
+# =====================================================================
+@section G | Space Technology | अंतरिक्ष प्रौद्योगिकी
+@level 1
+- **ISRO history:** INCOSPAR (1962, Vikram Sarabhai) → first rocket from **Thumba** (21 Nov 1963) → **ISRO** (15 Aug 1969) → Department of Space (1972) → **Aryabhata** (1975, first Indian satellite, launched by the USSR) → **SLV-3** puts Rohini in orbit (1980; project director A.P.J. Abdul Kalam). :: **ISRO इतिहास:** INCOSPAR (1962, साराभाई) → थुम्बा से पहला रॉकेट (1963) → **ISRO** (1969) → **आर्यभट** (1975) → **SLV-3** से रोहिणी (1980, कलाम)।
+- **Launch sites:** Satish Dhawan Space Centre, **Sriharikota** (Andhra Pradesh; near the equator, east coast, so launches eastward get Earth's spin and debris falls over the sea) · new **Kulasekarapattinam** (Tamil Nadu) port for SSLV. :: **प्रक्षेपण स्थल:** **श्रीहरिकोटा** (भूमध्य रेखा के पास, पूर्वी तट) · नया **कुलशेखरपट्टिनम** (तमिलनाडु)।
+@table Launch vehicle · यान | Key point · मुख्य बिंदु
+| **PSLV** | "Workhorse"; four stages (solid–liquid–solid–liquid); polar and sun-synchronous orbits; 104 satellites in one launch (2017); Chandrayaan-1, Mangalyaan, Aditya-L1 :: "कार्य-अश्व"; एक बार में 104 उपग्रह (2017) |
+| **GSLV** | Indigenous cryogenic upper stage; GTO; NVS, NISAR :: स्वदेशी क्रायोजेनिक चरण |
+| **LVM3** (GSLV Mk III) | Heaviest Indian rocket (~4 t to GTO); Chandrayaan-2 &amp; 3, OneWeb, Gaganyaan :: सबसे भारी भारतीय रॉकेट |
+| **SSLV** | Small satellites, launch-on-demand, quick assembly :: छोटे उपग्रह |
+| **NGLV** (approved 2024) | Next-generation, partly reusable heavy launcher :: अगली पीढ़ी, आंशिक पुनः प्रयोज्य |
+@endtable
+@level 2
+@h Orbits | कक्षाएँ
+@table Orbit · कक्षा | Height · ऊँचाई | Used for · उपयोग
+| LEO (low Earth) :: निम्न | 160–2,000 km | ISS (~400 km), remote sensing, Starlink :: ISS, सुदूर संवेदन |
+| [[Sun-synchronous orbit]] (SSO) :: सूर्य-तुल्यकालिक | ~600–800 km, near-polar | Passes each place at the same local time: ideal for imaging ({{sec:vi-A}}) :: एक ही स्थानीय समय पर गुज़रना |
+| MEO (medium) :: मध्यम | 2,000–35,786 km | **GPS (~20,200 km)**, Galileo ({{sec:vi-C}}) :: GPS |
+| **[[Geostationary orbit]]** (GEO) :: भू-स्थिर | **35,786 km**, over the equator | Appears fixed in the sky: TV/DTH, communication, weather (INSAT, GSAT) :: आकाश में स्थिर दिखता है |
+| GTO (transfer) :: स्थानांतरण | Elliptical, LEO → GEO | Parking orbit; satellite raises itself to GEO :: GEO तक पहुँचने हेतु |
+| HEO / Molniya :: अति-दीर्घवृत्तीय | Highly elliptical | Coverage of high latitudes (Russia) :: उच्च अक्षांश |
+@endtable
+- **[[Lagrange point|Lagrange points]]** L1–L5: spots where the gravity of two bodies balances the orbital motion of a small object. **L1** (~1.5 million km towards the Sun): Aditya-L1, SOHO, an uninterrupted view of the Sun. **L2** (behind Earth): James Webb Space Telescope. L4 and L5 are stable. :: **लैग्रेंज बिंदु** L1–L5: दो पिंडों का गुरुत्व संतुलित। **L1** (~15 लाख किमी): आदित्य-L1। **L2**: जेम्स वेब।
+- Physics of escape and orbital velocity, weightlessness: {{sec:ii-B}}. :: पलायन वेग, भारहीनता: § ii-B।
+@h Rocket propulsion | रॉकेट प्रणोदन
+@table Propellant · प्रणोदक | Feature · विशेषता
+| Solid :: ठोस | Simple, high thrust, can't be stopped once lit (PSLV strap-ons) :: सरल, एक बार जलने पर रुकता नहीं |
+| Liquid (earth-storable) :: द्रव | UDMH + N₂O₄; **Vikas** engine; can be throttled :: विकास इंजन |
+| **[[Cryogenic engine|Cryogenic]]** :: क्रायोजेनिक | Liquid hydrogen (−253 °C) + liquid oxygen (−183 °C); most efficient; India's own CE-7.5 (GSLV-D5, 2014), CE-20 (LVM3) :: सबसे दक्ष; भारत ने 2014 में स्वदेशी |
+| Semi-cryogenic :: अर्ध-क्रायोजेनिक | Refined kerosene + liquid oxygen; SCE-200 in development :: केरोसिन + LOX |
+| Electric / ion :: विद्युत | Very low thrust, very efficient; orbit raising of satellites :: कम धक्का, अधिक दक्षता |
+| [[Scramjet]] :: स्क्रैमजेट | Air-breathing at hypersonic speed; ISRO test 2016 :: वायु-श्वसन |
+@endtable
+- **Reusable Launch Vehicle (RLV-TD):** "Pushpak" autonomous landing experiments (2023–24). :: **पुनः प्रयोज्य यान:** "पुष्पक" लैंडिंग प्रयोग (2023–24)।
+@h Indian missions | भारतीय मिशन
+@table Mission | Year | Highlights · मुख्य बिंदु
+| Chandrayaan-1 :: चंद्रयान-1 | 2008 | Found evidence of **water molecules** on the Moon (with NASA's M3) :: चंद्रमा पर जल के अणु |
+| Mangalyaan (MOM) :: मंगलयान | 2013 / orbit 2014 | First Asian nation at Mars, **first attempt success**, ~₹450 crore :: पहले प्रयास में सफल |
+| AstroSat :: एस्ट्रोसैट | 2015 | India's first multi-wavelength space observatory :: पहली बहु-तरंगदैर्ध्य वेधशाला |
+| Chandrayaan-2 :: चंद्रयान-2 | 2019 | Orbiter still working; Vikram lander crashed :: ऑर्बिटर सक्रिय |
+| **Chandrayaan-3** :: चंद्रयान-3 | Launch 14 Jul 2023; landing **23 Aug 2023** | LVM3; Vikram lander + **Pragyan** rover near the **south pole** ("Shiv Shakti point"); confirmed sulphur; 4th country to soft-land, 1st near the south pole :: दक्षिणी ध्रुव के पास पहला |
+| **Aditya-L1** :: आदित्य-L1 | Sep 2023 / halo orbit Jan 2024 | First Indian solar observatory, 7 payloads, at L1 :: पहली सौर वेधशाला |
+| XPoSat :: एक्सपोसैट | 1 Jan 2024 | X-ray polarimetry of black holes, neutron stars :: X-किरण ध्रुवणमिति |
+| **SpaDeX** :: स्पैडेक्स | Dec 2024 / docked 16 Jan 2025 | **India the 4th country to dock in space** (after USA, Russia, China) :: अंतरिक्ष डॉकिंग करने वाला चौथा देश |
+| GSLV-F15 / NVS-02 | Jan 2025 | **100th launch from Sriharikota** :: श्रीहरिकोटा से 100वाँ प्रक्षेपण |
+| **NISAR** :: निसार | 30 Jul 2025 | NASA–ISRO dual-band (L + S) [[SAR]] satellite on GSLV-F16 ({{sec:vi-A}}) :: NASA–ISRO रडार उपग्रह |
+| **Axiom-4** :: एक्सिओम-4 | Jun–Jul 2025 | Gp Capt **Shubhanshu Shukla**: first Indian on the ISS :: ISS पर पहले भारतीय |
+@endtable
+@level 3
+@h Human spaceflight &amp; the road to 2047 | मानव अंतरिक्ष उड़ान और 2047 तक
+- **Gaganyaan:** crew-escape test TV-D1 (Oct 2023); uncrewed flights with the robot **Vyommitra** precede a crewed flight to ~400 km LEO. Astronaut-designates (2024): P. Balakrishnan Nair, Ajit Krishnan, Angad Pratap, Shubhanshu Shukla. :: **गगनयान:** TV-D1 परीक्षण (2023); पहले **व्योममित्र** के साथ मानवरहित उड़ानें। चयनित यात्री (2024): नायर, कृष्णन, प्रताप, शुक्ला।
+- **Roadmap:** Bharatiya Antariksh Station (first module ~2028, full station by **2035**) · Indian on the Moon by **2040** · Chandrayaan-4 (lunar sample return) · Chandrayaan-5/LUPEX (with Japan) · Venus Orbiter Mission (all approved 2024). :: **रोडमैप:** भारतीय अंतरिक्ष स्टेशन (**2035**) · चंद्रमा पर भारतीय (**2040**) · चंद्रयान-4 (नमूना वापसी) · शुक्र ऑर्बिटर मिशन।
+@h Space economy &amp; reforms | अंतरिक्ष अर्थव्यवस्था और सुधार
+- **[[IN-SPACe]]** (2020) authorises and promotes private space activity · **NSIL** (2019) is ISRO's commercial arm (Antrix, 1992, older) · **Indian Space Policy 2023** · FDI liberalised (2024): up to 100% in components, 74% in satellites and 49% in launch vehicles via the automatic route. :: **IN-SPACe** (2020) निजी क्षेत्र को अनुमति · **NSIL** (2019) वाणिज्यिक शाखा · **अंतरिक्ष नीति 2023** · FDI उदारीकरण (2024)।
+- **Private milestones:** **Skyroot Vikram-S** (Nov 2022, first private Indian rocket) · **Agnikul Agnibaan SOrTeD** (May 2024, world's first single-piece 3D-printed semi-cryogenic engine) · Pixxel hyperspectral satellites ({{sec:vi-A}}). :: **निजी उपलब्धियाँ:** स्काईरूट विक्रम-S (2022) · अग्निकुल अग्निबाण (2024, 3D-मुद्रित इंजन) · पिक्सेल।
+- **Space security:** **Mission Shakti** (27 Mar 2019): anti-satellite test; India the 4th country. **[[Space debris]]** and the **[[Kessler syndrome]]** (collisions creating more debris in a cascade); ISRO's IS4OM and the goal of Debris-Free Space Missions by 2030. :: **अंतरिक्ष सुरक्षा:** **मिशन शक्ति** (2019): उपग्रह-रोधी परीक्षण, चौथा देश। **अंतरिक्ष मलबा** व **केसलर सिंड्रोम**; 2030 तक मलबा-मुक्त मिशन।
+- **Global:** ISS (1998; USA, Russia, Europe, Japan, Canada) · China's Tiangong station · NASA's **Artemis** programme (crewed Moon return; India signed the **Artemis Accords** in June 2023) · James Webb Space Telescope (2021, at L2, infrared) · Chang'e-6 (2024, first far-side sample return) · Parker Solar Probe (closest approach to the Sun, Dec 2024). :: **वैश्विक:** ISS · तियांगोंग · **आर्टेमिस** (भारत ने 2023 में आर्टेमिस समझौते पर हस्ताक्षर किए) · जेम्स वेब · चांग'ई-6 · पार्कर सोलर प्रोब।
+@table Satellite type · प्रकार | Indian examples
+| Communication :: संचार | GSAT, INSAT, CMS series (DTH, VSAT, broadband) |
+| Earth observation :: भू-प्रेक्षण | Cartosat, Resourcesat, Oceansat, RISAT, EOS ({{sec:vi-A}}) |
+| Navigation :: नौवहन | NavIC (IRNSS), NVS series ({{sec:vi-C}}) |
+| Weather :: मौसम | INSAT-3D, 3DR, **3DS** (2024) |
+| Science :: विज्ञान | AstroSat, Aditya-L1, XPoSat |
+@endtable
+- **Space in daily life:** weather and cyclone warnings, DTH TV, ATMs and banking time-sync via GNSS, potential fishing zone advisories (INCOIS), crop forecasts (FASAL), disaster response, tele-medicine and tele-education (EDUSAT, 2004). :: **दैनिक जीवन में:** मौसम व चक्रवात चेतावनी, DTH, बैंकिंग समय-समन्वय, मत्स्य क्षेत्र सलाह (INCOIS), फ़सल पूर्वानुमान, आपदा प्रबंधन।
+
+# =====================================================================
+@section H | Intellectual Property Rights (IPR) | बौद्धिक संपदा अधिकार
+@level 1
+- **IPR** = legal rights over creations of the mind (inventions, art, brands, designs) that give the owner exclusive use for a limited time, in return for public disclosure. :: **IPR** = मस्तिष्क की रचनाओं (आविष्कार, कला, ब्रांड, डिज़ाइन) पर सीमित समय के अनन्य कानूनी अधिकार, सार्वजनिक प्रकटीकरण के बदले।
+@table Type · प्रकार | Protects · क्या | Term in India · अवधि | Law
+| **[[Patent]]** :: पेटेंट | New, inventive, industrially useful inventions :: आविष्कार | **20 years** from filing | Patents Act 1970 |
+| **Copyright** :: कॉपीराइट | Books, music, art, films, **software code** :: साहित्य, संगीत, सॉफ्टवेयर | **Author's life + 60 years** | Copyright Act 1957 |
+| **Trademark** :: ट्रेडमार्क | Brand name, logo, slogan (® registered, ™ claimed) :: ब्रांड | 10 years, renewable forever | Trade Marks Act 1999 |
+| **[[Geographical Indication]]** (GI) :: भौगोलिक संकेतक | Product whose quality comes from its region :: क्षेत्र-विशेष उत्पाद | 10 years, renewable | GI Act 1999 (in force 2003) |
+| **Industrial design** :: औद्योगिक डिज़ाइन | Shape, pattern, look of a product :: उत्पाद का स्वरूप | 10 + 5 = 15 years | Designs Act 2000 |
+| Plant variety :: पौध किस्म | New varieties + farmers' rights :: नई किस्में, किसान अधिकार | 15–18 years | PPV&amp;FR Act 2001 |
+| Semiconductor layout :: चिप लेआउट | Chip circuit layouts :: | 10 years | SICLD Act 2000 |
+| Trade secret :: व्यापार रहस्य | Secret recipes and processes (Coca-Cola) :: | As long as secret | No specific Indian law (contracts) |
+@endtable
+- **GI examples:** Darjeeling tea (India's **first GI**, 2004), Basmati, Banarasi saree, Mysore silk, Alphonso mango, Kashmiri saffron. GI Registry: Chennai. India has 600+ registered GIs. :: **GI उदाहरण:** दार्जिलिंग चाय (**पहला GI**, 2004), बासमती, बनारसी साड़ी, मैसूर सिल्क। GI रजिस्ट्री: चेन्नई।
+@level 2
+@h Patent law in depth | पेटेंट कानून विस्तार से
+- **Three tests:** (1) **novelty**, (2) **inventive step** (not obvious to an expert), (3) **industrial application**. Patents are territorial (valid only in the granting country). :: **तीन कसौटियाँ:** (1) **नवीनता**, (2) **आविष्कारशील कदम** (विशेषज्ञ हेतु स्पष्ट न हो), (3) **औद्योगिक उपयोगिता**। पेटेंट क्षेत्रीय होते हैं।
+@table Section | Not patentable / rule · प्रावधान
+| **3(d)** | New forms of a known substance **without enhanced efficacy**: stops "[[evergreening]]". Upheld in **Novartis v. Union of India** (2013, Glivec) :: ज्ञात पदार्थ का नया रूप बिना बढ़ी प्रभावकारिता; नोवार्टिस मामला |
+| 3(i) | Methods of medical treatment :: उपचार की विधियाँ |
+| 3(j) | Plants, animals and essentially biological processes (microorganisms **can** be patented) :: पौधे, पशु (सूक्ष्मजीव हो सकते हैं) |
+| 3(k) | Mathematical/business methods, **computer programs per se**, algorithms :: गणितीय विधि, केवल कंप्यूटर प्रोग्राम |
+| 3(p) | **Traditional knowledge** :: पारंपरिक ज्ञान |
+| **84** | **[[Compulsory licence]]** after 3 years if the invention is unaffordable, not meeting public needs, or not worked in India. First: **Natco** for Bayer's cancer drug Nexavar (2012) :: **अनिवार्य लाइसेंस**: पहला Natco (2012) |
+| 92 | Compulsory licence in a national emergency :: राष्ट्रीय आपात स्थिति |
+| 146 | Annual "working statement" (Form 27) :: वार्षिक कार्य विवरण |
+@endtable
+- Pre-grant and post-grant opposition allowed. Administered by the **CGPDTM** (under DPIIT, Ministry of Commerce). The IP Appellate Board was abolished in 2021; appeals now go to High Courts. :: प्री-ग्रांट व पोस्ट-ग्रांट विरोध। प्रशासन: **CGPDTM** (DPIIT)। IPAB 2021 में समाप्त; अपील उच्च न्यायालय में।
+@h International framework | अंतरराष्ट्रीय ढाँचा
+@table Treaty / body | Point
+| Paris Convention (1883) | Industrial property (patents, marks) :: औद्योगिक संपदा |
+| Berne Convention (1886) | Copyright; automatic protection :: कॉपीराइट |
+| **WIPO** (1967, Geneva) | UN agency for IP; India joined 1975; publishes the Global Innovation Index :: संयुक्त राष्ट्र की IP एजेंसी |
+| **[[TRIPS]]** (1995, WTO) | Minimum IP standards for all WTO members; India brought in product patents for medicines in 2005 :: न्यूनतम मानक; भारत में 2005 से दवाओं पर उत्पाद पेटेंट |
+| Doha Declaration (2001) | TRIPS can't stop countries protecting public health (compulsory licences) :: सार्वजनिक स्वास्थ्य को प्राथमिकता |
+| PCT (India 1998) / Madrid Protocol (India 2013) | One international filing for patents / trademarks :: एक अंतरराष्ट्रीय आवेदन |
+| Budapest Treaty | Deposit of microorganisms for patents :: सूक्ष्मजीव जमा |
+@endtable
+@level 3
+@h Biopiracy, traditional knowledge &amp; new questions | जैव-चोरी, पारंपरिक ज्ञान और नए प्रश्न
+- **[[Biopiracy]] battles:** US patent on **turmeric** wound-healing (revoked 1997 after CSIR's challenge), **neem** fungicide patent (revoked by the European Patent Office), **basmati** (RiceTec, USA). :: **जैव-चोरी:** **हल्दी** पेटेंट (1997 में रद्द), **नीम** पेटेंट (यूरोप में रद्द), **बासमती** (राइसटेक)।
+- **[[TKDL]]** (Traditional Knowledge Digital Library, CSIR + AYUSH, 2001): ayurveda, unani, siddha and yoga formulations translated for patent examiners so that they can reject copied claims. :: **TKDL** (2001): पारंपरिक नुस्खे पेटेंट परीक्षकों हेतु अनूदित, नकल रोकने के लिए।
+- **Biological Diversity Act 2002** requires approval of the National Biodiversity Authority before patenting inventions based on Indian bio-resources (access and benefit-sharing). :: **जैव-विविधता अधिनियम 2002:** भारतीय जैव-संसाधन पर पेटेंट से पहले NBA की अनुमति।
+- **National IPR Policy 2016** ("Creative India; Innovative India"); nodal department DPIIT; **CIPAM** (Cell for IPR Promotion and Management). :: **राष्ट्रीय IPR नीति 2016** ("रचनात्मक भारत; अभिनव भारत"); **CIPAM**।
+- **AI and IP:** can an AI be an inventor? The **DABUS** applications were rejected in the UK, USA and Europe (granted only in South Africa, 2021). Copyright in AI-generated works and training AI on copyrighted data are unsettled questions ({{sec:iii-C}}). :: **AI और IP:** क्या AI आविष्कारक हो सकता है? **DABUS** आवेदन UK, USA, यूरोप में अस्वीकृत। AI-निर्मित कृतियों का कॉपीराइट अनिश्चित।
+- **Landmark:** *Diamond v. Chakrabarty* (USA, 1980): first patent on a living, genetically engineered organism (oil-eating bacterium, {{sec:iii-F}}). :: **ऐतिहासिक:** डायमंड बनाम चक्रवर्ती (1980): जीवित GM जीव पर पहला पेटेंट।

@@ -1,0 +1,292 @@
+@unit ii | u2 | Science &amp; Technology: Development and Impact on Daily Life | विज्ञान एवं प्रौद्योगिकी का विकास और रोजमर्रा के जीवन पर प्रभाव | Ashu bhaiya marked this point "PCB" = Physics, Chemistry, Biology in daily life. PYQs: escape velocity · weightlessness · optical fibre · digital divide · regulatory gap :: भौतिकी, रसायन, जीवविज्ञान का दैनिक जीवन में उपयोग
+
+# =====================================================================
+@section A | Science, Technology &amp; Society | विज्ञान, प्रौद्योगिकी और समाज
+@level 1
+- **Science** is organised knowledge of *why* nature behaves as it does, built by the [[scientific method]]: observe → question → hypothesis → experiment → analyse → theory. :: **विज्ञान** = प्रकृति "क्यों" ऐसे व्यवहार करती है, इसका व्यवस्थित ज्ञान, जो [[scientific method|वैज्ञानिक पद्धति]] से बनता है: अवलोकन → प्रश्न → परिकल्पना → प्रयोग → विश्लेषण → सिद्धांत।
+- **Technology** is the use of that knowledge to solve practical problems (*how*). Science gave the law of [[total internal reflection]]; technology gave the [[optical fibre]]. :: **प्रौद्योगिकी** = उस ज्ञान का व्यावहारिक समस्याओं पर उपयोग ("कैसे")। विज्ञान ने [[total internal reflection|पूर्ण आंतरिक परावर्तन]] का नियम दिया, प्रौद्योगिकी ने [[optical fibre|ऑप्टिकल फाइबर]]।
+- Basic science (curiosity-driven, e.g., discovering the electron) vs applied science (goal-driven, e.g., designing a vaccine) vs engineering (building systems at scale). :: मूल विज्ञान (जिज्ञासा से) बनाम अनुप्रयुक्त विज्ञान (लक्ष्य से) बनाम अभियांत्रिकी (बड़े पैमाने पर निर्माण)।
+@h How technology changes daily life | दैनिक जीवन पर प्रभाव
+@table Area · क्षेत्र | Technology · प्रौद्योगिकी | Impact · प्रभाव
+| Health :: स्वास्थ्य | Vaccines, antibiotics, MRI, telemedicine (e-Sanjeevani) :: टीके, एंटीबायोटिक, MRI, टेलीमेडिसिन | Life expectancy up, diseases eradicated (smallpox 1980; India polio-free 2014) :: जीवन प्रत्याशा बढ़ी, चेचक व पोलियो उन्मूलन |
+| Agriculture :: कृषि | HYV seeds, drip irrigation, drones, soil health cards :: उन्नत बीज, ड्रिप, ड्रोन | Food self-sufficiency, less water use :: खाद्य आत्मनिर्भरता |
+| Communication :: संचार | Mobile, internet, [[UPI]], social media :: मोबाइल, इंटरनेट, UPI | Instant payments, information access, but also misinformation :: त्वरित भुगतान, सूचना; पर भ्रामक सूचना भी |
+| Governance :: शासन | Aadhaar, DigiLocker, DBT :: आधार, डिजीलॉकर, DBT | Less leakage, faster services :: रिसाव कम, तेज़ सेवाएँ |
+| Security :: सुरक्षा | CCTV, forensics, GPS tracking ({{sec:vi-D}}) :: CCTV, फॉरेंसिक | Faster crime detection; privacy concerns :: तेज़ अपराध-अन्वेषण; निजता की चिंता |
+@endtable
+@level 2
+@h Concepts the paper asks about | प्रश्नपत्र में पूछी जाने वाली अवधारणाएँ
+@table Concept · अवधारणा | Meaning · अर्थ
+| [[Digital divide]] :: डिजिटल विभाजन | Gap between people who **have access** to digital technology (devices, internet, skills) and those who do not: rural/urban, rich/poor, men/women, young/old. :: डिजिटल तकनीक तक **पहुँच रखने वालों** और न रखने वालों के बीच का अंतर। |
+| [[Regulatory gap]] :: नियामक अंतर | Technology spreads fast but laws and policies **lag behind** (deepfakes, crypto, AI). Also called the "pacing problem". :: तकनीक तेज़ी से फैलती है पर नियम-कानून **पीछे रह जाते हैं**। इसे "पेसिंग प्रॉब्लम" भी कहते हैं। |
+| [[Technological determinism]] :: तकनीकी नियतिवाद | Belief that technology itself drives social change. :: यह मान्यता कि तकनीक स्वयं सामाजिक परिवर्तन लाती है। |
+| [[Dual-use technology]] :: द्वि-उपयोगी तकनीक | Same tech serves civilian and military/criminal ends (drones, AI, gene editing, encryption). :: एक ही तकनीक नागरिक और सैन्य/आपराधिक दोनों उपयोगों में। |
+| [[Leapfrogging]] :: छलांग | Skipping an older stage of technology (India went straight to mobile internet and UPI). :: पुरानी तकनीक का चरण छोड़ देना। |
+| [[Frugal innovation]] :: मितव्ययी नवाचार | Low-cost, "good-enough" solutions for mass use (Mangalyaan at ~₹450 crore; Jaipur foot). :: कम लागत के, आम लोगों के लिए समाधान। |
+| [[Algorithmic bias]] :: एल्गोरिथमिक पूर्वाग्रह | AI/software giving unfair results because of biased data or design. :: पक्षपाती डेटा के कारण AI के अनुचित परिणाम। |
+| [[Filter bubble]] / echo chamber :: फ़िल्टर बबल | Algorithms show users only what they already like, narrowing views. :: एल्गोरिदम केवल पसंद की चीज़ें दिखाते हैं, दृष्टि संकुचित होती है। |
+@endtable
+@pyq 3, 6
+@box trap | Common trap · आम गलती
+- [[Network latency]] (delay in data transfer) and hardware redundancy (backup hardware) are networking terms, not policy concepts. Both appeared as wrong options in {{pyq:6}}. :: नेटवर्क विलंबता और हार्डवेयर अतिरेक नेटवर्किंग शब्द हैं, नीति अवधारणाएँ नहीं। दोनों PYQ 6 में गलत विकल्प थे।
+@endbox
+@level 3
+- **Ethics of technology:** privacy vs security, consent, accountability for automated decisions, environmental cost of tech (e-waste, data-centre energy, {{sec:iv-E}}), job displacement, unequal benefits. :: **तकनीकी नैतिकता:** निजता बनाम सुरक्षा, सहमति, स्वचालित निर्णयों की जवाबदेही, पर्यावरणीय लागत, रोज़गार पर असर, असमान लाभ।
+- **Precautionary approach** in technology regulation: when risks are uncertain but serious (GM crops, AI, nanotech), regulate before full proof of harm. Opposite view: "permissionless innovation". :: **सावधानी दृष्टिकोण:** जोखिम अनिश्चित पर गंभीर हों तो हानि सिद्ध होने से पहले नियमन। विपरीत: "बिना अनुमति नवाचार"।
+- **Regulatory sandbox:** a controlled space where new technologies are tested under relaxed rules with supervision (RBI fintech sandbox, 2019). :: **नियामक सैंडबॉक्स:** निगरानी में ढीले नियमों के साथ नई तकनीक का परीक्षण (RBI फिनटेक सैंडबॉक्स, 2019)।
+
+# =====================================================================
+@section B | Physics I: Motion, Gravitation &amp; Fluids | भौतिकी I: गति, गुरुत्वाकर्षण और तरल
+@level 1
+- **SI base units (7):** metre (length), kilogram (mass), second (time), ampere (current), kelvin (temperature), mole (amount), candela (luminous intensity). :: **SI मूल मात्रक (7):** मीटर, किलोग्राम, सेकंड, एम्पियर, केल्विन, मोल, कैंडेला।
+- **Mass vs weight:** mass (kg) is the amount of matter and never changes; weight (newton) = mass × g, so it changes from place to place. On the Moon weight is about 1/6th. :: **द्रव्यमान बनाम भार:** द्रव्यमान (kg) पदार्थ की मात्रा, कभी नहीं बदलता; भार (न्यूटन) = द्रव्यमान × g, स्थान से बदलता है। चंद्रमा पर भार ~1/6।
+- **Newton's laws:** (1) [[inertia]]: a body stays at rest or in uniform motion unless a force acts (seat belts, dust leaves a beaten carpet); (2) F = ma; (3) every action has an equal and opposite reaction (rockets, recoil of a gun, swimming). :: **न्यूटन के नियम:** (1) जड़त्व (सीट बेल्ट, कालीन झाड़ने पर धूल गिरना); (2) F = ma; (3) क्रिया-प्रतिक्रिया (रॉकेट, बंदूक का पीछे धक्का, तैरना)।
+- **Momentum** p = mv; conserved in collisions and explosions. **Work** = force × displacement; **Power** = work/time (watt); 1 horsepower ≈ 746 W. :: **संवेग** p = mv; टक्कर में संरक्षित। **कार्य** = बल × विस्थापन; **शक्ति** = कार्य/समय (वाट); 1 HP ≈ 746 W।
+@h Gravitation | गुरुत्वाकर्षण
+- Newton's law: F = G·m₁m₂/r². g on Earth ≈ 9.8 m/s². g is **maximum at the poles**, minimum at the equator (Earth bulges + rotation), decreases with height and with depth, and is **zero at Earth's centre**. :: न्यूटन का नियम: F = G·m₁m₂/r²। g ≈ 9.8 m/s²। g **ध्रुवों पर अधिकतम**, भूमध्य रेखा पर न्यूनतम, ऊँचाई व गहराई दोनों में घटता है, **पृथ्वी के केंद्र पर शून्य**।
+- **Kepler's laws:** orbits are ellipses with the Sun at one focus; a planet sweeps equal areas in equal times (faster when closer); T² ∝ r³. :: **केप्लर के नियम:** कक्षाएँ दीर्घवृत्ताकार; समान समय में समान क्षेत्रफल (पास होने पर तेज़); T² ∝ r³।
+@level 2
+@h Escape velocity, orbital velocity &amp; weightlessness | पलायन वेग, कक्षीय वेग और भारहीनता
+@formula [[Escape velocity]] vₑ = √(2GM/R) = √(2gR) · [[Orbital velocity]] vₒ = √(GM/R) · vₑ = √2 × vₒ
+- Escape velocity is the minimum speed to leave a planet's gravity without further thrust: **Earth 11.2 km/s**, Moon ~2.4 km/s. It does **not** depend on the mass of the object launched. :: पलायन वेग = बिना अतिरिक्त धक्के ग्रह के गुरुत्व से निकलने का न्यूनतम वेग: **पृथ्वी 11.2 किमी/से**, चंद्रमा ~2.4। यह प्रक्षेपित वस्तु के द्रव्यमान पर निर्भर **नहीं** करता।
+- **Scaling rules:** vₑ ∝ √M (R fixed): mass ×4 → vₑ ×2, mass ×9 → ×3. vₑ ∝ 1/√R (M fixed): radius halved → vₑ ×√2. :: **अनुपात नियम:** R स्थिर हो तो vₑ ∝ √M: द्रव्यमान 4 गुना → 2 गुना। M स्थिर हो तो vₑ ∝ 1/√R: त्रिज्या आधी → √2 गुना।
+- Orbital velocity near Earth ≈ **7.9 km/s**. Higher orbit → lower speed, longer period. Orbital speed does not depend on the satellite's mass. Orbits in detail: {{sec:iii-G}}. :: पृथ्वी के पास कक्षीय वेग ≈ **7.9 किमी/से**। ऊँची कक्षा → कम वेग, अधिक आवर्तकाल। उपग्रह के द्रव्यमान पर निर्भर नहीं।
+- [[Weightlessness]] in orbit is **not** absence of gravity (at the ISS height, ~400 km, gravity is still ~90% of the surface value). Astronaut and spacecraft are both in **continuous free fall** around Earth, so there is no normal reaction and apparent weight = 0. :: कक्षा में [[weightlessness|भारहीनता]] गुरुत्व न होने से **नहीं** होती (ISS की ऊँचाई पर ~90% गुरुत्व)। यात्री और यान दोनों **लगातार मुक्त पतन** में हैं, इसलिए आभासी भार = 0।
+@pyq 13, 26
+@box trick | Memory trick · याद रखने की ट्रिक
+- "**Square-root rules escape**": 4 → 2, 9 → 3, 16 → 4. If the option says "four times" for mass ×4, it is the trap (the candidate fell for it in {{pyq:13}}). :: "**वर्गमूल का खेल**": 4 → 2, 9 → 3, 16 → 4। द्रव्यमान 4 गुना पर "चार गुना" वाला विकल्प जाल है।
+@endbox
+@h Pressure &amp; fluids | दाब और तरल
+@table Principle · सिद्धांत | Statement · कथन | Daily-life use · उपयोग
+| Pascal's law :: पास्कल का नियम | Pressure applied to an enclosed fluid is transmitted equally in all directions :: बंद द्रव पर दाब सभी दिशाओं में समान रूप से संचरित | Hydraulic lift, hydraulic brakes, JCB :: हाइड्रोलिक लिफ्ट, ब्रेक |
+| Archimedes' principle :: आर्किमिडीज़ सिद्धांत | Upthrust = weight of fluid displaced :: उत्प्लावन बल = विस्थापित द्रव का भार | Ships float, submarines, hydrometer, lactometer :: जहाज़ तैरना, पनडुब्बी, लैक्टोमीटर |
+| Bernoulli's principle :: बर्नूली सिद्धांत | Faster-moving fluid has lower pressure :: तेज़ बहाव पर दाब कम | Aeroplane lift, roofs blown off in storms, atomiser :: विमान उड़ान, आँधी में छत उड़ना |
+| Surface tension :: पृष्ठ तनाव | Liquid surface acts like a stretched film :: द्रव की सतह तनी झिल्ली जैसी | Drops are spherical; detergents lower it to clean :: बूँदें गोल; डिटर्जेंट इसे घटाते हैं |
+| Capillarity :: केशिकत्व | Liquid rises in narrow tubes :: पतली नली में द्रव का चढ़ना | Lamp wick, blotting paper, water rising in plants :: दीपक की बाती, स्याही-सोख |
+| Viscosity :: श्यानता | Internal friction of fluids :: द्रव का आंतरिक घर्षण | Honey flows slowly; engine oil grades :: शहद धीरे बहता है |
+@endtable
+- Atmospheric pressure ≈ 101.3 kPa (1 atm) at sea level; falls with altitude, so water boils below 100 °C in the hills and food cooks slowly. A **pressure cooker** raises pressure, so water boils at ~120 °C and cooks faster. :: समुद्र तल पर वायुदाब ≈ 101.3 kPa; ऊँचाई पर घटता है, इसलिए पहाड़ों पर पानी 100 °C से कम पर उबलता है। **प्रेशर कुकर** दाब बढ़ाकर क्वथनांक ~120 °C कर देता है।
+@level 3
+- **Geostationary orbit** must be (i) above the equator, (ii) west-to-east, (iii) period = one sidereal day (~23 h 56 min), at ~**35,786 km** altitude. Details and other orbits: {{sec:iii-G}}. :: **भू-स्थिर कक्षा:** (i) भूमध्य रेखा के ऊपर, (ii) पश्चिम से पूर्व, (iii) आवर्तकाल ~23 घं 56 मि, ऊँचाई ~**35,786 किमी**।
+- **Rocket propulsion** works on Newton's third law and conservation of momentum, so it works in vacuum too. Multi-stage rockets drop empty stages to reduce mass. More in {{sec:iii-G}}. :: **रॉकेट प्रणोदन** न्यूटन के तीसरे नियम और संवेग संरक्षण पर, इसलिए निर्वात में भी काम करता है।
+- **Terminal velocity:** a falling body stops accelerating when air drag equals weight (parachutes increase drag). **Centripetal force** keeps bodies in circular motion (banking of roads, washing-machine dryer uses the lack of it: "centrifugal" effect). :: **सीमांत वेग:** वायु-घर्षण = भार होने पर त्वरण रुकता है (पैराशूट)। **अभिकेंद्र बल** वृत्तीय गति बनाए रखता है (सड़कों का झुकाव, वॉशिंग मशीन ड्रायर)।
+
+# =====================================================================
+@section C | Physics II: Heat, Sound, Light, Electricity &amp; Modern Physics | भौतिकी II: ऊष्मा, ध्वनि, प्रकाश, विद्युत और आधुनिक भौतिकी
+@level 1
+@h Heat | ऊष्मा
+- **Conduction** (through solids: metal spoon gets hot), **convection** (by fluid flow: sea and land breeze, room heaters near floor, ACs near ceiling), **radiation** (no medium needed: sunlight, warmth of a fire). :: **चालन** (ठोस में), **संवहन** (द्रव/गैस के प्रवाह से: समुद्री व स्थलीय समीर), **विकिरण** (बिना माध्यम: सूर्य-प्रकाश)।
+- Temperature scales: K = °C + 273.15; °F = (9/5)°C + 32; **−40 is the same on °C and °F**. Absolute zero = 0 K = −273.15 °C. Normal body temperature ≈ 37 °C = 98.6 °F. :: तापमान पैमाने: K = °C + 273.15; °F = (9/5)°C + 32; **−40 पर °C व °F बराबर**। परम शून्य = −273.15 °C। शरीर का तापमान ≈ 37 °C = 98.6 °F।
+- Water has a **high specific heat**, so coastal climates are moderate. **Latent heat:** steam at 100 °C burns more than water at 100 °C because it releases extra latent heat on condensing. :: जल की **विशिष्ट ऊष्मा अधिक**, इसलिए तटीय जलवायु सम। **गुप्त ऊष्मा:** 100 °C की भाप, 100 °C के पानी से अधिक जलाती है।
+- **Thermos flask** cuts all three: vacuum (conduction & convection), silvered walls (radiation). **Refrigerator:** a liquid refrigerant evaporates inside and absorbs heat; the compressor dumps it outside. :: **थर्मस** तीनों रोकता है: निर्वात (चालन व संवहन), चाँदी जैसी परत (विकिरण)। **रेफ्रिजरेटर:** रेफ्रिजरेंट वाष्पित होकर अंदर की ऊष्मा सोखता है।
+@h Sound | ध्वनि
+- Sound is a **mechanical wave**: it needs a medium and cannot travel in vacuum. Speed: air ~343 m/s (20 °C) < water ~1,500 < steel ~5,000 m/s. :: ध्वनि **यांत्रिक तरंग** है, निर्वात में नहीं चलती। वेग: वायु ~343 < जल ~1,500 < इस्पात ~5,000 m/s।
+- Audible range **20 Hz – 20 kHz**. Below = [[infrasound]] (earthquakes, elephants, whales); above = [[ultrasound]] (bats, dolphins, SONAR, sonography, cleaning jewellery). :: श्रव्य परास **20 Hz – 20 kHz**। नीचे = अवश्रव्य (भूकंप, हाथी); ऊपर = पराश्रव्य (चमगादड़, SONAR, सोनोग्राफी)।
+- Pitch depends on frequency; loudness on amplitude (measured in decibels, dB); quality/timbre on waveform. Echo needs ≥ 17 m distance. :: तारत्व आवृत्ति पर; प्रबलता आयाम पर (डेसिबल); गुणता तरंग-रूप पर। प्रतिध्वनि हेतु ≥ 17 मीटर दूरी।
+@h Light | प्रकाश
+- Speed of light in vacuum ≈ 3 × 10⁸ m/s; slower in glass and water (that slowing causes refraction). Sunlight takes ~8 min 20 s to reach Earth. :: प्रकाश का वेग ≈ 3 × 10⁸ m/s; काँच व पानी में धीमा (इसी से अपवर्तन)। सूर्य से पृथ्वी ~8 मि 20 से।
+@table Phenomenon · परिघटना | Everyday example · उदाहरण
+| Reflection :: परावर्तन | Mirrors; concave mirror in torches, shaving and dentist mirrors; convex mirror as rear-view mirror (wider view) :: टॉर्च व दाढ़ी बनाने में अवतल दर्पण; पीछे देखने हेतु उत्तल दर्पण |
+| Refraction :: अपवर्तन | Pencil looks bent in water; lenses; stars twinkle :: पानी में पेंसिल मुड़ी दिखना; तारों का टिमटिमाना |
+| [[Total internal reflection]] :: पूर्ण आंतरिक परावर्तन | [[Optical fibre]], diamond's sparkle, mirage :: ऑप्टिकल फाइबर, हीरे की चमक, मरीचिका |
+| Dispersion :: वर्ण-विक्षेपण | Rainbow, prism (VIBGYOR) :: इंद्रधनुष, प्रिज़्म |
+| Scattering (Rayleigh) :: प्रकीर्णन | Blue sky, red sunset, red danger lights (red scatters least, travels farthest) :: नीला आकाश, लाल सूर्यास्त, लाल खतरे के संकेत |
+| Interference :: व्यतिकरण | Colours of soap bubbles and oil films :: साबुन के बुलबुले के रंग |
+| Polarisation :: ध्रुवण | Polaroid sunglasses cut glare :: पोलेरॉइड चश्मे से चकाचौंध कम |
+| Tyndall effect :: टिंडल प्रभाव | Beam of light in fog or a dusty room (scattering by colloids) :: कोहरे में प्रकाश की किरण |
+@endtable
+@pyq 19
+@h Electricity &amp; magnetism | विद्युत और चुंबकत्व
+- **Ohm's law** V = IR. Power P = VI. **1 unit of electricity = 1 kWh = 3.6 × 10⁶ J.** Household wiring is in **parallel** (each appliance gets full voltage and can be switched separately). India supply: 230 V, 50 Hz AC. :: **ओम का नियम** V = IR। शक्ति P = VI। **1 यूनिट = 1 kWh = 3.6 × 10⁶ J।** घरेलू वायरिंग **समानांतर** में। भारत: 230 V, 50 Hz AC।
+- **Fuse** (low-melting tin–lead wire) and **MCB** break the circuit on overload; **earthing** sends leakage current to the ground and prevents shocks. :: **फ्यूज़** (कम गलनांक तार) व **MCB** अधिभार पर परिपथ तोड़ते हैं; **अर्थिंग** झटके से बचाती है।
+- **Electromagnetic induction** (Faraday): a changing magnetic field produces current. Used in the **generator** (mechanical → electrical), **transformer** (changes AC voltage; does **not** work on DC), induction cooktop, wireless charging. **Motor** does the reverse (electrical → mechanical). :: **विद्युत-चुंबकीय प्रेरण** (फैराडे): बदलता चुंबकीय क्षेत्र धारा पैदा करता है। **जनित्र**, **ट्रांसफ़ॉर्मर** (केवल AC पर), इंडक्शन चूल्हा, वायरलेस चार्जिंग। **मोटर** उल्टा कार्य करती है।
+- Conductors (silver best, copper used), insulators (rubber, plastic), [[semiconductor|semiconductors]] (silicon, germanium: conductivity between the two, rises with temperature). [[Superconductivity]] = zero resistance at very low temperature (MRI magnets, maglev trains). :: चालक (चाँदी सर्वश्रेष्ठ), कुचालक, [[semiconductor|अर्धचालक]] (सिलिकॉन)। [[Superconductivity|अतिचालकता]] = अति निम्न ताप पर शून्य प्रतिरोध (MRI, मैग्लेव)।
+@level 2
+@h How common devices work | आम उपकरण कैसे काम करते हैं
+@table Device · उपकरण | Principle · सिद्धांत
+| [[Optical fibre]] :: ऑप्टिकल फाइबर | Glass core with higher refractive index inside a cladding of lower index; light hitting the boundary beyond the [[critical angle]] is totally reflected, so it travels kilometres with little loss (internet, endoscopy). :: अधिक अपवर्तनांक वाला कोर, कम अपवर्तनांक वाली क्लैडिंग; क्रांतिक कोण से अधिक कोण पर प्रकाश पूर्णतः परावर्तित होता है। |
+| Microwave oven :: माइक्रोवेव ओवन | Microwaves (~2.45 GHz) make water molecules vibrate, heating food from inside; metal reflects them, so no metal vessels. :: माइक्रोवेव पानी के अणुओं को कंपित करते हैं; धातु के बर्तन वर्जित। |
+| Induction cooktop :: इंडक्शन चूल्हा | Changing magnetic field induces eddy currents in the vessel's base; needs iron/steel (magnetic) vessels. :: भँवर धाराएँ बर्तन को गर्म करती हैं; लोहे/स्टील के बर्तन चाहिए। |
+| Solar cell :: सौर सेल | [[Photoelectric effect]] / photovoltaic effect in silicon ({{sec:vii-C}}) :: प्रकाश-विद्युत प्रभाव |
+| Touch screen :: टच स्क्रीन | Capacitive: your finger changes the local electric charge at that point. :: उँगली उस स्थान का विद्युत आवेश बदलती है। |
+| LED :: एलईडी | Semiconductor emits light when current flows; ~80–90% less energy than an incandescent bulb. :: अर्धचालक से प्रकाश; साधारण बल्ब से ~80–90% कम ऊर्जा। |
+| Stethoscope :: स्टेथोस्कोप | Multiple reflections of sound in a tube. :: नली में ध्वनि का बहु-परावर्तन। |
+| Radar speed gun :: स्पीड गन | [[Doppler effect]]: frequency shift of a reflected wave gives the vehicle's speed. :: डॉप्लर प्रभाव से वाहन की गति। |
+@endtable
+@h Human eye &amp; lenses | मानव नेत्र और लेंस
+- Power of a lens P = 1/f (f in metres), unit **dioptre**. Convex lens (+) converges; concave lens (−) diverges. :: लेंस की क्षमता P = 1/f (मीटर), मात्रक **डायोप्टर**। उत्तल (+) अभिसारी; अवतल (−) अपसारी।
+- **Myopia** (short-sightedness, can't see far) → concave lens. **Hypermetropia** (long-sightedness) → convex lens. **Presbyopia** (age) → bifocal. **Astigmatism** → cylindrical lens. **Cataract** → cloudy lens, surgery. :: **निकट-दृष्टि दोष** → अवतल लेंस। **दूर-दृष्टि दोष** → उत्तल। **जरा-दूरदर्शिता** → द्विफोकसी। **अबिंदुकता** → बेलनाकार लेंस।
+@level 3
+@h Electromagnetic spectrum | विद्युत-चुंबकीय स्पेक्ट्रम
+- Order of **decreasing wavelength** (= increasing frequency and energy): **Radio → Microwave → Infrared → Visible → Ultraviolet → X-ray → Gamma**. All travel at the speed of light in vacuum. :: **घटते तरंगदैर्ध्य** (= बढ़ती आवृत्ति व ऊर्जा) का क्रम: **रेडियो → माइक्रोवेव → अवरक्त → दृश्य → पराबैंगनी → X-किरण → गामा**।
+@table Band · पट्टी | Use · उपयोग
+| Radio :: रेडियो | FM/AM broadcasting, mobile phones, RFID ([[FASTag]]) :: प्रसारण, मोबाइल, RFID |
+| Microwave :: माइक्रोवेव | Ovens, radar, satellite links, Wi-Fi, [[SAR]] imaging ({{sec:vi-A}}) :: ओवन, रडार, उपग्रह संचार |
+| Infrared :: अवरक्त | TV remotes, night vision, thermal cameras, fever guns :: रिमोट, रात्रि दृष्टि, थर्मल कैमरा |
+| Visible :: दृश्य | Sight, photography, optical fibre :: देखना, फ़ोटोग्राफी |
+| Ultraviolet :: पराबैंगनी | Sterilisation, vitamin D, forensic detection of stains; absorbed by the ozone layer :: निर्जीवीकरण, विटामिन D; ओज़ोन परत इसे रोकती है |
+| X-ray :: X-किरण | Bone imaging, CT scan, airport baggage scanners :: हड्डी जाँच, CT, सामान स्कैनर |
+| Gamma :: गामा | Cancer radiotherapy, food irradiation, sterilising medical tools :: कैंसर उपचार, खाद्य विकिरणन |
+@endtable
+- **Doppler effect:** observed frequency rises as source and observer approach, falls as they move apart (ambulance siren). In astronomy, **red-shift** shows galaxies moving away (expanding universe). :: **डॉप्लर प्रभाव:** स्रोत पास आए तो आवृत्ति बढ़ती, दूर जाए तो घटती। खगोल में **रेड-शिफ्ट** = आकाशगंगाएँ दूर जा रही हैं।
+- **Mach number** = object speed ÷ speed of sound; above Mach 1 = supersonic (sonic boom), above Mach 5 = hypersonic (BrahMos is supersonic ~Mach 2.8; hypersonic missiles &gt; Mach 5). :: **मैक संख्या** = वस्तु की गति ÷ ध्वनि की गति; मैक 1 से अधिक = पराध्वनिक, मैक 5 से अधिक = अति-ध्वनिक।
+@h Modern physics | आधुनिक भौतिकी
+- [[Photoelectric effect]]: light above a threshold frequency knocks electrons out of a metal (Einstein, Nobel 1921). Basis of solar cells, light sensors, CCD cameras. :: प्रकाश-विद्युत प्रभाव: देहली आवृत्ति से अधिक प्रकाश धातु से इलेक्ट्रॉन निकालता है (आइंस्टीन, नोबेल 1921)। सौर सेल का आधार।
+- **Radioactivity:** alpha (helium nuclei, stopped by paper), beta (electrons, stopped by aluminium), gamma (EM waves, need thick lead/concrete). [[Half-life]] = time for half the nuclei to decay. **Carbon-14 dating** (half-life ~5,730 years) dates once-living remains. :: **रेडियोधर्मिता:** अल्फ़ा (कागज़ रोकता है), बीटा (एल्युमिनियम), गामा (मोटा सीसा)। अर्ध-आयु = आधे नाभिकों के विघटन का समय। **कार्बन-14 डेटिंग** (~5,730 वर्ष)।
+- **E = mc²:** a small mass converts into huge energy. [[Nuclear fission]] (splitting heavy nuclei: reactors, atom bomb) vs [[nuclear fusion]] (joining light nuclei: the Sun, hydrogen bomb). Reactors in detail: {{sec:vii-B}}. :: **E = mc²:** थोड़ा द्रव्यमान → विशाल ऊर्जा। नाभिकीय विखंडन (रिएक्टर) बनाम नाभिकीय संलयन (सूर्य)।
+- **LASER** = Light Amplification by Stimulated Emission of Radiation: coherent, monochromatic, highly directional light (eye surgery, barcode scanners, LiDAR {{sec:vi-A}}, fibre communication). :: **लेज़र**: सुसंगत, एकवर्णी, अत्यधिक दिशात्मक प्रकाश (नेत्र शल्य, बारकोड, LiDAR)।
+
+# =====================================================================
+@section D | Chemistry in Daily Life | दैनिक जीवन में रसायन
+@level 1
+- **Atom:** protons (+) and neutrons in the nucleus, electrons (−) around it. Electron: J.J. Thomson (1897); nucleus: Rutherford (1911); neutron: Chadwick (1932). :: **परमाणु:** नाभिक में प्रोटॉन व न्यूट्रॉन, चारों ओर इलेक्ट्रॉन। इलेक्ट्रॉन: थॉमसन; नाभिक: रदरफ़ोर्ड; न्यूट्रॉन: चैडविक।
+- [[Isotopes]]: same atomic number, different mass number (C-12 and C-14; hydrogen: protium, deuterium, tritium). Isobars: same mass number, different elements. Modern periodic table is arranged by **atomic number** (Moseley); 118 elements. :: समस्थानिक: परमाणु क्रमांक समान, द्रव्यमान संख्या भिन्न (C-12, C-14; प्रोटियम, ड्यूटीरियम, ट्रिटियम)। आधुनिक आवर्त सारणी **परमाणु क्रमांक** पर।
+@h Acids, bases &amp; the pH scale | अम्ल, क्षार और pH मान
+- [[pH]] runs 0–14: below 7 acidic, 7 neutral, above 7 basic. Each step is a **10× change**. Pure water 7 · blood ~7.4 · stomach acid (HCl) ~1.5–2 · normal rain ~5.6 · [[acid rain]] below 5.6. :: [[pH]] 0–14: 7 से कम अम्लीय, 7 उदासीन, 7 से अधिक क्षारीय; हर इकाई **10 गुना** बदलाव। शुद्ध जल 7 · रक्त ~7.4 · आमाशय अम्ल ~2 · अम्ल वर्षा 5.6 से कम।
+@table Natural acid · प्राकृतिक अम्ल | Found in · स्रोत
+| Citric acid :: सिट्रिक | Lemon, orange :: नींबू, संतरा |
+| Acetic acid :: एसिटिक | Vinegar :: सिरका |
+| Lactic acid :: लैक्टिक | Curd, sour milk; muscles during exercise :: दही; व्यायाम में मांसपेशियाँ |
+| Tartaric acid :: टार्टरिक | Tamarind, grapes :: इमली, अंगूर |
+| Oxalic acid :: ऑक्सैलिक | Tomato, spinach :: टमाटर, पालक |
+| Formic acid :: फॉर्मिक | Ant and bee sting, nettle :: चींटी, मधुमक्खी का डंक |
+| Malic acid :: मैलिक | Apple :: सेब |
+@endtable
+- Indicators: litmus (red in acid, blue in base), phenolphthalein (pink in base), turmeric (red-brown in base). Bee sting (acidic) → rub baking soda; wasp sting (basic) → vinegar. **Antacid** = weak base (Mg(OH)₂). :: सूचक: लिटमस, फ़िनॉल्फ़्थेलिन (क्षार में गुलाबी), हल्दी। मधुमक्खी का डंक (अम्लीय) → बेकिंग सोडा। **एंटासिड** = दुर्बल क्षार।
+@table Common name · सामान्य नाम | Formula | Use · उपयोग
+| Baking soda :: खाने का सोडा | NaHCO₃ | Cooking, antacid, fire extinguishers :: भोजन, एंटासिड, अग्निशामक |
+| Washing soda :: धोने का सोडा | Na₂CO₃·10H₂O | Removes permanent hardness of water :: जल की स्थायी कठोरता हटाना |
+| Bleaching powder :: विरंजक चूर्ण | CaOCl₂ | Disinfecting drinking water :: पेयजल का विसंक्रमण |
+| Plaster of Paris :: प्लास्टर ऑफ पेरिस | CaSO₄·½H₂O | Fracture casts, idols :: टूटी हड्डी पर प्लास्टर, मूर्तियाँ |
+| Gypsum :: जिप्सम | CaSO₄·2H₂O | Added to cement to slow setting :: सीमेंट जमने की गति धीमी करना |
+| Common salt :: साधारण नमक | NaCl | Food; raw material for NaOH, Cl₂ :: भोजन; कच्चा माल |
+| Dry ice :: शुष्क बर्फ़ | Solid CO₂ | Cooling, stage fog, vaccine transport :: शीतलन, टीका परिवहन |
+@endtable
+@level 2
+@h Metals, alloys &amp; corrosion | धातुएँ, मिश्रधातुएँ और संक्षारण
+- Mercury = liquid metal; bromine = liquid non-metal; gallium melts in the hand; tungsten has the highest melting point (bulb filaments); silver is the best conductor; gold is the most malleable and ductile. :: पारा = द्रव धातु; ब्रोमीन = द्रव अधातु; गैलियम हाथ में पिघलता है; टंगस्टन का गलनांक सर्वाधिक; चाँदी सर्वश्रेष्ठ चालक; सोना सबसे आघातवर्ध्य।
+- **Rusting** of iron needs both water and oxygen (hydrated iron oxide). Prevention: paint, oiling, **galvanisation** (zinc coating), alloying (stainless steel). :: लोहे में **जंग** के लिए जल और ऑक्सीजन दोनों आवश्यक। बचाव: पेंट, **जस्तीकरण** (ज़िंक परत), मिश्रधातु।
+@table Alloy · मिश्रधातु | Composition · संघटन
+| Brass :: पीतल | Copper + Zinc |
+| Bronze :: काँसा | Copper + Tin |
+| Steel :: इस्पात | Iron + Carbon |
+| Stainless steel :: स्टेनलेस स्टील | Iron + Chromium + Nickel |
+| Solder :: सोल्डर | Tin + Lead |
+| German silver :: जर्मन सिल्वर | Copper + Zinc + Nickel (no silver!) |
+| Amalgam :: अमलगम | Any alloy of mercury (dental fillings) |
+@endtable
+- 24-carat gold is pure; 22-carat ≈ 91.6% gold (BIS hallmarking mandatory). :: 24 कैरेट शुद्ध; 22 कैरेट ≈ 91.6% सोना (BIS हॉलमार्किंग अनिवार्य)।
+@h Carbon, fuels &amp; polymers | कार्बन, ईंधन और बहुलक
+- **Allotropes of carbon:** diamond (hardest, non-conductor), graphite (soft, conducts, pencil "lead", lubricant), fullerene, [[graphene]], [[carbon nanotube|carbon nanotubes]] ({{sec:iii-E}}). :: **कार्बन के अपररूप:** हीरा (सबसे कठोर, कुचालक), ग्रेफाइट (चालक, पेंसिल), फुलरीन, ग्राफीन, कार्बन नैनोट्यूब।
+- **Household gases:** [[LPG]] = propane + butane (ethyl mercaptan added for smell); [[CNG]] = mostly methane; biogas = methane (50–70%) + CO₂; [[natural gas]] = mostly methane. Bhopal gas tragedy (1984) = **methyl isocyanate (MIC)**. Laughing gas = N₂O. :: **घरेलू गैसें:** LPG = प्रोपेन + ब्यूटेन (गंध हेतु एथिल मर्केप्टन); CNG = मुख्यतः मीथेन; बायोगैस = मीथेन + CO₂। भोपाल त्रासदी = **मिथाइल आइसोसाइनेट**।
+- Fuel quality: **octane number** (petrol, resistance to knocking) and **cetane number** (diesel, ignition quality). Hydrogen has the highest calorific value (~150 kJ/g). :: ईंधन गुणवत्ता: **ऑक्टेन संख्या** (पेट्रोल) व **सीटेन संख्या** (डीज़ल)। हाइड्रोजन का ऊष्मीय मान सर्वाधिक।
+- **Polymers:** natural (rubber, cellulose, proteins) and synthetic: nylon (first fully synthetic fibre), polyester/terylene, PVC, **Teflon** (PTFE, non-stick), **Bakelite** (thermosetting). Thermoplastics re-melt; thermosets don't. **Vulcanisation** hardens rubber with sulphur (tyres). :: **बहुलक:** प्राकृतिक व कृत्रिम: नायलॉन, पॉलिएस्टर, PVC, **टेफ्लॉन** (नॉन-स्टिक), **बैकेलाइट** (ऊष्मा-दृढ़)। **वल्कनीकरण** = सल्फ़र से रबर को कठोर करना।
+@level 3
+- **Hard water:** temporary hardness (calcium/magnesium bicarbonates) is removed by boiling; permanent hardness (chlorides/sulphates) by washing soda or ion exchange. **Soap** (sodium salt of fatty acids) forms scum in hard water; **detergents** work in hard water. :: **कठोर जल:** अस्थायी कठोरता उबालकर; स्थायी कठोरता धोने के सोडे या आयन-विनिमय से। साबुन कठोर जल में झाग नहीं देता; डिटर्जेंट देता है।
+- **Medicines:** analgesics (pain: aspirin, paracetamol), antipyretics (fever), antibiotics (bacteria only; penicillin by Fleming, 1928), antiseptics (on living tissue: Dettol, iodine), disinfectants (on surfaces), antihistamines (allergy), tranquilisers. :: **दवाएँ:** पीड़ाहारी, ज्वरनाशी, प्रतिजैविक (केवल जीवाणु; पेनिसिलिन, फ्लेमिंग 1928), रोगाणुरोधक (त्वचा पर), विसंक्रामक (सतह पर)।
+- **Food chemistry:** preservatives (sodium benzoate, salt, sugar), antioxidants (vitamin C/E, BHA), artificial sweeteners (saccharin, aspartame, sucralose). Calcium carbide for ripening fruit is **banned** (releases acetylene); ethylene ripening is allowed. :: **खाद्य रसायन:** परिरक्षक (सोडियम बेंज़ोएट), प्रति-ऑक्सीकारक, कृत्रिम मिठास। फल पकाने हेतु कैल्शियम कार्बाइड **प्रतिबंधित**; एथिलीन स्वीकृत।
+- **Fertilisers:** urea (46% N), DAP, NPK; nano-urea &amp; nano-DAP ({{sec:iii-E}}). **Cement** (Portland): lime + silica + alumina, with gypsum. **Glass**: silica + soda + lime. :: **उर्वरक:** यूरिया (46% N), DAP, NPK; नैनो-यूरिया। **सीमेंट:** चूना + सिलिका + एल्युमिना + जिप्सम।
+
+# =====================================================================
+@section E | Biology &amp; Health in Daily Life | दैनिक जीवन में जीवविज्ञान और स्वास्थ्य
+@level 1
+- **Cell** (discovered by Robert Hooke, 1665) is the unit of life. Prokaryotes (bacteria: no true nucleus) vs eukaryotes (nucleus present). :: **कोशिका** (रॉबर्ट हुक, 1665) जीवन की इकाई। प्रोकैरियोट (जीवाणु: वास्तविक केंद्रक नहीं) बनाम यूकैरियोट।
+@table Organelle · कोशिकांग | Function · कार्य
+| Nucleus :: केंद्रक | Holds DNA, controls the cell :: DNA, नियंत्रण केंद्र |
+| Mitochondria :: माइटोकॉन्ड्रिया | "Powerhouse": makes ATP energy; has its own DNA :: "ऊर्जा घर": ATP बनाता है |
+| Ribosome :: राइबोसोम | Protein synthesis :: प्रोटीन संश्लेषण |
+| Chloroplast :: हरितलवक | Photosynthesis (plants only) :: प्रकाश-संश्लेषण |
+| Lysosome :: लाइसोसोम | "Suicide bag": digestive enzymes :: "आत्मघाती थैली" |
+| Golgi body :: गॉल्जी काय | Packaging and dispatch :: पैकेजिंग |
+| Cell wall :: कोशिका भित्ति | Plants (cellulose), fungi (chitin), bacteria :: पौधे (सेलुलोज़) |
+@endtable
+- [[DNA]] (double helix: Watson &amp; Crick, 1953) carries genes; bases A–T and G–C; RNA has **uracil** instead of thymine. Humans have **46 chromosomes** (23 pairs); sex is decided by the father's X or Y. Genetic engineering: {{sec:iii-F}}. :: [[DNA]] (द्वि-कुंडली, 1953) में जीन; क्षार A–T, G–C; RNA में थाइमीन की जगह **यूरेसिल**। मनुष्य में **46 गुणसूत्र**; लिंग पिता के X या Y से।
+@h Human body facts | मानव शरीर के तथ्य
+- Blood: RBC (haemoglobin, carries O₂, lives ~120 days, made in bone marrow), WBC (immunity), platelets (clotting). **Blood groups** (Landsteiner): O− universal donor, AB+ universal recipient. Normal BP ~120/80 mm Hg. :: रक्त: RBC (हीमोग्लोबिन, ~120 दिन), WBC (प्रतिरक्षा), प्लेटलेट्स (थक्का)। **O−** सर्वदाता, **AB+** सर्वग्राही। सामान्य BP ~120/80।
+- Largest organ: skin · largest gland: liver · smallest bone: stapes (ear) · adult bones: 206 · insulin: pancreas (lack → diabetes) · iodine → thyroid (lack → goitre) · pituitary = "master gland". :: सबसे बड़ा अंग: त्वचा · सबसे बड़ी ग्रंथि: यकृत · सबसे छोटी हड्डी: स्टेपीज़ · वयस्क में 206 हड्डियाँ · इंसुलिन: अग्न्याशय · आयोडीन: थायरॉइड।
+@h Nutrition &amp; deficiency diseases | पोषण और कमी से रोग
+@table Nutrient · पोषक | Deficiency disease · रोग
+| Vitamin A :: विटामिन A | Night blindness, xerophthalmia :: रतौंधी |
+| Vitamin B1 (thiamine) :: B1 | Beriberi :: बेरी-बेरी |
+| Vitamin B3 (niacin) :: B3 | Pellagra :: पेलाग्रा |
+| Vitamin B12 :: B12 | Pernicious anaemia :: अपायी रक्ताल्पता |
+| Vitamin C :: विटामिन C | Scurvy (bleeding gums) :: स्कर्वी |
+| Vitamin D :: विटामिन D | Rickets (children), osteomalacia :: रिकेट्स |
+| Vitamin K :: विटामिन K | Poor blood clotting :: रक्त का थक्का न बनना |
+| Iron / Iodine :: लोहा / आयोडीन | Anaemia / Goitre :: रक्ताल्पता / घेंघा |
+| Protein / Protein + calories :: प्रोटीन / प्रोटीन + कैलोरी | Kwashiorkor / Marasmus :: क्वाशियोरकोर / मरास्मस |
+@endtable
+@note Fat-soluble vitamins: **A, D, E, K**; the rest are water-soluble. :: वसा में घुलनशील विटामिन: **A, D, E, K**।
+@level 2
+@h Diseases &amp; their causes | रोग और उनके कारण
+@table Pathogen · रोगाणु | Diseases · रोग
+| Bacteria :: जीवाणु | TB, cholera, typhoid, tetanus, diphtheria, whooping cough, leprosy, plague :: क्षयरोग, हैज़ा, टाइफ़ाइड, टिटनेस, कुष्ठ |
+| Virus :: विषाणु | COVID-19, influenza, measles, polio, rabies, hepatitis, dengue, chikungunya, HIV/AIDS, Nipah, mpox :: कोविड, खसरा, पोलियो, रेबीज़, डेंगू, एड्स, निपाह |
+| Protozoa :: प्रोटोज़ोआ | Malaria (*Plasmodium*, female *Anopheles*), kala-azar (sandfly), amoebiasis :: मलेरिया, काला-अज़ार |
+| Fungi :: कवक | Ringworm, athlete's foot, candidiasis :: दाद |
+| Worms :: कृमि | Filariasis/elephantiasis (*Culex* mosquito), roundworm :: फ़ाइलेरिया |
+@endtable
+@note *Aedes aegypti* spreads dengue, chikungunya, Zika and yellow fever; it bites in daytime. :: *एडीज़* मच्छर डेंगू, चिकनगुनिया, ज़ीका फैलाता है; दिन में काटता है।
+@h Immunity &amp; vaccines | प्रतिरक्षा और टीके
+- **Innate** (inborn: skin, mucus, fever) vs **acquired** immunity (memory B and T cells). **Active** (body makes antibodies: infection or vaccine; long-lasting) vs **passive** (ready-made antibodies: mother's milk, antivenom; short-lived). :: **जन्मजात** बनाम **उपार्जित** प्रतिरक्षा। **सक्रिय** (शरीर स्वयं एंटीबॉडी बनाता है, दीर्घकालिक) बनाम **निष्क्रिय** (तैयार एंटीबॉडी: माँ का दूध, एंटीवेनम)।
+@table Vaccine type · टीका प्रकार | Example · उदाहरण
+| Live attenuated :: जीवित दुर्बलित | BCG, oral polio (OPV), MMR |
+| Inactivated (killed) :: निष्क्रिय | Injectable polio (IPV), Covaxin |
+| Toxoid :: टॉक्सॉइड | Tetanus, diphtheria |
+| Subunit / recombinant :: उप-इकाई | Hepatitis B, HPV ({{sec:iii-F}}) |
+| Viral vector :: वायरल वेक्टर | Covishield (adenovirus vector) |
+| [[mRNA vaccine]] :: mRNA टीका | Pfizer, Moderna; India's Gennova (Nobel 2023: Karikó &amp; Weissman) |
+| DNA vaccine :: DNA टीका | **ZyCoV-D** (India, 2021): world's first DNA vaccine for humans |
+@endtable
+- Edward Jenner: smallpox vaccine (1796); smallpox eradicated (1980). India certified polio-free (2014). Universal Immunisation Programme (1985); Mission Indradhanush (2014); U-WIN digital vaccine registry (2024). :: एडवर्ड जेनर: चेचक का टीका (1796); चेचक उन्मूलन (1980)। भारत पोलियो-मुक्त (2014)। सार्वभौमिक टीकाकरण कार्यक्रम (1985); मिशन इंद्रधनुष (2014); U-WIN (2024)।
+@level 3
+- [[Antimicrobial resistance]] (AMR): microbes evolve to survive drugs because of overuse/misuse (antibiotics for viral fevers, in poultry feed, incomplete courses). Antibiotics **never** work on viruses. India: Kerala's AMR action plan; "Red Line" campaign on antibiotic packs. :: [[Antimicrobial resistance|रोगाणुरोधी प्रतिरोध]]: अति-प्रयोग से सूक्ष्मजीव दवाओं के प्रतिरोधी हो जाते हैं। एंटीबायोटिक विषाणुओं पर **कभी** काम नहीं करते। "रेड लाइन" अभियान।
+@table Imaging · चिकित्सा इमेजिंग | Works on · आधार | Note · टिप्पणी
+| X-ray / CT :: X-रे / CT | X-rays (ionising) :: X-किरणें | CT = many X-ray slices → 3D :: कई X-रे से 3D |
+| MRI :: MRI | Strong magnetic field + radio waves on hydrogen nuclei :: शक्तिशाली चुंबक + रेडियो तरंगें | **No ionising radiation**; best for soft tissue/brain :: **आयनकारी विकिरण नहीं** |
+| Ultrasound :: अल्ट्रासाउंड | [[Ultrasound]] echoes :: पराश्रव्य प्रतिध्वनि | Safe in pregnancy (PCPNDT Act bans sex determination) :: गर्भावस्था में सुरक्षित |
+| PET :: PET | Radioactive tracer (glucose) :: रेडियोधर्मी ट्रेसर | Detects cancer spread :: कैंसर फैलाव |
+| ECG / EEG :: ECG / EEG | Electrical activity of heart / brain :: हृदय / मस्तिष्क की विद्युत गतिविधि | |
+@endtable
+- **Plant hormones:** auxin (growth, rooting), gibberellin (stem elongation, seedless grapes), cytokinin (cell division), ethylene (fruit ripening, a gas), abscisic acid (stress, dormancy). **Nitrogen fixation:** *Rhizobium* in legume root nodules. :: **पादप हार्मोन:** ऑक्सिन, जिबरेलिन, साइटोकाइनिन, एथिलीन (फल पकाना), एब्सिसिक अम्ल। **नाइट्रोजन स्थिरीकरण:** दलहनों की जड़ों में *राइज़ोबियम*।
+
+# =====================================================================
+@section F | Technology in Daily Life &amp; India's S&amp;T Ecosystem | दैनिक जीवन में तकनीक और भारत का S&amp;T तंत्र
+@level 1
+- **Digital Public Infrastructure ([[DPI]]), the "India Stack":** Aadhaar (identity, UIDAI 2009), [[UPI]] (payments, NPCI 2016), DigiLocker, CoWIN, ONDC (open e-commerce), [[Account Aggregator]], ABDM (health ID), [[DigiYatra]]. :: **डिजिटल सार्वजनिक अवसंरचना, "इंडिया स्टैक":** आधार, UPI, डिजीलॉकर, CoWIN, ONDC, अकाउंट एग्रीगेटर, ABDM, डिजीयात्रा।
+- **Agriculture tech:** Green Revolution (HYV wheat and rice; Norman Borlaug, M.S. Swaminathan); White Revolution (Operation Flood; Verghese Kurien); micro-irrigation; Soil Health Card (2015); drones (Namo Drone Didi); hydroponics (soil-less), aeroponics; biofertilisers and biopesticides ({{sec:iii-F}}). :: **कृषि तकनीक:** हरित क्रांति (बोरलॉग, स्वामीनाथन); श्वेत क्रांति (कुरियन); सूक्ष्म सिंचाई; मृदा स्वास्थ्य कार्ड; ड्रोन; हाइड्रोपोनिक्स; जैव-उर्वरक।
+- **Health tech:** e-Sanjeevani (telemedicine), Ayushman Bharat Digital Mission, AI-based TB X-ray screening, indigenous vaccines. :: **स्वास्थ्य तकनीक:** ई-संजीवनी, आयुष्मान भारत डिजिटल मिशन, AI से TB जाँच, स्वदेशी टीके।
+@h Important days | महत्वपूर्ण दिवस
+@table Day · दिवस | Date · तिथि | Why · कारण
+| National Science Day :: राष्ट्रीय विज्ञान दिवस | 28 February | C.V. Raman discovered the Raman effect (1928; Nobel 1930) :: रमन प्रभाव की खोज |
+| National Technology Day :: राष्ट्रीय प्रौद्योगिकी दिवस | 11 May | Pokhran-II nuclear tests (1998) :: पोखरण-II |
+| National Space Day :: राष्ट्रीय अंतरिक्ष दिवस | 23 August | Chandrayaan-3 landing (2023) :: चंद्रयान-3 की लैंडिंग |
+| National Mathematics Day :: राष्ट्रीय गणित दिवस | 22 December | Ramanujan's birthday :: रामानुजन जयंती |
+| National Energy Conservation Day :: ऊर्जा संरक्षण दिवस | 14 December | BEE campaign ({{sec:vii-E}}) :: |
+@endtable
+@level 2
+@h Policies, institutions &amp; missions | नीतियाँ, संस्थाएँ और मिशन
+- **Policy history:** Scientific Policy Resolution (1958, Nehru) → Technology Policy Statement (1983) → S&amp;T Policy (2003) → STI Policy (2013) → draft **STIP** (2020). :: **नीति इतिहास:** वैज्ञानिक नीति संकल्प (1958) → प्रौद्योगिकी नीति (1983) → S&amp;T नीति (2003) → STI नीति (2013) → प्रारूप STIP (2020)।
+- **[[ANRF]]** (Anusandhan National Research Foundation, ANRF Act 2023) funds and steers research, replacing SERB. **RDI Scheme** (2025): ₹1 lakh crore corpus for private R&amp;D. Atal Innovation Mission (NITI Aayog, 2016): Atal Tinkering Labs in schools. :: **ANRF** (अधिनियम 2023) अनुसंधान को वित्त व दिशा देता है, SERB का स्थान। **RDI योजना** (2025): निजी R&amp;D हेतु ₹1 लाख करोड़। अटल नवाचार मिशन (2016): अटल टिंकरिंग लैब।
+@table Mission · मिशन | Year | Key point · मुख्य बिंदु
+| National Supercomputing Mission :: राष्ट्रीय सुपरकंप्यूटिंग मिशन | 2015 | PARAM series; PARAM Rudra (2024) ({{sec:iii-A}}) |
+| India Semiconductor Mission :: भारत सेमीकंडक्टर मिशन | 2021 | Chip fabs &amp; packaging units ({{sec:iii-A}}) |
+| Deep Ocean Mission :: डीप ओशन मिशन | 2021 | Samudrayaan: "Matsya-6000" crewed submersible to 6,000 m |
+| National Quantum Mission :: राष्ट्रीय क्वांटम मिशन | 2023 | ₹6,003 crore, 2023–31 ({{sec:iii-A}}) |
+| National Green Hydrogen Mission :: ग्रीन हाइड्रोजन मिशन | 2023 | 5 MMT/year by 2030 ({{sec:vii-D}}) |
+| IndiaAI Mission :: इंडिया AI मिशन | 2024 | ₹10,372 crore ({{sec:iii-C}}) |
+| National Critical Mineral Mission :: महत्वपूर्ण खनिज मिशन | 2025 | Lithium, cobalt, rare earths ({{sec:vii-E}}) |
+@endtable
+- **Awards:** Rashtriya Vigyan Puraskar (from 2023; replaced the Shanti Swarup Bhatnagar and other awards): Vigyan Ratna, Vigyan Shri, Vigyan Yuva-SSB, Vigyan Team. :: **पुरस्कार:** राष्ट्रीय विज्ञान पुरस्कार (2023 से): विज्ञान रत्न, विज्ञान श्री, विज्ञान युवा-SSB, विज्ञान टीम।
+- **Global Innovation Index (WIPO):** India rose from 81st (2015) to 39th (2024). :: **वैश्विक नवाचार सूचकांक:** भारत 81वें (2015) से 39वें (2024) स्थान पर।
+@level 3
+@h Recent Nobel Prizes in science | हाल के विज्ञान नोबेल पुरस्कार
+@table Year | Physics · भौतिकी | Chemistry · रसायन | Medicine · चिकित्सा
+| 2023 | Attosecond light pulses (Agostini, Krausz, L'Huillier) | [[Quantum dots]] (Bawendi, Brus, Ekimov) | mRNA vaccines (Karikó, Weissman) |
+| 2024 | Machine learning with [[artificial neural network|neural networks]] (Hopfield, Hinton) | Protein design &amp; structure prediction, AlphaFold (Baker, Hassabis, Jumper) | microRNA (Ambros, Ruvkun) |
+| 2025 | Macroscopic quantum tunnelling in electric circuits (Clarke, Devoret, Martinis) | Metal–organic frameworks (Kitagawa, Robson, Yaghi) | Peripheral immune tolerance, regulatory T cells (Brunkow, Ramsdell, Sakaguchi) |
+@endtable
+@note The 2026 prizes (announced October 2026) came after these notes' sources; check them in a current-affairs magazine. :: 2026 के पुरस्कार (अक्टूबर 2026) किसी करेंट अफ़ेयर्स पत्रिका से देख लें।
+@box tip | Exam angle · परीक्षा दृष्टिकोण
+- Point ii questions are of two kinds: (1) **"why" physics/biology** (escape velocity, weightlessness, TIR) and (2) **"which concept" on tech &amp; society** (digital divide, regulatory gap). Revise sections B, C and A first. :: बिंदु ii में दो तरह के प्रश्न: (1) **"क्यों" वाले भौतिकी/जीवविज्ञान** और (2) **"कौन-सी अवधारणा"** वाले। पहले खंड B, C और A दोहराएँ।
+@endbox

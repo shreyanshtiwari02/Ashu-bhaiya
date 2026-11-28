@@ -1,0 +1,177 @@
+@unit vii | u7 | Conventional &amp; Non-conventional Energy | परम्परागत और गैर-परम्परागत ऊर्जा संसाधन, नवकरणीय ऊर्जा एवं नवाचार | Ashu bhaiya marked "source energy" here. PYQ: green hydrogen and its everyday impact :: ग्रीन हाइड्रोजन और नागरिकों पर प्रभाव
+
+# =====================================================================
+@section A | Energy Basics &amp; India's Energy Mix | ऊर्जा के मूल तत्व और भारत का ऊर्जा मिश्रण
+@level 1
+- **Energy** can't be created or destroyed, only converted (law of conservation). Forms: mechanical, heat, chemical, electrical, light, nuclear. :: **ऊर्जा** न बनाई जा सकती है न नष्ट, केवल रूपांतरित। रूप: यांत्रिक, ऊष्मा, रासायनिक, विद्युत, प्रकाश, नाभिकीय।
+- **Units:** joule (J); 1 calorie = 4.184 J; **1 kWh = 1 "unit" = 3.6 MJ**; **power** (rate of energy use) in watts: kW, MW, **GW** (1 GW = 1,000 MW). Capacity (GW) is not the same as generation (kWh). :: **मात्रक:** जूल; **1 kWh = 1 यूनिट = 3.6 MJ**; **शक्ति** वाट में। क्षमता (GW) ≠ उत्पादन (kWh)।
+@table Basis · आधार | Conventional · परम्परागत | Non-conventional · गैर-परम्परागत
+| Examples :: उदाहरण | Coal, petroleum, natural gas, large hydro, nuclear, firewood :: कोयला, पेट्रोलियम, गैस, बड़ी जल-विद्युत | Solar, wind, small hydro (≤ 25 MW), biomass, geothermal, tidal, wave, hydrogen :: सौर, पवन, लघु जल-विद्युत, बायोमास |
+| Renewable? :: नवीकरणीय? | Mostly exhaustible :: अधिकांश समाप्य | Renewable :: नवीकरणीय |
+| Pollution :: प्रदूषण | High CO₂, SO₂, particulates (except hydro/nuclear) :: अधिक | Low or near-zero in operation :: कम |
+| Availability :: उपलब्धता | Dispatchable, 24×7 baseload :: चौबीसों घंटे | Intermittent (sun, wind) → needs storage :: रुक-रुक कर → भंडारण |
+@endtable
+@level 2
+- **India's mix:** coal still generates roughly **70%+ of electricity**. Installed capacity is ~500 GW, of which **non-fossil (renewables + large hydro + nuclear) crossed 50% in 2025**. Solar crossed **100 GW** in Jan 2025 (largest RE source), wind ~50 GW, large hydro ~50 GW, nuclear ~8.8 GW. :: **भारत:** बिजली उत्पादन में कोयला **70% से अधिक**। स्थापित क्षमता ~500 GW, **गैर-जीवाश्म 2025 में 50% पार**। सौर **100 GW** पार (जनवरी 2025)।
+- **Import dependence:** ~85–88% of crude oil, ~half of natural gas, most coking coal. Energy security therefore drives the push for renewables, biofuels, hydrogen and EVs. :: **आयात निर्भरता:** ~85–88% कच्चा तेल, आधी गैस। इसलिए नवीकरणीय, जैव ईंधन, हाइड्रोजन, EV पर ज़ोर।
+@level 3
+- **[[Capacity utilisation factor]]** (CUF / plant load factor) = actual output ÷ maximum possible output. Rough values: nuclear 80%+, coal ~65–70%, wind ~25–35%, solar ~18–25%. So 1 GW of solar gives far less energy than 1 GW of coal. :: **क्षमता उपयोग कारक** = वास्तविक ÷ अधिकतम संभव उत्पादन। परमाणु 80%+, कोयला ~65–70%, पवन ~25–35%, सौर ~18–25%।
+- **Energy transition challenges:** intermittency, land for solar/wind, grid integration, storage cost, critical-mineral supply (lithium, cobalt), just transition for coal-dependent states (Jharkhand, Chhattisgarh, Odisha). :: **ऊर्जा संक्रमण की चुनौतियाँ:** अनिरंतरता, भूमि, ग्रिड एकीकरण, भंडारण लागत, महत्वपूर्ण खनिज, कोयला-निर्भर राज्यों का न्यायसंगत संक्रमण।
+
+# =====================================================================
+@section B | Conventional Energy | परम्परागत ऊर्जा
+@level 1
+@h Coal | कोयला
+- Formed from buried plants over millions of years (carbonisation). **Grades by carbon content:** **Anthracite** (~90%, best, J&amp;K) &gt; **Bituminous** (most used; coking coal for steel) &gt; **Lignite** (brown coal; Neyveli, Tamil Nadu) &gt; **Peat**. :: लाखों वर्षों में दबे पौधों से (कार्बनीकरण)। **श्रेणी:** **एन्थ्रेसाइट** (~90%) &gt; **बिटुमिनस** &gt; **लिग्नाइट** (नेवेली) &gt; **पीट**।
+- ~98% of India's coal is **Gondwana** coal (Damodar valley, Mahanadi, Godavari); **Tertiary** coal (NE, J&amp;K) is younger and high in sulphur. Reserves: Jharkhand &gt; Odisha &gt; Chhattisgarh. India is the 2nd-largest producer and consumer; production crossed **1 billion tonnes** in 2024-25. Coal India (1975), SCCL; commercial coal mining opened in 2020. :: ~98% **गोंडवाना** कोयला; **टर्शियरी** (पूर्वोत्तर) में अधिक गंधक। भंडार: झारखंड &gt; ओडिशा &gt; छत्तीसगढ़। उत्पादन 2024-25 में **1 अरब टन** पार।
+@h Oil &amp; natural gas | तेल व प्राकृतिक गैस
+- First oil well: **Digboi**, Assam (1889); Digboi refinery (1901) is Asia's oldest operating one. **Mumbai High** (offshore, 1974). **Jamnagar** (Reliance) is the world's largest refining complex. Refining = **fractional distillation** into LPG, petrol, naphtha, kerosene, diesel, lubricants, bitumen. :: पहला तेल कुआँ: **डिगबोई** (1889)। **मुंबई हाई** (1974)। **जामनगर** विश्व का सबसे बड़ा रिफ़ाइनिंग परिसर। शोधन = **प्रभाजी आसवन**।
+- **Strategic Petroleum Reserves** (ISPRL): Visakhapatnam, Mangaluru, Padur (~5.33 MMT, about 9–10 days of need); more planned at Chandikhol and Padur-II. :: **सामरिक तेल भंडार:** विशाखापत्तनम, मंगलुरु, पादुर (~53 लाख टन)।
+- **Gas forms:** [[natural gas]] (mostly methane) → **[[LNG]]** (cooled to −162 °C for shipping; terminals: Dahej (largest), Hazira, Kochi, Dabhol, Ennore, Mundra) · **[[CNG]]** (compressed, vehicles) · **PNG** (piped to homes) · **[[LPG]]** (propane + butane, cylinders). Target: gas **15%** of the energy mix by 2030 (now ~6%); One Nation One Gas Grid; city gas distribution. :: **गैस रूप:** प्राकृतिक गैस → **LNG** (−162 °C; दाहेज सबसे बड़ा) · **CNG** · **PNG** · **LPG**। लक्ष्य: 2030 तक गैस **15%** (अभी ~6%)।
+@level 2
+@h Thermal power &amp; hydro | ताप विद्युत और जल-विद्युत
+- **Thermal plant:** coal burns → boiler makes steam → steam spins a **turbine** → **generator** makes electricity (Rankine cycle). Efficiency: subcritical ~33–35%, **supercritical** ~40%, ultra-supercritical higher. **Fly ash** goes into bricks and cement; **FGD** cuts SO₂ ({{sec:iv-C}}). :: **ताप संयंत्र:** कोयला → बॉयलर में भाप → **टर्बाइन** → **जनित्र**। दक्षता: सब-क्रिटिकल ~33–35%, **सुपरक्रिटिकल** ~40%। **फ़्लाई ऐश** से ईंटें।
+- **Hydropower:** potential energy of stored water → turbine. **Large hydro (&gt; 25 MW) has been classified as renewable since March 2019.** Run-of-river vs storage dams; Tehri (tallest dam, ~260 m), Bhakra Nangal. **Pumped storage** works as a giant battery ({{sec:vii-E}}). Concerns: displacement, earthquakes, ecology, glacial-lake floods. :: **जल-विद्युत:** संचित जल की स्थितिज ऊर्जा → टर्बाइन। **बड़ी जल-विद्युत (&gt; 25 MW) मार्च 2019 से नवीकरणीय।** टिहरी (सबसे ऊँचा बाँध)। **पंप्ड स्टोरेज** = विशाल बैटरी।
+- **Unconventional fossil:** coal-bed methane (CBM, Raniganj), shale gas, **gas hydrates** (KG basin), coal gasification (Mission: 100 MT by 2030). :: **अपरंपरागत जीवाश्म:** कोल-बेड मीथेन, शेल गैस, **गैस हाइड्रेट** (KG बेसिन), कोयला गैसीकरण।
+@level 3
+@h Nuclear energy | नाभिकीय ऊर्जा
+- **[[Nuclear fission]]:** a neutron splits U-235 → two smaller nuclei + 2–3 neutrons + energy → those neutrons split more atoms (**chain reaction**). A reactor controls it; a bomb doesn't. :: **नाभिकीय विखंडन:** न्यूट्रॉन U-235 को तोड़ता है → ऊर्जा + 2–3 न्यूट्रॉन → **शृंखला अभिक्रिया**। रिएक्टर इसे नियंत्रित करता है।
+@table Reactor part · भाग | Job · कार्य | Material
+| Fuel :: ईंधन | Undergoes fission :: विखंडन | Natural uranium (0.7% U-235) in PHWRs; enriched (3–5%) in light-water reactors |
+| **Moderator** :: मंदक | Slows neutrons so they cause fission :: न्यूट्रॉन धीमे करना | Heavy water (D₂O), graphite, light water |
+| **Control rods** :: नियंत्रक छड़ें | Absorb neutrons to control/stop the reaction :: न्यूट्रॉन सोखना | Boron, cadmium |
+| Coolant :: शीतलक | Carries heat to make steam :: ऊष्मा ले जाना | Heavy/light water; liquid sodium in fast breeders |
+| Shielding :: परिरक्षण | Stops radiation :: विकिरण रोकना | Concrete, lead |
+@endtable
+- **[[Three-stage nuclear programme]]** (Homi Bhabha): **Stage 1** PHWRs on natural uranium → produce plutonium · **Stage 2** **[[Fast breeder reactor|fast breeder reactors]]** use plutonium and breed more fuel (U-238 → Pu-239; Th-232 → U-233): **PFBR 500 MW, Kalpakkam** (core loading 2024) · **Stage 3** **thorium**-based reactors (India has large thorium in Kerala's monazite sands; AHWR design). :: **त्रि-चरणीय कार्यक्रम** (भाभा): **1** PHWR (प्राकृतिक यूरेनियम) → **2** **फ़ास्ट ब्रीडर** (प्लूटोनियम; PFBR कलपक्कम) → **3** **थोरियम** (केरल की मोनाज़ाइट रेत)।
+@table Plant | State | Note
+| Tarapur | Maharashtra | First (1969); boiling-water reactors from the USA :: पहला |
+| Rawatbhata (RAPP) | Rajasthan | PHWRs; new 700 MW units :: |
+| Kalpakkam (MAPS) | Tamil Nadu | PHWR + PFBR, IGCAR research :: |
+| Kudankulam | Tamil Nadu | Largest; Russian VVER 1,000 MW units :: सबसे बड़ा |
+| Kakrapar | Gujarat | First indigenous 700 MW PHWR (2023) :: पहला स्वदेशी 700 MW |
+| Narora, Kaiga | UP, Karnataka | PHWRs :: |
+| Upcoming: Gorakhpur (Haryana), Mahi Banswara (Rajasthan), Kovvada (AP), Jaitapur (MH) | | :: |
+@endtable
+- **Institutions &amp; law:** AEC (1948), DAE (1954), **BARC** (Trombay; Apsara 1956, Asia's first research reactor), NPCIL (operator), BHAVINI (fast breeders), **AERB** (regulator). Atomic Energy Act 1962; Civil Liability for Nuclear Damage Act 2010. **Nuclear Energy Mission** (Budget 2025): ₹20,000 crore for **[[Small Modular Reactor|small modular reactors]]**, at least 5 indigenous SMRs by 2033, **100 GW nuclear by 2047**, with amendments to open the sector to private players. :: **संस्थाएँ:** AEC, DAE, **BARC** (अप्सरा 1956), NPCIL, **AERB**। **परमाणु ऊर्जा मिशन** (2025): **SMR** हेतु ₹20,000 करोड़; **2047 तक 100 GW**।
+- **[[Nuclear fusion]]:** joins light nuclei (deuterium + tritium) like the Sun; no long-lived waste, no meltdown risk, but not yet commercial. **ITER** (France; India a member since 2005; L&amp;T built its cryostat); India's tokamaks Aditya and SST-1 at IPR Gandhinagar. :: **नाभिकीय संलयन:** सूर्य जैसा; दीर्घजीवी कचरा नहीं, पर अभी व्यावसायिक नहीं। **ITER** (फ़्रांस; भारत 2005 से सदस्य)।
+- **Pros:** low-carbon, reliable baseload, small land. **Cons:** high cost and long build times, radioactive waste, accident risk (Chernobyl 1986 and Fukushima 2011 were both INES level 7), proliferation. India is not an NPT signatory; the 2008 NSG waiver (India–US 123 Agreement) allows civil nuclear trade. :: **लाभ:** कम कार्बन, स्थिर आपूर्ति। **हानि:** लागत, रेडियोधर्मी कचरा, दुर्घटना जोखिम। भारत NPT सदस्य नहीं; 2008 NSG छूट।
+
+# =====================================================================
+@section C | Non-conventional &amp; Renewable Energy | गैर-परम्परागत एवं नवीकरणीय ऊर्जा
+@level 1
+@h Solar energy | सौर ऊर्जा
+- **Solar PV** turns light directly into electricity in silicon cells (photovoltaic effect, {{sec:ii-C}}). An **inverter** converts the DC output into AC. **Solar thermal** uses heat: water heaters, cookers, concentrated solar power (mirrors + molten-salt storage). :: **सौर PV:** सिलिकॉन सेल प्रकाश को सीधे बिजली में बदलते हैं; **इन्वर्टर** DC को AC में। **सौर तापीय:** जल हीटर, कुकर, सांद्रित सौर ऊर्जा।
+- India gets ~300 sunny days a year; estimated solar potential ~750 GW. **Largest renewable source** in India. Leading states: Rajasthan, Gujarat, Karnataka, Tamil Nadu. :: ~300 धूप वाले दिन; क्षमता ~750 GW। भारत का **सबसे बड़ा नवीकरणीय स्रोत**। अग्रणी: राजस्थान, गुजरात।
+@table Project / scheme · परियोजना / योजना | Key fact · मुख्य तथ्य
+| Bhadla Solar Park (Rajasthan) :: भड़ला | ~2,245 MW, among the world's largest :: विश्व के सबसे बड़ों में |
+| Pavagada (Karnataka), Rewa (MP) :: पावागढ़, रीवा | Rewa supplies Delhi Metro :: रीवा से दिल्ली मेट्रो |
+| **Khavda RE Park** (Gujarat) :: खावड़ा | ~30 GW solar-wind hybrid, world's largest RE plant under construction :: विश्व का सबसे बड़ा निर्माणाधीन |
+| Omkareshwar floating solar (MP) :: ओंकारेश्वर | ~600 MW on a reservoir :: तैरता सौर |
+| **Modhera** (Gujarat) :: मोढेरा | India's first 24×7 solar-powered village (2022) :: पहला 24×7 सौर गाँव |
+| **PM Surya Ghar: Muft Bijli Yojana** (Feb 2024) :: पीएम सूर्य घर | Rooftop solar for **1 crore homes**, up to **300 units free/month**, ₹75,021 crore :: 1 करोड़ घर, 300 यूनिट मुफ़्त |
+| **PM-KUSUM** (2019) :: पीएम-कुसुम | Farmers: (A) small solar plants on barren land, (B) standalone solar pumps, (C) solarising grid pumps :: किसानों हेतु सौर पंप |
+| National Solar Mission (2010) :: राष्ट्रीय सौर मिशन | Part of NAPCC; 100 GW target reached in Jan 2025 :: 100 GW लक्ष्य 2025 में पूरा |
+@endtable
+@h Wind energy | पवन ऊर्जा
+- Uneven heating of Earth makes wind; turbines convert its kinetic energy. Leading states: **Gujarat, Tamil Nadu** (Muppandal), Karnataka, Maharashtra, Rajasthan (Jaisalmer). Potential ~1,160 GW at 150 m hub height (NIWE, Chennai). **Offshore wind** off Gujarat and Tamil Nadu: target 30 GW by 2030; Viability Gap Funding for the first 1 GW (2024). Wind–Solar Hybrid Policy (2018); repowering old turbines. :: असमान तापन से पवन; टर्बाइन गतिज ऊर्जा बदलते हैं। अग्रणी: **गुजरात, तमिलनाडु** (मुप्पंदल)। क्षमता ~1,160 GW (150 मी)। **अपतटीय पवन** लक्ष्य 30 GW (2030)।
+@level 2
+@h Bioenergy &amp; biofuels | जैव-ऊर्जा और जैव ईंधन
+- **Biogas:** anaerobic digestion of dung and waste → **methane 50–70%** + CO₂; slurry is good manure. **GOBARdhan** (2018). **Compressed biogas (CBG):** **SATAT** (2018, target 5,000 plants); CBG blending obligation in city gas from 2025-26. Bagasse **co-generation** in sugar mills. :: **बायोगैस:** अवायवीय पाचन → **मीथेन 50–70%**; स्लरी = खाद। **गोबरधन** (2018)। **SATAT** (2018)। चीनी मिलों में खोई सह-उत्पादन।
+@table Generation · पीढ़ी | Feedstock · कच्चा माल | Note
+| 1G :: पहली | Food crops: sugarcane molasses, maize, grains; edible oils for biodiesel :: खाद्य फ़सलें | Food vs fuel debate :: भोजन बनाम ईंधन |
+| 2G :: दूसरी | Non-food lignocellulose: crop stubble, bagasse, wood waste :: पराली, खोई | **PM JI-VAN Yojana** (2019); Panipat 2G ethanol refinery (2022); also cuts stubble burning ({{sec:iv-C}}) :: पानीपत 2G |
+| 3G :: तीसरी | Algae :: शैवाल | High yield, no farmland :: |
+| 4G :: चौथी | GM organisms, carbon capture :: GM जीव | Experimental :: |
+@endtable
+- **Ethanol blending:** from 1.5% (2014) to **E20 (20%) achieved in 2025** (target advanced from 2030 by the 2022 amendment to the **National Policy on Biofuels 2018**). E100 and flex-fuel vehicles introduced. **Sustainable Aviation Fuel** targets for international flights: 1% (2027), 2% (2028). India led the **Global Biofuels Alliance** (launched at the G20 New Delhi summit, 2023). :: **एथेनॉल मिश्रण:** 1.5% (2014) से **E20 (2025)**। E100, फ़्लेक्स-फ़्यूल वाहन। **सतत विमानन ईंधन** लक्ष्य। **वैश्विक जैव ईंधन गठबंधन** (G20 दिल्ली, 2023)।
+@h Other sources | अन्य स्रोत
+@table Source · स्रोत | How it works &amp; India · कार्यप्रणाली व भारत
+| Small hydro :: लघु जल-विद्युत | ≤ 25 MW, run-of-river; ideal for hill states; under MNRE :: पहाड़ी राज्य |
+| **Geothermal** :: भूतापीय | Earth's internal heat; ~350 hot springs; **Puga valley (Ladakh)**: ONGC's first project; Tattapani (Chhattisgarh), Manikaran (HP), Cambay :: **पूगा घाटी (लद्दाख)** |
+| **Tidal** :: ज्वारीय | Barrage uses tide range; best sites **Gulf of Khambhat &amp; Gulf of Kutch** (Gujarat), Sundarbans :: खंभात व कच्छ की खाड़ी |
+| Wave :: तरंग | Vizhinjam (Kerala): India's first wave-energy plant (1991) :: विझिंजम |
+| **[[OTEC]]** :: महासागरीय तापीय | Uses ≥ 20 °C difference between warm surface and cold deep water; NIOT's Kavaratti (Lakshadweep) project. Ocean energy declared renewable in 2019 :: सतह व गहरे जल का तापांतर |
+@endtable
+@level 3
+@h Solar &amp; wind technology in depth | सौर व पवन तकनीक विस्तार से
+- **PV cell types:** monocrystalline (most efficient ~20–24%, black) · polycrystalline (cheaper, blue) · thin-film (CdTe, CIGS; flexible) · **[[Perovskite solar cell|perovskite]]** (fast-rising efficiency, stability issues) · tandem and bifacial (catch light on both sides) · TOPCon/HJT (new high-efficiency designs). Single-junction silicon limit ~33% (Shockley–Queisser). :: **PV सेल:** मोनोक्रिस्टलाइन (~20–24%) · पॉलीक्रिस्टलाइन · थिन-फ़िल्म · **पेरोव्स्काइट** · बाइफ़ेशियल। अधिकतम ~33%।
+- **Wind physics:** power ∝ **v³** (double wind speed → 8× power) and ∝ swept area (rotor radius²). The **[[Betz limit]]** caps capture at **59.3%** of wind energy. Turbines start ~3 m/s (cut-in) and shut down ~25 m/s (cut-out). :: **पवन भौतिकी:** शक्ति ∝ **v³** (वेग दोगुना → 8 गुना) व ∝ क्षेत्रफल। **बेट्ज़ सीमा 59.3%**।
+- **Metering:** net metering (export surplus, pay for net use) vs gross metering (sell all output). **[[Agrivoltaics]]** = crops under raised panels; canal-top and floating solar save land. **Manufacturing:** PLI for high-efficiency modules; ALMM (approved list of models and manufacturers). :: **मीटरिंग:** नेट बनाम सकल। **एग्रीवोल्टेइक्स** = पैनलों के नीचे खेती; नहर-छत व तैरते सौर से भूमि की बचत। **PLI**, ALMM।
+- **International Solar Alliance (ISA):** launched by India and France at COP21 Paris (2015); **HQ Gurugram**; first treaty-based international body headquartered in India. **OSOWOG** (One Sun One World One Grid) → Green Grids Initiative (COP26). :: **अंतरराष्ट्रीय सौर गठबंधन:** भारत व फ़्रांस (2015); **मुख्यालय गुरुग्राम**। **OSOWOG**।
+
+# =====================================================================
+@section D | Hydrogen &amp; Fuel Cells | हाइड्रोजन और फ्यूल सेल
+@level 1
+- Hydrogen is the lightest and most abundant element; burning or using it in a fuel cell gives **only water**. It is an **energy carrier** (like electricity), not a primary source: it must be produced using other energy. :: हाइड्रोजन सबसे हल्का तत्व; उपयोग से **केवल जल** बनता है। यह **ऊर्जा वाहक** है, प्राथमिक स्रोत नहीं।
+@table Colour · रंग | Made from · स्रोत | Emissions · उत्सर्जन
+| **[[Green hydrogen]]** :: हरा | **Electrolysis of water using renewable electricity** :: नवीकरणीय बिजली से जल का विद्युत-अपघटन | ~Zero :: लगभग शून्य |
+| Grey :: धूसर | Natural gas by steam methane reforming (most hydrogen today) :: प्राकृतिक गैस से | High CO₂ :: अधिक |
+| Blue :: नीला | Like grey, but CO₂ captured and stored (CCUS) :: CO₂ पकड़कर | Lower :: कम |
+| Brown / black :: भूरा / काला | Coal gasification :: कोयला | Highest :: सर्वाधिक |
+| Pink :: गुलाबी | Electrolysis with nuclear power :: परमाणु ऊर्जा | Low :: कम |
+| Turquoise :: फ़िरोज़ी | Methane pyrolysis (solid carbon by-product) :: मीथेन पायरोलिसिस | Low :: कम |
+@endtable
+@level 2
+@h National Green Hydrogen Mission | राष्ट्रीय ग्रीन हाइड्रोजन मिशन
+- **Approved Jan 2023, outlay ₹19,744 crore.** Targets by 2030: **5 MMT green hydrogen per year**, ~125 GW of associated renewable capacity, ~₹8 lakh crore investment, ~6 lakh jobs, ~50 MMT/year CO₂ avoided, ₹1 lakh crore less fossil imports. :: **जनवरी 2023, ₹19,744 करोड़।** 2030 तक: **50 लाख टन प्रति वर्ष**, ~125 GW नवीकरणीय, ~6 लाख रोज़गार, ~5 करोड़ टन CO₂ कमी।
+- **Components:** **SIGHT** (Strategic Interventions for Green Hydrogen Transition: incentives for electrolyser manufacturing and hydrogen production) · pilots in steel, mobility and shipping · green hydrogen hubs (e.g., Kandla, Paradip, Tuticorin ports) · R&amp;D. :: **घटक:** **SIGHT** (इलेक्ट्रोलाइज़र व उत्पादन हेतु प्रोत्साहन) · इस्पात, परिवहन, जहाज़रानी में पायलट · ग्रीन हाइड्रोजन हब।
+- **India's definition (2023):** hydrogen counts as "green" if well-to-gate emissions are **≤ 2 kg CO₂e per kg H₂** (12-month average). :: **भारत की परिभाषा (2023):** उत्सर्जन **≤ 2 kg CO₂e प्रति kg H₂** हो तो "हरित"।
+@box pyq | PYQ: everyday impact for citizens · नागरिकों पर दैनिक प्रभाव
+- ✔ **Cleaner air and fewer pollution-related illnesses** (fuel-cell buses and trucks emit only water) · ✔ less imported oil and gas → **energy security**, steadier fuel prices · ✔ green jobs · ✔ cleaner fertiliser and steel. ✘ It does **not** eliminate renewable energy (it *depends* on it), nor raise coal dependence or diesel use: those were the wrong options. :: ✔ **स्वच्छ वायु, प्रदूषण-जनित रोग कम** · ✔ आयातित तेल पर निर्भरता कम → **ऊर्जा सुरक्षा** · ✔ हरित रोज़गार। ✘ नवीकरणीय ऊर्जा समाप्त **नहीं** करता (उसी पर निर्भर), न कोयला/डीज़ल बढ़ाता।
+@endbox
+@pyq 11
+@level 3
+- **Uses:** refineries and **green ammonia** for fertiliser (largest near-term use) · **green steel** (hydrogen replaces coking coal in direct reduction) · **[[fuel cell]] vehicles**: NTPC's hydrogen buses in Leh (high altitude), IOC buses, hydrogen train trials (Jind–Sonipat) · shipping fuels (ammonia, methanol) · long-duration storage. :: **उपयोग:** रिफ़ाइनरी व **ग्रीन अमोनिया** · **ग्रीन स्टील** · **फ्यूल-सेल वाहन** (लेह में NTPC बसें, हाइड्रोजन ट्रेन) · जहाज़रानी · भंडारण।
+- **Fuel cell:** hydrogen + oxygen → electricity + water + heat, with no combustion. Types: **PEM** (vehicles), **solid oxide** (stationary power), alkaline (used in Apollo spacecraft). :: **फ्यूल सेल:** हाइड्रोजन + ऑक्सीजन → बिजली + जल + ऊष्मा, बिना दहन। प्रकार: PEM (वाहन), सॉलिड ऑक्साइड, क्षारीय।
+- **Electrolysers:** alkaline, **PEM**, solid oxide. **Challenges:** cost (green H₂ still costlier than grey), very low density (store at 350–700 bar or as liquid at −253 °C, or as ammonia), embrittlement of steel pipes, water needs, safety (wide flammability range). :: **चुनौतियाँ:** लागत, बहुत कम घनत्व (350–700 bar या −253 °C), पाइपों की भंगुरता, जल आवश्यकता, सुरक्षा।
+
+# =====================================================================
+@section E | Storage, Grid, Efficiency &amp; Institutions | भंडारण, ग्रिड, दक्षता और संस्थाएँ
+@level 1
+- **Why storage:** sun and wind don't follow demand (solar peaks at noon; demand peaks in the evening: the "**duck curve**"). Storage shifts energy in time. :: **भंडारण क्यों:** सौर व पवन माँग के अनुसार नहीं (दोपहर में सौर, शाम को माँग: "**डक कर्व**")। भंडारण ऊर्जा को समय में खिसकाता है।
+@table Storage · भंडारण | Feature · विशेषता
+| **Lithium-ion** :: लिथियम-आयन | Phones, EVs, grid batteries; cathodes LFP (safer, cheaper) or NMC (denser) :: |
+| **Sodium-ion** :: सोडियम-आयन | Cheaper, abundant sodium, safer; lower density :: सस्ती, प्रचुर |
+| Solid-state :: ठोस-अवस्था | Solid electrolyte: safer, denser; still emerging :: उभरती |
+| Flow battery (vanadium redox) :: फ़्लो बैटरी | Long duration, large scale :: दीर्घ अवधि |
+| **Pumped hydro storage** :: पंप्ड हाइड्रो | Pump water uphill when power is cheap, release when needed; most mature (most of the world's grid storage) :: सबसे परिपक्व |
+| Others :: अन्य | Compressed air, flywheel, molten-salt thermal, green hydrogen :: संपीड़ित वायु, फ़्लाईव्हील |
+@endtable
+@level 2
+- **Policy:** PLI for Advanced Chemistry Cell batteries (2021, 50 GWh, ₹18,100 crore) · Viability Gap Funding for Battery Energy Storage Systems (2023) · **National Critical Mineral Mission** (Jan 2025): lithium, cobalt, nickel, rare earths; **lithium found in Reasi (J&amp;K)**, 5.9 million tonnes inferred (2023); KABIL secures mines abroad (Argentina). :: **नीति:** ACC बैटरी हेतु PLI (2021) · BESS हेतु VGF (2023) · **राष्ट्रीय महत्वपूर्ण खनिज मिशन** (2025); **रियासी (J&amp;K) में लिथियम** (2023); KABIL।
+@h Grid | ग्रिड
+- **One Nation One Grid** (national synchronous grid since Dec 2013) · **Green Energy Corridors** (transmission for RE) · **[[Smart grid]]** (two-way digital flow, smart meters, demand response; National Smart Grid Mission 2015) · **Time-of-Day tariffs** (cheaper solar hours) · **Grid-India** (formerly POSOCO) balances supply and demand. :: **वन नेशन वन ग्रिड** (2013) · **हरित ऊर्जा गलियारे** · **स्मार्ट ग्रिड** (दो-तरफ़ा डिजिटल प्रवाह) · **टाइम-ऑफ़-डे टैरिफ़** · **ग्रिड-इंडिया**।
+@h Energy efficiency | ऊर्जा दक्षता
+@table Measure · उपाय | Key point · मुख्य बिंदु
+| **Energy Conservation Act 2001** (amended 2022) :: ऊर्जा संरक्षण अधिनियम | Created **BEE** (2002); 2022 amendment added a **carbon market** and non-fossil consumption obligations :: **BEE**; 2022 में कार्बन बाज़ार |
+| Standards &amp; Labelling (star ratings) :: स्टार लेबल | More stars = more efficient appliances (ACs, fridges, fans) :: अधिक स्टार = अधिक दक्ष |
+| **UJALA** (Jan 2015, EESL) :: उजाला | 36+ crore LED bulbs distributed; huge peak-demand savings :: 36 करोड़+ LED |
+| **PAT** (Perform, Achieve &amp; Trade, 2012) :: PAT | Energy-intensive industries get targets; surplus savings are tradable certificates :: उद्योगों हेतु लक्ष्य व व्यापार योग्य प्रमाणपत्र |
+| ECBC / ECSBC; Eco-Niwas Samhita :: भवन संहिता | Efficient commercial / residential buildings :: दक्ष भवन |
+| **National Energy Conservation Day** :: ऊर्जा संरक्षण दिवस | **14 December** |
+@endtable
+@level 3
+@h Institutions &amp; international bodies | संस्थाएँ और अंतरराष्ट्रीय निकाय
+@table Body · निकाय | Role · भूमिका
+| MNRE :: नवीन एवं नवीकरणीय ऊर्जा मंत्रालय | Ministry for solar, wind, bio, hydrogen :: |
+| SECI (2011) :: SECI | Runs RE auctions (solar, hybrid, storage) :: नवीकरणीय नीलामी |
+| IREDA (1987) :: IREDA | Finances RE projects :: वित्तपोषण |
+| CEA, CERC :: CEA, CERC | Planning; tariff regulation :: योजना, टैरिफ़ |
+| NTPC, NHPC, NPCIL :: | Generation PSUs :: उत्पादन |
+| **IRENA** (Abu Dhabi, 2009) :: IRENA | International Renewable Energy Agency :: |
+| **IEA** (Paris) :: IEA | Energy security analysis; India an association country (2017) :: |
+| **ISA** (Gurugram, 2015) :: ISA | Solar alliance ({{sec:vii-C}}) :: |
+| Global Biofuels Alliance (2023) :: वैश्विक जैव ईंधन गठबंधन | Launched at G20 New Delhi :: |
+@endtable
+- **Renewable Consumption Obligation** (under the 2022 Energy Conservation amendment): utilities and large consumers must source a rising share from RE (~43% by 2029-30). **Green Energy Open Access Rules 2022** let consumers of ≥ 100 kW buy green power directly. :: **नवीकरणीय उपभोग दायित्व** (~43% तक, 2029-30)। **हरित ऊर्जा ओपन एक्सेस नियम 2022** (≥ 100 kW)।
+- **SDG 7:** affordable, reliable, sustainable and modern energy for all ({{sec:iv-G}}). India achieved near-universal household electrification (Saubhagya, 2017–19) and LPG reach (Ujjwala). :: **SDG 7:** सभी के लिए सस्ती, विश्वसनीय, स्वच्छ ऊर्जा। सौभाग्य (2017–19) से लगभग सार्वभौमिक विद्युतीकरण।
+@table Innovation · नवाचार | What it is · क्या है
+| Perovskite / tandem / bifacial solar :: | Higher-efficiency PV ({{sec:vii-C}}) :: |
+| Agrivoltaics, floating &amp; canal-top solar :: | Saving land :: भूमि की बचत |
+| Vehicle-to-grid (V2G) :: V2G | Parked EVs feed power back to the grid :: खड़े EV ग्रिड को बिजली दें |
+| Small modular reactors :: SMR | Factory-built reactors ≤ 300 MW ({{sec:vii-B}}) :: |
+| Green steel &amp; green ammonia :: | Hydrogen replaces fossil fuels ({{sec:vii-D}}) :: |
+| Carbon capture (CCUS) :: CCUS | Captures CO₂ from plants for use or storage ({{sec:iv-E}}) :: |
+| AI for grids :: ग्रिड हेतु AI | Forecasting sun/wind output and demand ({{sec:iii-C}}) :: |
+@endtable

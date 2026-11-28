@@ -1,0 +1,275 @@
+@unit iii | u3 | IT, Space, Computers, Robotics, Nano, Bio, AI &amp; IPR | सूचना प्रौद्योगिकी, अंतरिक्ष, कंप्यूटर, रोबोटिक्स, नैनो, जैव-प्रौद्योगिकी, AI एवं बौद्धिक संपदा | Most important point: 15 of the 27 PYQs. Ashu bhaiya marked "Patent" here, so IPR is included. :: सबसे महत्वपूर्ण: 27 में से 15 प्रश्न
+
+# =====================================================================
+@section A | Computers &amp; IT | कंप्यूटर एवं सूचना प्रौद्योगिकी
+@level 1
+@h History &amp; generations | इतिहास और पीढ़ियाँ
+- Charles Babbage: "father of the computer" (Analytical Engine). Ada Lovelace: first programmer. Alan Turing: theory of computation ([[Turing test]]). John von Neumann: stored-program architecture (program and data in the same memory). :: चार्ल्स बैबेज: "कंप्यूटर के जनक"। एडा लवलेस: पहली प्रोग्रामर। एलन ट्यूरिंग: गणना का सिद्धांत। वॉन न्यूमैन: संग्रहीत-प्रोग्राम संरचना।
+@table Generation · पीढ़ी | Technology · तकनीक | Example
+| 1st (1940s–50s) | Vacuum tubes :: निर्वात नलिका | ENIAC |
+| 2nd (1950s–60s) | Transistors :: ट्रांज़िस्टर | IBM 1401 |
+| 3rd (1960s–70s) | Integrated circuits (ICs) :: एकीकृत परिपथ | IBM 360 |
+| 4th (1970s–now) | Microprocessors (VLSI) :: माइक्रोप्रोसेसर | PCs, smartphones |
+| 5th (emerging) | AI, parallel processing, quantum :: AI, क्वांटम | — |
+@endtable
+- **India:** TIFRAC (1960, first Indian computer) · **PARAM 8000** (1991, C-DAC): first Indian supercomputer · National Supercomputing Mission (2015) · PARAM Rudra (2024) · AIRAWAT (AI supercomputer). :: **भारत:** TIFRAC (1960) · **PARAM 8000** (1991, C-DAC): पहला भारतीय सुपरकंप्यूटर · राष्ट्रीय सुपरकंप्यूटिंग मिशन (2015) · परम रुद्र (2024)।
+@h Number systems | संख्या पद्धति
+- Binary (base 2), octal (8), decimal (10), hexadecimal (16: 0–9, A–F). 1 nibble = 4 bits; 1 byte = 8 bits; 1 KB = 1,024 bytes → MB → GB → TB → PB → EB → ZB → YB. Two hex digits = one byte. :: द्विआधारी (2), अष्टाधारी (8), दशमलव (10), षोडशाधारी (16)। 1 निबल = 4 बिट; 1 बाइट = 8 बिट; 1 KB = 1,024 बाइट।
+- **Character codes:** [[ASCII]] (7-bit, 128 characters, English only) → **Unicode** (UTF-8; covers all scripts including Devanagari). :: **वर्ण कोड:** ASCII (7-बिट, 128 वर्ण) → **यूनिकोड** (देवनागरी सहित सभी लिपियाँ)।
+@h Hardware basics | हार्डवेयर के मूल तत्व
+- **CPU** = [[ALU]] (arithmetic &amp; logic) + Control Unit + registers. Speed in GHz; multi-core = several CPUs on one chip. **GPU** = thousands of small cores working in parallel (graphics, AI training). :: **CPU** = ALU + नियंत्रण इकाई + रजिस्टर। **GPU** = समानांतर कार्य करने वाले हज़ारों छोटे कोर (ग्राफ़िक्स, AI प्रशिक्षण)।
+- **Memory hierarchy (fast → slow):** registers → [[cache memory|cache]] (L1, L2, L3) → RAM → SSD → HDD → optical/tape. **RAM** is volatile (SRAM: cache, faster; DRAM: main memory). **ROM** is non-volatile (PROM, EPROM erased by UV, EEPROM/flash erased electrically). :: **मेमोरी पदानुक्रम (तेज़ → धीमा):** रजिस्टर → कैश → RAM → SSD → HDD। **RAM** अस्थायी (SRAM, DRAM); **ROM** स्थायी (EPROM UV से, EEPROM/फ्लैश विद्युत से मिटता है)।
+- **Software:** system software (OS, drivers, utilities) vs application software. Compiler translates the whole program at once; interpreter line by line; assembler converts assembly to machine code. Open source = code is free to view and modify (Linux; BOSS, the Indian Linux OS by C-DAC). :: **सॉफ्टवेयर:** सिस्टम बनाम एप्लिकेशन। कंपाइलर पूरा प्रोग्राम एक साथ, इंटरप्रेटर पंक्ति-दर-पंक्ति। ओपन सोर्स (Linux; BOSS – भारतीय OS)।
+@level 2
+@h Two's complement: the PYQ concept | टू'ज़ कॉम्प्लिमेंट: प्रश्न वाली अवधारणा
+- Signed integers are stored in [[two's complement]]. The leftmost bit (**MSB**) is the sign: 0 = positive, 1 = negative. An n-bit system stores −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1, so 8-bit = **−128 to +127**. :: चिह्नित पूर्णांक [[two's complement|टू'ज़ कॉम्प्लिमेंट]] में रखे जाते हैं। सबसे बाएँ का बिट (**MSB**) चिह्न है: 0 = धन, 1 = ऋण। 8-बिट = **−128 से +127**।
+- **Decode a negative number:** invert all bits → add 1 → put a minus sign. **Shortcut:** unsigned value − 2ⁿ. :: **ऋणात्मक संख्या पढ़ना:** सभी बिट उलटें → 1 जोड़ें → ऋण चिह्न। **शॉर्टकट:** बिना चिह्न का मान − 2ⁿ।
+@box pyq | Worked PYQ · हल प्रश्न
+- **11110110** → MSB 1, so negative → invert 00001001 → +1 = 00001010 = 10 → **−10**. Check: 246 − 256 = −10. :: MSB 1, अतः ऋणात्मक → उलटें → +1 = 10 → **−10**। जाँच: 246 − 256 = −10।
+- Other forms: **sign-magnitude** (MSB = sign, rest = value; has two zeros) and **one's complement** (just invert; also two zeros). Two's complement has a single zero, which is why computers use it. :: अन्य रूप: **चिह्न-परिमाण** व **वन'ज़ कॉम्प्लिमेंट** (दोनों में दो शून्य)। टू'ज़ कॉम्प्लिमेंट में एक ही शून्य, इसलिए कंप्यूटर इसे अपनाते हैं।
+@endbox
+@pyq 14
+@h Logic gates | लॉजिक गेट
+@table Gate | Output is 1 when… · आउटपुट 1 कब
+| AND | all inputs are 1 :: सभी इनपुट 1 |
+| OR | at least one input is 1 :: कम से कम एक इनपुट 1 |
+| NOT | input is 0 (inverts) :: इनपुट 0 (उलट देता है) |
+| NAND | not all inputs are 1 (AND + NOT) :: AND का उल्टा |
+| NOR | all inputs are 0 (OR + NOT) :: OR का उल्टा |
+| XOR | inputs differ :: इनपुट भिन्न |
+| XNOR | inputs are the same :: इनपुट समान |
+@endtable
+- **NAND and NOR are "universal gates"**: any circuit can be built from either alone. De Morgan's laws: (A·B)′ = A′ + B′ and (A + B)′ = A′·B′. :: **NAND व NOR "सार्वभौमिक गेट"** हैं। डी-मॉर्गन नियम: (A·B)′ = A′ + B′।
+@h Databases &amp; normalization | डेटाबेस और नॉर्मलाइज़ेशन
+- A **DBMS** stores data in a structured way with less duplication than plain files. **Relational model** (E.F. Codd, 1970): data in tables (relations); rows = tuples/records; columns = attributes/fields. :: **DBMS** डेटा को संरचित ढंग से रखता है। **संबंधपरक मॉडल** (कॉड, 1970): डेटा तालिकाओं में; पंक्ति = टपल, स्तंभ = गुण।
+- **Keys:** primary key (unique + not null), candidate key (could be primary), foreign key (refers to another table's primary key, links tables), composite key (two+ columns together). :: **कुंजियाँ:** प्राथमिक (अद्वितीय + शून्य नहीं), कैंडिडेट, विदेशी (दूसरी तालिका से जोड़ती है), संयुक्त।
+- [[Normalization]] organises tables to **eliminate data redundancy** and avoid insert/update/delete anomalies. :: [[Normalization|नॉर्मलाइज़ेशन]] तालिकाओं को व्यवस्थित कर **डेटा पुनरावृत्ति समाप्त** करता है और विसंगतियाँ रोकता है।
+@table Normal form | Rule · नियम
+| 1NF | Atomic (single) values in each cell; no repeating groups :: हर कोष्ठ में एक ही मान |
+| 2NF | 1NF + no partial dependency on part of a composite key :: आंशिक निर्भरता नहीं |
+| 3NF | 2NF + no transitive dependency (non-key → non-key) :: संक्रामी निर्भरता नहीं |
+| BCNF | Every determinant is a candidate key (stricter 3NF) :: हर निर्धारक कैंडिडेट की |
+@endtable
+- **SQL:** DDL (CREATE, ALTER, DROP) · DML (SELECT, INSERT, UPDATE, DELETE) · DCL (GRANT, REVOKE) · TCL (COMMIT, ROLLBACK). Transactions follow [[ACID]]: Atomicity, Consistency, Isolation, Durability. :: **SQL:** DDL · DML · DCL · TCL। लेन-देन ACID नियम मानते हैं।
+@pyq 21
+@box trap | Trap · आम गलती
+- **Denormalization** adds redundancy on purpose for faster reads; that is the opposite goal. "Improve indexing" or "reduce disk seek time" are not the primary goal of normalization. :: **डीनॉर्मलाइज़ेशन** जानबूझकर पुनरावृत्ति जोड़ता है। "इंडेक्सिंग सुधारना" नॉर्मलाइज़ेशन का मुख्य लक्ष्य नहीं।
+@endbox
+@h Networks &amp; the internet | नेटवर्क और इंटरनेट
+- Network size: PAN &lt; LAN &lt; MAN &lt; WAN (the internet is the largest WAN). Topologies: bus, star (most common), ring, mesh (most reliable), tree. :: नेटवर्क: PAN &lt; LAN &lt; MAN &lt; WAN। टोपोलॉजी: बस, स्टार, रिंग, मेश (सबसे विश्वसनीय), ट्री।
+- Devices: hub (broadcasts to all), switch (sends to the right device, uses MAC address), router (connects networks, uses IP address), modem (digital ↔ analog), gateway (connects different protocols), repeater (boosts signal). :: उपकरण: हब, स्विच (MAC से), राउटर (IP से), मॉडेम, गेटवे, रिपीटर।
+@table OSI layer | Job · कार्य | Example
+| 7 Application | User services :: उपयोगकर्ता सेवाएँ | HTTP, SMTP, DNS |
+| 6 Presentation | Format, encryption :: प्रारूप, एन्क्रिप्शन | SSL/TLS, JPEG |
+| 5 Session | Open/close sessions :: सत्र | — |
+| 4 Transport | End-to-end delivery :: अंत-से-अंत | TCP, UDP |
+| 3 Network | Routing, IP addresses :: रूटिंग | IP, router |
+| 2 Data link | Frames, MAC addresses :: फ़्रेम | Switch, Ethernet |
+| 1 Physical | Bits on wire/air :: बिट | Cable, hub |
+@endtable
+@note Trick (layers 1→7): "**P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way". TCP/IP has 4 layers (Link, Internet, Transport, Application). :: ट्रिक: "Please Do Not Throw Sausage Pizza Away"। TCP/IP में 4 परतें।
+- **Protocols:** HTTP (web; port 80), HTTPS (secure web; 443), FTP (files), SMTP (send mail), POP3/IMAP (receive mail), **DNS** (domain name → IP address), **DHCP** (assigns IP addresses automatically). **TCP** = reliable, ordered; **UDP** = fast, no guarantee (video calls, gaming). :: **प्रोटोकॉल:** HTTP, HTTPS (443), FTP, SMTP (मेल भेजना), POP3/IMAP (मेल प्राप्त), **DNS** (नाम → IP), **DHCP** (स्वतः IP)। TCP विश्वसनीय; UDP तेज़।
+- **Addresses:** [[IP address]] IPv4 = 32-bit (~4.3 billion), IPv6 = 128-bit. MAC address = 48-bit hardware ID. **History:** ARPANET (1969) → World Wide Web (Tim Berners-Lee, 1989) → public internet in India (VSNL, 1995). :: **पते:** IPv4 = 32-बिट, IPv6 = 128-बिट; MAC = 48-बिट। ARPANET (1969) → WWW (1989) → भारत में इंटरनेट (1995)।
+- **Wireless:** Wi-Fi (IEEE 802.11), Bluetooth (short range), [[Li-Fi]] (data via LED light), NFC (contactless payments), RFID ([[FASTag]]). :: **बेतार:** वाई-फ़ाई, ब्लूटूथ, Li-Fi (LED प्रकाश से डेटा), NFC, RFID।
+@level 3
+@h Programming, algorithms &amp; software engineering | प्रोग्रामिंग, एल्गोरिदम और सॉफ्टवेयर इंजीनियरिंग
+- **OOP pillars:** encapsulation, inheritance, polymorphism, abstraction. **Data structures:** array, linked list, **stack (LIFO)**: undo/back button; **queue (FIFO)**: printer jobs; tree; graph (maps, networks; {{sec:iii-D}}); hash table. :: **OOP:** एनकैप्सुलेशन, इनहेरिटेंस, पॉलीमॉर्फ़िज़्म, एब्स्ट्रैक्शन। **स्टैक (LIFO)**, **क्यू (FIFO)**, ट्री, ग्राफ़, हैश टेबल।
+- **Searching:** linear O(n); **binary search O(log n) needs sorted data**. **Sorting:** bubble O(n²); merge sort O(n log n); quick sort average O(n log n). [[Big-O notation]] describes how running time grows with input size. :: **खोज:** रैखिक O(n); **बाइनरी O(log n), क्रमबद्ध डेटा चाहिए**। **क्रमबद्धन:** बबल O(n²); मर्ज O(n log n)।
+- **OS concepts:** process scheduling (FCFS, SJF, Round Robin), **deadlock** (processes wait for each other forever), virtual memory, kernel, RTOS (real-time OS for aircraft, pacemakers). :: **OS:** शेड्यूलिंग, **डेडलॉक** (प्रक्रियाएँ एक-दूसरे की प्रतीक्षा में अटकीं), वर्चुअल मेमोरी, RTOS।
+- **SDLC** (Software Development Life Cycle): requirements → design → coding → testing → deployment → maintenance. Models: **Waterfall** (linear), **V-model** (testing paired with each stage), **Spiral** (risk-driven), **Agile/Scrum** (short sprints), **DevOps** (continuous integration and delivery). :: **SDLC:** आवश्यकता → डिज़ाइन → कोडिंग → परीक्षण → परिनियोजन → रखरखाव। मॉडल: वॉटरफॉल, V, स्पाइरल (जोखिम आधारित), एजाइल, DevOps।
+- **Testing:** unit → integration → system → acceptance (alpha = in-house, beta = real users). Black-box (checks outputs without seeing code) vs white-box (checks internal logic). Good design = **high cohesion, low coupling**. :: **परीक्षण:** यूनिट → इंटीग्रेशन → सिस्टम → स्वीकृति (अल्फ़ा, बीटा)। ब्लैक-बॉक्स बनाम व्हाइट-बॉक्स। अच्छा डिज़ाइन = उच्च सामंजस्य, निम्न युग्मन।
+@h Emerging computing | उभरती कंप्यूटिंग
+@cards
+@card Cloud computing | क्लाउड कंप्यूटिंग
+- [[Cloud computing]] = renting computing over the internet. **IaaS** (raw servers), **PaaS** (development platform), **SaaS** (ready apps like Gmail). Public, private, hybrid clouds. India: MeghRaj (GI Cloud). :: इंटरनेट से कंप्यूटिंग किराए पर। IaaS, PaaS, SaaS। भारत: मेघराज।
+@card Edge &amp; IoT | एज और IoT
+- [[Internet of Things]] = everyday devices with sensors connected online (smart meters, wearables). [[Edge computing]] processes data near the device for low [[network latency|latency]]. :: IoT = इंटरनेट से जुड़े सेंसर वाले उपकरण। एज कंप्यूटिंग = डेटा स्रोत के पास प्रोसेसिंग।
+@card Blockchain | ब्लॉकचेन
+- [[Blockchain]] = distributed, tamper-evident ledger; each block holds the [[hash function|hash]] of the previous one. Consensus: Proof-of-Work (energy-hungry, {{sec:iv-E}}) or Proof-of-Stake. Smart contracts. RBI's [[CBDC]] e-Rupee (pilot 2022) is not a cryptocurrency. :: वितरित, छेड़छाड़-रोधी बही। प्रूफ़-ऑफ़-वर्क बनाम प्रूफ़-ऑफ़-स्टेक। RBI का ई-रुपया CBDC है, क्रिप्टो नहीं।
+@card Quantum computing | क्वांटम कंप्यूटिंग
+- Uses [[qubit|qubits]] that can be 0 and 1 at once ([[superposition]]) and linked ([[entanglement]]). Threat to today's encryption; quantum key distribution for secure links. **National Quantum Mission** (2023–31, ₹6,003 crore): 50–1,000 qubit computers. :: क्यूबिट: एक साथ 0 और 1 (सुपरपोज़िशन), जुड़े हुए (एंटैंगलमेंट)। राष्ट्रीय क्वांटम मिशन (2023–31)।
+@card 5G &amp; 6G | 5G और 6G
+- 1G analog voice → 2G digital/SMS → 3G data → 4G LTE all-IP → **5G** (launched in India 1 Oct 2022): ~1 ms latency, network slicing, massive IoT. **Bharat 6G Vision** (2023) targets 2030. :: 1G → 2G → 3G → 4G → **5G** (भारत 1 अक्टूबर 2022): ~1 ms विलंबता। **भारत 6G विज़न** (2030)।
+@card Semiconductors | सेमीकंडक्टर
+- **India Semiconductor Mission** (2021, ₹76,000 crore): Micron packaging (Sanand), Tata fab (Dholera). First "Made in India" chips (2025) incl. ISRO–SCL's **Vikram 3201** 32-bit processor. Moore's law: transistor count doubles about every two years. :: **भारत सेमीकंडक्टर मिशन** (2021)। पहली "मेड इन इंडिया" चिप (2025), **विक्रम 3201**। मूर का नियम।
+@endcards
+
+# =====================================================================
+@section B | Cyber Security | साइबर सुरक्षा
+@level 1
+- **[[CIA triad]]**, the three goals of security: **C**onfidentiality (only authorised people see data), **I**ntegrity (data isn't altered), **A**vailability (systems work when needed). :: **CIA त्रयी:** गोपनीयता, अखंडता, उपलब्धता।
+@table Cyber actor · साइबर एक्टर | Motive · उद्देश्य
+| **Cyber criminals** :: साइबर अपराधी | **Money / commercial gain**: bank hacks, phishing, ransomware, UPI fraud :: **आर्थिक लाभ** |
+| [[Hacktivist|Hacktivists]] :: हैक्टिविस्ट | Political or social cause: defacing websites, DDoS, leaks :: राजनीतिक/सामाजिक उद्देश्य |
+| State-sponsored / espionage ([[APT]]) :: राज्य-प्रायोजित / जासूसी | Steal secrets; long-term hidden access to govt/defence networks :: गोपनीय जानकारी चुराना |
+| Cyber terrorists :: साइबर आतंकवादी | Spread fear; attack critical infrastructure (power grid, dams) :: भय फैलाना, महत्वपूर्ण अवसंरचना पर हमला |
+| Insiders :: अंदरूनी | Employees misusing access (grudge, money) :: कर्मचारी द्वारा दुरुपयोग |
+| Script kiddies :: नौसिखिए | Amateurs using ready-made tools for thrill :: रोमांच हेतु तैयार टूल |
+@endtable
+@pyq 1
+@h Malware | मैलवेयर
+@table Type · प्रकार | How it works · कैसे काम करता है
+| Virus :: वायरस | Attaches to a host file; spreads when the file runs :: होस्ट फ़ाइल से जुड़कर |
+| Worm :: वर्म | **Self-replicates** across networks without a host :: बिना होस्ट स्वयं फैलता है |
+| Trojan :: ट्रोजन | Disguised as useful software; opens a backdoor :: उपयोगी सॉफ्टवेयर के भेष में |
+| [[Ransomware]] :: रैनसमवेयर | Encrypts data and demands ransom (WannaCry 2017; AIIMS Delhi 2022) :: डेटा एन्क्रिप्ट कर फिरौती |
+| Spyware / Keylogger :: स्पाइवेयर / कीलॉगर | Secretly records activity / keystrokes (Pegasus) :: गुप्त निगरानी |
+| Rootkit :: रूटकिट | Hides deep in the OS to keep control :: OS में छिपकर नियंत्रण |
+| Botnet :: बॉटनेट | Army of infected "zombie" devices (used for DDoS) :: संक्रमित उपकरणों की सेना |
+@endtable
+@h Attacks | हमले
+- [[Phishing]] (fake emails/sites), vishing (voice calls), smishing (SMS), spear-phishing (targeted), whaling (targets top executives). [[Social engineering]] = tricking people rather than machines. :: फ़िशिंग, विशिंग (कॉल), स्मिशिंग (SMS), स्पीयर-फ़िशिंग (लक्षित)। सोशल इंजीनियरिंग = मशीन नहीं, इंसान को धोखा।
+- [[DDoS]] (flooding a site with traffic) · SQL injection (malicious database queries) · man-in-the-middle (intercepting traffic on public Wi-Fi) · [[zero-day]] (unknown, unpatched flaw) · SIM swap · cryptojacking (secretly mining crypto on your device) · **"digital arrest"** scam (fake police/CBI video call demanding money). :: DDoS · SQL इंजेक्शन · मैन-इन-द-मिडिल · ज़ीरो-डे · सिम स्वैप · क्रिप्टोजैकिंग · **"डिजिटल अरेस्ट"** ठगी।
+@level 2
+@h Cryptography &amp; defences | क्रिप्टोग्राफ़ी और बचाव
+@table Tool · उपकरण | What it does · कार्य
+| [[Symmetric encryption]] :: सममित | One shared key encrypts and decrypts (AES). Fast. :: एक ही कुंजी |
+| [[Asymmetric encryption]] :: असममित | Public key encrypts, private key decrypts (RSA). Solves key sharing. :: सार्वजनिक व निजी कुंजी |
+| [[Hash function]] :: हैश | One-way fingerprint of data (SHA-256); any change alters the hash. Checks integrity; used in forensics ({{sec:vi-D}}) and blockchain. :: एकतरफ़ा "फ़िंगरप्रिंट" |
+| [[Digital signature]] :: डिजिटल हस्ताक्षर | Signed with the private key: proves authenticity, integrity and **non-repudiation**. Legal under the IT Act. :: प्रामाणिकता व अस्वीकार्यता |
+| PKI / digital certificate :: डिजिटल प्रमाणपत्र | Certifying Authorities (regulated by the Controller of Certifying Authorities) vouch for public keys. :: प्रमाणन प्राधिकरण |
+| SSL/TLS (HTTPS) :: HTTPS | Encrypts browser–website traffic (padlock icon). :: ब्राउज़र-वेबसाइट एन्क्रिप्शन |
+| [[End-to-end encryption]] :: एंड-टू-एंड | Only sender and receiver can read (WhatsApp). :: केवल भेजने वाला और पाने वाला |
+| Firewall, IDS/IPS :: फ़ायरवॉल | Filters traffic; detects/prevents intrusions. :: ट्रैफ़िक फ़िल्टर |
+| VPN :: VPN | Encrypted tunnel over a public network. :: एन्क्रिप्टेड सुरंग |
+| MFA, zero trust :: बहु-कारक | Password + OTP/biometric; "never trust, always verify". :: पासवर्ड + OTP |
+| Honeypot, sandbox :: हनीपॉट | Decoy system to trap attackers; isolated space to run suspicious files. :: नकली सिस्टम, अलग परीक्षण स्थान |
+@endtable
+@h Laws &amp; institutions | कानून एवं संस्थाएँ
+@table Section of [[IT Act 2000]] | Offence · अपराध
+| 43 | Damage to computer / data: civil compensation :: क्षतिपूर्ति |
+| 66 | Computer-related offences (hacking) :: हैकिंग |
+| 66C | Identity theft (passwords, OTP misuse) :: पहचान की चोरी |
+| 66D | Cheating by personation using computers :: छद्म रूप में धोखा |
+| 66E | Violation of privacy (private images) :: निजता का उल्लंघन |
+| **66F** | **Cyber terrorism: up to life imprisonment** :: **साइबर आतंकवाद: आजीवन तक** |
+| 67 / 67A / 67B | Obscene / sexually explicit / child sexual abuse material :: अश्लील सामग्री |
+| 69 / 69A | Interception &amp; decryption / **blocking websites and apps** :: अवरोधन / वेबसाइट ब्लॉक |
+| 70 / 70A / 70B | Protected systems / **NCIIPC** / **CERT-In** |
+| 79 | Safe harbour for intermediaries (if they follow due diligence) :: मध्यस्थों को सुरक्षा |
+@endtable
+- Section **66A** ("offensive messages") was struck down in *Shreya Singhal v. Union of India* (2015); 69A blocking was upheld. *K.S. Puttaswamy* (2017): **privacy is a fundamental right** (Art. 21). :: धारा **66A** श्रेया सिंघल (2015) में रद्द; 69A वैध। पुट्टस्वामी (2017): **निजता मौलिक अधिकार**।
+- **Other laws:** IT (Intermediary Guidelines &amp; Digital Media Ethics Code) Rules 2021 · **[[DPDP Act 2023]]** (consent-based processing, Data Protection Board, penalty up to ₹250 crore; Rules notified 2025) · Telecommunications Act 2023 · BNS 2023 lists organised cyber crime. :: **अन्य कानून:** IT नियम 2021 · **DPDP अधिनियम 2023** (सहमति आधारित, डेटा संरक्षण बोर्ड, ₹250 करोड़ तक दंड) · दूरसंचार अधिनियम 2023।
+@table Institution · संस्था | Role · भूमिका
+| [[CERT-In]] (2004, MeitY) | National agency for cyber incidents; incidents must be reported within **6 hours** (2022 directions) :: घटना **6 घंटे** में रिपोर्ट |
+| NCIIPC (under NTRO) | Protects critical information infrastructure (power, banking, telecom) :: महत्वपूर्ण सूचना अवसंरचना |
+| **[[I4C]]** (MHA, 2020) | Indian Cyber Crime Coordination Centre: portal **cybercrime.gov.in**, helpline **1930**, Sahyog portal, cyber commandos :: पोर्टल व हेल्पलाइन **1930** |
+| National Cyber Security Coordinator | Under NSCS (PMO) :: राष्ट्रीय सुरक्षा परिषद सचिवालय |
+| Cyber Swachhta Kendra | Botnet cleaning and malware analysis :: बॉटनेट सफ़ाई |
+@endtable
+@level 3
+@h Social media &amp; internal security | सोशल मीडिया और आंतरिक सुरक्षा
+@box pyq | PYQ concept · प्रश्न की अवधारणा
+- Social media in counter-insurgency: ✔ enables community policing through public participation · ✔ gives early warning by tracking grievance trends · ✘ does **not** remove the need for intelligence agencies; it only supplements them (answer: 1 and 2 only). :: ✔ जनभागीदारी से सामुदायिक पुलिसिंग · ✔ शिकायतों के रुझान से प्रारंभिक चेतावनी · ✘ खुफिया एजेंसियों की आवश्यकता समाप्त **नहीं** करता।
+@endbox
+@pyq 16
+- **Risks:** radicalisation and recruitment, fake news and deepfakes ({{sec:iii-C}}), coordination of riots, propaganda by hostile states, dark-web arms/drug markets, encrypted apps hindering investigation. :: **जोखिम:** कट्टरपंथ, फेक न्यूज़, डीपफेक, दंगों का समन्वय, दुष्प्रचार, डार्क वेब, एन्क्रिप्टेड ऐप।
+- **Tools:** [[OSINT]] (open-source intelligence), social media monitoring cells, Sahyog portal for takedowns (Sec 79(3)(b)), fact-check units, digital literacy. Policing tech overall: {{sec:vi-D}}. :: **उपकरण:** OSINT, सोशल मीडिया निगरानी सेल, सहयोग पोर्टल, फ़ैक्ट-चेक, डिजिटल साक्षरता।
+- **International:** Budapest Convention on Cybercrime (2001; India **not** a party) · UN Convention against Cybercrime (adopted Dec 2024; signing opened in Hanoi, 2025). :: **अंतरराष्ट्रीय:** बुडापेस्ट कन्वेंशन (भारत सदस्य **नहीं**) · संयुक्त राष्ट्र साइबर अपराध कन्वेंशन (2024)।
+
+# =====================================================================
+@section C | Artificial Intelligence | कृत्रिम बुद्धिमत्ता
+@level 1
+- **AI** = machines doing tasks that need human intelligence: learning, reasoning, perception, language. Term coined by **John McCarthy** (Dartmouth, 1956). The [[Turing test]] (1950) asks whether a machine's conversation can be told apart from a human's. :: **AI** = मानव-बुद्धि वाले कार्य करती मशीनें। शब्द **जॉन मैकार्थी** (1956)। ट्यूरिंग टेस्ट (1950)।
+- **Milestones:** Deep Blue beat Kasparov at chess (1997) · IBM Watson won *Jeopardy!* (2011) · AlphaGo beat Lee Sedol at Go (2016) · ChatGPT (Nov 2022) · AlphaFold solved protein structures (Nobel 2024). :: **पड़ाव:** डीप ब्लू (1997) · वॉटसन (2011) · अल्फ़ागो (2016) · ChatGPT (2022) · अल्फ़ाफ़ोल्ड (नोबेल 2024)।
+- **By capability:** Narrow AI (one task: today's AI) → General AI ([[AGI]], human-level, not yet) → Super AI (beyond humans, hypothetical). **By functionality:** reactive machines → limited memory → theory of mind → self-aware. :: **क्षमता से:** संकीर्ण AI → सामान्य AI (AGI) → सुपर AI। **कार्य से:** प्रतिक्रियाशील → सीमित स्मृति → थ्योरी ऑफ़ माइंड → आत्म-जागरूक।
+@level 2
+@h Intelligent agents: the PYQ concept | इंटेलिजेंट एजेंट
+- An [[intelligent agent]] perceives its environment through **sensors** and acts through **actuators**. A [[rational agent]] chooses the action that **maximises the expected performance measure**, given what it has perceived and knows. Specified with [[PEAS]]: Performance measure, Environment, Actuators, Sensors. :: इंटेलिजेंट एजेंट **सेंसर** से देखता, **एक्चुएटर** से कार्य करता है। [[rational agent|रेशनल एजेंट]] वह कार्य चुनता है जो **अपेक्षित प्रदर्शन माप को अधिकतम** करे। विवरण: PEAS।
+@pyq 4
+@table Agent type · एजेंट | Decides using · आधार | Example
+| Simple reflex | Current percept + condition–action rules :: वर्तमान स्थिति + नियम | Thermostat |
+| Model-based reflex | Internal model of the world :: दुनिया का आंतरिक मॉडल | Car tracking unseen vehicles |
+| Goal-based | Which actions reach the goal :: लक्ष्य तक कौन-से कार्य | Navigation app |
+| Utility-based | Which outcome is best (utility) :: सर्वोत्तम परिणाम | Ride-pricing, trading bot |
+| Learning agent | Improves from experience :: अनुभव से सुधार | Recommendation engines |
+@endtable
+- **Environment types:** fully vs partially observable · deterministic vs stochastic · static vs dynamic · discrete vs continuous · single vs multi-agent. Chess = fully observable, deterministic; driving = partially observable, stochastic, dynamic. :: **पर्यावरण:** पूर्ण/आंशिक प्रेक्षणीय · नियतात्मक/यादृच्छिक · स्थिर/गतिशील। शतरंज बनाम ड्राइविंग।
+@h Search &amp; reasoning | खोज और तर्क
+@table Method · विधि | Idea · विचार
+| BFS / DFS | Uninformed: explore level-by-level / deep first :: बिना जानकारी की खोज |
+| Uniform-cost | Expand cheapest path first (like [[Dijkstra's algorithm|Dijkstra]]) :: सबसे सस्ता पथ पहले |
+| [[Greedy search]] | Pick what *looks* closest to goal now (h(n)); fast but not optimal :: अभी सबसे अच्छा दिखने वाला; इष्टतम नहीं |
+| [[A* search]] | f(n) = g(n) cost so far + h(n) estimate; optimal with an admissible heuristic :: लागत + अनुमान; इष्टतम |
+| Hill climbing | Local search; can get stuck at local maxima :: स्थानीय उच्चतम पर अटक सकता है |
+| Genetic algorithm | Evolution-inspired: selection, crossover, mutation :: विकास से प्रेरित |
+| Minimax + alpha-beta | Two-player games; pruning skips useless branches :: खेलों हेतु |
+@endtable
+- **Knowledge &amp; logic:** propositional and first-order logic; **[[logical inference]]** = deriving new facts from rules. **Forward chaining** (data → conclusion) vs **backward chaining** (goal → evidence). **Expert systems** = knowledge base + inference engine (MYCIN for infections). **[[Fuzzy logic]]** = degrees of truth between 0 and 1 (washing machines, ACs; Lotfi Zadeh). :: **तर्क:** प्रस्तावात्मक व प्रथम-क्रम तर्क; **तार्किक निष्कर्ष** = नियमों से नए तथ्य। फ़ॉरवर्ड बनाम बैकवर्ड चेनिंग। विशेषज्ञ प्रणाली। **फ़ज़ी लॉजिक** = 0 और 1 के बीच सत्य की मात्रा।
+@h Machine learning | मशीन लर्निंग
+@table Type · प्रकार | Learns from · आधार | Examples
+| [[Supervised learning]] | **Labelled** data (input + correct answer) :: लेबल वाला डेटा | Spam filter, price prediction. Classification (category) vs regression (number) |
+| [[Unsupervised learning]] | **Unlabelled** data; finds patterns :: बिना लेबल, पैटर्न खोजना | Clustering customers (k-means), anomaly detection |
+| [[Reinforcement learning]] | **Rewards and penalties** from trial and error :: इनाम और दंड | AlphaGo, robots, self-driving |
+| Semi/self-supervised | Few labels / labels created from data itself :: स्वयं-लेबल | Training LLMs |
+@endtable
+- **Key terms:** training/validation/test data · [[overfitting]] (memorises training data, fails on new data) vs underfitting · features · accuracy, precision, recall, F1 · bias–variance trade-off. :: **मुख्य शब्द:** प्रशिक्षण/परीक्षण डेटा · ओवरफ़िटिंग (रट लेना, नए डेटा पर विफल) · सटीकता, प्रिसीज़न, रिकॉल।
+@level 3
+@h Deep learning &amp; generative AI | डीप लर्निंग और जनरेटिव AI
+- [[Artificial neural network]]: layers of "neurons" with weights, trained by **backpropagation** and **gradient descent**. Deep learning = many hidden layers. Perceptron (Rosenblatt, 1958) was the first. :: कृत्रिम न्यूरल नेटवर्क: भार वाली परतें, बैकप्रोपेगेशन से प्रशिक्षण। डीप लर्निंग = अनेक छिपी परतें।
+@table Architecture | Good at · उपयोग
+| CNN (convolutional) | Images, video, face recognition :: चित्र, चेहरा पहचान |
+| RNN / LSTM | Sequences, speech, time series :: अनुक्रम, वाणी |
+| [[Transformer]] (2017, "Attention Is All You Need") | Language; basis of [[large language model|LLMs]] (GPT, Gemini, Claude) :: भाषा; LLM का आधार |
+| [[GAN]] (Goodfellow, 2014) | Generator vs discriminator: realistic fakes ([[deepfake|deepfakes]]) :: नकली पर असली जैसी सामग्री |
+| Diffusion models | Image/video generation from noise :: चित्र निर्माण |
+@endtable
+- **GenAI vocabulary:** tokens, parameters, prompt, fine-tuning, [[hallucination]] (confident but false output), [[RAG]] (retrieval-augmented generation: grounding answers in documents), multimodal (text + image + audio), agentic AI (AI that plans and takes actions), small language models, edge AI. :: **GenAI शब्द:** टोकन, पैरामीटर, प्रॉम्प्ट, फ़ाइन-ट्यूनिंग, हैलुसिनेशन (आत्मविश्वासी पर गलत उत्तर), RAG, मल्टीमॉडल, एजेंटिक AI।
+- **NLP** (machine translation, sentiment analysis, speech-to-text: [[BHASHINI]]) and **computer vision** (object detection, OCR, [[facial recognition]] in policing {{sec:vi-D}}). :: **NLP** (अनुवाद, भावना विश्लेषण: भाषिणी) व **कंप्यूटर विज़न** (वस्तु पहचान, चेहरा पहचान)।
+@h Responsible AI &amp; governance | ज़िम्मेदार AI और शासन
+- **Concerns:** [[algorithmic bias]], [[explainable AI|black-box opacity]], privacy, accountability, deepfakes and misinformation, copyright, job displacement, autonomous weapons (LAWS), energy use ({{sec:iv-E}}). :: **चिंताएँ:** एल्गोरिथमिक पूर्वाग्रह, ब्लैक-बॉक्स, निजता, जवाबदेही, डीपफेक, कॉपीराइट, रोज़गार, स्वायत्त हथियार, ऊर्जा खपत।
+- **Global:** UNESCO Recommendation on AI Ethics (2021) · Bletchley Declaration (UK AI Safety Summit, 2023; India signed) · **EU AI Act** (2024): risk-based tiers (unacceptable, high, limited, minimal). :: **वैश्विक:** यूनेस्को सिफ़ारिश (2021) · ब्लेचली घोषणा (2023) · **EU AI अधिनियम** (2024): जोखिम-आधारित।
+- **India:** NITI Aayog National Strategy for AI (2018, "#AIforAll"; focus: health, agriculture, education, smart cities, mobility) · **IndiaAI Mission** (March 2024, ₹10,372 crore; pillars: compute (GPUs), foundation models, AIKosh datasets, applications, FutureSkills, startup finance, safe &amp; trusted AI) · IndiaAI Safety Institute · **[[BHASHINI]]** (AI translation in Indian languages) · **AI Impact Summit** (New Delhi, Feb 2026; first in the Global South). :: **भारत:** NITI राष्ट्रीय AI रणनीति (2018, "#AIforAll") · **इंडिया AI मिशन** (2024; GPU, फाउंडेशन मॉडल, AIKosh) · भाषिणी · **AI इम्पैक्ट समिट** (नई दिल्ली, फ़रवरी 2026)।
+
+# =====================================================================
+@section D | Robotics | रोबोटिक्स
+@level 1
+- Word "robot": Karel Čapek's play *R.U.R.* (1920). Joseph Engelberger, "father of robotics": **Unimate** (1961), first industrial robot. **Asimov's Three Laws** (1942): (1) don't harm a human; (2) obey humans unless that breaks law 1; (3) protect itself unless that breaks laws 1 or 2. :: "रोबोट" शब्द: कारेल चापेक (1920)। एंगेलबर्गर: पहला औद्योगिक रोबोट यूनिमेट (1961)। **असिमोव के तीन नियम** (1942)।
+@table Component · घटक | Role · भूमिका | Examples
+| Sensors :: सेंसर | Perceive :: अनुभव करना | Camera, [[LiDAR]], ultrasonic, IR, **IMU** (accelerometer + gyroscope), encoders (joint angle), force/torque |
+| Controller :: नियंत्रक | Decides ("brain") :: निर्णय | Microcontroller, computer |
+| [[Actuator|Actuators]] :: एक्चुएटर | Move the joints :: जोड़ों को चलाना | Electric (DC, servo, stepper motors), hydraulic (heavy loads), pneumatic (fast, light) |
+| [[End-effector]] :: एंड-इफ़ेक्टर | Does the work at the arm's tip :: कार्य करने वाला सिरा | Gripper, welding torch, surgical tool |
+| Power :: ऊर्जा | Energy supply :: | Batteries, mains |
+@endtable
+- **Joints:** revolute (rotary) and prismatic (sliding). [[Degrees of freedom]] (DOF) = number of independent movements; a human arm has ~7; 6 DOF are needed to place a tool at any position *and* orientation in 3-D. :: **जोड़:** घूर्णी व सरकने वाले। स्वतंत्रता की कोटियाँ (DOF) = स्वतंत्र गतियों की संख्या; मानव भुजा ~7; किसी भी स्थिति व दिशा हेतु 6 DOF।
+@level 2
+@h Robot arm configurations | रोबोटिक भुजा के प्रकार
+@table Type | Feature · विशेषता
+| Cartesian (gantry) | Three sliding axes (x, y, z); 3-D printers, CNC :: तीन सरकने वाले अक्ष |
+| Cylindrical / Spherical | Rotary base + sliding arm :: घूमता आधार |
+| **SCARA** | Selective Compliance Assembly Robot Arm: fast horizontal pick-and-place :: तेज़ पिक-एंड-प्लेस |
+| **Articulated** | All rotary joints like a human arm; most common industrial robot :: मानव भुजा जैसा, सबसे आम |
+| Delta (parallel) | Very fast, light picking (food, pharma packing) :: अति तेज़ |
+@endtable
+@h Kinematics &amp; the Jacobian: the PYQ concept | काइनेमेटिक्स और जैकोबियन
+- **[[Forward kinematics]]:** given joint angles → find where the end-effector is. **[[Inverse kinematics]]:** given the desired position → find joint angles (may have many or no solutions). Denavit–Hartenberg (DH) parameters describe the arm. :: **फॉरवर्ड काइनेमेटिक्स:** जोड़ों के कोण → एंड-इफ़ेक्टर की स्थिति। **इनवर्स:** वांछित स्थिति → कोण (कई या कोई हल नहीं)।
+- The **[[Jacobian matrix]]** relates **joint velocities to end-effector (Cartesian) linear and angular velocities**: ẋ = J(q)·q̇. Its transpose relates end-effector forces to joint torques: τ = Jᵀ·F. :: **जैकोबियन मैट्रिक्स** **जोड़ों के वेग को एंड-इफ़ेक्टर के रैखिक व कोणीय वेग** से जोड़ता है: ẋ = J·q̇। इसका ट्रांसपोज़ बल को टॉर्क से जोड़ता है।
+- Where **det(J) = 0** the robot is at a **[[singularity]]**: it loses a degree of freedom and some directions of motion become impossible. :: जहाँ **det(J) = 0**, रोबोट **सिंगुलैरिटी** पर है: एक स्वतंत्रता कोटि खो देता है।
+@pyq 27
+@h Path planning: the PYQ concept | पथ नियोजन
+@table Algorithm | Solves · हल करता है
+| **[[Dijkstra's algorithm|Dijkstra's]]** (1956) | **Shortest path** from one node to all others; non-negative weights → robot path planning, Google Maps :: **सबसे छोटा पथ** |
+| [[A* search|A*]] | Dijkstra + heuristic; faster goal-directed search :: डाइक्स्ट्रा + अनुमान |
+| Bellman–Ford | Shortest path even with negative weights :: ऋणात्मक भार सहित |
+| Floyd–Warshall | Shortest paths between **all pairs** of nodes :: सभी युग्मों के बीच |
+| Kruskal's, Prim's | **[[Minimum spanning tree]]**: cheapest way to connect all nodes, not a shortest path :: न्यूनतम विस्तारित वृक्ष |
+| RRT, PRM | Sampling-based planning in complex, high-DOF spaces :: नमूना-आधारित |
+| Potential field | Goal attracts, obstacles repel; can trap in local minima :: आकर्षण-प्रतिकर्षण |
+| D* | Re-plans quickly when the map changes :: बदलते नक्शे पर पुनः योजना |
+@endtable
+@pyq 18
+@level 3
+@h Control, mobile robots &amp; autonomy | नियंत्रण, गतिशील रोबोट और स्वायत्तता
+- **Open-loop** (no feedback, e.g., timed toaster) vs **closed-loop** (feedback from sensors). **[[PID controller]]**: Proportional (present error) + Integral (past error) + Derivative (rate of change); used in drones, cruise control, robot joints. :: **खुला-लूप** बनाम **बंद-लूप** (फ़ीडबैक)। **PID नियंत्रक:** आनुपातिक + समाकलन + अवकलन; ड्रोन, क्रूज़ कंट्रोल।
+- [[SLAM]] (Simultaneous Localisation and Mapping): a robot builds a map while working out its own position in it (self-driving cars, Mars rovers, robot vacuums). :: **SLAM:** रोबोट नक्शा बनाता है और साथ ही अपनी स्थिति जानता है।
+- **Self-driving levels (SAE 0–5):** 0 no automation → 2 partial (lane-keep + cruise) → 3 conditional → 4 high (geofenced robotaxi) → 5 full. :: **स्वचालित ड्राइविंग स्तर 0–5।**
+@table Robot type · प्रकार | Examples · उदाहरण
+| Industrial :: औद्योगिक | Welding and painting arms; [[cobot|cobots]] that work safely beside humans :: कोबोट |
+| Medical :: चिकित्सा | da Vinci surgical robot; India's **SSI Mantra** (indigenous surgical robot); exoskeletons for rehab :: स्वदेशी सर्जिकल रोबोट |
+| Defence &amp; police :: रक्षा व पुलिस | **Daksh** (DRDO, remotely operated bomb-disposal robot), UGVs, drones ({{sec:vi-D}}) :: दक्ष (बम निष्क्रिय) |
+| Space :: अंतरिक्ष | Pragyan rover (Chandrayaan-3), **Vyommitra** (ISRO half-humanoid for Gaganyaan), Canadarm :: प्रज्ञान, व्योममित्र |
+| Social &amp; service :: सामाजिक | **Bandicoot** (Genrobotics) sewer-cleaning robot to end manual scavenging; delivery robots; Sophia (humanoid) :: बैंडिकूट |
+| Swarm / soft / nano :: झुंड / मृदु / नैनो | Many simple robots cooperating; flexible grippers; [[nanorobot|nanorobots]] for medicine ({{sec:iii-E}}) :: |
+@endtable
+- **Issues:** job displacement, liability when robots cause harm, lethal autonomous weapons, privacy (camera-equipped robots), safety standards. :: **मुद्दे:** रोज़गार, दुर्घटना की ज़िम्मेदारी, स्वायत्त हथियार, निजता, सुरक्षा मानक।

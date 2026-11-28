@@ -1,0 +1,244 @@
+@unit iv | u4 | Conservation, Pollution &amp; Degradation, EIA | संरक्षण, पर्यावरण प्रदूषण और क्षरण, पर्यावरण प्रभाव का आकलन | PYQs: zero liquid discharge · eutrophication · degraded watershed · data centres &amp; climate · MoEFCC (EIA) :: शून्य तरल निर्वहन, सुपोषण, जलग्रहण, डेटा सेंटर, पर्यावरण मंत्रालय
+
+# =====================================================================
+@section A | Ecology Basics | पारिस्थितिकी के मूल तत्व
+@level 1
+- **Ecosystem** = living (biotic) + non-living (abiotic: light, water, soil, temperature) parts interacting. **Producers** (green plants) → **consumers** (herbivores, carnivores) → **decomposers** (bacteria, fungi) recycle nutrients. :: **पारितंत्र** = जैविक + अजैविक घटक। **उत्पादक** → **उपभोक्ता** → **अपघटक** (पोषक तत्वों का पुनर्चक्रण)।
+- **Food chain** (grass → deer → tiger) and **food web** (interlinked chains). Each step is a **trophic level**. :: **खाद्य शृंखला** व **खाद्य जाल**। हर कड़ी = **पोषी स्तर**।
+- **[[Ten percent law]]** (Lindeman, 1942): only ~10% of energy passes to the next trophic level; the rest is lost as heat. So food chains are short (4–5 levels). :: **10% नियम** (लिंडमैन): केवल ~10% ऊर्जा अगले स्तर तक; शेष ऊष्मा के रूप में नष्ट।
+@level 2
+- **Ecological pyramids:** pyramid of **energy is always upright**; pyramid of biomass can be inverted (ocean: phytoplankton less than zooplankton at a time); pyramid of numbers can be inverted (one tree, many insects). :: **पारिस्थितिक पिरामिड:** ऊर्जा का पिरामिड **सदैव सीधा**; जैवभार का समुद्र में उल्टा; संख्या का पेड़ में उल्टा।
+- **Biogeochemical cycles:** carbon, **nitrogen** (fixation by *Rhizobium*/lightning → nitrification → denitrification back to air), **phosphorus** (sedimentary: no atmospheric phase), water. :: **जैव-भू-रासायनिक चक्र:** कार्बन, **नाइट्रोजन** (स्थिरीकरण → नाइट्रीकरण → विनाइट्रीकरण), **फॉस्फोरस** (वायुमंडलीय चरण नहीं)।
+- **Ecological succession:** bare rock → lichens (pioneer species) → mosses → grasses → shrubs → forest (**climax community**). :: **पारिस्थितिक अनुक्रमण:** लाइकेन (अग्रणी) → ... → वन (**चरम समुदाय**)।
+@table Species type · प्रजाति प्रकार | Meaning · अर्थ | Example
+| [[Keystone species]] :: कीस्टोन | Small numbers, huge effect on the ecosystem :: कम संख्या, बड़ा प्रभाव | Tiger, sea otter, fig tree |
+| Flagship :: फ़्लैगशिप | Popular symbol that draws support :: जन-समर्थन हेतु प्रतीक | Tiger, giant panda |
+| Umbrella :: अम्ब्रेला | Protecting it protects many others :: इसके संरक्षण से अनेक का संरक्षण | Tiger, elephant |
+| [[Indicator species]] :: सूचक | Shows ecosystem health :: पारितंत्र स्वास्थ्य दर्शाती | **Lichens** (SO₂), frogs, stoneflies |
+| [[Invasive alien species]] :: आक्रामक विदेशी | Non-native, spreads and harms :: विदेशी, हानिकारक | *Lantana*, water hyacinth, *Prosopis juliflora*, *Parthenium* |
+@endtable
+@level 3
+- **Productivity:** GPP (total photosynthesis) − respiration = **NPP** (available to consumers). Highest NPP: tropical rainforests, coral reefs, estuaries; lowest: deserts, open ocean (per unit area). :: **उत्पादकता:** सकल − श्वसन = **शुद्ध प्राथमिक उत्पादकता**। सर्वाधिक: उष्णकटिबंधीय वन, प्रवाल भित्ति, ज्वारनदमुख।
+- **Ecotone** = transition zone between two ecosystems (mangroves between land and sea); it often has more species (**edge effect**). **Niche** = the functional role and needs of a species. :: **इकोटोन** = दो पारितंत्रों के बीच संक्रमण क्षेत्र (मैंग्रोव); अधिक प्रजातियाँ (**किनारा प्रभाव**)। **निकेत** = प्रजाति की भूमिका।
+- **[[Biomagnification]]:** non-biodegradable toxins (DDT, mercury) build up in concentration at each higher trophic level, so top predators (eagles, humans) are hit hardest. :: **जैव-आवर्धन:** अनिम्नीकरणीय विष (DDT, पारा) ऊपरी पोषी स्तरों पर अधिक सांद्र।
+
+# =====================================================================
+@section B | Biodiversity &amp; Conservation | जैव-विविधता एवं संरक्षण
+@level 1
+- **Biodiversity** at three levels: genetic, species, ecosystem. India has ~2.4% of the world's land but ~7–8% of recorded species; one of **17 megadiverse countries**. :: **जैव-विविधता** तीन स्तर: आनुवंशिक, प्रजाति, पारितंत्र। भारत: 2.4% भूमि, ~7–8% प्रजातियाँ; **17 महाविविध देशों** में।
+- **[[Biodiversity hotspot|Hotspots]]** (Norman Myers, 1988; 36 worldwide): India has 4: **Himalaya, Indo-Burma, Western Ghats &amp; Sri Lanka, Sundaland** (Nicobar Islands). :: **हॉटस्पॉट** (36): भारत में 4: **हिमालय, इंडो-बर्मा, पश्चिमी घाट व श्रीलंका, सुंडालैंड** (निकोबार)।
+- **Threats (HIPPO):** **H**abitat loss, **I**nvasive species, **P**ollution, human **P**opulation, **O**verharvesting, plus climate change. :: **खतरे (HIPPO):** आवास हानि, आक्रामक प्रजातियाँ, प्रदूषण, जनसंख्या, अति-दोहन, जलवायु परिवर्तन।
+@table Conservation · संरक्षण | Examples
+| **[[In-situ conservation]]** (in the natural habitat) :: स्व-स्थाने | National parks, wildlife sanctuaries, biosphere reserves, tiger reserves, conservation &amp; community reserves, sacred groves, Ramsar wetlands :: राष्ट्रीय उद्यान, अभयारण्य, जैवमंडल आरक्षित क्षेत्र |
+| **[[Ex-situ conservation]]** (outside it) :: बाह्य-स्थाने | Zoos, botanical gardens, seed banks (NBPGR Delhi; Svalbard Global Seed Vault), gene banks, cryopreservation, captive breeding (vultures, gharials) :: चिड़ियाघर, बीज बैंक, जीन बैंक |
+@endtable
+@level 2
+@h Protected areas in India | भारत के संरक्षित क्षेत्र
+@table Type · प्रकार | Key rule · मुख्य नियम
+| National park :: राष्ट्रीय उद्यान | No human rights/activity (grazing, collection) allowed; first: Hailey NP (1936), now **Jim Corbett** :: कोई मानवीय गतिविधि नहीं; पहला जिम कॉर्बेट |
+| Wildlife sanctuary :: वन्यजीव अभयारण्य | Some activities allowed (regulated) :: कुछ गतिविधियाँ अनुमत |
+| Conservation / Community reserve :: संरक्षण / सामुदायिक रिज़र्व | Added by the 2002 amendment; managed with local people :: 2002 संशोधन; स्थानीय भागीदारी |
+| [[Biosphere reserve]] :: जैवमंडल आरक्षित क्षेत्र | UNESCO MAB (1971) zoning: **core** (no activity), **buffer** (research, education), **transition** (settlements); India has 18 :: कोर, बफ़र, संक्रमण क्षेत्र; भारत में 18 |
+| Tiger reserve :: बाघ अभयारण्य | Under NTCA (Project Tiger 1973); ~58 reserves; 2022 census: **3,682** tigers (~75% of wild tigers) :: 2022 गणना: 3,682 बाघ |
+| [[Ramsar site]] :: रामसर स्थल | Wetlands of international importance (Ramsar Convention 1971, Iran); India's first: **Chilika, Keoladeo** (1981); India has 90+ :: पहले: चिलिका, केवलादेव |
+| [[Eco-sensitive zone]] :: पर्यावरण-संवेदनशील क्षेत्र | Buffer around protected areas (up to ~10 km); Western Ghats: Gadgil (2011) &amp; Kasturirangan (2013) reports :: संरक्षित क्षेत्रों के चारों ओर बफ़र |
+@endtable
+@h IUCN Red List | IUCN रेड लिस्ट
+- Categories (most to least threatened): **Extinct (EX) → Extinct in the Wild (EW) → Critically Endangered (CR) → Endangered (EN) → Vulnerable (VU)** → Near Threatened → Least Concern; plus Data Deficient. CR, EN and VU together = "threatened". India's CR examples: Great Indian Bustard, gharial, pygmy hog, white-backed vulture. :: श्रेणियाँ: **विलुप्त → वन में विलुप्त → गंभीर संकटग्रस्त → संकटग्रस्त → सुभेद्य** → निकट संकट → कम चिंता। भारत: गोडावण (GIB), घड़ियाल।
+@h Projects | परियोजनाएँ
+- Project Tiger (1973) · Project Elephant (1992) · Crocodile project (1975) · **Project Cheetah** (2022, cheetahs from Namibia and South Africa to **Kuno NP**, MP; first intercontinental large-carnivore translocation) · Project Dolphin (2020) · Great Indian Bustard breeding (Jaisalmer). :: प्रोजेक्ट टाइगर (1973) · हाथी (1992) · **प्रोजेक्ट चीता** (2022, **कूनो**, म.प्र.) · प्रोजेक्ट डॉल्फ़िन (2020)।
+@level 3
+- **Kunming-Montreal Global Biodiversity Framework** (2022, CBD COP15): 23 targets incl. **"30×30"**: protect 30% of land and ocean by 2030. :: **कुनमिंग-मॉन्ट्रियल ढाँचा** (2022): **"30×30"** = 2030 तक 30% भूमि व महासागर संरक्षित।
+- **Forest status (ISFR 2023, FSI):** forest + tree cover ≈ **25.17%** of India's area (forest cover ~21.8%). National Forest Policy 1988 target: **33%** under forest/tree cover. Green India Mission (NAPCC). :: **वन स्थिति (ISFR 2023):** वन + वृक्ष आवरण ≈ **25.17%**। लक्ष्य **33%** (वन नीति 1988)।
+- **Community conservation:** Chipko (1973, Uttarakhand), Appiko (Karnataka), Bishnois of Rajasthan (Amrita Devi, 1730), sacred groves, Forest Rights Act 2006 (recognises forest dwellers' rights). :: **सामुदायिक संरक्षण:** चिपको (1973), अप्पिको, बिश्नोई (अमृता देवी), पवित्र उपवन, वन अधिकार अधिनियम 2006।
+
+# =====================================================================
+@section C | Pollution | प्रदूषण
+@level 1
+- **Pollution** = unwanted change in air, water or soil that harms living beings. **Primary pollutants** are emitted directly (SO₂, CO, soot); **secondary** form in the air (ground-level ozone, acid rain, smog). Biodegradable (sewage) vs non-biodegradable (plastic, DDT, heavy metals). :: **प्रदूषण** = वायु, जल, मृदा में हानिकारक परिवर्तन। **प्राथमिक** (सीधे उत्सर्जित) बनाम **द्वितीयक** (वायु में बनते: ओज़ोन, अम्ल वर्षा)।
+@h Air pollution | वायु प्रदूषण
+- **[[AQI]]** (2014) uses 8 pollutants: PM10, **PM2.5**, NO₂, SO₂, CO, O₃, NH₃, Pb. PM2.5 (≤ 2.5 µm) reaches deep into the lungs and blood, the most harmful. Categories: Good 0–50 · Satisfactory 51–100 · Moderate 101–200 · Poor 201–300 · Very poor 301–400 · **Severe 401–500**. :: **AQI** (2014): 8 प्रदूषक। PM2.5 सबसे हानिकारक। श्रेणियाँ: अच्छा 0–50 … **गंभीर 401–500**।
+- **Sources:** vehicles, thermal power, industry, construction dust, **stubble burning**, firecrackers, household fuel (indoor air pollution → PM Ujjwala Yojana LPG, 2016). :: **स्रोत:** वाहन, ताप विद्युत, उद्योग, निर्माण धूल, **पराली दहन**, घरेलू ईंधन (उज्ज्वला योजना, 2016)।
+- **[[Acid rain]]:** SO₂ and NOx form sulphuric and nitric acids (pH below 5.6); corrodes buildings ("marble cancer" of the Taj Mahal), acidifies lakes, damages forests. :: **अम्ल वर्षा:** SO₂ व NOx से (pH 5.6 से कम); ताजमहल का "मार्बल कैंसर"।
+- **Smog:** classical/London (smoke + fog + SO₂, winter) vs **photochemical** (NOx + hydrocarbons + sunlight → ground-level ozone, PAN; summer afternoons). :: **स्मॉग:** पारंपरिक (धुआँ + कोहरा) बनाम **प्रकाश-रासायनिक** (NOx + हाइड्रोकार्बन + धूप → ओज़ोन, PAN)।
+@level 2
+@h Air pollution control | वायु प्रदूषण नियंत्रण
+@table Device / step · उपाय | Removes / does · कार्य
+| [[Electrostatic precipitator]] :: स्थिर-वैद्युत अवक्षेपक | Particulates from chimneys (~99%) :: कण |
+| Scrubber / **FGD** :: स्क्रबर / FGD | Gases like SO₂ (flue gas desulphurisation) :: SO₂ |
+| Cyclone separator, bag filter :: चक्रवात पृथक्कारी | Coarse dust :: मोटी धूल |
+| [[Catalytic converter]] :: उत्प्रेरक परिवर्तक | Platinum/palladium/rhodium convert CO, NOx, hydrocarbons into CO₂, N₂, H₂O; needs unleaded fuel :: वाहनों में CO, NOx को बदलना |
+| **BS-VI** fuel &amp; engines :: BS-VI | Nationwide from 1 April 2020, skipping BS-V :: 2020 से, BS-V छोड़कर |
+| **NCAP** (2019) :: राष्ट्रीय स्वच्छ वायु कार्यक्रम | 130 non-attainment cities; **40% PM10 cut by 2025-26** (vs 2017) :: 130 शहर; PM10 में 40% कमी |
+| **GRAP** :: GRAP | Graded Response Action Plan for Delhi-NCR, by the Commission for Air Quality Management (CAQM, 2021) :: दिल्ली-NCR हेतु क्रमिक कार्य योजना |
+| Stubble solutions :: पराली समाधान | Happy Seeder, **Pusa bio-decomposer**, ex-situ use in biomass power and 2G ethanol ({{sec:vii-C}}) :: हैप्पी सीडर, पूसा डीकंपोज़र |
+@endtable
+@note WHO 2021 guideline for annual PM2.5: 5 µg/m³; India's national standard: 40 µg/m³. :: WHO 2021: PM2.5 वार्षिक 5 µg/m³; भारत का मानक 40।
+@h Water pollution &amp; eutrophication: 2 PYQs | जल प्रदूषण और सुपोषण
+- **[[BOD]]** (biochemical oxygen demand): oxygen used by microbes to break down organic matter. **Higher BOD = more pollution.** **COD** = all chemically oxidisable matter (COD ≥ BOD). **DO** (dissolved oxygen): fish need roughly ≥ 4–5 mg/L. CPCB bathing-water criteria: BOD ≤ 3 mg/L, DO ≥ 5 mg/L, pH 6.5–8.5. :: **BOD:** कार्बनिक पदार्थ अपघटन में प्रयुक्त ऑक्सीजन; **अधिक BOD = अधिक प्रदूषण**। **COD** ≥ BOD। **DO:** मछलियों को ≥ 4–5 mg/L। स्नान मानक: BOD ≤ 3, DO ≥ 5।
+- **[[Eutrophication]]:** excess **nutrients, nitrogen and phosphorus** (fertiliser runoff, sewage, detergents) → **algal bloom** → algae die and decompose → BOD rises, DO falls → fish die, "dead zones". Human-caused = cultural eutrophication. Examples: Dal Lake, Hussain Sagar, Bellandur (foam). :: **सुपोषण:** अतिरिक्त **नाइट्रोजन व फॉस्फोरस** (उर्वरक, सीवेज, डिटर्जेंट) → **शैवाल प्रस्फुटन** → सड़न → BOD बढ़ता, DO घटता → मछलियाँ मरती हैं। उदाहरण: डल झील, बेलंदूर।
+@box pyq | Root cause vs symptom · मूल कारण बनाम लक्षण
+- **Root-cause fix = cut nutrient input at the source:** treat sewage (STPs), balanced fertiliser use, buffer strips and wetlands around lakes, phosphate-free detergents. Removing algae, aeration, raising dams or stocking low-oxygen-tolerant fish only treat **symptoms** (the wrong options in {{pyq:7}}). :: **मूल समाधान = स्रोत पर पोषक प्रवाह रोकना:** सीवेज उपचार, संतुलित उर्वरक, बफ़र पट्टी। शैवाल हटाना, वातन, बाँध ऊँचा करना केवल **लक्षण** का उपचार।
+@endbox
+@pyq 7
+@box pyq | Zero Liquid Discharge (ZLD) · शून्य तरल निर्वहन
+- In **[[zero liquid discharge]]**, all wastewater is treated (reverse osmosis, evaporators, crystallisers) and **reused inside the plant**; only dry salts remain. It conserves the environment by (1) **cutting fresh-water withdrawal** and (2) **stopping polluted effluent from reaching rivers and groundwater**. CPCB has pushed ZLD for distilleries, textiles, tanneries, pulp &amp; paper (also under Namami Gange). :: **ZLD** में सारा अपशिष्ट जल उपचारित कर **संयंत्र में ही पुनः उपयोग**; केवल शुष्क लवण बचते हैं। लाभ: (1) **ताज़े जल की निकासी कम**, (2) **प्रदूषित जल नदियों/भूजल में नहीं जाता**।
+@endbox
+@pyq 5
+- **Sewage treatment:** primary (physical settling) → secondary (biological: **activated sludge**, microbes eat organic matter) → tertiary (advanced: nutrient removal, disinfection). :: **सीवेज उपचार:** प्राथमिक (भौतिक) → द्वितीयक (जैविक: सक्रिय आपंक) → तृतीयक (पोषक निष्कासन)।
+- **Groundwater contaminants:** **arsenic** (Ganga–Brahmaputra plains: West Bengal, Bihar, Assam), **fluoride** (Rajasthan, Telangana: fluorosis), nitrate (blue baby syndrome), uranium (Punjab). Diseases: Minamata (mercury), itai-itai (cadmium). :: **भूजल प्रदूषक:** **आर्सेनिक** (गंगा मैदान), **फ्लोराइड** (राजस्थान), नाइट्रेट (ब्लू बेबी), यूरेनियम (पंजाब)। मिनामाता (पारा), इटाई-इटाई (कैडमियम)।
+- **Schemes:** **Namami Gange** (2014, NMCG) · Jal Jeevan Mission (2019, tap water to every rural home) · AMRUT 2.0 · Swachh Bharat. :: **योजनाएँ:** **नमामि गंगे** (2014) · जल जीवन मिशन (2019) · AMRUT 2.0।
+@level 3
+@h Other pollution | अन्य प्रदूषण
+@table Type · प्रकार | Key facts · मुख्य तथ्य
+| Noise :: ध्वनि | Noise Rules 2000. Day limits: industrial 75 dB, commercial 65, residential 55, **silence zone 50** (100 m around hospitals, courts, schools). Loudspeakers banned 10 pm–6 am. Above ~85 dB for long periods damages hearing :: शांत क्षेत्र 50 dB; रात 10–सुबह 6 लाउडस्पीकर प्रतिबंधित |
+| Thermal :: तापीय | Hot cooling water from power plants lowers DO and kills aquatic life :: गर्म जल से DO कम |
+| Radioactive :: रेडियोधर्मी | Chernobyl (1986), Fukushima (2011); nuclear waste ({{sec:vii-B}}) :: चेर्नोबिल, फ़ुकुशिमा |
+| Marine &amp; plastic :: समुद्री | [[Microplastics]] (&lt; 5 mm) in fish and salt; Great Pacific Garbage Patch; oil spills (cleaned by bioremediation) :: सूक्ष्म-प्लास्टिक; तेल रिसाव |
+| Light :: प्रकाश | Disturbs wildlife (sea turtles), sleep, astronomy :: वन्यजीव, नींद पर असर |
+| Soil :: मृदा | Pesticide residues, heavy metals, salinity, e-waste leaching ({{sec:iv-F}}) :: कीटनाशक, भारी धातुएँ |
+@endtable
+- **[[Coral bleaching]]:** warmer water makes corals expel their symbiotic algae (zooxanthellae) and turn white; plus **ocean acidification** from absorbed CO₂. Indian reefs: Gulf of Mannar, Gulf of Kutch, Lakshadweep, Andaman &amp; Nicobar. :: **प्रवाल विरंजन:** गर्म जल में प्रवाल सहजीवी शैवाल त्याग देते हैं; साथ में **महासागरीय अम्लीकरण**। भारत: मन्नार की खाड़ी, कच्छ, लक्षद्वीप, अंडमान।
+
+# =====================================================================
+@section D | Environmental Laws, Institutions &amp; Conventions | पर्यावरण कानून, संस्थाएँ और संधियाँ
+@level 1
+- **Constitution:** **Art. 48A** (DPSP: State shall protect the environment) and **Art. 51A(g)** (fundamental duty of citizens), both added by the **42nd Amendment (1976)**, which also moved forests and wildlife to the Concurrent List. Courts read the right to a clean environment into **Art. 21**. :: **संविधान:** **अनुच्छेद 48A** (नीति निदेशक) व **51A(g)** (मौलिक कर्तव्य), **42वाँ संशोधन (1976)**; वन व वन्यजीव समवर्ती सूची में। स्वच्छ पर्यावरण का अधिकार **अनु. 21** में।
+@table Law · कानून | Year | Key point · मुख्य बिंदु
+| Wildlife (Protection) Act :: वन्यजीव संरक्षण | 1972 | Protected areas, schedules (reduced to 4 in 2022) :: अनुसूचियाँ 2022 में 4 |
+| Water Act :: जल अधिनियम | 1974 | Created **CPCB** and SPCBs :: CPCB बना |
+| Forest (Conservation) Act → Van (Sanrakshan Evam Samvardhan) Adhiniyam :: वन संरक्षण | 1980 / 2023 | Forest land diversion needs Centre's approval :: वन भूमि परिवर्तन हेतु केंद्र की अनुमति |
+| Air Act :: वायु अधिनियम | 1981 | Air quality control by the pollution control boards :: |
+| **Environment (Protection) Act** :: पर्यावरण संरक्षण | **1986** | "Umbrella law" after Bhopal (1984); basis of EIA, waste rules, GM rules, CRZ :: "छत्र कानून"; EIA का आधार |
+| Biological Diversity Act :: जैव-विविधता | 2002 (amended 2023) | NBA (Chennai), State Biodiversity Boards, Biodiversity Management Committees; access &amp; benefit-sharing :: NBA, लाभ-साझेदारी |
+| Forest Rights Act :: वन अधिकार | 2006 | Rights of forest dwellers and tribals :: वनवासियों के अधिकार |
+| National Green Tribunal Act :: NGT अधिनियम | 2010 | Specialised environment court (institutions below) :: विशेष पर्यावरण न्यायालय |
+| Compensatory Afforestation Fund Act :: CAMPA | 2016 | Money from forest diversion used for afforestation :: क्षतिपूरक वनीकरण |
+@endtable
+@level 2
+@h Institutions | संस्थाएँ
+- **MoEFCC** (nodal ministry; EIA, GM approval via GEAC) · **CPCB** (1974; pollution standards, AQI) · **[[NGT]]** (2010; principal bench Delhi + zonal benches; aims to decide in 6 months; applies the polluter-pays principle; appeals go to the Supreme Court) · NTCA (tigers, 2006) · WCCB (wildlife crime, 2007) · NBA · **FSI** (Dehradun; India State of Forest Report every 2 years) · CAQM (Delhi-NCR air, 2021). :: **MoEFCC** · **CPCB** (1974) · **NGT** (2010; 6 माह में निर्णय का लक्ष्य; अपील सुप्रीम कोर्ट) · NTCA · WCCB · NBA · **FSI** (देहरादून) · CAQM।
+@h Principles from court judgments | न्यायालयों के सिद्धांत
+@table Principle · सिद्धांत | Case · मामला
+| Absolute liability (stricter than strict liability) :: पूर्ण दायित्व | **M.C. Mehta v. UoI** (1987, Oleum gas leak, Delhi) |
+| [[Polluter pays principle]] :: प्रदूषक भुगतान करे | Indian Council for Enviro-Legal Action (1996) |
+| [[Precautionary principle]] &amp; sustainable development :: सावधानी सिद्धांत | **Vellore Citizens' Welfare Forum** (1996) |
+| [[Public trust doctrine]] :: लोक न्यास सिद्धांत | M.C. Mehta v. Kamal Nath (1997): the State holds natural resources in trust for the public |
+| "Forest" = dictionary meaning, any ownership :: वन की परिभाषा | T.N. Godavarman (1996) |
+| Right against adverse effects of climate change (Art. 14 &amp; 21) :: जलवायु परिवर्तन से सुरक्षा का अधिकार | M.K. Ranjitsinh v. UoI (2024, Great Indian Bustard) |
+@endtable
+@level 3
+@h International conventions | अंतरराष्ट्रीय संधियाँ
+@table Convention · संधि | Year | Deals with · विषय
+| Ramsar :: रामसर | 1971 | Wetlands (signed in Ramsar, Iran) :: आर्द्रभूमि |
+| Stockholm Conference (UNCHE) :: स्टॉकहोम | 1972 | First UN environment conference; **UNEP** created; 5 June = World Environment Day :: UNEP बना |
+| [[CITES]] :: CITES | 1973 | International trade in endangered wildlife :: संकटग्रस्त वन्यजीवों का व्यापार |
+| CMS (Bonn) :: बॉन | 1979 | Migratory species :: प्रवासी प्रजातियाँ |
+| Vienna Convention / **Montreal Protocol** :: वियना / मॉन्ट्रियल | 1985 / 1987 | Ozone layer ({{sec:iv-E}}) :: ओज़ोन परत |
+| Basel :: बेसल | 1989 | Cross-border movement of hazardous waste :: खतरनाक अपशिष्ट |
+| **Rio Earth Summit** :: रियो पृथ्वी सम्मेलन | 1992 | **UNFCCC, CBD**, Agenda 21, forest principles; UNCCD followed (1994) :: UNFCCC, CBD |
+| Kyoto Protocol :: क्योटो | 1997 | Binding cuts for developed countries (in force 2005) :: विकसित देशों हेतु बाध्यकारी |
+| Rotterdam / Stockholm (POPs) :: रॉटरडैम / स्टॉकहोम | 1998 / 2001 | Prior informed consent for hazardous chemicals / persistent organic pollutants :: |
+| Cartagena / Nagoya :: कार्टाजेना / नागोया | 2000 / 2010 | GM biosafety / access &amp; benefit-sharing ({{sec:iii-F}}) :: |
+| Minamata :: मिनामाता | 2013 | Mercury :: पारा |
+| **Paris Agreement** :: पेरिस समझौता | 2015 | Climate ({{sec:iv-E}}) :: जलवायु |
+| Kunming-Montreal GBF :: | 2022 | "30×30" biodiversity targets :: |
+| **High Seas Treaty (BBNJ)** :: उच्च सागर संधि | 2023 (in force Jan 2026) | Marine biodiversity beyond national jurisdiction :: राष्ट्रीय क्षेत्राधिकार से परे समुद्री जैव-विविधता |
+@endtable
+- Global plastics treaty: negotiations (INC-5, Busan 2024; Geneva 2025) ended without agreement. :: वैश्विक प्लास्टिक संधि: वार्ताएँ (2024, 2025) बिना समझौते के।
+
+# =====================================================================
+@section E | Climate Change &amp; Global Environmental Issues | जलवायु परिवर्तन और वैश्विक पर्यावरणीय मुद्दे
+@level 1
+- **[[Greenhouse effect]]:** gases trap outgoing heat (natural and necessary; without it Earth would be ~−18 °C). Extra GHGs from humans cause **global warming**: ~1.1 °C above pre-industrial (IPCC AR6). :: **ग्रीनहाउस प्रभाव:** गैसें बाहर जाती ऊष्मा रोकती हैं (प्राकृतिक; इसके बिना पृथ्वी ~−18 °C)। मानवजनित वृद्धि से **वैश्विक तापन** ~1.1 °C।
+@table Gas · गैस | Main source · स्रोत | Warming power ([[GWP]], 100 yr)
+| CO₂ | Fossil fuels, deforestation :: जीवाश्म ईंधन | 1 (reference); largest share |
+| Methane (CH₄) :: मीथेन | Paddy fields, livestock, landfills, gas leaks :: धान, पशुधन, लैंडफ़िल | ~28 |
+| Nitrous oxide (N₂O) :: नाइट्रस ऑक्साइड | Fertilisers :: उर्वरक | ~265 |
+| HFCs :: HFC | ACs, refrigerators :: AC, फ्रिज | Hundreds to thousands |
+| SF₆ :: SF₆ | Electrical switchgear :: विद्युत उपकरण | ~23,500 (highest) |
+@endtable
+- CO₂ in air has crossed ~420 ppm (pre-industrial ~280). **IPCC** (1988, WMO + UNEP) assesses climate science; AR6 (2021–23) says 1.5 °C is likely to be crossed in the early 2030s. :: वायु में CO₂ ~420 ppm (पूर्व-औद्योगिक ~280)। **IPCC** (1988)।
+@level 2
+@h Data centres, crypto &amp; the climate: the PYQ concept | डेटा सेंटर, क्रिप्टो और जलवायु
+@box pyq | PYQ · प्रश्न
+- Large data centres and cryptocurrency mining consume huge amounts of electricity (much of it fossil-based), so they are most closely linked to **carbon footprint and climate change**; also heavy water use for cooling and e-waste. Bitcoin uses energy-hungry **Proof-of-Work**; Ethereum moved to **Proof-of-Stake** (2022, ~99.9% less energy). Fixes: renewable-powered "green" data centres, liquid cooling, efficiency (PUE). Not desertification, ozone depletion or acid rain. :: डेटा सेंटर व क्रिप्टो माइनिंग भारी बिजली खपत करते हैं, इसलिए **कार्बन फुटप्रिंट व जलवायु परिवर्तन** से जुड़े; शीतलन हेतु जल, ई-कचरा। समाधान: नवीकरणीय ऊर्जा से चलने वाले हरित डेटा सेंटर।
+@endbox
+@pyq 15
+@h Climate negotiations | जलवायु वार्ताएँ
+@table Milestone · पड़ाव | Key outcome · परिणाम
+| UNFCCC (1992) | Framework; principle of **[[CBDR-RC]]** (common but differentiated responsibilities) :: साझा पर विभेदित ज़िम्मेदारी |
+| Kyoto Protocol (1997) | Binding targets for developed (Annex I) countries; carbon markets (CDM) :: विकसित देशों हेतु बाध्यकारी |
+| **Paris Agreement (2015)** | Keep warming **well below 2 °C, pursue 1.5 °C**; every country submits **NDCs** every 5 years :: 2 °C से नीचे, 1.5 °C का प्रयास; NDC |
+| COP26 Glasgow (2021) | India's **Panchamrit**; "phase down" coal :: पंचामृत |
+| COP27 Sharm el-Sheikh (2022) | **Loss &amp; damage fund** agreed (operationalised at COP28 Dubai, 2023) :: हानि व क्षति कोष |
+| COP29 Baku (2024) | New climate finance goal (NCQG): **$300 billion/year by 2035** for developing countries :: $300 अरब/वर्ष |
+| COP30 Belém, Brazil (Nov 2025) | Held in the Amazon; focus on forests, adaptation, NDC 3.0 :: अमेज़न में |
+| COP31 Antalya, Türkiye (Nov 2026) | Check outcomes in current affairs :: परिणाम करेंट अफ़ेयर्स में देखें |
+@endtable
+@box ca | India's commitments · भारत की प्रतिबद्धताएँ
+- **Panchamrit** &amp; updated NDC (2022): emission intensity of GDP down **45% by 2030** (vs 2005) · **50% of installed power capacity from non-fossil sources by 2030** (achieved in **2025**, five years early) · 500 GW non-fossil capacity · extra carbon sink of 2.5–3 billion tonnes CO₂e through forests · **net zero by 2070**. :: **पंचामृत** व NDC: उत्सर्जन तीव्रता **45% कम** (2030) · **50% गैर-जीवाश्म क्षमता** (**2025** में प्राप्त) · 500 GW · **2070 तक नेट ज़ीरो**।
+- **NAPCC** (2008), 8 missions: Solar · Enhanced Energy Efficiency · Sustainable Habitat · Water · Himalayan Ecosystem · Green India · Sustainable Agriculture · Strategic Knowledge. Mission **[[LiFE]]** (Lifestyle for Environment, 2022) · **Green Credit Programme** (2023) · **Carbon Credit Trading Scheme** (2023). :: **NAPCC** (2008) के 8 मिशन। मिशन **LiFE** (2022) · ग्रीन क्रेडिट कार्यक्रम (2023) · कार्बन क्रेडिट ट्रेडिंग योजना (2023)।
+- India is the 3rd-largest total emitter, but per-capita emissions (~2 t CO₂) are well below the world average. :: भारत कुल उत्सर्जन में तीसरा, पर प्रति व्यक्ति उत्सर्जन विश्व औसत से बहुत कम।
+@endbox
+@level 3
+@h Ozone layer | ओज़ोन परत
+- Stratospheric ozone (~15–35 km) absorbs harmful UV-B. **Ozone-depleting substances:** CFCs, halons, carbon tetrachloride, methyl bromide; a single chlorine atom can destroy thousands of ozone molecules. The **Antarctic ozone hole** forms in spring (Sept–Oct) on polar stratospheric clouds. Measured in Dobson units. :: समतापमंडलीय ओज़ोन (~15–35 किमी) UV-B रोकती है। **ODS:** CFC, हैलोन। **अंटार्कटिक ओज़ोन छिद्र** वसंत (सितं–अक्टू) में।
+- **Montreal Protocol (1987)**: the most successful treaty, universally ratified; ozone expected to recover around 2066 over Antarctica. **Kigali Amendment (2016)** phases down **HFCs** (ozone-safe but strong greenhouse gases): India freezes in 2028 and cuts 85% by 2047. India Cooling Action Plan (2019). World Ozone Day: 16 Sept. Ground-level ozone, by contrast, is a harmful pollutant. :: **मॉन्ट्रियल प्रोटोकॉल (1987)**: सबसे सफल संधि। **किगाली संशोधन (2016)**: **HFC** में कमी; भारत 2028 में स्थिर, 2047 तक 85% कमी। धरातलीय ओज़ोन हानिकारक प्रदूषक।
+@h Carbon markets &amp; finance | कार्बन बाज़ार और वित्त
+- **[[Carbon credit]]**: 1 credit = 1 tonne CO₂e avoided or removed; traded under Article 6 of Paris and India's CCTS. **[[Carbon footprint]]** = total GHG emissions caused by a person, product or activity. **Carbon sinks:** forests, oceans, **blue carbon** (mangroves, seagrass, salt marshes). **CCUS** = carbon capture, utilisation &amp; storage. :: **कार्बन क्रेडिट** = 1 टन CO₂e। **कार्बन फुटप्रिंट** = कुल उत्सर्जन। **ब्लू कार्बन** (मैंग्रोव, समुद्री घास)। **CCUS**।
+- **EU's [[CBAM]]** (Carbon Border Adjustment Mechanism): charges imports of steel, aluminium, cement, fertilisers etc. for their embedded carbon; definitive phase from **1 Jan 2026**. Hits Indian exporters; India calls it a trade barrier. :: **EU का CBAM:** आयातित इस्पात, एल्युमिनियम आदि पर उनके कार्बन हेतु शुल्क; **1 जनवरी 2026** से निश्चित चरण। भारतीय निर्यात प्रभावित।
+- **Impacts on India:** glacier retreat (Himalayas), heatwaves, erratic monsoon, sea-level rise (Sundarbans, Mumbai), cyclone intensification, crop yield loss. **Mitigation** (cut emissions) vs **adaptation** (cope with impacts: heat action plans, climate-resilient crops). :: **भारत पर प्रभाव:** हिमनद पीछे हटना, लू, अनियमित मानसून, समुद्र-स्तर वृद्धि, चक्रवात। **शमन** बनाम **अनुकूलन**।
+
+# =====================================================================
+@section F | Land, Water Management &amp; Waste | भूमि, जल प्रबंधन और अपशिष्ट
+@level 1
+- **Land degradation:** soil erosion by water (sheet, rill, gully) and wind, salinity and waterlogging from over-irrigation, deforestation, overgrazing, mining. **[[Desertification]]** = land degradation in dry areas (UNCCD, 1994). About 30% of India's land is degraded; target: **restore 26 million ha by 2030**. :: **भूमि क्षरण:** जल व वायु अपरदन, लवणता, जलभराव, वनोन्मूलन। **मरुस्थलीकरण** = शुष्क क्षेत्रों में क्षरण। भारत की ~30% भूमि क्षरित; **2030 तक 2.6 करोड़ हेक्टेयर बहाली**।
+- **Soil conservation:** contour ploughing, terracing, strip cropping, shelter belts, mulching, check dams, afforestation. Soil Health Card (2015). :: **मृदा संरक्षण:** समोच्च जुताई, सीढ़ीदार खेत, पट्टीदार खेती, आश्रय पट्टी, मल्चिंग।
+@level 2
+@h Watershed management: the PYQ concept | जलग्रहण प्रबंधन
+- A **watershed** is the land area draining into one stream or river. **[[Integrated watershed management]]** treats it as one unit from **ridge to valley**: upper slopes (afforestation, contour trenches) → middle (bunds, check dams, percolation tanks) → valley (farm ponds, wetlands), plus livelihood support and community participation. :: **जलग्रहण क्षेत्र** = एक धारा में जल बहाने वाला क्षेत्र। **एकीकृत जलग्रहण प्रबंधन:** **रिज से घाटी** तक एक इकाई: ऊपरी ढाल (वनीकरण) → मध्य (चेक डैम) → घाटी (तालाब, आर्द्रभूमि) + सामुदायिक भागीदारी।
+@box pyq | Degraded watershed with pollution AND low flow · प्रदूषण और कम प्रवाह वाला क्षरित जलग्रहण
+- Pick the option that fixes **both** problems at once: **control pollution at its source + increase infiltration and recharge** (vegetation cover, check dams, restored wetlands and riparian buffers that also filter pollutants), with the community involved. Options that address only one problem (only a new dam, only treatment) are weaker. :: वह विकल्प चुनें जो **दोनों** समस्याएँ एक साथ हल करे: **स्रोत पर प्रदूषण नियंत्रण + पुनर्भरण बढ़ाना** (वनस्पति, चेक डैम, आर्द्रभूमि जो प्रदूषक भी छानती हैं), सामुदायिक भागीदारी सहित।
+@endbox
+@pyq 17
+- **Schemes &amp; models:** WDC-PMKSY 2.0 (watershed development) · Atal Bhujal Yojana (groundwater, 2019) · Jal Shakti Abhiyan "Catch the Rain" · Mission Amrit Sarovar (75 ponds per district, 2022) · model villages **Ralegan Siddhi** (Anna Hazare) and **Hiware Bazar**. :: **योजनाएँ:** WDC-PMKSY 2.0 · अटल भूजल योजना · "कैच द रेन" · मिशन अमृत सरोवर · आदर्श गाँव **रालेगण सिद्धि**, **हिवरे बाज़ार**।
+@h Waste management | अपशिष्ट प्रबंधन
+@table Waste · अपशिष्ट | Rules / key facts · नियम / तथ्य
+| Municipal solid waste :: नगरीय ठोस | SWM Rules 2016: segregation at source (wet/dry); Swachh Bharat Mission-Urban 2.0; Swachh Survekshan (Indore repeatedly cleanest) :: स्रोत पर पृथक्करण |
+| Plastic :: प्लास्टिक | PWM Rules 2016; **single-use plastic ban from 1 July 2022** (19 items); carry bags ≥ 120 microns; **[[Extended producer responsibility]]** (EPR) :: **1 जुलाई 2022 से एकल-उपयोग प्लास्टिक प्रतिबंध** |
+| E-waste :: ई-कचरा | **E-Waste Rules 2022** (EPR-based); India is the 3rd-largest e-waste generator (after China, USA); toxic lead, mercury, cadmium :: तीसरा सबसे बड़ा उत्पादक |
+| Biomedical :: जैव-चिकित्सीय | BMW Rules 2016 colour codes: **yellow** (anatomical, incineration) · **red** (contaminated recyclable plastics) · **white** (sharps) · **blue** (glass) :: पीला, लाल, सफ़ेद, नीला |
+| Hazardous, battery, C&amp;D :: खतरनाक, बैटरी, निर्माण | Hazardous Waste Rules 2016; Battery Waste Rules 2022; Construction &amp; Demolition Waste Rules 2016 :: |
+@endtable
+- **Methods:** sanitary landfill · incineration / waste-to-energy · composting &amp; vermicomposting · biomethanation (biogas) · pyrolysis · plasma gasification. **Hierarchy:** refuse → reduce → reuse → repurpose → recycle → recover energy → dispose (last resort). :: **विधियाँ:** लैंडफ़िल · भस्मीकरण · कम्पोस्टिंग · बायोमीथेनेशन · पायरोलिसिस। **क्रम:** मना करें → कम करें → पुनः उपयोग → पुनर्प्रयोजन → पुनर्चक्रण → ऊर्जा → निपटान।
+@level 3
+- **[[Circular economy]]:** design out waste, keep materials in use (repair, refurbish, recycle) instead of "take–make–dispose". Tools: EPR, deposit-refund, eco-design, industrial symbiosis (one industry's waste = another's input). :: **चक्रीय अर्थव्यवस्था:** "लो-बनाओ-फेंको" के बजाय सामग्री को उपयोग में बनाए रखना। उपकरण: EPR, जमा-वापसी, औद्योगिक सहजीविता।
+- **Water security:** India has ~18% of the world's people but ~4% of its fresh water; per-capita availability is falling towards "water stress" (&lt; 1,700 m³/yr). Solutions: micro-irrigation ("per drop more crop"), rainwater harvesting, wastewater reuse (ZLD, {{sec:iv-C}}), inter-basin linking (Ken–Betwa). :: **जल सुरक्षा:** विश्व की ~18% जनसंख्या, ~4% ताज़ा जल; प्रति व्यक्ति उपलब्धता घट रही। समाधान: सूक्ष्म सिंचाई, वर्षा जल संचयन, अपशिष्ट जल पुनः उपयोग, नदी जोड़ो (केन–बेतवा)।
+
+# =====================================================================
+@section G | EIA &amp; Sustainable Development | पर्यावरण प्रभाव आकलन और सतत विकास
+@level 1
+- **[[Environmental Impact Assessment]] (EIA)** = study of a proposed project's likely environmental and social effects **before** it is approved, so that harm can be avoided, reduced or compensated. :: **पर्यावरण प्रभाव आकलन (EIA)** = किसी परियोजना के संभावित पर्यावरणीय व सामाजिक प्रभावों का **स्वीकृति से पहले** अध्ययन, ताकि हानि टाली, कम या क्षतिपूरित की जा सके।
+- **History:** USA's NEPA (1969) was the first EIA law. India: river-valley projects (1976–77) → first **EIA Notification 1994** → replaced by **EIA Notification 2006**, issued by **MoEFCC** under the **Environment (Protection) Act 1986**. :: **इतिहास:** अमेरिका का NEPA (1969) पहला। भारत: पहली **EIA अधिसूचना 1994** → **EIA अधिसूचना 2006**, **MoEFCC** द्वारा, **पर्यावरण संरक्षण अधिनियम 1986** के अंतर्गत।
+@pyq 23
+@level 2
+@h Categories &amp; who clears them | श्रेणियाँ और स्वीकृति
+@table Category · श्रेणी | Appraised by · मूल्यांकन | Clearance by · स्वीकृति
+| **A** (large projects, or within 10 km of protected areas/interstate borders) :: बड़ी परियोजनाएँ | Expert Appraisal Committee (EAC) :: विशेषज्ञ समिति | **MoEFCC** (Centre) :: केंद्र |
+| **B1** (needs full EIA report) :: B1 | State EAC (SEAC) :: राज्य समिति | **SEIAA** (State) :: राज्य प्राधिकरण |
+| **B2** (no EIA report needed) :: B2 | SEAC :: | SEIAA :: |
+@endtable
+@box trick | EIA stages: "S S P A D M" · EIA के चरण
+- **S**creening (is EIA needed? which category?) → **S**coping (which impacts to study; Terms of Reference) → **P**ublic consultation (public hearing by the SPCB + written comments) → **A**ppraisal (EAC/SEAC scrutiny) → **D**ecision (grant/reject Environmental Clearance with conditions) → **M**onitoring (post-clearance compliance reports). :: **स्क्रीनिंग** → **स्कोपिंग** (संदर्भ शर्तें) → **जन-परामर्श** (SPCB द्वारा जन-सुनवाई) → **मूल्यांकन** → **निर्णय** (पर्यावरण मंज़ूरी) → **निगरानी**।
+@endbox
+- **An EIA report contains:** project description · **baseline** environmental data (air, water, soil, noise, biodiversity, socio-economic) · impact prediction · **alternatives** (site, technology, "no project") · **Environment Management Plan (EMP)** with mitigation · risk assessment &amp; disaster plan · cost–benefit analysis. :: **EIA रिपोर्ट में:** परियोजना विवरण · **आधार-रेखा** डेटा · प्रभाव पूर्वानुमान · **विकल्प** · **पर्यावरण प्रबंधन योजना (EMP)** · जोखिम आकलन · लागत-लाभ।
+- **PARIVESH** portal (2018): single-window online system for environment, forest, wildlife and CRZ clearances. CRZ Notification 2019 regulates coastal construction. :: **परिवेश** पोर्टल (2018): पर्यावरण, वन, वन्यजीव, CRZ मंज़ूरी हेतु एकल खिड़की।
+@level 3
+@h Weaknesses &amp; reforms | कमियाँ और सुधार
+- **Problems:** poor or copied reports; consultants paid by the project proponent (conflict of interest); weak or rushed public hearings; **post-facto (ex-post) clearances** for projects already built; many exemptions; weak monitoring; no **cumulative** impact study for many projects in one region. :: **समस्याएँ:** घटिया/नकल रिपोर्ट; प्रस्तावक से भुगतान पाने वाले सलाहकार; कमज़ोर जन-सुनवाई; **कार्योत्तर मंज़ूरी**; अनेक छूट; कमज़ोर निगरानी; **संचयी** प्रभाव अध्ययन का अभाव।
+- **Draft EIA 2020 controversy:** post-facto approval, shorter public-hearing notice (30 → 20 days), more projects exempted from public consultation, yearly instead of half-yearly compliance reports. :: **प्रारूप EIA 2020 विवाद:** कार्योत्तर स्वीकृति, जन-सुनवाई सूचना 30 से 20 दिन, अधिक छूट, वार्षिक अनुपालन रिपोर्ट।
+- **Related tools:** **[[Strategic Environmental Assessment]]** (SEA, for policies and plans, not single projects) · Cumulative EIA · **Social Impact Assessment** (Land Acquisition Act 2013) · Life-Cycle Assessment · **carrying capacity** studies (Joshimath, Himalayan towns) · environmental audit. :: **संबंधित उपकरण:** **रणनीतिक पर्यावरण आकलन** (नीतियों हेतु) · संचयी EIA · **सामाजिक प्रभाव आकलन** · जीवन-चक्र आकलन · **वहन क्षमता** अध्ययन (जोशीमठ)।
+@h Sustainable development | सतत विकास
+- **[[Sustainable development]]** (Brundtland Report *Our Common Future*, 1987): "development that meets the needs of the present without compromising the ability of future generations to meet their own needs". :: **सतत विकास** (ब्रंटलैंड रिपोर्ट, 1987): "वर्तमान की आवश्यकताएँ पूरी करे, भावी पीढ़ियों की क्षमता से समझौता किए बिना"।
+- **SDGs** (2015; 17 goals, 169 targets, Agenda 2030); NITI Aayog's SDG India Index. **SDG 7** = clean energy ({{sec:vii-E}}); **SDG 13** = climate action. **Triple bottom line:** people, planet, profit. **Ecological footprint** vs **carrying capacity**; Earth Overshoot Day; **planetary boundaries**; **inter-generational equity**; **ESG** reporting by companies (SEBI's BRSR). :: **SDG** (2015; 17 लक्ष्य)। **SDG 7** = स्वच्छ ऊर्जा; **SDG 13** = जलवायु। त्रि-आयामी आधार: लोग, ग्रह, लाभ। पारिस्थितिक पदचिह्न, वहन क्षमता, अंतर-पीढ़ीगत समता, ESG।

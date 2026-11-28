@@ -1,0 +1,144 @@
+# =====================================================================
+@section E | Nanotechnology | नैनो-प्रौद्योगिकी
+@level 1
+- **[[Nanoscale]] = 1–100 nanometres** (1 nm = 10⁻⁹ m = one-billionth of a metre). A human hair is ~80,000 nm wide; a DNA strand ~2.5 nm. :: **नैनो स्केल = 1–100 नैनोमीटर** (1 nm = 10⁻⁹ मीटर)। बाल ~80,000 nm मोटा; DNA ~2.5 nm।
+- Idea: **Richard Feynman**, "There's Plenty of Room at the Bottom" (1959). Term "nanotechnology": **Norio Taniguchi** (1974). Popularised by Eric Drexler (*Engines of Creation*, 1986; "grey goo" fear). :: विचार: **रिचर्ड फ़ाइनमैन** (1959)। शब्द: **नोरियो तानिगुची** (1974)। ड्रेक्सलर (1986, "ग्रे गू")।
+- Nature already uses nanostructures: **lotus effect** (self-cleaning leaves), **gecko feet** (stick by van der Waals forces), butterfly wing colours. :: प्रकृति में नैनो: **कमल प्रभाव** (स्वयं-साफ़ पत्ते), **छिपकली के पैर**, तितली के पंखों के रंग।
+@level 2
+@h Why "nano" behaves differently | नैनो अलग व्यवहार क्यों करता है
+- (1) **Very high [[surface-area-to-volume ratio]]**: as size shrinks, a larger share of atoms sits on the surface → higher reactivity (better catalysts), lower melting point, more surface forces. :: (1) **बहुत अधिक सतह-क्षेत्र-से-आयतन अनुपात:** आकार घटने पर अधिक परमाणु सतह पर → अधिक अभिक्रियाशीलता, कम गलनांक, अधिक सतही बल।
+- (2) **[[Quantum confinement]]**: electrons are squeezed, so properties depend on size. [[Quantum dots]] glow in different colours by size alone; gold nanoparticles look red/purple (surface [[plasmon]] effect; the Roman Lycurgus cup). :: (2) **क्वांटम परिरोध:** गुण आकार पर निर्भर। क्वांटम डॉट्स आकार से रंग बदलते हैं; सोने के नैनोकण लाल/बैंगनी।
+- (3) Other effects: superparamagnetism, extra strength (fewer defects), transparency (ZnO nanoparticles in sunscreen are invisible but block UV). :: (3) अन्य: अति-अनुचुंबकत्व, अधिक मज़बूती, पारदर्शिता (सनस्क्रीन में ZnO)।
+@box pyq | PYQ concept: friction &amp; wear in nanodevices · नैनो उपकरणों में घर्षण और घिसाव
+- In [[MEMS]]/NEMS devices, friction and wear are more critical because of the **high surface-to-volume ratio**: surface forces (adhesion, van der Waals, capillary, friction) dominate over inertia and weight. Parts can stick together ("stiction"). The field is called **[[nanotribology]]**; fixes include self-assembled monolayers and diamond-like carbon coatings. :: MEMS/NEMS में **उच्च सतह-आयतन अनुपात** के कारण सतही बल (आसंजन, वान डर वाल्स, घर्षण) जड़त्व पर हावी रहते हैं; पुर्ज़े चिपक जाते हैं ("स्टिक्शन")। क्षेत्र = **नैनोट्राइबोलॉजी**।
+@endbox
+@pyq 2
+@h How nanomaterials are made | नैनो-पदार्थ कैसे बनते हैं
+@table Approach · विधि | Techniques · तकनीकें
+| **[[Top-down approach|Top-down]]** :: ऊपर से नीचे | Carve bulk material down: **[[lithography]]** (photo, electron-beam, nanoimprint: used for chips and patterned nanoparticles), ball milling (mechanical grinding), laser ablation, etching :: बड़े पदार्थ को काटना: **लिथोग्राफी**, बॉल मिलिंग, लेज़र एब्लेशन |
+| **[[Bottom-up approach|Bottom-up]]** :: नीचे से ऊपर | Build atom by atom: **[[chemical vapour deposition]]** (CVD: graphene, nanotubes), sol-gel, chemical reduction (gold nanoparticles), self-assembly, molecular beam epitaxy, atomic layer deposition, **green synthesis** with plant extracts or microbes :: परमाणु-दर-परमाणु: CVD, सॉल-जेल, स्व-संयोजन, हरित संश्लेषण |
+@endtable
+@pyq 25
+@box trap | Trap · आम गलती
+- Sedimentation, filtration and distillation are **separation** methods, not nano-fabrication methods (wrong options in {{pyq:25}}). :: अवसादन, छानना, आसवन **पृथक्करण** विधियाँ हैं, नैनो-निर्माण नहीं।
+@endbox
+@h Tools to see and move atoms | परमाणु देखने के उपकरण
+- **[[Scanning tunnelling microscope]]** (STM, 1981; Binnig &amp; Rohrer, Nobel 1986) images conducting surfaces atom by atom and can move atoms (IBM spelled its logo with 35 xenon atoms, 1989). **[[Atomic force microscope]]** (AFM, 1986) works on non-conductors too. Also SEM and TEM (electron microscopes). :: **STM** (1981, नोबेल 1986) परमाणु देख और हिला सकता है। **AFM** (1986) कुचालकों पर भी। SEM, TEM।
+@h Nanomaterials | नैनो-पदार्थ
+@table Material · पदार्थ | Key facts · मुख्य तथ्य
+| [[Fullerene]] (C₆₀, "buckyball") :: फुलरीन | Football-shaped carbon cage (1985; Kroto, Curl, Smalley: Nobel 1996) :: फुटबॉल आकार |
+| [[Carbon nanotube]] (CNT) :: कार्बन नैनोट्यूब | Rolled graphene tube (Iijima, 1991); ~100× stronger than steel at a fraction of the weight; single- or multi-walled :: इस्पात से ~100 गुना मज़बूत |
+| [[Graphene]] :: ग्राफीन | One-atom-thick sheet of carbon (2004; Geim &amp; Novoselov, Nobel 2010): strongest material, excellent conductor of heat and electricity, transparent, flexible :: एक परमाणु मोटी परत; सबसे मज़बूत |
+| [[Quantum dots]] :: क्वांटम डॉट्स | Semiconductor nanocrystals; colour set by size (Nobel Chemistry 2023): QLED TVs, bio-imaging, solar cells :: आकार से रंग |
+| Nano-silver, TiO₂, ZnO :: नैनो-सिल्वर | Antibacterial; photocatalytic self-cleaning; UV-blocking :: जीवाणुरोधी, स्वयं-सफ़ाई |
+| Dendrimers, liposomes :: डेंड्रिमर, लाइपोसोम | Tree-like polymers / fat bubbles that carry drugs :: दवा वाहक |
+@endtable
+@level 3
+@h Applications | अनुप्रयोग
+@cards
+@card Medicine · the PYQ concept | चिकित्सा
+- **Targeted drug delivery:** nanoparticles **increase drug solubility** and **enable site-specific delivery** (e.g., only to tumour cells), so smaller doses and fewer side-effects. Passive targeting via the [[EPR effect]] (leaky tumour vessels); active targeting via attached antibodies/ligands. Also theranostics, magnetic hyperthermia, nano-silver dressings. :: **लक्षित दवा वितरण:** नैनोकण **घुलनशीलता बढ़ाते** और **विशिष्ट स्थान** तक दवा पहुँचाते हैं। निष्क्रिय (EPR प्रभाव) व सक्रिय लक्ष्यीकरण।
+@card Electronics &amp; energy | इलेक्ट्रॉनिक्स व ऊर्जा
+- Transistors below 5 nm; spintronics; QLED displays; perovskite and quantum-dot solar cells; nano-catalysts; battery electrodes; hydrogen storage ({{sec:vii-D}}). :: 5 nm से छोटे ट्रांज़िस्टर; QLED; पेरोव्स्काइट सौर सेल; नैनो-उत्प्रेरक; बैटरी।
+@card Environment &amp; water | पर्यावरण व जल
+- Nano-filters and adsorbents remove arsenic and fluoride (IIT Madras's AMRIT technology); nano zero-valent iron cleans polluted soil; photocatalytic air purifiers. :: नैनो-फ़िल्टर आर्सेनिक हटाते हैं (IIT मद्रास AMRIT); नैनो-लौह से मृदा सफ़ाई।
+@card Agriculture | कृषि
+- IFFCO **nano-urea** (2021) and **nano-DAP** (2023) in liquid form; nano-pesticides; nanosensors for soil moisture. :: IFFCO **नैनो-यूरिया** (2021) व **नैनो-DAP** (2023); नैनो-कीटनाशक।
+@card Daily life | दैनिक जीवन
+- Sunscreen (ZnO/TiO₂), self-cleaning glass, stain-proof fabrics, anti-odour socks (nano-silver), scratch-resistant coatings, lighter and stronger sports gear ({{sec:vi-G}}). :: सनस्क्रीन, स्वयं-साफ़ काँच, दाग-रोधी कपड़े, नैनो-सिल्वर मोज़े, खेल उपकरण।
+@card Defence &amp; forensics | रक्षा व फॉरेंसिक
+- Lightweight armour, chemical/explosive nanosensors, nanoparticle powders for latent fingerprints ({{sec:vi-D}}). :: हल्का कवच, विस्फोटक नैनो-सेंसर, फ़िंगरप्रिंट पाउडर।
+@endcards
+@pyq 24
+- **Risks:** [[nanotoxicity]] (particles cross cell membranes and the blood–brain barrier; inhaled CNTs may behave like asbestos fibres; oxidative stress), build-up in the environment, unknown long-term effects, and a [[regulatory gap]]. :: **जोखिम:** नैनो-विषाक्तता (कोशिका झिल्ली व रक्त-मस्तिष्क अवरोध पार करना; CNT एस्बेस्टस जैसे), पर्यावरण में संचय, नियामक अंतर।
+- **India:** **Nano Mission** (2007, DST); Guidelines for Evaluation of Nanopharmaceuticals (2019); Centres of Excellence (e.g., INST Mohali). Nobel 2016 Chemistry: **molecular machines** (Sauvage, Stoddart, Feringa). :: **भारत:** **नैनो मिशन** (2007, DST); नैनो-औषधि दिशानिर्देश (2019)। नोबेल 2016: आण्विक मशीनें।
+
+# =====================================================================
+@section F | Biotechnology &amp; Genetic Engineering | जैव-प्रौद्योगिकी एवं आनुवंशिक अभियांत्रिकी
+@level 1
+- **Biotechnology** = using living organisms or their parts to make products. **Traditional:** curd, bread, beer, vinegar (fermentation). **Modern:** [[recombinant DNA]] technology, genome editing, cell culture. :: **जैव-प्रौद्योगिकी** = जीवों या उनके भागों से उत्पाद बनाना। **पारंपरिक:** दही, ब्रेड (किण्वन)। **आधुनिक:** rDNA, जीनोम संपादन।
+@table Colour code · रंग | Field · क्षेत्र
+| Red :: लाल | Medical &amp; health :: चिकित्सा |
+| Green :: हरा | Agriculture :: कृषि |
+| White :: श्वेत | Industrial (enzymes, biofuels, bioplastics) :: औद्योगिक |
+| Blue :: नीला | Marine &amp; aquatic :: समुद्री |
+| Grey :: धूसर | Environmental (bioremediation) :: पर्यावरणीय |
+| Gold :: सुनहरा | Bioinformatics :: जैव-सूचना विज्ञान |
+@endtable
+@h DNA basics | DNA के मूल तत्व
+- **[[DNA]]**: double helix (Watson &amp; Crick, 1953, using Rosalind Franklin's X-ray image), sugar–phosphate backbone, bases A–T (2 H-bonds) and G–C (3 H-bonds). A **gene** is a DNA segment that codes for a protein; a **genome** is all the DNA of an organism. :: **DNA:** द्वि-कुंडली (1953), क्षार A–T, G–C। **जीन** = प्रोटीन का कोड करने वाला DNA खंड; **जीनोम** = जीव का संपूर्ण DNA।
+- **[[Central dogma]]** (Crick, 1958): DNA → (transcription) → RNA → (translation) → protein. 64 codons; AUG = start; UAA, UAG, UGA = stop. DNA replication is **semi-conservative**. :: **केंद्रीय सिद्धांत:** DNA → (प्रतिलेखन) → RNA → (अनुवाद) → प्रोटीन। 64 कोडॉन; AUG = प्रारंभ। प्रतिकृति **अर्ध-संरक्षी**।
+- **Human Genome Project** (1990–2003): ~3 billion base pairs, ~20,000–25,000 genes. **Genome India Project** (2020): 10,000 Indian genomes sequenced; data released in 2025 through the Indian Biological Data Centre. :: **मानव जीनोम परियोजना** (1990–2003): ~3 अरब क्षार-युग्म। **जीनोम इंडिया** (2020): 10,000 भारतीय जीनोम; डेटा 2025 में।
+@level 2
+@h Recombinant DNA technology: the 8 steps | rDNA तकनीक: 8 चरण
+@box trick | Story to remember · याद रखने की कहानी
+- **Cut** (restriction enzyme) → **Carry** (vector) → **Paste** (ligase) → **Put in host** (transformation) → **Pick** (selectable marker) → **Multiply** (PCR / cloning) → **Produce** (bioreactor). :: **काटो** → **ले जाओ** → **चिपकाओ** → **मेज़बान में डालो** → **चुनो** → **बढ़ाओ** → **उत्पादन करो**।
+@endbox
+@table Step · चरण | What happens · क्या होता है
+| 1. Isolate DNA :: DNA निकालना | Break cells with enzymes (lysozyme for bacteria, cellulase for plants, chitinase for fungi); remove RNA and protein; precipitate DNA with chilled ethanol :: एंजाइमों से कोशिका तोड़ना; ठंडे एथेनॉल से DNA अवक्षेपण |
+| 2. Cut :: काटना | [[Restriction enzyme]] cuts at a specific site :: प्रतिबंध एंजाइम से विशिष्ट स्थान पर |
+| 3. Separate :: पृथक करना | [[Gel electrophoresis]]: DNA (negative) runs to the anode through agarose gel; small pieces move farther; stained with ethidium bromide, seen under UV :: छोटे टुकड़े अधिक दूर |
+| 4. Amplify :: बढ़ाना | [[PCR]] makes millions of copies :: लाखों प्रतियाँ |
+| 5. Ligate :: जोड़ना | [[DNA ligase]] ("molecular glue") joins the gene into the vector :: "आण्विक गोंद" |
+| 6. Transform :: स्थानांतरण | Insert into host cells (see "Getting DNA into cells" below) :: मेज़बान कोशिका में डालना |
+| 7. Select :: चयन | [[Selectable marker]] identifies cells that took up the DNA :: मार्कर से पहचान |
+| 8. Produce :: उत्पादन | Grow in a bioreactor; purify the product (downstream processing) :: बायोरिएक्टर; शुद्धिकरण |
+@endtable
+@h Restriction enzymes: 2 PYQs | प्रतिबंध एंजाइम: 2 प्रश्न
+- A **[[restriction enzyme]]** (restriction endonuclease, "molecular scissors") **cuts DNA at a specific recognition sequence**, usually a **[[palindrome|palindromic]]** sequence that reads the same on both strands (EcoRI: 5′-GAATTC-3′). Bacteria use them to "restrict" invading viruses. :: **प्रतिबंध एंजाइम** ("आण्विक कैंची") **DNA को विशिष्ट पहचान अनुक्रम** पर काटता है, जो प्रायः **पैलिंड्रोमिक** होता है (EcoRI: GAATTC)। जीवाणु इससे विषाणुओं को रोकते हैं।
+- **The first restriction endonuclease isolated was Hind II** (1970, Hamilton Smith, from *Haemophilus influenzae*). Nobel 1978: Arber, Nathans, Smith. :: **पहला खोजा गया प्रतिबंध एंजाइम हिंड II था** (1970, हैमिल्टन स्मिथ)। नोबेल 1978।
+- **Sticky ends** (staggered cut, single-stranded overhangs: EcoRI) join easily; **blunt ends** (straight cut: SmaI). **Endonuclease** cuts *within* DNA; **exonuclease** removes bases from the *ends*. :: **चिपचिपे सिरे** (EcoRI) आसानी से जुड़ते; **कुंद सिरे** (SmaI)। **एंडो** अंदर से काटता; **एक्सो** सिरों से।
+- **Naming EcoRI:** E = genus *Escherichia*, co = species *coli*, R = strain RY13, I = first enzyme found in that strain. :: **EcoRI नामकरण:** E = वंश, co = प्रजाति, R = स्ट्रेन, I = पहला एंजाइम।
+@pyq 8, 12
+@h Vectors &amp; plasmids: the PYQ concept | वाहक और प्लास्मिड
+- A **[[cloning vector]]** carries the foreign gene into the host and copies it. **[[Plasmid|Plasmids]]** are small, circular, extra-chromosomal DNA in bacteria that **replicate independently of the host chromosome** because they have their own **origin of replication (ori)**. That's why they are the most widely used vectors. :: **क्लोनिंग वाहक** बाहरी जीन को मेज़बान में ले जाकर उसकी प्रतियाँ बनाता है। **प्लास्मिड** = जीवाणु में छोटा, वृत्ताकार, गुणसूत्र-बाह्य DNA जो स्वयं के **ori** के कारण **स्वतंत्र रूप से प्रतिकृति** बनाता है।
+- **A good vector needs:** (1) ori (controls copy number), (2) a selectable marker, (3) unique restriction sites / multiple cloning site, (4) small size. Classic example: **pBR322** (ampicillin and tetracycline resistance genes). :: **अच्छे वाहक में:** (1) ori, (2) चयन मार्कर, (3) अद्वितीय प्रतिबंध स्थल, (4) छोटा आकार। उदाहरण: **pBR322**।
+- **Other vectors:** bacteriophage λ, cosmids, BAC and YAC (large inserts; used in the Human Genome Project), **Ti plasmid** of *Agrobacterium tumefaciens* ("natural genetic engineer" of plants; disarmed before use), retroviruses (animal cells, gene therapy). :: **अन्य वाहक:** फ़ेज λ, कॉस्मिड, BAC, YAC, **Ti प्लास्मिड** (*एग्रोबैक्टीरियम*: पौधों का "प्राकृतिक आनुवंशिक अभियंता"), रेट्रोवायरस।
+@pyq 20
+@h Selectable markers: the PYQ concept | चयन मार्कर
+- A **[[selectable marker]]** helps **identify and select cells that have taken up the foreign DNA** (transformants) and eliminate the rest. Usually **antibiotic-resistance genes**: only cells carrying the plasmid survive on an antibiotic plate. :: **चयन मार्कर** **बाहरी DNA ग्रहण करने वाली कोशिकाओं की पहचान** करता है, बाकी को हटाता है। प्रायः **एंटीबायोटिक-प्रतिरोधी जीन**।
+- **[[Insertional inactivation]]:** inserting the gene *inside* a marker switches it off. **[[Blue-white screening]]:** the gene is inserted into *lacZ*; with X-gal, **recombinant colonies are white**, non-recombinant are blue. :: **निवेशी निष्क्रियता:** मार्कर के भीतर जीन डालने से वह बंद। **नीली-सफ़ेद जाँच:** **पुनर्योगज कॉलोनियाँ सफ़ेद**, बाकी नीली।
+@pyq 9
+@h Getting DNA into cells | कोशिका में DNA पहुँचाना
+@table Method · विधि | Used for · उपयोग
+| Heat shock with CaCl₂ (transformation) :: ताप आघात | Bacteria :: जीवाणु |
+| Electroporation :: विद्युत छिद्रण | Bacteria, plant and animal cells (electric pulse opens pores) :: विद्युत स्पंद से छिद्र |
+| Microinjection :: सूक्ष्म-इंजेक्शन | Directly into an animal cell's nucleus :: पशु कोशिका केंद्रक में |
+| Biolistics / gene gun :: जीन गन | Plants: DNA-coated gold/tungsten particles fired into cells :: पौधे |
+| *Agrobacterium*-mediated :: एग्रोबैक्टीरियम | Plants (Ti plasmid) :: पौधे |
+| Viral vectors / liposomes :: वायरल वाहक | Animal cells, gene therapy :: जीन थेरेपी |
+@endtable
+@h PCR &amp; other lab techniques | PCR और अन्य तकनीकें
+- **[[PCR]]** (Kary Mullis, 1983; Nobel 1993) copies a DNA region exponentially (2ⁿ copies after n cycles). Ingredients: template DNA, two primers, dNTPs, heat-stable **Taq polymerase** (from *Thermus aquaticus*, a hot-spring bacterium). Cycle: **denaturation ~94 °C → annealing ~55 °C → extension 72 °C**. **RT-PCR** first converts RNA to DNA with reverse transcriptase (COVID tests). :: **PCR** (मुलिस, 1983) DNA की घातांकी प्रतियाँ बनाता है। ताप-स्थिर **Taq पॉलीमरेज़**। चक्र: **विकृतीकरण ~94 °C → एनीलिंग ~55 °C → विस्तार 72 °C**। **RT-PCR** पहले RNA को DNA में बदलता है।
+@table Technique · तकनीक | Detects / does · कार्य
+| Southern blot | DNA :: DNA |
+| Northern blot | RNA :: RNA |
+| Western blot | Protein :: प्रोटीन |
+| [[ELISA]] | Antigen or antibody by an enzyme colour reaction (HIV screening) :: एंटीजन/एंटीबॉडी |
+| Sanger sequencing (1977) / NGS | Reads the DNA base order :: DNA अनुक्रम पढ़ना |
+| [[Monoclonal antibodies]] | Identical antibodies from a hybridoma (Köhler &amp; Milstein, 1975): diagnostics, cancer drugs :: समान एंटीबॉडी |
+| [[RNA interference]] (RNAi) | Silences a gene with small RNAs (Nobel 2006); nematode-resistant tobacco :: जीन को शांत करना |
+| [[DNA fingerprinting]] | Identity from repeating DNA (VNTR/STR) ({{sec:vi-D}}) :: DNA से पहचान |
+@endtable
+@note Trick for blots: "**SNoW DRoP**": Southern–DNA, Northern–RNA, Western–Protein. :: ट्रिक: "SNoW DRoP"।
+@level 3
+@h CRISPR-Cas9 &amp; genome editing | CRISPR-Cas9 और जीनोम संपादन
+- **[[CRISPR-Cas9]]** = **a genome-editing tool derived from the bacterial (adaptive) immune system**. Bacteria store snippets of viral DNA in CRISPR arrays (Clustered Regularly Interspaced Short Palindromic Repeats) to recognise the virus next time. :: **CRISPR-Cas9** = **जीवाणुओं की (अनुकूली) प्रतिरक्षा प्रणाली से प्राप्त जीनोम-संपादन उपकरण**। जीवाणु विषाणु DNA के टुकड़े "स्मृति" के रूप में रखते हैं।
+- **How it works:** a **guide RNA** (~20 bases) leads the **Cas9 nuclease** to the matching DNA next to a PAM site (NGG). Cas9 cuts both strands. The cell repairs the break by **NHEJ** (error-prone → gene knocked out) or **HDR** (copies a supplied template → precise edit). :: **कैसे:** **गाइड RNA**, **Cas9** को PAM के पास मेल खाते DNA तक ले जाता है; Cas9 दोनों स्ट्रैंड काटता है। मरम्मत: **NHEJ** (जीन बंद) या **HDR** (सटीक बदलाव)।
+- **Nobel Chemistry 2020:** Jennifer Doudna &amp; Emmanuelle Charpentier. **Newer tools:** base editing, prime editing (no double-strand break), Cas12/Cas13 (diagnostics). **India's FELUDA** (CSIR-IGIB, 2020): CRISPR-based COVID test named after Satyajit Ray's detective. :: **नोबेल 2020:** डूडना व शारपेंतिए। नए उपकरण: बेस व प्राइम एडिटिंग। **भारत का FELUDA** (2020): CRISPR आधारित कोविड जाँच।
+- **Uses:** first approved CRISPR therapy **Casgevy** for sickle-cell disease and β-thalassaemia (UK and US, 2023); disease-resistant crops; **India's genome-edited rice** (ICAR, May 2025): **DRR Dhan 100 (Kamala)** and **Pusa DST Rice 1**, the world's first genome-edited rice varieties. :: **उपयोग:** **कैसगेवी** (सिकल सेल, 2023); **भारत की जीनोम-संपादित धान** (ICAR, मई 2025): **DRR धान 100 (कमला)** व **पूसा DST राइस 1**।
+- **Ethics:** off-target cuts; **germline editing** passes changes to future generations (He Jiankui's "CRISPR babies", China 2018, widely condemned). India exempted **SDN-1 and SDN-2** edits (no foreign DNA) from GM rules in 2022. :: **नैतिकता:** लक्ष्य से बाहर कटाव; **जर्मलाइन संपादन** अगली पीढ़ियों में जाता है (चीन 2018)। भारत ने **SDN-1, SDN-2** को 2022 में GM नियमों से छूट दी।
+@pyq 10
+@h Applications | अनुप्रयोग
+@table Area · क्षेत्र | Examples · उदाहरण
+| Medicine :: चिकित्सा | **Recombinant insulin** (Humulin, 1982: first rDNA drug, made in *E. coli*), Hepatitis B and HPV vaccines, [[gene therapy]] (first: ADA deficiency, 1990), **CAR-T cell therapy** (India's NexCAR19, approved 2023), [[stem cell|stem cells]] :: पुनर्योगज इंसुलिन, जीन थेरेपी, CAR-T (भारत 2023) |
+| Agriculture :: कृषि | **[[Bt cotton]]** (2002; *cry* genes from *Bacillus thuringiensis* kill bollworm; the only GM crop grown commercially in India), **GM mustard DMH-11** (Delhi University, barnase–barstar; environmental release approved 2022), Bt brinjal (moratorium 2010), Golden rice (β-carotene), Flavr Savr tomato (1994, first GM food), tissue culture/micropropagation, [[biofertilisers]] and biopesticides :: Bt कपास (एकमात्र व्यावसायिक GM फसल), GM सरसों DMH-11, ऊतक संवर्धन |
+| Animals :: पशु | Transgenic animals; **cloning**: Dolly the sheep (1996, somatic cell nuclear transfer); India: **Garima** (first cloned buffalo, NDRI Karnal 2009), **Noori** (cloned Pashmina goat, 2012), Ganga (cloned Gir calf, 2023) :: डॉली; गरिमा (पहली क्लोन भैंस), नूरी |
+| Environment &amp; industry :: पर्यावरण व उद्योग | [[Bioremediation]] (oil-eating *Pseudomonas putida* "superbug" of A.M. Chakrabarty: first patented living organism, 1980), bioplastics, enzymes in detergents, biofuels ({{sec:vii-C}}) :: जैव-उपचार, जैव-प्लास्टिक |
+| Forensics :: फॉरेंसिक | DNA fingerprinting (Alec Jeffreys, 1984; India: **Lalji Singh**, CDFD Hyderabad) ({{sec:vi-D}}) :: DNA फिंगरप्रिंटिंग |
+@endtable
+- **Stem cells:** totipotent (zygote: can form a whole organism) → pluripotent (embryonic; **iPSCs**: adult cells reprogrammed, Yamanaka, Nobel 2012) → multipotent (adult bone marrow) → unipotent. :: **स्टेम सेल:** टोटिपोटेंट → प्लुरिपोटेंट (iPSC, यामानाका) → मल्टीपोटेंट → यूनिपोटेंट।
+@h Regulation &amp; policy | नियमन और नीति
+- **India's GM regulation** (Rules 1989 under the Environment Protection Act 1986): **[[GEAC]]** (MoEFCC) approves environmental release; **RCGM** (DBT) reviews research; **IBSC** at each institution. :: **GM नियमन** (नियम 1989): **GEAC** (पर्यावरण मंत्रालय) पर्यावरणीय विमोचन की स्वीकृति; **RCGM** (DBT); **IBSC** (संस्थान स्तर)।
+- **International:** [[Cartagena Protocol]] on Biosafety (2000; safe transboundary movement of living modified organisms) and **Nagoya Protocol** (2010; access and benefit-sharing), both under the CBD ({{sec:iv-D}}). :: **अंतरराष्ट्रीय:** कार्टाजेना प्रोटोकॉल (जैव-सुरक्षा) व नागोया प्रोटोकॉल (लाभ-साझेदारी)।
+- **India:** DBT (1986), BIRAC (2012), **BioE3 Policy** (Aug 2024: Biotechnology for Economy, Environment &amp; Employment; biomanufacturing hubs), Bio-RIDE scheme (2024). Bioeconomy ~US$165 billion (2024), target US$300 billion by 2030. Biosafety labs: BSL-1 to **BSL-4** (NIV Pune, NIHSAD Bhopal). :: **भारत:** DBT (1986), BIRAC (2012), **BioE3 नीति** (2024), जैव-अर्थव्यवस्था ~165 अरब डॉलर। BSL-4 प्रयोगशालाएँ: NIV पुणे।

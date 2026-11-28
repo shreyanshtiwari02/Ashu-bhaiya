@@ -1,9 +1,438 @@
-"""Build GS_Paper2_Notes.html and .pdf from src/ parts."""
-import pathlib, subprocess, sys
-root = pathlib.Path(__file__).parent
-subprocess.run([sys.executable, str(root/"src/gen_expected.py")], check=True)
-parts = ["00_head","01_cover","02_unit2","03a_unit3","03b_unit3","04_unit4","06_unit6","07_unit7","08_pyq","09_expected"]
-html = "".join((root/f"src/{p}.html").read_text(encoding="utf-8") for p in parts)
-out = root/"GS_Paper2_Notes_Bilingual.html"; out.write_text(html, encoding="utf-8")
-subprocess.run(["node", str(root/"render.js")], check=True)
-print("built")
+#!/usr/bin/env python3
+"""Build the GS Paper II notes.
+
+Sources (content/):
+  u2.txt u3*.txt u4.txt u6.txt u7.txt  - unit notes in a small markup (see README)
+  glossary.txt                         - terminology: "Term; alias | हिंदी | unit | English def :: Hindi def"
+  pyqs.py   - previous-year questions (PYQS list)
+  mcqs.py   - practice MCQs (MCQS) and one-liners (ONELINERS)
+
+Outputs: GS_Paper2_Notes_Bilingual.{html,pdf} and GS_Paper2_Notes_English.{html,pdf}
+Every [[term]] becomes a link to the glossary; every glossary entry links back to
+the sections that use it. Unknown terms, sections or PYQ numbers stop the build.
+"""
+import re, sys, pathlib, subprocess, runpy
+
+ROOT = pathlib.Path(__file__).resolve().parent
+C = ROOT / "content"
+UNIT_FILES = ["u2.txt", "u3a.txt", "u3b.txt", "u3c.txt", "u4.txt", "u6.txt", "u7.txt"]
+UNITS = {"ii": "u2", "iii": "u3", "iv": "u4", "vi": "u6", "vii": "u7"}
+LEVEL = {1: ("LEVEL 1 · BEGINNER", "स्तर 1 · प्रारंभिक"),
+         2: ("LEVEL 2 · INTERMEDIATE", "स्तर 2 · मध्यम"),
+         3: ("LEVEL 3 · ADVANCED", "स्तर 3 · उन्नत")}
+errors = []
+
+
+PIPE = re.compile(r"\|(?![^\[]*\]\])")   # a "|" that is not inside [[term|text]]
+
+
+def psplit(s, maxsplit=0):
+    return PIPE.split(s, maxsplit=maxsplit)
+
+
+def ppart(s):
+    parts = psplit(s, 1)
+    return (parts[0], "|", parts[1]) if len(parts) == 2 else (parts[0], "", "")
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+# ------------------------------------------------------------------ glossary
+GL, ALIAS = {}, {}
+for i, line in enumerate((C / "glossary.txt").read_text(encoding="utf-8").splitlines(), 1):
+    line = line.strip()
+    if not line or line.startswith("#"):
+        continue
+    try:
+        names, hi, unit, defs = [x.strip() for x in line.split("|", 3)]
+        en, hd = [x.strip() for x in defs.split("::", 1)]
+    except ValueError:
+        errors.append(f"glossary.txt:{i}: malformed line")
+        continue
+    nl = [n.strip() for n in names.split(";") if n.strip()]
+    key = "g-" + slug(nl[0])
+    if key in GL:
+        errors.append(f"glossary.txt:{i}: duplicate term {nl[0]}")
+    GL[key] = dict(term=nl[0], aliases=nl[1:], hi=hi, unit=unit, en=en, hd=hd, refs=[])
+    for n in nl:
+        if n.lower() in ALIAS and ALIAS[n.lower()] != key:
+            errors.append(f"glossary.txt:{i}: alias '{n}' already used")
+        ALIAS[n.lower()] = key
+
+PYQS = runpy.run_path(str(C / "pyqs.py"))["PYQS"]
+_m = runpy.run_path(str(C / "mcqs.py"))
+MCQS, ONELINERS = _m["MCQS"], _m["ONELINERS"]
+PYQ_NUMS = {q["n"] for q in PYQS}
+
+# ------------------------------------------------------------------ pass 1: sections
+SECTIONS = {}          # "iii-F" -> dict(unit, code, en, hi)
+UNIT_META = {}         # "iii" -> dict
+UNIT_SECS = {}         # "iii" -> [sec ids]
+cur = None
+for fn in UNIT_FILES:
+    for line in (C / fn).read_text(encoding="utf-8").splitlines():
+        if line.startswith("@unit "):
+            uid, cls, en, hi, syl = [x.strip() for x in line[6:].split("|", 4)]
+            cur = uid
+            UNIT_META[uid] = dict(cls=cls, en=en, hi=hi, syl=syl)
+            UNIT_SECS.setdefault(uid, [])
+        elif line.startswith("@section "):
+            code, en, hi = [x.strip() for x in line[9:].split("|", 2)]
+            sid = f"{cur}-{code}"
+            SECTIONS[sid] = dict(unit=cur, code=code, en=en, hi=hi)
+            UNIT_SECS[cur].append(sid)
+
+CTX = {"anchor": None, "label": None}
+
+
+def seclink(sid, full=False):
+    s = SECTIONS.get(sid)
+    if not s:
+        errors.append(f"unknown section {{{{sec:{sid}}}}} in {CTX['anchor']}")
+        return sid
+    label = f"{s['unit']}-{s['code']}" + (f" {s['en']}" if full else "")
+    return f'<a class="secref" href="#s-{sid}">§ {label}</a>'
+
+
+ITALIC = re.compile(r"(?<![\w*])\*(?=\S)([^*\[\]]+?)(?<=\S)\*(?![\w*])")
+AUTO_HI = re.compile(r" · ([^<>·|]*[\u0900-\u097F][^<>·|]*)")
+
+
+def inline(t, record=True):
+    t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+    t = ITALIC.sub(r"<i>\1</i>", t)
+
+    def term(m):
+        name, _, shown = m.group(1).partition("|")
+        key = ALIAS.get(name.strip().lower())
+        if not key:
+            errors.append(f"unknown term [[{name}]] near {CTX['anchor']}")
+            return shown or name
+        if record and CTX["anchor"]:
+            ref = (CTX["anchor"], CTX["label"])
+            if ref not in GL[key]["refs"]:
+                GL[key]["refs"].append(ref)
+        return f'<a class="term" href="#{key}">{shown or name.strip()}</a>'
+
+    t = re.sub(r"\[\[(.+?)\]\]", term, t)
+
+    def pyq(m):
+        n = int(m.group(1))
+        if n not in PYQ_NUMS:
+            errors.append(f"unknown PYQ {n} near {CTX['anchor']}")
+        return f'<a class="pyqref" href="#pyq-{n}">PYQ {n}</a>'
+
+    t = re.sub(r"\{\{pyq:(\d+)\}\}", pyq, t)
+    t = re.sub(r"\{\{sec:([\w-]+)\}\}", lambda m: seclink(m.group(1)), t)
+    # "English · हिंदी" without "::" → Hindi part hidden in the English-only edition
+    t = AUTO_HI.sub(lambda m: f' <span class="hi">· {m.group(1)}</span>', t)
+    return t
+
+
+def bi(text, tag="span"):
+    en, _, hi = text.partition("::")
+    out = f'<{tag} class="en">{inline(en.strip())}</{tag}>'
+    if hi.strip():
+        out += f'<{tag} class="hi">{inline(hi.strip())}</{tag}>'
+    return out
+
+
+def cell(text):
+    en, _, hi = text.partition("::")
+    out = inline(en.strip())
+    if hi.strip():
+        out += f'<span class="hi">{inline(hi.strip())}</span>'
+    return out
+
+
+def level_pill(n):
+    return f'<span class="tagl l{n}">L{n}</span>'
+
+
+def qcard(q, num_label, anchor=None):
+    """Render an MCQ / PYQ card. q: dict with qe,qh,opts,ans/ci,we,wh,unit,level,read,terms."""
+    aid = f' id="{anchor}"' if anchor else ""
+    tag = f'<span class="tagu t{UNITS[q["unit"]][1:]}">{q["unit"]}{(" · " + q["topic"]) if q.get("topic") else ""}</span>'
+    lv = level_pill(q["level"]) if q.get("level") else ""
+    opts = ""
+    if q.get("opts"):
+        opts = '<div class="opts">' + "".join(
+            f"<span>({'ABCD'[k]}) {inline(o)}</span>" for k, o in enumerate(q["opts"])) + "</div>"
+    if "ci" in q:
+        ans = f"({'ABCD'[q['ci']]}) {inline(q['opts'][q['ci']])}"
+    else:
+        ans = inline(q["ans"])
+    why = ""
+    if q.get("we"):
+        why = f'<div class="why">{inline(q["we"])}' + (f'<span class="hi">{inline(q["wh"])}</span>' if q.get("wh") else "") + "</div>"
+    read = ""
+    if q.get("read"):
+        read = '<div class="read"><span class="small">Read <span class="hi">· पढ़ें</span>:</span>' + "".join(seclink(s, True) for s in q["read"]) + "</div>"
+    return (f'<div class="q"{aid}><div class="meta"><span class="num">{num_label}</span>{tag}{lv}</div>'
+            f'<div class="qe">{inline(q["qe"])}</div><div class="qh">{inline(q["qh"])}</div>{opts}'
+            f'<div class="ans">✔ <b class="k">{ans}</b></div>{why}{read}</div>\n')
+
+
+# ------------------------------------------------------------------ pass 2: render units
+def unit_end(uid):
+    """PYQ chips + practice MCQs for a unit."""
+    out = []
+    pq = [q for q in PYQS if q["unit"] == uid]
+    if pq:
+        out.append('<h3 class="t"><span class="code">★</span>PYQs from this unit <span class="hi">· इस इकाई से आए प्रश्न</span></h3>')
+        out.append('<div class="asked">' + "".join(f'<a class="pyqref" href="#pyq-{q["n"]}">PYQ {q["n"]} · {q["topic"]}</a>' for q in pq) + "</div>")
+    mq = [q for q in MCQS if q["unit"] == uid]
+    if mq:
+        out.append(f'<h3 class="t"><span class="code">✎</span>Practice MCQs: unit {uid} <span class="hi">· अभ्यास प्रश्न</span></h3>')
+        out.append('<p class="note">Sorted Beginner → Advanced. Cover the answer line and attempt first. · प्रारंभिक से उन्नत क्रम में। पहले स्वयं हल करें।</p>')
+        for i, q in enumerate(sorted(mq, key=lambda x: x["level"]), 1):
+            CTX["anchor"], CTX["label"] = f"mcq-{uid}", f"MCQs {uid}"
+            out.append(qcard(q, f"{uid}.{i}"))
+    return "\n".join(out)
+
+
+def render_units():
+    out, cur_unit = [], None
+    st = dict(ul=False, table=False, box=False, cards=False, card=False)
+
+    def close_ul():
+        if st["ul"]:
+            out.append("</ul>")
+            st["ul"] = False
+
+    def close_card():
+        if st["card"]:
+            out.append("</div>")
+            st["card"] = False
+
+    for fn in UNIT_FILES:
+        for ln, raw in enumerate((C / fn).read_text(encoding="utf-8").splitlines(), 1):
+            line = raw.strip()
+            where = f"{fn}:{ln}"
+            if not line or line.startswith("#"):
+                close_ul()
+                continue
+            try:
+                if line.startswith("@unit "):
+                    close_ul()
+                    if cur_unit:
+                        out.append(unit_end(cur_unit) + "</section>")
+                    uid = line[6:].split("|")[0].strip()
+                    cur_unit, m = uid, UNIT_META[uid]
+                    CTX["anchor"], CTX["label"] = f"u-{uid}", f"Unit {uid}"
+                    syl_en, _, syl_hi = m["syl"].partition("::")
+                    out.append(f'<section class="page-break {m["cls"]}" id="u-{uid}">'
+                               f'<div class="unit"><div class="no">POINT {uid} <span class="hi" style="display:inline;font-size:inherit">· बिंदु {uid}</span></div><h2>{m["en"]}</h2>'
+                               f'<span class="hi">{m["hi"]}</span><div class="syl">{inline(syl_en.strip())}'
+                               + (f' <span class="hi">· {inline(syl_hi.strip())}</span>' if syl_hi.strip() else "") + "</div></div>")
+                    out.append('<div class="minitoc">' + "".join(
+                        f'<a href="#s-{s}">{SECTIONS[s]["code"]} · {SECTIONS[s]["en"]}</a>' for s in UNIT_SECS[uid]) + "</div>")
+                elif line.startswith("@section "):
+                    close_ul()
+                    code = line[9:].split("|")[0].strip()
+                    sid = f"{cur_unit}-{code}"
+                    s = SECTIONS[sid]
+                    CTX["anchor"], CTX["label"] = f"s-{sid}", f"{cur_unit}-{code}"
+                    out.append(f'<h3 class="t" id="s-{sid}"><span class="code">{code}</span>{s["en"]} <span class="hi">· {s["hi"]}</span></h3>')
+                elif line.startswith("@level "):
+                    close_ul()
+                    n = int(line[7:].strip())
+                    en, hi = LEVEL[n]
+                    out.append(f'<div class="lvl l{n}"><span class="pill">{en}</span><span class="hi">{hi}</span><span class="bar"></span></div>')
+                elif line.startswith("@h "):
+                    close_ul()
+                    en, _, hi = ppart(line[3:])
+                    out.append(f'<h4 class="s">{inline(en.strip())}' + (f' <span class="hi">· {inline(hi.strip())}</span>' if hi.strip() else "") + "</h4>")
+                elif line.startswith("@p "):
+                    close_ul()
+                    out.append(f'<div class="bi">{bi(line[3:])}</div>')
+                elif line.startswith("@note "):
+                    close_ul()
+                    out.append(f'<p class="note">{cell(line[6:])}</p>')
+                elif line.startswith("@formula "):
+                    close_ul()
+                    out.append(f'<div class="formula">{inline(line[9:])}</div>')
+                elif line.startswith("@pyq "):
+                    close_ul()
+                    nums = [int(x) for x in re.split(r"[ ,]+", line[5:].strip()) if x]
+                    out.append('<div class="asked"><span class="lab">ASKED <span class="hi">· पूछा गया</span></span>' + "".join(inline(f"{{{{pyq:{n}}}}}") for n in nums) + "</div>")
+                elif line.startswith("@box "):
+                    close_ul()
+                    kind, _, label = ppart(line[5:])
+                    out.append(f'<div class="box {kind.strip()}"><span class="lbl">{inline(label.strip())}</span>')
+                    st["box"] = True
+                elif line == "@endbox":
+                    close_ul()
+                    out.append("</div>")
+                    st["box"] = False
+                elif line.startswith("@table "):
+                    close_ul()
+                    heads = [h.strip() for h in psplit(line[7:])]
+                    out.append("<table><tr>" + "".join(f"<th>{cell(h)}</th>" for h in heads) + "</tr>")
+                    st["table"] = True
+                elif line == "@endtable":
+                    out.append("</table>")
+                    st["table"] = False
+                elif line.startswith("|"):
+                    cells = [c.strip() for c in psplit(line.strip().strip("|"))]
+                    out.append("<tr>" + "".join(f"<td>{cell(c)}</td>" for c in cells) + "</tr>")
+                elif line == "@cards":
+                    close_ul()
+                    out.append('<div class="cards">')
+                    st["cards"] = True
+                elif line.startswith("@card "):
+                    close_ul()
+                    close_card()
+                    en, _, hi = ppart(line[6:])
+                    out.append(f'<div class="mini"><h5>{inline(en.strip())}' + (f' <span class="hi">· {hi.strip()}</span>' if hi.strip() else "") + "</h5>")
+                    st["card"] = True
+                elif line == "@endcards":
+                    close_card()
+                    out.append("</div>")
+                    st["cards"] = False
+                elif line.startswith("- "):
+                    if st["card"]:
+                        out.append(bi(line[2:], "p"))
+                    else:
+                        if not st["ul"]:
+                            out.append('<ul class="bl">')
+                            st["ul"] = True
+                        out.append(f"<li>{bi(line[2:])}</li>")
+                else:
+                    errors.append(f"{where}: unrecognised line: {line[:60]}")
+            except Exception as e:  # noqa
+                errors.append(f"{where}: {e!r}")
+        close_ul()
+    out.append(unit_end(cur_unit) + "</section>")
+    return "\n".join(out)
+
+
+# ------------------------------------------------------------------ front matter
+def front():
+    unit_rows = "".join(
+        f'<div class="row"><span class="pill" style="background:var(--{UNIT_META[u]["cls"]})">{u}</span><div>'
+        f'<a href="#u-{u}"><b>{UNIT_META[u]["en"]}</b></a><br><span class="hi">{UNIT_META[u]["hi"]}</span>'
+        f'<div class="secs">' + "".join(f'<a href="#s-{s}"><b>{SECTIONS[s]["code"]}</b> {SECTIONS[s]["en"]}</a>' for s in UNIT_SECS[u]) + "</div></div></div>"
+        for u in UNIT_META)
+    counts = {u: sum(1 for q in PYQS if q["unit"] == u) for u in UNIT_META}
+    pyq_rows = "".join(
+        f'<tr><td><b>{u}</b> {UNIT_META[u]["en"]}</td><td>' + " ".join(
+            f'<a class="pyqref" href="#pyq-{q["n"]}">{q["n"]} · {q["topic"]}</a>' for q in PYQS if q["unit"] == u)
+        + f"</td><td>{counts[u]}</td></tr>" for u in UNIT_META)
+    return f"""
+<section class="cover">
+  <div><span class="tag">GENERAL STUDIES · PAPER II · PART "A" &nbsp;|&nbsp; <span class="hi">सामान्य अध्ययन · प्रश्नपत्र II · भाग "क"</span></span></div>
+  <h1>Science, Technology, Environment &amp; Energy <span class="hi">विज्ञान, प्रौद्योगिकी, पर्यावरण एवं ऊर्जा</span></h1>
+  <div class="sub">Complete notes for syllabus points ii, iii, iv, vi &amp; vii. Every topic goes Beginner → Intermediate → Advanced, built from the previous-year paper.<br>
+    <span class="hi">बिंदु ii, iii, iv, vi व vii के संपूर्ण नोट्स। हर टॉपिक प्रारंभिक → मध्यम → उन्नत, पिछले वर्ष के प्रश्नपत्र पर आधारित।</span></div>
+  <div class="levels-strip"><div style="background:var(--l1)">L1 · Beginner <span class="hi">प्रारंभिक</span></div><div style="background:var(--l2)">L2 · Intermediate <span class="hi">मध्यम</span></div><div style="background:var(--l3)">L3 · Advanced <span class="hi">उन्नत</span></div></div>
+  <div class="chips">
+    <div class="chip"><b>{len(PYQS)} PYQs solved</b>each linked to the section that teaches it<br><span class="hi">हर प्रश्न उसके टॉपिक से जुड़ा</span></div>
+    <div class="chip"><b>{len(MCQS)} practice MCQs</b>unit-wise, graded by level<br><span class="hi">इकाई-वार, स्तर अनुसार</span></div>
+    <div class="chip"><b>{len(GL)} glossary terms</b>every underlined word is clickable<br><span class="hi">हर रेखांकित शब्द पर क्लिक करें</span></div>
+    <div class="chip"><b>{len(ONELINERS)} one-liners</b>for the last day<br><span class="hi">अंतिम दिन के लिए</span></div>
+  </div>
+  <div class="foot"><span>Made for Ashu Bhaiya · <span class="hi">आशु भैया के लिए</span></span><span>Updated: Nov 2026</span></div>
+</section>
+
+<section class="page-break u0">
+  <div class="unit" style="background:#334155"><div class="no">START HERE · <span class="hi" style="display:inline;font-size:10pt">शुरुआत यहाँ से</span></div><h2>How to use these notes</h2><span class="hi">इन नोट्स का उपयोग कैसे करें</span></div>
+  <ul class="bl">
+    <li><span class="en"><b>Three passes.</b> Pass 1: read only the green <b>Level 1</b> blocks of every unit. Pass 2: add the amber <b>Level 2</b> blocks. Pass 3: red <b>Level 3</b> blocks + all PYQs + practice MCQs.</span>
+        <span class="hi"><b>तीन चरण।</b> पहला: हर इकाई के केवल हरे <b>स्तर 1</b> भाग। दूसरा: पीले <b>स्तर 2</b> भाग। तीसरा: लाल <b>स्तर 3</b> भाग + सभी PYQ + अभ्यास प्रश्न।</span></li>
+    <li><span class="en"><b>Underlined words</b> are glossary terms. Click to read the definition, then click a <b>§</b> chip in the glossary to come back. In print, look the term up in the alphabetical glossary at the end.</span>
+        <span class="hi"><b>रेखांकित शब्द</b> शब्दावली में हैं। क्लिक करें, परिभाषा पढ़ें, फिर <b>§</b> चिह्न पर क्लिक कर वापस आएँ। प्रिंट में अंत की वर्णानुक्रम शब्दावली देखें।</span></li>
+    <li><span class="en"><b>§ chips</b> (like § iii-F) link to the one place where a fact is explained, so nothing is written twice. <b>PYQ chips</b> show where the paper has already asked from.</span>
+        <span class="hi"><b>§ चिह्न</b> (जैसे § iii-F) उस एक स्थान से जोड़ते हैं जहाँ तथ्य समझाया गया है, इसलिए कुछ दोहराया नहीं गया। <b>PYQ चिह्न</b> बताते हैं कि प्रश्नपत्र में यहाँ से पूछा जा चुका है।</span></li>
+    <li><span class="en"><b>Boxes:</b> yellow = exam tip · purple = memory trick · red = common trap · blue = current affairs · unit colour = PYQ angle.</span>
+        <span class="hi"><b>बॉक्स:</b> पीला = परीक्षा टिप · बैंगनी = याद करने की ट्रिक · लाल = आम गलती · नीला = करेंट अफ़ेयर्स · इकाई रंग = PYQ दृष्टिकोण।</span></li>
+  </ul>
+  <h3 class="t"><span class="code">★</span>What the previous paper asked <span class="hi">· पिछले प्रश्नपत्र में क्या पूछा गया</span></h3>
+  <table><tr><th style="width:26%">Syllabus point</th><th>Questions · प्रश्न</th><th style="width:8%">No.</th></tr>{pyq_rows}</table>
+  <div class="box tip"><span class="lbl">Strategy · रणनीति</span>
+    <p class="en">Point iii gave more than half the questions, at a B.Sc./intro-engineering level. Questions ask <b>why</b> something works or <b>which concept</b> fits a situation, so the Level 2 and 3 "how it works" parts matter more than lists of facts.</p>
+    <p class="hi">बिंदु iii से आधे से अधिक प्रश्न आए, स्तर B.Sc./इंजीनियरिंग-परिचय जैसा। प्रश्न पूछते हैं कि कोई चीज़ <b>क्यों</b> काम करती है या कौन-सी <b>अवधारणा</b> लागू होती है, इसलिए स्तर 2 व 3 के "कैसे काम करता है" भाग तथ्यों की सूची से अधिक महत्वपूर्ण हैं।</p></div>
+  <h3 class="t"><span class="code">≡</span>Contents <span class="hi">· विषय-सूची</span></h3>
+  <div class="toc">{unit_rows}
+    <div class="row"><span class="pill" style="background:#334155">★</span><div><a href="#pyqs"><b>All PYQs solved</b></a> · <a href="#glossary"><b>Glossary</b></a> · <a href="#oneliners"><b>One-liners</b></a><br><span class="hi">सभी PYQ हल · शब्दावली · वन-लाइनर</span></div></div>
+  </div>
+</section>
+"""
+
+
+# ------------------------------------------------------------------ back matter
+def pyq_section():
+    out = ['<section class="page-break u0" id="pyqs"><div class="unit" style="background:linear-gradient(120deg,#1e1b4b,#334155)">'
+           '<div class="no">PREVIOUS YEAR PAPER · <span class="hi" style="display:inline;font-size:10pt">पिछले वर्ष का प्रश्नपत्र</span></div>'
+           '<h2>All PYQs: solved, explained, linked</h2><span class="hi">सभी प्रश्न: हल, व्याख्या और टॉपिक-लिंक सहित</span>'
+           '<div class="syl">Same order as the scanned PDF. "Read" chips open the section that teaches the concept.'
+           ' <span class="hi">· स्कैन PDF के क्रम में। "पढ़ें" पर क्लिक कर संबंधित टॉपिक खोलें।</span></div></div>']
+    for q in PYQS:
+        CTX["anchor"], CTX["label"] = f"pyq-{q['n']}", f"PYQ {q['n']}"
+        out.append(qcard(q, q["n"], f"pyq-{q['n']}"))
+    out.append("</section>")
+    return "\n".join(out)
+
+
+def glossary_section():
+    out = ['<section class="page-break u0" id="glossary"><div class="unit" style="background:linear-gradient(120deg,#334155,#4338ca)">'
+           '<div class="no">TERMINOLOGY · <span class="hi" style="display:inline;font-size:10pt">शब्दावली</span></div>'
+           f'<h2>Glossary: {len(GL)} terms</h2><span class="hi">पारिभाषिक शब्द: सरल व्याख्या सहित</span>'
+           '<div class="syl">§ chips under each term link back to every place it is used. <span class="hi">· हर शब्द के नीचे § चिह्न उन सभी स्थानों से जोड़ते हैं जहाँ वह आया है।</span></div></div><div class="gl">']
+    letter = None
+    for key, g in sorted(GL.items(), key=lambda kv: kv[1]["term"].lower()):
+        L = g["term"][0].upper()
+        if not L.isalpha():
+            L = "#"
+        if L != letter:
+            letter = L
+            out.append(f'<h4 class="letter">{L}</h4>')
+        CTX["anchor"] = None
+        aka = f' <span class="small">({", ".join(g["aliases"])})</span>' if g["aliases"] else ""
+        uses = "".join(f'<a href="#{a}">§ {lab}</a>' for a, lab in g["refs"])
+        out.append(f'<div class="ge" id="{key}"><span class="t">{g["term"]}</span>{aka} · <span class="th">{g["hi"]}</span> '
+                   f'<span class="tagu t{UNITS.get(g["unit"], "u3")[1:]} u">{g["unit"]}</span>'
+                   f'<div class="d">{inline(g["en"], record=False)}</div><div class="dh hi">{inline(g["hd"], record=False)}</div>'
+                   + (f'<div class="uses">Used in: {uses}</div>' if uses else "") + "</div>")
+    out.append("</div></section>")
+    return "\n".join(out)
+
+
+def oneliner_section():
+    CTX["anchor"], CTX["label"] = "oneliners", "One-liners"
+    items = "".join(f"<li>{bi(x)}</li>" for x in ONELINERS)
+    return ('<section class="page-break u0" id="oneliners"><div class="unit" style="background:linear-gradient(120deg,#0f766e,#4338ca)">'
+            '<div class="no">LAST-DAY REVISION · <span class="hi" style="display:inline;font-size:10pt">अंतिम दिन का रिवीज़न</span></div>'
+            f'<h2>{len(ONELINERS)} one-liners</h2><span class="hi">याद रखने योग्य वन-लाइनर</span></div>'
+            f'<ol class="oneliners">{items}</ol>'
+            '<div class="box tip"><span class="lbl">All the best · शुभकामनाएँ</span><p class="en">Read the "why" behind every answer. This paper rewards understanding over rote facts.</p>'
+            '<p class="hi">हर उत्तर के पीछे का "क्यों" समझें। यह प्रश्नपत्र रटने से अधिक समझ को पुरस्कृत करता है।</p></div></section>')
+
+
+# ------------------------------------------------------------------ assemble
+units_html = render_units()
+fr = front()
+pq = pyq_section()
+ol = oneliner_section()
+gl = glossary_section()   # last, so all refs are collected
+
+if errors:
+    print("BUILD ERRORS:", *errors, sep="\n  ")
+    sys.exit(1)
+unused = [g["term"] for g in GL.values() if not g["refs"]]
+if unused:
+    print(f"note: {len(unused)} glossary terms not linked from notes: {', '.join(unused[:40])}")
+
+css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
+for name, body_cls, foot in [("Bilingual", "", "GS Paper II · Part A · Bilingual Notes · द्विभाषी नोट्स"),
+                             ("English", "en-only", "GS Paper II · Part A · Notes (English)")]:
+    doc = (f'<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+           f'<title>GS Paper II Notes</title><style>{css}</style></head><body class="{body_cls}">'
+           f"{fr}{units_html}{pq}{ol}{gl}</body></html>")
+    html_path = ROOT / f"GS_Paper2_Notes_{name}.html"
+    html_path.write_text(doc, encoding="utf-8")
+    if "--html-only" not in sys.argv:
+        subprocess.run(["node", str(ROOT / "render.js"), str(html_path), str(html_path.with_suffix(".pdf")), foot], check=True)
+print(f"built: {len(PYQS)} PYQs, {len(MCQS)} MCQs, {len(GL)} terms, {len(SECTIONS)} sections")

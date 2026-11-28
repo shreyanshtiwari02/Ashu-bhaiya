@@ -1,0 +1,186 @@
+@unit vi | u6 | New Technologies &amp; their Applications | नवीन तकनीकी: ICT, सुदूर संवेदन, अंतरिक्ष तकनीक, GIS, GPS, जैव व नैनो — पुलिसिंग, यातायात, स्थानिक नियोजन, गृह एवं क्रीड़ा में अनुप्रयोग | Point iii asks "how does it work?"; this point asks "where is it used?". Remote sensing, GIS and GPS appear only here. PYQ: GPS segments :: बिंदु iii = "कैसे काम करता है?", यह बिंदु = "कहाँ उपयोग होता है?"
+
+# =====================================================================
+@section A | Remote Sensing | सुदूर संवेदन
+@level 1
+- **[[Remote sensing]]** = gathering information about an object or area **without touching it**, by recording reflected or emitted electromagnetic radiation from satellites, aircraft or drones. The EM spectrum: {{sec:ii-C}}. :: **सुदूर संवेदन** = **बिना संपर्क** के, परावर्तित या उत्सर्जित विद्युत-चुंबकीय विकिरण से उपग्रह/विमान/ड्रोन द्वारा जानकारी लेना।
+- **Process:** energy source → interaction with atmosphere → interaction with the target → sensor records → transmission to ground station → processing → interpretation → application. :: **प्रक्रिया:** ऊर्जा स्रोत → वायुमंडल → लक्ष्य → सेंसर → भू-केंद्र → प्रसंस्करण → व्याख्या → उपयोग।
+@table Sensor · सेंसर | Energy · ऊर्जा | Works at night / through cloud?
+| **Passive** :: निष्क्रिय | Uses sunlight or natural heat (optical, multispectral, thermal cameras) :: सूर्य-प्रकाश या प्राकृतिक ऊष्मा | Optical: no. Thermal: works at night, not through thick cloud :: |
+| **Active** :: सक्रिय | Sends its own energy and records the echo :: स्वयं ऊर्जा भेजता है | **Yes**: [[SAR]] (microwave radar), [[LiDAR]] (laser, but not through cloud) :: **हाँ**: SAR |
+@endtable
+@level 2
+- **Four resolutions:** **spatial** (smallest object visible, e.g., 0.3 m) · **spectral** (number and width of bands) · **temporal** (revisit time) · **radiometric** (number of brightness levels). :: **चार विभेदन:** **स्थानिक** (सबसे छोटी वस्तु) · **स्पेक्ट्रल** (बैंड) · **कालिक** (पुनः आगमन) · **रेडियोमीट्रिक** (चमक स्तर)।
+- **Spectral signatures:** healthy vegetation reflects strongly in **near-infrared** (NIR) and absorbs red; water absorbs NIR (looks dark). In a standard **false-colour composite**, vegetation appears **red**. :: **स्पेक्ट्रल हस्ताक्षर:** स्वस्थ वनस्पति **निकट-अवरक्त** अधिक परावर्तित करती है; जल NIR सोखता है। **फ़ॉल्स-कलर** चित्र में वनस्पति **लाल**।
+@formula [[NDVI]] = (NIR − Red) ÷ (NIR + Red) · range −1 to +1 · higher = denser, healthier vegetation
+- **Multispectral** (a few broad bands) vs **hyperspectral** (hundreds of narrow bands; detects minerals, crop stress, camouflage). India: HySIS (2018), Pixxel's Firefly constellation (2025). :: **बहुस्पेक्ट्रल** (कुछ चौड़े बैंड) बनाम **हाइपरस्पेक्ट्रल** (सैकड़ों संकरे बैंड; खनिज, फ़सल तनाव)। भारत: HySIS (2018), पिक्सेल।
+- Remote-sensing satellites mostly use **sun-synchronous polar orbits** ({{sec:iii-G}}): same lighting every pass. :: सुदूर संवेदन उपग्रह प्रायः **सूर्य-तुल्यकालिक ध्रुवीय कक्षा** में।
+@h Indian remote sensing | भारतीय सुदूर संवेदन
+- **IRS-1A** (1988) first; **Cartosat** (high-resolution mapping, defence) · **Resourcesat** (agriculture, land) · **Oceansat** (ocean colour, fishing zones) · **RISAT** / **EOS-04** (radar imaging, all-weather, border surveillance) · **NISAR** (2025, with NASA). :: **IRS-1A** (1988) पहला; कार्टोसैट (मानचित्रण) · रिसोर्ससैट (कृषि) · ओशनसैट · RISAT/EOS-04 (रडार, सर्व-मौसम) · NISAR (2025)।
+- **Agencies &amp; portals:** **NRSC** Hyderabad (data reception, processing) · IIRS Dehradun (training) · **[[Bhuvan]]** (ISRO's geoportal, 2009) · MOSDAC (weather data) · INCOIS Hyderabad (ocean services). :: **NRSC** हैदराबाद · IIRS देहरादून · **भुवन** (ISRO जियोपोर्टल) · MOSDAC · INCOIS।
+@level 3
+@table Application · अनुप्रयोग | How remote sensing helps
+| Agriculture :: कृषि | Crop area and yield forecasts (**FASAL**), drought monitoring, PMFBY crop-insurance claims via **YES-TECH** (yield estimation with technology) :: फ़सल पूर्वानुमान, बीमा दावे |
+| Disaster :: आपदा | Flood inundation maps, cyclone tracking (INSAT-3DS), landslide atlas (ISRO 2023), forest-fire alerts (FSI) :: बाढ़ मानचित्र, भूस्खलन एटलस |
+| Ground deformation :: भू-विकृति | **InSAR** detects mm-level subsidence (Joshimath, 2023), earthquake displacement :: धँसाव |
+| Forests &amp; mining :: वन व खनन | Forest cover (ISFR), illegal mining and encroachment detection :: अवैध खनन |
+| Fisheries :: मत्स्य | Potential Fishing Zone advisories from sea-surface temperature and chlorophyll (INCOIS) :: संभावित मत्स्य क्षेत्र |
+| Water :: जल | Groundwater prospect maps, glacier and lake monitoring (glacial lake outburst risk) :: भूजल, हिमनद झीलें |
+| Security &amp; policing :: सुरक्षा | Border surveillance, poppy/cannabis crop detection, Naxal area mapping ({{sec:vi-D}}) :: सीमा, अफ़ीम खेती पहचान |
+@endtable
+
+# =====================================================================
+@section B | GIS: Geographic Information System | भौगोलिक सूचना प्रणाली
+@level 1
+- **[[GIS]]** captures, stores, analyses and displays **location-linked (spatial) data** as stacked **layers** (roads, police stations, crime points, population). Components: hardware, software, data, people, methods. :: **GIS** **स्थान से जुड़े डेटा** को **परतों** (सड़क, थाने, अपराध स्थल, जनसंख्या) में रखता व विश्लेषित करता है। घटक: हार्डवेयर, सॉफ्टवेयर, डेटा, लोग, विधियाँ।
+- Every feature has **spatial data** (where: coordinates) and **attribute data** (what: name, type, crime category). :: हर वस्तु में **स्थानिक डेटा** (कहाँ) और **गुण डेटा** (क्या)।
+@level 2
+@table Data model · मॉडल | Stores as · रूप | Best for · उपयुक्त
+| **Vector** :: वेक्टर | Points, lines, polygons :: बिंदु, रेखा, बहुभुज | Roads, boundaries, police stations, crime locations; precise, small files :: सड़क, सीमाएँ, थाने |
+| **Raster** :: रास्टर | Grid of cells/pixels :: पिक्सेल ग्रिड | Satellite images, elevation, temperature; continuous surfaces :: उपग्रह चित्र, ऊँचाई |
+@endtable
+@table Analysis · विश्लेषण | Example · उदाहरण
+| Buffer :: बफ़र | All liquor shops within 500 m of a school :: स्कूल के 500 मीटर में दुकानें |
+| Overlay :: ओवरले | Flood zone ∩ hospitals ∩ population layer :: परतों का मेल |
+| Network analysis :: नेटवर्क विश्लेषण | Fastest route for a PCR van, best site for a new police station ([[Dijkstra's algorithm]]) :: सबसे तेज़ मार्ग |
+| Hotspot analysis :: हॉटस्पॉट | Kernel density of chain-snatching incidents ({{sec:vi-D}}) :: अपराध घनत्व |
+| Terrain analysis :: भू-भाग | Slope, aspect, viewshed (what can be seen from a watchtower) :: ढाल, दृश्य क्षेत्र |
+| Interpolation :: अंतर्वेशन | Estimate pollution between monitoring stations :: स्टेशनों के बीच अनुमान |
+@endtable
+@level 3
+- **Map basics:** coordinates (latitude–longitude; UTM grid), projections (a round Earth on flat paper always distorts something), scale, georeferencing (fixing an image to real coordinates). **WebGIS** puts maps online (Bhuvan, Google Maps). :: **मानचित्र मूल:** अक्षांश-देशांतर, प्रक्षेप, पैमाना, जियोरेफ़रेंसिंग। **वेबGIS** (भुवन)।
+- **India's geospatial framework:** Survey of India (1767, oldest scientific department) · **Geospatial guidelines 2021** (mapping liberalised, no prior approval for Indian firms) · **National Geospatial Policy 2022** · **PM Gati Shakti** National Master Plan (Oct 2021): a GIS platform with layers from all infrastructure ministries ({{sec:vi-F}}). :: **भारत:** भारतीय सर्वेक्षण विभाग (1767) · भू-स्थानिक दिशानिर्देश 2021 (उदारीकरण) · **राष्ट्रीय भू-स्थानिक नीति 2022** · **पीएम गति शक्ति** (2021)।
+
+# =====================================================================
+@section C | GPS &amp; GNSS | वैश्विक स्थिति-निर्धारण
+@level 1
+- **[[GNSS]]** = any satellite navigation system; **GPS** is the US one (first fully operational, 1995). A receiver works out its position, speed and exact time from satellite signals. :: **GNSS** = कोई भी उपग्रह नौवहन प्रणाली; **GPS** अमेरिकी प्रणाली। रिसीवर उपग्रह संकेतों से स्थिति, वेग और सटीक समय जानता है।
+@table GPS segment · खंड | What it is · क्या है
+| **Space segment** :: अंतरिक्ष खंड | 24+ satellites (about 31 active) in **6 orbital planes at ~20,200 km** (MEO), each carrying atomic clocks and broadcasting time and position :: ~20,200 किमी पर 6 कक्षीय तलों में उपग्रह, परमाणु घड़ियों सहित |
+| **Control segment** :: नियंत्रण खंड | Master control and monitoring stations on the ground that track satellites and correct their orbits and clocks :: ज़मीनी केंद्र, कक्षा व घड़ी सुधार |
+| **User segment** :: उपयोगकर्ता खंड | Receivers in phones, vehicles, ships, aircraft, police vans :: फ़ोन, वाहन, जहाज़ में रिसीवर |
+@endtable
+@box pyq | PYQ · प्रश्न
+- There are only three segments. **There is no "independent segment"**: that was the answer to {{pyq:22}}. :: केवल तीन खंड। **"स्वतंत्र खंड" कोई नहीं।**
+@endbox
+@pyq 22
+- **[[Trilateration]]:** distance to each satellite = speed of light × signal travel time. **Minimum 4 satellites** are needed for a 3-D fix: three for position and one to correct the receiver's clock error. :: **त्रिपार्श्वन:** दूरी = प्रकाश वेग × संकेत समय। 3-D स्थिति हेतु **न्यूनतम 4 उपग्रह** (3 स्थिति + 1 घड़ी त्रुटि)।
+@level 2
+@table System · प्रणाली | Owner · देश | Coverage
+| GPS | USA | Global |
+| GLONASS | Russia | Global |
+| Galileo | European Union (civilian-controlled) | Global |
+| BeiDou | China | Global |
+| **[[NavIC]]** (IRNSS) | **India** | Regional: India + ~1,500 km around it |
+| QZSS | Japan | Regional |
+@endtable
+- **NavIC:** 7-satellite design (3 geostationary + 4 inclined geosynchronous), L5 and S bands, accuracy better than ~20 m (open service; often better). Second generation **NVS** satellites carry indigenous atomic clocks (NVS-01, 2023). Used in fishing boats, vehicle trackers, disaster alerts, and smartphones that support it. :: **NavIC:** 7 उपग्रह (3 भू-स्थिर + 4 झुकी भू-तुल्यकालिक), L5 व S बैंड, ~20 मीटर से बेहतर सटीकता। **NVS** में स्वदेशी परमाणु घड़ी (2023)।
+- **Augmentation:** **[[GAGAN]]** (ISRO + Airports Authority of India): satellite-based augmentation that corrects GPS errors for aviation; first such system in the equatorial region. Others: WAAS (USA), EGNOS (Europe). :: **गगन** (ISRO + AAI): विमानन हेतु GPS त्रुटि-सुधार; भूमध्यरेखीय क्षेत्र में पहला।
+@level 3
+- **Error sources:** **ionospheric delay** (largest), tropospheric delay, **multipath** (signals bouncing off buildings), satellite clock/orbit errors, poor satellite geometry (**DOP**, dilution of precision). :: **त्रुटि स्रोत:** **आयनमंडलीय विलंब** (सबसे बड़ा), बहुपथ (इमारतों से परावर्तन), घड़ी त्रुटि, ज्यामिति (DOP)।
+- **Accuracy boosters:** **DGPS** (a fixed reference station sends corrections) · **SBAS** (GAGAN) · **RTK** (centimetre accuracy for surveying) · **A-GPS** (phones download satellite data via mobile network for a faster fix) · multi-frequency, multi-constellation receivers. :: **सटीकता बढ़ाने वाले:** DGPS · SBAS (गगन) · RTK (सेंटीमीटर) · A-GPS (फ़ोन में तेज़ स्थिति)।
+- **Beyond location: timing.** GNSS atomic-clock time synchronises power grids, telecom networks, stock exchanges and bank ATMs, which is why spoofing and jamming are security threats. :: **समय:** GNSS समय बिजली ग्रिड, दूरसंचार, स्टॉक एक्सचेंज को समन्वित करता है; स्पूफ़िंग व जैमिंग सुरक्षा खतरे।
+
+# =====================================================================
+@section D | Technology in Policing | पुलिसिंग में प्रौद्योगिकी
+@level 1
+@box trick | SMART Police (2014) · स्मार्ट पुलिस
+- **S**trict &amp; Sensitive · **M**odern &amp; Mobile · **A**lert &amp; Accountable · **R**eliable &amp; Responsive · **T**echno-savvy &amp; Trained. :: सख़्त व संवेदनशील · आधुनिक व गतिशील · सतर्क व जवाबदेह · विश्वसनीय व उत्तरदायी · तकनीक-कुशल व प्रशिक्षित।
+@endbox
+@table Platform · मंच | What it does · कार्य
+| **[[CCTNS]]** (NCRB, 2009) | Crime &amp; Criminal Tracking Network &amp; Systems: links all police stations; online FIRs, criminal records, citizen services :: सभी थानों का नेटवर्क; ऑनलाइन FIR |
+| **[[ICJS]]** | Inter-operable Criminal Justice System: connects police (CCTNS), e-Courts, e-Prisons, e-Forensics and e-Prosecution :: पुलिस, न्यायालय, जेल, फॉरेंसिक, अभियोजन को जोड़ता |
+| **ERSS: Dial 112** | Single emergency number; GPS-tracked vehicles dispatched to the caller's location; 112 India app, panic button on phones :: एकल आपात नंबर; GPS से निकटतम वाहन |
+| **NAFIS** (NCRB) | National Automated Fingerprint Identification System; National Fingerprint Number for each arrested person :: राष्ट्रीय फ़िंगरप्रिंट प्रणाली |
+| NDSO / ITSSO | National Database on Sexual Offenders (2018) / investigation tracking for sexual offences :: यौन अपराधियों का डेटाबेस |
+| **NATGRID** | Links databases of intelligence and enforcement agencies (set up after 26/11) :: खुफिया डेटाबेस एकीकरण |
+| **I4C**, cybercrime.gov.in, 1930 | Cyber crime reporting and coordination ({{sec:iii-B}}) :: साइबर अपराध |
+| Safe City projects | CCTV networks, smart lighting, women-safety apps (Nirbhaya Fund, 8 cities) :: निर्भया कोष |
+@endtable
+@level 2
+@h New criminal laws (in force 1 July 2024) | नए आपराधिक कानून
+@box ca | BNS, BNSS, BSA replaced IPC, CrPC and the Evidence Act · नए कानून
+- **e-FIR and Zero FIR** (file anywhere, transferred later) · **mandatory audio-video recording of search and seizure** · **forensic experts must visit the crime scene for offences punishable with 7 years or more** (BNSS 176(3)) · electronic records count as documents/primary evidence (BSA) · summons, trials and depositions by electronic means · apps: **eSakshya** (record evidence on phone), NyayaSetu, NyayaShruti, e-Summon. :: **ई-FIR व ज़ीरो FIR** · तलाशी-ज़ब्ती की **अनिवार्य वीडियोग्राफी** · **7 वर्ष+ सज़ा वाले अपराधों में फॉरेंसिक विशेषज्ञ का घटनास्थल पर जाना अनिवार्य** · इलेक्ट्रॉनिक रिकॉर्ड = दस्तावेज़ · ऐप: **ई-साक्ष्य**।
+@endbox
+@h Forensic science | फॉरेंसिक विज्ञान
+@table Technique · तकनीक | Use · उपयोग
+| **DNA profiling** (STR analysis) :: DNA प्रोफ़ाइलिंग | Identify suspects and victims from blood, hair, saliva; paternity; disaster victims (the science: {{sec:iii-F}}) :: संदिग्ध व पीड़ित की पहचान |
+| Fingerprints (AFIS/NAFIS) :: फ़िंगरप्रिंट | Unique ridge patterns; nanoparticle powders lift latent prints :: अद्वितीय रेखा पैटर्न |
+| Ballistics (IBIS) :: बैलिस्टिक्स | Match bullets and cartridges to a weapon :: गोली का हथियार से मिलान |
+| Toxicology, serology :: विषविज्ञान | Poisons, drugs, blood stains (UV/luminol) :: विष, रक्त के धब्बे |
+| Forensic odontology / anthropology :: दंत / मानवशास्त्र | Teeth and bones for identity and age :: दाँत व हड्डियों से पहचान |
+| **Digital forensics** :: डिजिटल फॉरेंसिक | Imaging of phones and computers with write-blockers; **[[hash function|hash values]]** prove the copy is unaltered; chain of custody; CDR and tower-dump analysis :: हैश मान से अखंडता; अभिरक्षा शृंखला |
+@endtable
+- **Deception tests:** polygraph (lie detector: BP, pulse, breathing, skin conductance), **narco-analysis** (sodium pentothal, "truth serum"), brain mapping (BEOS/P300). **Selvi v. State of Karnataka (2010):** these cannot be done **without consent**; they violate Art. 20(3) (self-incrimination) and Art. 21. :: **छल-परीक्षण:** पॉलीग्राफ़, **नार्को-विश्लेषण**, ब्रेन मैपिंग। **सेल्वी बनाम कर्नाटक (2010):** **सहमति के बिना** नहीं; अनु. 20(3) व 21 का उल्लंघन।
+- **Electronic evidence:** needs a certificate (old Evidence Act s. 65B → now **BSA s. 63**); *Anvar P.V. v. P.K. Basheer* (2014) and *Arjun Panditrao Khotkar* (2020) made the certificate mandatory. **National Forensic Sciences University** (2020, Gandhinagar). :: **इलेक्ट्रॉनिक साक्ष्य:** प्रमाणपत्र आवश्यक (धारा 65B → अब **BSA धारा 63**)। **राष्ट्रीय फॉरेंसिक विज्ञान विश्वविद्यालय** (2020)।
+@level 3
+@h Emerging policing tech &amp; its limits | उभरती पुलिस तकनीक और सीमाएँ
+@table Technology | Use · उपयोग | Concern · चिंता
+| Drones &amp; anti-drone systems :: ड्रोन | Crowd monitoring, Naxal and border areas, disaster search; DRDO's **D4** anti-drone system against cross-border drone drops :: भीड़ निगरानी; D4 ड्रोन-रोधी | Airspace rules (Drone Rules 2021), privacy :: |
+| [[Facial recognition]] (AFRS) :: चेहरा पहचान | Matching CCTV faces with databases; finding missing children :: लापता बच्चे | Errors and **bias**, mass surveillance; must pass the **Puttaswamy** proportionality test :: पूर्वाग्रह, निगरानी |
+| [[Predictive policing]] :: पूर्वानुमान आधारित | Crime hotspot forecasting with GIS + ML (Delhi's CMAPS) ({{sec:vi-B}}) :: अपराध हॉटस्पॉट | Feedback loops that over-police some areas :: |
+| ANPR cameras :: नंबर-प्लेट पहचान | Stolen-vehicle and e-challan detection ({{sec:vi-E}}) :: चोरी के वाहन | Data retention :: |
+| Body-worn cameras :: बॉडी कैमरा | Evidence; accountability for both police and public :: जवाबदेही | Storage, selective recording :: |
+| OSINT &amp; social media analytics :: सोशल मीडिया | Early warning, rumour control ({{sec:iii-B}}) :: अफ़वाह नियंत्रण | Free speech :: |
+| GIS beat mapping, GPS-tracked patrols :: GIS बीट | Optimise patrols and response time :: गश्त सुधार | — |
+@endtable
+- **Challenges:** training and cyber-skills gap, funding, interoperability between states, data protection (DPDP Act), digital divide in rural stations, over-reliance on tech in place of investigation. :: **चुनौतियाँ:** प्रशिक्षण, धन, राज्यों में अंतर-संचालन, डेटा संरक्षण, ग्रामीण थानों में डिजिटल विभाजन।
+
+# =====================================================================
+@section E | Technology in Transport | यातायात में प्रौद्योगिकी
+@level 1
+- **[[Intelligent Transport System]]s (ITS):** adaptive traffic signals, **ANPR** cameras, **e-challan**, variable message signs, real-time bus tracking, integrated traffic command centres. :: **बुद्धिमान परिवहन प्रणाली:** अनुकूली सिग्नल, **ANPR**, **ई-चालान**, बस ट्रैकिंग, यातायात कमांड सेंटर।
+- **[[FASTag]]** (RFID-based electronic toll; mandatory from Feb 2021; NETC by NPCI) · FASTag Annual Pass (2025) · **GNSS-based satellite tolling** (rules 2024; pay per km travelled). **VAHAN** (vehicle registration) and **SARATHI** (driving licence) databases. :: **FASTag** (RFID टोल; फ़रवरी 2021 से अनिवार्य) · **उपग्रह आधारित टोल** (2024 नियम) · **वाहन** व **सारथी** डेटाबेस।
+@level 2
+@table Mode · साधन | Technology · तकनीक
+| Road safety :: सड़क सुरक्षा | AIS-140 GPS trackers + panic buttons in public vehicles · **Bharat NCAP** (2023) crash-test star ratings · HSRP plates · iRAD/eDAR accident database :: सार्वजनिक वाहनों में GPS व पैनिक बटन; भारत NCAP |
+| Railways :: रेलवे | **[[Kavach]]** (RDSO; indigenous automatic train protection, stops trains about to collide or pass a red signal; SIL-4) · electronic interlocking · Vande Bharat · hydrogen train trials (Jind–Sonipat) · Mumbai–Ahmedabad bullet train (Japanese Shinkansen tech) :: **कवच** (स्वदेशी टक्कर-रोधी) |
+| Aviation :: विमानन | **DigiYatra** (facial-recognition boarding, Dec 2022) · GAGAN-based landing approaches · UDAN · drones and eVTOL air taxis · Sustainable Aviation Fuel ({{sec:vii-C}}) :: **डिजीयात्रा** (चेहरा पहचान) |
+| Shipping &amp; logistics :: जहाज़रानी | Sagarmala · green-hydrogen-ready ships (Harit Nauka guidelines) · **National Logistics Policy** (2022) and ULIP · PM Gati Shakti :: राष्ट्रीय लॉजिस्टिक्स नीति (2022) |
+| Electric mobility :: विद्युत गतिशीलता | FAME I (2015), FAME II (2019) → **PM E-DRIVE** (2024) · **PM-eBus Sewa** (10,000 e-buses) · battery swapping · PLI for batteries ({{sec:vii-E}}) :: पीएम ई-ड्राइव (2024) |
+@endtable
+@level 3
+- **EV types:** BEV (battery only) · HEV (hybrid, self-charging) · PHEV (plug-in hybrid) · **FCEV** (hydrogen fuel cell, {{sec:vii-D}}). EVs cut tailpipe emissions, but their total benefit depends on how clean the grid is. :: **EV प्रकार:** BEV · HEV · PHEV · **FCEV** (हाइड्रोजन)। लाभ ग्रिड की स्वच्छता पर निर्भर।
+- **Hyperloop:** pods in near-vacuum tubes; IIT Madras test track (410 m, 2024). **Autonomous vehicles** and **V2X** (vehicle-to-everything) communication over 5G ({{sec:iii-A}}). :: **हाइपरलूप:** IIT मद्रास परीक्षण ट्रैक (2024)। **स्वचालित वाहन**, 5G पर V2X संचार।
+
+# =====================================================================
+@section F | Spatial Planning | स्थानिक नियोजन
+@level 1
+- **Spatial planning** = deciding how land and space are used: housing, industry, roads, green areas, at city, regional and national level. RS + GIS + GPS provide the maps and analysis behind these decisions. :: **स्थानिक नियोजन** = भूमि व स्थान के उपयोग का निर्णय: आवास, उद्योग, सड़क, हरित क्षेत्र। RS + GIS + GPS इसके मानचित्र व विश्लेषण देते हैं।
+@level 2
+@table Use · उपयोग | Example · उदाहरण
+| Land-use / land-cover maps :: भूमि-उपयोग मानचित्र | Track urban sprawl, wetland loss :: शहरी फैलाव |
+| GIS-based master plans :: GIS मास्टर प्लान | Prepared for cities under AMRUT :: AMRUT शहर |
+| Smart Cities Mission (2015) :: स्मार्ट सिटी मिशन | 100 cities; Integrated Command &amp; Control Centres (ICCC) :: 100 शहर; एकीकृत कमांड सेंटर |
+| Infrastructure corridors :: अवसंरचना | **PM Gati Shakti** (2021): plan roads, rail, pipelines, power lines together on one GIS platform :: एक GIS मंच पर समन्वित योजना |
+| Rural property :: ग्रामीण संपत्ति | **SVAMITVA** (2020): drone mapping of village homes → property cards (loans, fewer disputes) :: ड्रोन से संपत्ति कार्ड |
+| Urban land records :: शहरी भू-अभिलेख | **NAKSHA** (2025): drone + GIS survey of urban land :: शहरी भूमि सर्वे |
+| Land records :: भू-अभिलेख | DILRMP, Bhu-Naksha, **ULPIN / Bhu-Aadhaar** (14-digit ID for every land parcel) :: 14 अंकों की भूखंड पहचान |
+| Disaster zoning :: आपदा क्षेत्रीकरण | Flood, landslide, seismic hazard maps for building rules :: जोखिम मानचित्र |
+@endtable
+@level 3
+- **[[Digital twin]]:** a live 3-D virtual copy of a city or asset fed by sensors and GIS, used to test plans (traffic, floods) before building. **[[LiDAR]]** gives accurate 3-D elevation for drainage and flood models. :: **डिजिटल ट्विन:** सेंसर व GIS से चलने वाली शहर की जीवंत 3-D प्रति। **LiDAR** से सटीक 3-D ऊँचाई।
+- **Urban heat islands** (thermal RS), **carrying capacity** of hill towns ({{sec:iv-G}}), green-blue infrastructure (parks + water bodies), transit-oriented development (dense building near metro). :: **शहरी ऊष्मा द्वीप**, पहाड़ी नगरों की **वहन क्षमता**, हरित-नील अवसंरचना, पारगमन-उन्मुख विकास।
+
+# =====================================================================
+@section G | Home &amp; Sports | गृह एवं क्रीड़ा
+@level 1
+@h Home (household) | गृह (घरेलू)
+- **Smart homes:** [[Internet of Things|IoT]] devices: smart meters (25 crore prepaid smart meters planned under RDSS, 2021), voice assistants, smart locks, video doorbells, CCTV. Rooftop solar ({{sec:vii-C}}), LED (UJALA), star-labelled appliances ({{sec:vii-E}}). :: **स्मार्ट घर:** IoT: स्मार्ट मीटर (RDSS के तहत 25 करोड़), वॉइस असिस्टेंट, स्मार्ट ताले, CCTV। रूफटॉप सोलर, LED, स्टार-लेबल उपकरण।
+- **Biotech at home:** curd and idli (fermentation), probiotics, enzyme-based detergents (proteases remove protein stains, lipases remove grease). **Nano at home:** sunscreen, self-cleaning glass, antibacterial nano-silver products ({{sec:iii-E}}). :: **घर में बायोटेक:** दही, इडली (किण्वन), प्रोबायोटिक, एंजाइम डिटर्जेंट। **घर में नैनो:** सनस्क्रीन, स्वयं-साफ़ काँच, नैनो-सिल्वर।
+- **Cyber hygiene at home:** change default router passwords, update devices, two-factor authentication, beware of OTP and "digital arrest" fraud ({{sec:iii-B}}). :: **घर में साइबर स्वच्छता:** राउटर पासवर्ड बदलें, अपडेट करें, दो-चरणीय प्रमाणीकरण, OTP ठगी से सावधान।
+@h Sports | क्रीड़ा
+@table Technology · तकनीक | Use · उपयोग
+| **[[Hawk-Eye]]** :: हॉक-आई | Several high-speed cameras triangulate the ball's path: LBW ball-tracking in cricket, line calls in tennis :: कई कैमरों से गेंद का मार्ग |
+| DRS (cricket) :: DRS | Ball-tracking + **UltraEdge/Snickometer** (sound) + **Hot Spot** (infrared heat mark) :: ध्वनि व ऊष्मा से किनारा |
+| **VAR**, goal-line tech, semi-automated offside (football) :: VAR | Video review; magnetic/camera goal-line systems; sensor ball :: वीडियो समीक्षा |
+| Wearables &amp; GPS vests :: वियरेबल | Player load, heart rate, sprint distance; injury prevention :: खिलाड़ी का भार, हृदय गति |
+| Biomechanics &amp; video analytics :: जैव-यांत्रिकी | Motion capture to fix technique (bowling action, sprint start) :: तकनीक सुधार |
+| Photo-finish, electronic timing :: फ़ोटो-फ़िनिश | Athletics and swimming results to 1/1000 s :: सटीक परिणाम |
+@endtable
+@level 2
+- **Materials:** carbon fibre and graphite rackets, titanium golf clubs, Kevlar, nano-enhanced bats and rackets (CNTs), synthetic (astro) turf for hockey. Full-body polyurethane swimsuits were banned in 2010 as "technological doping". :: **सामग्री:** कार्बन फ़ाइबर, टाइटेनियम, केवलार, नैनो-संवर्धित बैट, कृत्रिम टर्फ़। पॉलीयूरेथेन स्विमसूट 2010 में प्रतिबंधित।
+- **[[Doping]]:** **WADA** (1999, Montreal) and **NADA India** (2005); **National Anti-Doping Act 2022**; National Dope Testing Laboratory, Delhi. Banned: anabolic steroids, **EPO** (raises red-blood-cell count), blood doping, stimulants, diuretics (masking agents), beta-blockers (in shooting and archery), gene doping. **Athlete Biological Passport** tracks markers over time. India has ranked among the countries with the most doping violations in recent WADA reports. :: **डोपिंग:** **WADA** (1999) व **NADA** (2005); **राष्ट्रीय डोपिंग-रोधी अधिनियम 2022**। प्रतिबंधित: स्टेरॉयड, **EPO**, रक्त डोपिंग, उत्तेजक, बीटा-ब्लॉकर, जीन डोपिंग। **जैविक पासपोर्ट**।
+@level 3
+- **Sports science:** altitude/hypoxic training, cryotherapy, sports nutrition, sports genomics, mental-skills apps; data analytics in team selection and strategy (IPL). :: **खेल विज्ञान:** ऊँचाई प्रशिक्षण, क्रायोथेरेपी, पोषण, जीनोमिक्स, डेटा एनालिटिक्स (IPL)।
+- **Policy:** Khelo India (2018) · Fit India (2019) · TOPS (Target Olympic Podium Scheme, 2014) · **National Sports Governance Act 2025** · **Promotion and Regulation of Online Gaming Act 2025** (bans real-money online games, promotes e-sports, which became part of multi-sport events in 2022). :: **नीति:** खेलो इंडिया · फ़िट इंडिया · TOPS · **राष्ट्रीय खेल शासन अधिनियम 2025** · **ऑनलाइन गेमिंग अधिनियम 2025** (रियल-मनी गेम प्रतिबंधित, ई-स्पोर्ट्स को बढ़ावा)।
