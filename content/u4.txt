@@ -171,13 +171,14 @@
 | Kyoto Protocol (1997) | Binding targets for developed (Annex I) countries; carbon markets (CDM) :: विकसित देशों हेतु बाध्यकारी |
 | **Paris Agreement (2015)** | Keep warming **well below 2 °C, pursue 1.5 °C**; every country submits **NDCs** every 5 years :: 2 °C से नीचे, 1.5 °C का प्रयास; NDC |
 | COP26 Glasgow (2021) | India's **Panchamrit**; "phase down" coal :: पंचामृत |
-| COP27 Sharm el-Sheikh (2022) | **Loss &amp; damage fund** agreed (operationalised at COP28 Dubai, 2023) :: हानि व क्षति कोष |
+| COP27 Sharm el-Sheikh (2022) | **Loss &amp; damage fund** agreed :: हानि व क्षति कोष |
+| **COP28 Dubai (2023)** | First Global Stocktake: call for **"transitioning away from fossil fuels in energy systems"** (asked in the 2026 paper) · **triple renewables, double energy efficiency by 2030** · loss &amp; damage fund operationalised :: **जीवाश्म ईंधन से दूर संक्रमण** (2026 में पूछा गया) · नवीकरणीय तिगुना, दक्षता दोगुनी |
 | COP29 Baku (2024) | New climate finance goal (NCQG): **$300 billion/year by 2035** for developing countries :: $300 अरब/वर्ष |
-| COP30 Belém, Brazil (Nov 2025) | Held in the Amazon; focus on forests, adaptation, NDC 3.0 :: अमेज़न में |
-| COP31 Antalya, Türkiye (Nov 2026) | Check outcomes in current affairs :: परिणाम करेंट अफ़ेयर्स में देखें |
+| COP30 Belém, Brazil (Nov 2025) | First COP in the Amazon; **'Global Mutirão'** decision; adaptation finance to be **tripled by 2035**; Tropical Forest Forever Facility launched :: अमेज़न में पहला; 'ग्लोबल मुतिराओ' |
+| COP31 Antalya, Türkiye (Nov 2026) | Türkiye presided, **Australia led negotiations**; no overarching 'cover decision', ~46 narrower decisions (e.g., just-transition mechanism). **COP32: Addis Ababa (2027)** :: तुर्किये मेज़बान, ऑस्ट्रेलिया वार्ता प्रमुख; COP32 अदीस अबाबा |
 @endtable
 @box ca | India's commitments · भारत की प्रतिबद्धताएँ
-- **Panchamrit** &amp; updated NDC (2022): emission intensity of GDP down **45% by 2030** (vs 2005) · **50% of installed power capacity from non-fossil sources by 2030** (achieved in **2025**, five years early) · 500 GW non-fossil capacity · extra carbon sink of 2.5–3 billion tonnes CO₂e through forests · **net zero by 2070**. :: **पंचामृत** व NDC: उत्सर्जन तीव्रता **45% कम** (2030) · **50% गैर-जीवाश्म क्षमता** (**2025** में प्राप्त) · 500 GW · **2070 तक नेट ज़ीरो**।
+- **Panchamrit** &amp; updated NDC (2022): emission intensity of GDP down **45% by 2030** (vs 2005) · **50% of installed power capacity from non-fossil sources by 2030** (achieved in **2025**, five years early) · 500 GW non-fossil capacity · extra carbon sink of 2.5–3 billion tonnes CO₂e through forests · **net zero by 2070**. **NDC 3.0 (2031–35, submitted Apr 2026):** emission intensity down **47% by 2035** and **~60% non-fossil capacity by 2035**. :: **पंचामृत** व NDC: उत्सर्जन तीव्रता **45% कम** (2030) · **50% गैर-जीवाश्म क्षमता** (**2025** में प्राप्त) · 500 GW · **2070 तक नेट ज़ीरो**। **NDC 3.0:** 2035 तक तीव्रता 47% कम, ~60% गैर-जीवाश्म।
 - **NAPCC** (2008), 8 missions: Solar · Enhanced Energy Efficiency · Sustainable Habitat · Water · Himalayan Ecosystem · Green India · Sustainable Agriculture · Strategic Knowledge. Mission **[[LiFE]]** (Lifestyle for Environment, 2022) · **Green Credit Programme** (2023) · **Carbon Credit Trading Scheme** (2023). :: **NAPCC** (2008) के 8 मिशन। मिशन **LiFE** (2022) · ग्रीन क्रेडिट कार्यक्रम (2023) · कार्बन क्रेडिट ट्रेडिंग योजना (2023)।
 - India is the 3rd-largest total emitter, but per-capita emissions (~2 t CO₂) are well below the world average. :: भारत कुल उत्सर्जन में तीसरा, पर प्रति व्यक्ति उत्सर्जन विश्व औसत से बहुत कम।
 @endbox

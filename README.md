@@ -8,6 +8,8 @@ Notes for syllabus points **ii, iii, iv, vi, vii** (science and tech, IT/AI/robo
 | `GS_Paper2_Notes_English.pdf` | The same notes, English only |
 | `GS_Paper2_Question_Bank_Bilingual.pdf` | 500 MCQs (100 per unit) with answer keys and explanations |
 | `GS_Paper2_Question_Bank_English.pdf` | The same question bank, English only |
+| `GS_Paper2_Current_Affairs_Bilingual.pdf` | **Current Affairs 2025–26**: 300 MCQs (Jan 2025 – Nov 2026) in 10 areas, the solved current-affairs PYQs of the 2026 paper, a "last four months" revision page and a watch-list |
+| `GS_Paper2_Current_Affairs_English.pdf` | The same current-affairs bank, English only |
 | `*.html` | The same documents as web pages |
 
 ## How the notes are organised
@@ -23,6 +25,8 @@ Content lives in `content/`:
 - `glossary.txt`: one line per term, `Term; alias | हिंदी | unit | English :: Hindi`
 - `pyqs.py`: the previous-year questions
 - `mcqs.py`: the first 91 practice MCQs (with their § sections) and the one-liners
+- `ca/meta.py`: current-affairs sections, the solved current-affairs PYQs (`CA_PYQS`) and the watch-list of upcoming events (`WATCH`)
+- `ca/<a–j>_*.py`: current-affairs questions, written with `ca/cahelpers.py` (`CQ`, `CS`, `CAR` = the qbank helpers plus an event date such as `"Feb 2026"`). Questions dated Aug–Nov 2026 appear automatically on the "last four months" page.
 - `qbank/<unit>.py`: the remaining question-bank items, written with the helpers in `qbank/qhelpers.py` (`Q` = single answer, `S` = statements, `AR` = assertion–reason). Options are shuffled deterministically. The build checks that each unit has exactly 100 questions.
 
 Markup used in the unit files:
@@ -37,4 +41,4 @@ Markup used in the unit files:
 inline: **bold**  *italic*  [[glossary term]]  [[term|shown text]]  {{sec:iii-F}}  {{pyq:13}}
 ```
 
-To rebuild, run `python3 build.py`. It needs Node with Playwright and the Mukta, Poppins and Noto Sans Devanagari fonts. The build stops with an error if any link points to a glossary term, section or PYQ that doesn't exist.
+To rebuild, run `python3 build.py` (add `--only=current`, `--only=notes` or `--only=question` to render just one PDF pair, or `--html-only` to skip PDFs). It needs Node with Playwright and the Mukta, Poppins and Noto Sans Devanagari fonts. The build stops with an error if any link points to a glossary term, section or PYQ that doesn't exist.

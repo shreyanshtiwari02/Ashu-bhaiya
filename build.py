@@ -7,7 +7,9 @@ Sources (content/):
   pyqs.py   - previous-year questions (PYQS list)
   mcqs.py   - practice MCQs (MCQS) and one-liners (ONELINERS)
 
-Outputs: GS_Paper2_Notes_Bilingual.{html,pdf} and GS_Paper2_Notes_English.{html,pdf}
+  ca/       - Current Affairs 2025-26 bank (meta.py + one file per section A–J)
+
+Outputs (each Bilingual + English): GS_Paper2_Notes_*, GS_Paper2_Question_Bank_*, GS_Paper2_Current_Affairs_*
 Every [[term]] becomes a link to the glossary; every glossary entry links back to
 the sections that use it. Unknown terms, sections or PYQ numbers stop the build.
 """
@@ -104,6 +106,19 @@ for _u in UNITS:
             errors.append(f"question bank unit {_u}: unknown section {q['sec']} in '{q['qe'][:40]}'")
     _seen = Counter(q["qe"] for q in BANK[_u])
     errors += [f"duplicate question in {_u}: {t[:50]}" for t, c in _seen.items() if c > 1]
+
+# ------------------------------------------------------------------ current affairs bank (2025-26)
+sys.path.insert(0, str(C / "ca"))
+_meta = runpy.run_path(str(C / "ca" / "meta.py"))
+CA_SECS, CA_PYQS, CA_WATCH = _meta["CA_SECS"], _meta["CA_PYQS"], _meta["WATCH"]
+CA = {}
+for _code, _file, *_rest in CA_SECS:
+    _qs = runpy.run_path(str(C / "ca" / f"{_file}.py"))["QUESTIONS"]
+    errors += [f"CA {_file}: question in wrong section {q['sec']}: {q['qe'][:40]}" for q in _qs if q["sec"] != _code]
+    errors += [f"CA {_file}: missing date: {q['qe'][:40]}" for q in _qs if not q.get("when")]
+    CA[_code] = [q for _, q in sorted(enumerate(_qs), key=lambda t: (t[1]["level"], t[0]))]
+_seen = Counter(q["qe"] for _v in CA.values() for q in _v)
+errors += [f"duplicate CA question: {t[:50]}" for t, c in _seen.items() if c > 1]
 
 CTX = {"anchor": None, "label": None}
 LINKS = {"on": True}   # False while rendering the separate Question Bank PDF (no glossary/sections inside it)
@@ -526,6 +541,126 @@ def bank_doc():
     LINKS["on"] = True
     return "\n".join(out)
 
+
+# ------------------------------------------------------------------ current affairs PDF
+HOT = re.compile(r"(Aug|Sep|Oct|Nov|Dec)\w*[^0-9]*2026|Jul–Aug 2026")
+
+
+def _opts_html(opts):
+    one = max(_optlen(o) for o in opts) > 38
+    return f'<div class="opts2{" one" if one else ""}">' + "".join(f"<div>({'ABCD'[k]}) {inline(o)}</div>" for k, o in enumerate(opts)) + "</div>"
+
+
+def ca_doc():
+    LINKS["on"] = False
+    CTX["anchor"] = None
+    total = sum(len(v) for v in CA.values())
+    lv_all = Counter(q["level"] for v in CA.values() for q in v)
+    out = []
+    chips = "".join(f'<div class="chip"><b>{code} · {en}</b>{len(CA[code])} questions <span class="hi">· {hi}</span></div>'
+                    for code, _f, en, hi, *_c in CA_SECS)
+    out.append(f"""
+<section class="cover ca">
+  <div><span class="tag">MP SI · GS PAPER II · POINT (i) &amp; ITS LINKS &nbsp;|&nbsp; <span class="hi">करेंट अफ़ेयर्स</span></span></div>
+  <h1>Current Affairs 2025–26 <span class="hi">करेंट अफ़ेयर्स 2025–26</span></h1>
+  <div class="sub">{total} MCQs on events from January 2025 to November 2026, in 10 areas. Built from the current-affairs questions of the 2026 paper, with answer keys, explanations and bonus facts.<br>
+    <span class="hi">जनवरी 2025 से नवंबर 2026 तक की घटनाओं पर {total} प्रश्न, 10 क्षेत्रों में; 2026 के पेपर के करेंट अफ़ेयर्स प्रश्नों के पैटर्न पर, उत्तर-कुंजी व व्याख्या सहित।</span></div>
+  <div class="levels-strip"><div style="background:var(--l1)">L1 · Headline <span class="hi">मुख्य</span> ({lv_all[1]})</div><div style="background:var(--l2)">L2 · Details <span class="hi">विवरण</span> ({lv_all[2]})</div><div style="background:var(--l3)">L3 · Fine print <span class="hi">बारीकी</span> ({lv_all[3]})</div></div>
+  <div class="chips">{chips}</div>
+  <div class="foot"><span>Companion to the GS Paper II Notes &amp; Question Bank</span><span>Facts checked up to 29 Nov 2026</span></div>
+</section>""")
+    # ---- PYQ analysis
+    rows = ""
+    for p in CA_PYQS:
+        ans = p.get("ansx") or p["opts"][p["ans"]]
+        kind = ('<span class="kind-recent">Recent</span> <span class="hi">· ताज़ा</span>' if p["kind"] == "recent"
+                else '<span class="kind-static">Static</span> <span class="hi">· स्थिर</span>')
+        rows += f'<tr><td><a href="#cap-{p["n"]}"><b>Q{p["n"]}</b></a></td><td>{inline(p["qe"])}</td><td><b>{inline(ans)}</b></td><td>{p["when"]}</td><td>{kind}</td></tr>'
+    out.append(f"""
+<section class="page-break u0">
+  <div class="unit" style="background:#7c2d12"><div class="no">PYQ ANALYSIS · <span class="hi" style="display:inline;font-size:10pt">पिछले वर्ष के प्रश्नों का विश्लेषण</span></div><h2>What the 2026 paper asked</h2><span class="hi">2026 के पेपर में करेंट अफ़ेयर्स से क्या पूछा गया</span></div>
+  <table class="pyqt"><tr><th>Q</th><th>Question</th><th>Answer</th><th>Event date</th><th>Type</th></tr>{rows}</table>
+  <h3 class="t"><span class="code">!</span>Five lessons <span class="hi">· पाँच सबक़</span></h3>
+  <ul class="bl">
+    <li><span class="en"><b>Very recent events are asked.</b> The paper (MP SI phase II, April 2026) asked about events only <b>5–10 weeks</b> old: Kalari Leap (Feb 2026) and the India–Italy talks (20 Mar 2026). For a January 2027 paper, <b>Sept–Dec 2026 is the hottest window</b>. See the 'Last four months' page at the end.</span>
+        <span class="hi">बहुत ताज़ा घटनाएँ पूछी गईं (5–10 सप्ताह पुरानी)। जनवरी 2027 के पेपर हेतु <b>सितंबर–दिसंबर 2026 सबसे अहम</b>।</span></li>
+    <li><span class="en"><b>Five of eight were 'static' facts in a current-affairs label</b>: Hubble (1998), NavIC, COP28 (2023), NBA (2003), BSL-3 lab (2022). The Notes PDF covers these, and this bank adds the latest news around them.</span>
+        <span class="hi">आठ में से पाँच 'स्थिर' तथ्य थे (हबल, NavIC, COP28, NBA, BSL-3)।</span></li>
+    <li><span class="en"><b>Two questions on one event</b> (Kalari Leap: where + which command). Learn every exercise as <b>name → partner → venue → edition → who led it</b>.</span>
+        <span class="hi">एक ही घटना पर दो प्रश्न: हर अभ्यास का नाम, साझेदार, स्थान, संस्करण, नेतृत्व याद करें।</span></li>
+    <li><span class="en"><b>Designations matter.</b> 'Foreign Office Consultations' are official-level talks, so the answer was a Secretary, not the PM. Know who holds which post (chiefs, CJI, RBI, ISRO...).</span>
+        <span class="hi">पद महत्त्वपूर्ण: FOC अधिकारी-स्तरीय वार्ता है, अतः उत्तर सचिव था, प्रधानमंत्री नहीं।</span></li>
+    <li><span class="en"><b>This answer sheet lost 3 of the 6 current-affairs questions whose answers are visible</b>: Q8 and Q31 were wrong, and Q47 was skipped. That is the gap this bank is built to close.</span>
+        <span class="hi">इस उत्तर-पत्रक में दिखने वाले 6 में से 3 प्रश्न गए (Q8, Q31 गलत; Q47 छोड़ा)। यही कमी यह बैंक दूर करता है।</span></li>
+  </ul>
+</section>""")
+    out.append('<section class="page-break u0"><div class="unit" style="background:#7c2d12"><div class="no">SOLVED · <span class="hi" style="display:inline;font-size:10pt">हल सहित</span></div>'
+               '<h2>The current-affairs PYQs, solved</h2><span class="hi">करेंट अफ़ेयर्स PYQ, व्याख्या सहित</span></div>')
+    out.append('''  <div class="box tip"><span class="lbl">How to use <span class="hi">· उपयोग कैसे करें</span></span>
+    <p class="en">Do one section (≈30 questions) in one sitting without looking, then check the key and read <b>every</b> explanation. Explanations carry extra facts that are not asked in the question itself. Each question shows its <b>event date</b>. Re-attempt your wrong ones after 3 days. In the last week, revise the 'Last four months' page and check the 'Watch list'.</p>
+    <p class="hi">एक बैठक में एक खंड (≈30 प्रश्न) बिना देखे हल करें, फिर कुंजी जाँचें और <b>हर</b> व्याख्या पढ़ें (उनमें अतिरिक्त तथ्य हैं)। हर प्रश्न पर घटना-तिथि दी है। गलत प्रश्न 3 दिन बाद दोबारा करें। अंतिम सप्ताह में 'अंतिम चार माह' पृष्ठ व 'वॉच लिस्ट' देखें।</p></div>''')
+    for p in CA_PYQS:
+        ans = p.get("ansx") or f'({"ABCD"[p["ans"]]}) {p["opts"][p["ans"]]}'
+        kind = "Recent event" if p["kind"] == "recent" else "Static fact"
+        out.append(f'<div class="bq" id="cap-{p["n"]}" style="--acc:#7c2d12;--accs:#fff0e6"><div class="meta"><span class="num">Q{p["n"]}</span>'
+                   f'<span class="tagk">{kind}</span><span class="when">{p["when"]}</span><span class="cand">Sheet: {p["cand"]}</span></div>'
+                   f'<div class="qe">{inline(p["qe"])}</div><div class="qh hi">{inline(p["qh"])}</div>{_opts_html(p["opts"])}'
+                   f'<div class="ex" style="border:0"><b class="k">Answer: {inline(ans)}</b> — {inline(p["we"])} <span class="hi">{inline(p["wh"])}</span></div></div>')
+    out.append("</section>")
+    # ---- sections
+    for code, _f, en, hi, acc, soft in CA_SECS:
+        qs = CA[code]
+        lv = Counter(q["level"] for q in qs)
+        st = f'style="--acc:{acc};--accs:{soft}"'
+        out.append(f'<section class="page-break" {st} id="ca-{code}"><div class="unit"><div class="no">SECTION {code} · {len(qs)} QUESTIONS '
+                   f'<span class="hi" style="display:inline;font-size:inherit">· खंड {code} · {len(qs)} प्रश्न</span></div><h2>{en}</h2><span class="hi">{hi}</span>'
+                   f'<div class="syl">Level 1: {lv[1]} · Level 2: {lv[2]} · Level 3: {lv[3]} · <a href="#cakey-{code}" style="text-decoration:underline">Answer key →</a></div></div>')
+        cur = None
+        for n, q in enumerate(qs, 1):
+            if q["level"] != cur:
+                cur = q["level"]
+                le, lh = {1: ("LEVEL 1 · HEADLINE EVENTS", "स्तर 1 · मुख्य घटनाएँ"), 2: ("LEVEL 2 · DETAILS", "स्तर 2 · विवरण"),
+                          3: ("LEVEL 3 · FINE PRINT", "स्तर 3 · बारीकियाँ")}[cur]
+                out.append(f'<div class="lvl l{cur}"><span class="pill">{le}</span><span class="hi">{lh}</span><span class="bar"></span></div>')
+            kind = KIND.get(q["kind"])
+            ktag = f'<span class="tagk">{kind[0]} <span class="hi">· {kind[1]}</span></span>' if kind else ""
+            opts = _opts_html(q["opts"]) if q["kind"] == "mcq" else ('<div class="opts2 one">' + "".join(f"<div>({'ABCD'[k]}) {inline(o)}</div>" for k, o in enumerate(q["opts"])) + "</div>")
+            out.append(f'<div class="bq" id="caq-{code}-{n}"><div class="meta"><a class="num" href="#caa-{code}-{n}">{code}{n}</a>{level_pill(q["level"])}'
+                       f'<span class="when">{q["when"]}</span>{ktag}</div>'
+                       f'<div class="qe">{inline(q["qe"])}</div><div class="qh hi">{inline(q["qh"])}</div>{opts}</div>')
+        cells = "".join(
+            ("<tr>" if i % 10 == 0 else "") + f'<td><a href="#caa-{code}-{i + 1}">{i + 1}<b>{"ABCD"[q["ci"]]}</b></a></td>' + ("</tr>" if i % 10 == 9 else "")
+            for i, q in enumerate(qs))
+        if len(qs) % 10:
+            cells += "</tr>"
+        out.append(f'<div class="page-break" id="cakey-{code}"></div><h3 class="t"><span class="code">✔</span>Answer key: section {code} <span class="hi">· उत्तर कुंजी</span></h3>'
+                   f'<table class="key">{cells}</table>'
+                   f'<div class="score">Score <span class="hi">· अंक</span>: &nbsp; L1 ____ / {lv[1]} &nbsp;·&nbsp; L2 ____ / {lv[2]} &nbsp;·&nbsp; L3 ____ / {lv[3]} &nbsp;·&nbsp; <b>Total ____ / {len(qs)}</b></div>'
+                   f'<h3 class="t"><span class="code">?</span>Explanations <span class="hi">· व्याख्या</span></h3><div class="exl">')
+        for n, q in enumerate(qs, 1):
+            ans = re.sub(r" · [^·]*$", "", q["opts"][q["ci"]]) if q["kind"] in ("stmt", "ar") else q["opts"][q["ci"]]
+            out.append(f'<div class="ex" id="caa-{code}-{n}"><a class="num" href="#caq-{code}-{n}">{code}{n}</a> '
+                       f'<b class="k">({"ABCD"[q["ci"]]}) {inline(ans)}</b> — {inline(q["we"])}'
+                       + (f' <span class="hi">{inline(q["wh"])}</span>' if q.get("wh") else "") + "</div>")
+        out.append("</div></section>")
+    # ---- last four months + watch list
+    hot = [(code, n, q) for code, *_x in CA_SECS for n, q in enumerate(CA[code], 1) if HOT.search(q["when"])]
+    rows = "".join(f'<tr><td><a href="#caq-{c}-{n}"><b>{c}{n}</b></a></td><td>{q["when"]}</td><td>{inline(q["qe"])}</td><td><b>{inline(q["opts"][q["ci"]])}</b></td></tr>'
+                   for c, n, q in hot if q["kind"] == "mcq")
+    wrows = "".join(f"<tr><td><b>{a}</b></td><td>{b}</td><td>{c} <span class=\"hi\">· {d}</span></td></tr>" for a, b, c, d in CA_WATCH)
+    out.append(f"""
+<section class="page-break u0" id="ca-hot">
+  <div class="unit" style="background:#7c2d12"><div class="no">LAST-WEEK REVISION · <span class="hi" style="display:inline;font-size:10pt">अंतिम सप्ताह की दोहराई</span></div><h2>The last four months (Aug–Nov 2026)</h2><span class="hi">अंतिम चार माह: सबसे अधिक संभावित</span>
+  <div class="syl">Question → answer, for every question in this bank about Aug–Nov 2026. The 2026 paper asked events this recent. <span class="hi">· सबसे ताज़ी घटनाएँ एक नज़र में।</span></div></div>
+  <table class="hot"><tr><th>#</th><th>When</th><th>Question</th><th>Answer</th></tr>{rows}</table>
+  <h3 class="t"><span class="code">⌚</span>Watch list: check these before the exam <span class="hi">· परीक्षा से पहले ज़रूर देखें</span></h3>
+  <p class="en" style="font-size:9.8pt">These were scheduled after this edition was finalised (29 Nov 2026), so their outcomes are not in the bank. Look them up in the last two weeks before the paper.</p>
+  <p class="hi" style="font-size:9.6pt">ये घटनाएँ इस संस्करण (29 नवंबर 2026) के बाद होनी थीं; परीक्षा से दो सप्ताह पहले इनके परिणाम अवश्य देखें।</p>
+  <table><tr><th>Event</th><th>When</th><th>What to note</th></tr>{wrows}</table>
+</section>""")
+    LINKS["on"] = True
+    return "\n".join(out)
+
 # ------------------------------------------------------------------ assemble
 units_html = render_units()
 fr = front()
@@ -542,12 +677,18 @@ if unused:
 
 css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
 bank_body = bank_doc()
+ca_body = ca_doc()
 notes_body = f"{fr}{units_html}{pq}{ol}{gl}"
+only = next((a.split("=", 1)[1].lower() for a in sys.argv if a.startswith("--only=")), None)   # e.g. --only=current
 for stem, title, body, name, body_cls, foot in [
         ("Notes", "GS Paper II Notes", notes_body, "Bilingual", "", "GS Paper II · Part A · Bilingual Notes · द्विभाषी नोट्स"),
         ("Notes", "GS Paper II Notes", notes_body, "English", "en-only", "GS Paper II · Part A · Notes (English)"),
         ("Question_Bank", "GS Paper II Question Bank", bank_body, "Bilingual", "", "GS Paper II · Question Bank · प्रश्न बैंक"),
-        ("Question_Bank", "GS Paper II Question Bank", bank_body, "English", "en-only", "GS Paper II · Question Bank (English)")]:
+        ("Question_Bank", "GS Paper II Question Bank", bank_body, "English", "en-only", "GS Paper II · Question Bank (English)"),
+        ("Current_Affairs", "Current Affairs 2025-26", ca_body, "Bilingual", "", "Current Affairs 2025–26 · करेंट अफ़ेयर्स प्रश्न बैंक"),
+        ("Current_Affairs", "Current Affairs 2025-26", ca_body, "English", "en-only", "Current Affairs 2025–26 · Question Bank (English)")]:
+    if only and only not in stem.lower():
+        continue
     doc = (f'<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
            f'<title>{title}</title><style>{css}</style></head><body class="{body_cls}">'
            f"{body}</body></html>")
@@ -555,4 +696,5 @@ for stem, title, body, name, body_cls, foot in [
     html_path.write_text(doc, encoding="utf-8")
     if "--html-only" not in sys.argv:
         subprocess.run(["node", str(ROOT / "render.js"), str(html_path), str(html_path.with_suffix(".pdf")), foot], check=True)
-print(f"built: {len(PYQS)} PYQs, {sum(len(v) for v in BANK.values())} bank questions, {len(GL)} terms, {len(SECTIONS)} sections")
+print(f"built: {len(PYQS)} PYQs, {sum(len(v) for v in BANK.values())} bank questions, {len(GL)} terms, {len(SECTIONS)} sections, "
+      f"{sum(len(v) for v in CA.values())} current-affairs questions ({', '.join(f'{k}:{len(v)}' for k, v in CA.items())})")

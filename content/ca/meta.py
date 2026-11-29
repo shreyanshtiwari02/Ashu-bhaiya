@@ -1,0 +1,85 @@
+"""Current Affairs 2025-26 bank: sections, the solved current-affairs PYQs and the watch-list.
+
+CA_SECS: (code, module file, English title, Hindi title, accent colour, soft colour)
+CA_PYQS: the current-affairs questions of the 2026 paper (from the answer-sheet photos).
+"""
+
+CA_SECS = [
+    ("A", "a_defence", "Defence & Security", "रक्षा एवं सुरक्षा", "#b91c1c", "#fdecec"),
+    ("B", "b_world", "International Relations & Summits", "अंतरराष्ट्रीय संबंध एवं शिखर सम्मेलन", "#1d4ed8", "#e8efff"),
+    ("C", "c_space", "Space", "अंतरिक्ष", "#4338ca", "#eef0ff"),
+    ("D", "d_scitech", "Science, Technology & Awards", "विज्ञान, प्रौद्योगिकी एवं पुरस्कार", "#0e7490", "#e4f6fa"),
+    ("E", "e_health", "Health & Biotechnology", "स्वास्थ्य एवं जैव-प्रौद्योगिकी", "#be185d", "#fdeaf3"),
+    ("F", "f_env", "Environment, Ecology & Climate", "पर्यावरण, पारिस्थितिकी एवं जलवायु", "#15803d", "#eaf7ee"),
+    ("G", "g_energy", "Energy", "ऊर्जा", "#b45309", "#fff4e5"),
+    ("H", "h_security", "Laws, Policing & Internal Security", "कानून, पुलिसिंग एवं आंतरिक सुरक्षा", "#334155", "#eef1f5"),
+    ("I", "i_economy", "Economy & National Affairs", "अर्थव्यवस्था एवं राष्ट्रीय घटनाक्रम", "#6d28d9", "#f1ebff"),
+    ("J", "j_mp", "Madhya Pradesh Special", "मध्य प्रदेश विशेष", "#c2410c", "#fff0e6"),
+]
+
+# kind: "recent" = event within ~3 months of the exam; "static" = older/basic fact asked as current affairs
+CA_PYQS = [
+    dict(n=8, kind="recent", when="20 Mar 2026",
+         qe="The Indian delegation at the 9th India–Italy Foreign Office Consultations (FOC) 2026 was led by:",
+         qh="9वीं भारत–इटली विदेश कार्यालय परामर्श (FOC) 2026 में भारतीय प्रतिनिधिमंडल का नेतृत्व किसने किया?",
+         opts=["Sibi George", "S. Jaishankar", "Vikram Misri", "Narendra Modi"], ans=0, cand="Narendra Modi ✗",
+         we="FOCs are talks between senior <b>officials</b> (Secretaries), not ministers or the PM. Secretary (West), MEA, Sibi George co-chaired them in New Delhi with Italy's Nicoletta Bombardiere. They reviewed the <b>Joint Strategic Action Plan 2025–29</b>.",
+         wh="FOC अधिकारियों (सचिव-स्तर) की वार्ता है, मंत्री/PM की नहीं। सचिव (पश्चिम) सिबी जॉर्ज ने सह-अध्यक्षता की।"),
+    dict(n=22, kind="static", when="1998 discovery",
+         qe="Which of the following missions first provided strong observational evidence for the accelerated expansion of the universe through Type Ia supernovae measurements?",
+         qh="किस मिशन ने टाइप Ia सुपरनोवा मापों से ब्रह्मांड के त्वरित विस्तार का पहला सशक्त प्रमाण दिया?",
+         opts=["COBE", "Planck", "WMAP", "Hubble Space Telescope"], ans=3, cand="Hubble ✓",
+         we="Type Ia supernovae are 'standard candles'. Hubble-era observations (1998) showed that distant ones are fainter than expected, so the expansion is speeding up (dark energy; Nobel 2011). COBE, WMAP and Planck mapped the cosmic microwave background.",
+         wh="टाइप Ia सुपरनोवा 'मानक मोमबत्ती' हैं; हबल से त्वरित विस्तार (डार्क एनर्जी; नोबेल 2011)। COBE/WMAP/प्लैंक: CMB।"),
+    dict(n=24, kind="recent", when="Feb 2026",
+         qe="The 'Kalari Leap' exercise was conducted across which island group?",
+         qh="'कलारी लीप' अभ्यास किस द्वीप समूह में किया गया था?",
+         opts=["Sri Lankan Coast", "Maldives Islands", "Andaman and Nicobar Islands", "Lakshadweep and Minicoy archipelago"], ans=3, cand="Lakshadweep ✓",
+         we="A joint maritime exercise of the IAF's <b>Southern Air Command</b> with the Indian Coast Guard and AFSOD. It included anti-ship strikes, search and rescue, and a para-drop at Agatti. The name comes from Kalaripayattu, Kerala's martial art.",
+         wh="दक्षिणी वायु कमान का संयुक्त समुद्री अभ्यास (तटरक्षक व AFSOD के साथ); नाम कलारीपयट्टू से।"),
+    dict(n=50, kind="recent", when="Feb 2026",
+         qe="Which command of the Indian Air Force led Exercise 'Kalari Leap'?",
+         qh="भारतीय वायु सेना की किस कमान ने 'कलारी लीप' अभ्यास का नेतृत्व किया?",
+         opts=["Eastern Air Command", "(other options cut off in the photo)"], ans=None, cand="answer not visible",
+         ansx="Southern Air Command (HQ: Thiruvananthapuram)",
+         we="Same exercise as Q24: <b>two questions on one event</b>. Learn every exercise as name + partners + venue + who led it. IAF commands: Western (Delhi), South Western (Gandhinagar), Central (Prayagraj), Eastern (Shillong), Southern (Thiruvananthapuram), plus Training and Maintenance commands.",
+         wh="एक ही घटना पर दो प्रश्न। दक्षिणी वायु कमान का मुख्यालय तिरुवनंतपुरम।"),
+    dict(n=25, kind="static", when="Static (NavIC)",
+         qe="Which of the following is the independent, indigenous Indian satellite-based navigation system?",
+         qh="निम्नलिखित में से कौन-सा स्वतंत्र, स्वदेशी भारतीय उपग्रह-आधारित नौवहन प्रणाली है?",
+         opts=["IRNSS-1A", "(other options cut off in the photo)"], ans=None, cand="answer not visible",
+         ansx="NavIC (Navigation with Indian Constellation, formerly IRNSS)",
+         we="IRNSS-1A is only the first <i>satellite</i> (2013), not the system. In the news: NVS-02 failed to reach its orbit (Jan 2025), then <b>NVS-03</b> (GSLV-F18, 30 Oct 2026) brought NavIC back to its minimum of 4 working satellites.",
+         wh="IRNSS-1A केवल पहला उपग्रह है। NVS-03 (30 अक्टूबर 2026) से NavIC फिर न्यूनतम 4 उपग्रहों पर।"),
+    dict(n=31, kind="static", when="Dec 2023",
+         qe="COP28 (held in 2023) in energy systems, resulted in a global call to transition away from ______.",
+         qh="COP28 (2023) में ऊर्जा प्रणालियों के संदर्भ में ______ से दूर हटने का वैश्विक आह्वान किया गया।",
+         opts=["nuclear energy", "renewable energy", "carbon markets", "fossil fuels"], ans=3, cand="renewable energy ✗",
+         we="COP28 (Dubai), the first Global Stocktake: '<b>transitioning away from fossil fuels</b> in energy systems', <b>tripling renewables and doubling energy efficiency by 2030</b>. The loss &amp; damage fund was also operationalised there. Later COPs: COP29 Baku, COP30 Belém, COP31 Antalya, COP32 Addis Ababa (2027).",
+         wh="COP28 (दुबई): जीवाश्म ईंधन से दूर संक्रमण; 2030 तक नवीकरणीय तिगुना, दक्षता दोगुनी।"),
+    dict(n=39, kind="static", when="Static (2003)",
+         qe="The National Biodiversity Authority (NBA) functions under which ministry in India?",
+         qh="राष्ट्रीय जैव विविधता प्राधिकरण (NBA) भारत में किस मंत्रालय के अंतर्गत कार्य करता है?",
+         opts=["Ministry of Environment, Forest and Climate Change", "Ministry of Science and Technology", "Ministry of Rural Development", "Ministry of Agriculture and Farmers Welfare"], ans=0, cand="MoEFCC ✓",
+         we="NBA (2003, Chennai) works under the Biological Diversity Act 2002 (amended 2023). It has a three-tier set-up: NBA, State Biodiversity Boards and Biodiversity Management Committees.",
+         wh="NBA (2003, चेन्नई), जैव विविधता अधिनियम 2002; त्रिस्तरीय: NBA–SBB–BMC।"),
+    dict(n=47, kind="static", when="Feb 2022",
+         qe="Where was the first Biosafety Level-3 (BSL-3) Containment Mobile Laboratory inaugurated in February 2022 to strengthen the healthcare infrastructure of South Asia?",
+         qh="फ़रवरी 2022 में पहली बायोसेफ़्टी लेवल-3 (BSL-3) कंटेनमेंट मोबाइल प्रयोगशाला का उद्घाटन कहाँ हुआ?",
+         opts=["Nashik", "Nagpur", "Mumbai", "Pune"], ans=0, cand="Not attempted",
+         we="A mobile BSL-3 lab (ICMR) can be moved to an outbreak site. BSL-4 is the highest level of containment, e.g., NIV Pune and NIHSAD <b>Bhopal</b>. A 4-year-old fact was asked, so older 'firsts' are also fair game.",
+         wh="चलित BSL-3 लैब (ICMR) प्रकोप-स्थल तक ले जाई जा सकती है। BSL-4: NIV पुणे, NIHSAD भोपाल।"),
+]
+
+# Things scheduled after this edition (29 Nov 2026) that the paper may ask about: check the result before the exam.
+WATCH = [
+    ("G20 Leaders' Summit, Trump National Doral, Miami (USA presidency)", "14–15 Dec 2026", "Outcome, declaration, whether India's PM attends", "परिणाम/घोषणा"),
+    ("Gaganyaan G1: first uncrewed orbital flight (with robot Vyommitra)", "Expected Dec 2026", "Launch date, rocket (human-rated LVM3), result", "प्रक्षेपण तिथि व परिणाम"),
+    ("Next UN Secretary-General (Guterres's term ends 31 Dec 2026)", "Dec 2026", "Name, country, first woman / first from Latin America?", "नाम व देश"),
+    ("Nobel Prize ceremonies (Stockholm &amp; Oslo)", "10 Dec 2026", "Re-read the 2026 laureates (section D)", "2026 विजेता दोहराएँ"),
+    ("RBI Monetary Policy (December review)", "Early Dec 2026", "Repo rate (5.25% since Dec 2025, unless changed)", "रेपो दर"),
+    ("Republic Day 2027 chief guest &amp; Padma awards 2027", "Jan 2027", "Chief guest's name and country", "मुख्य अतिथि"),
+    ("Census 2027, phase 2 (population enumeration, with caste)", "Feb 2027", "Reference date, digital/self-enumeration", "जनगणना चरण 2"),
+    ("PSLV TDS-01 (technology demonstration satellite)", "Late Nov/Dec 2026", "Launch result (PSLV failed twice in a row before this)", "परिणाम"),
+    ("Quad Leaders' Summit (pending since 2025)", "TBD", "Host and date, if it happens", "मेज़बान व तिथि"),
+]
