@@ -149,3 +149,22 @@ ol.oneliners li .hi{ display:block; font-size:10.2pt; }
 .small{ font-size:9.4pt; color:var(--muted); }
 
 .lbl .hi, th .hi, .asked .lab .hi, .levels-strip .hi{ color:inherit; }
+
+/* question bank */
+.bq{ border:1px solid var(--line); border-radius:10px; padding:6px 11px 7px; margin:0 0 6px; break-inside:avoid; background:#fff; }
+.bq .meta{ display:flex; gap:6px; align-items:center; margin-bottom:2px; }
+.bq .num, .ex .num{ font-family:Poppins; font-weight:800; color:#fff; background:var(--acc); border-radius:7px; padding:0 7px; font-size:9.2pt; }
+.bq .qe{ font-weight:600; font-size:10.6pt; }
+.bq .qh{ font-size:10.2pt; }
+.tagk{ font-size:8.2pt; font-weight:700; border-radius:99px; padding:1px 8px; font-family:Poppins; background:var(--accs); color:var(--acc); }
+.tagk .hi{ color:inherit; }
+.opts2{ display:grid; grid-template-columns:1fr 1fr; gap:1px 16px; font-size:10pt; margin-top:3px; color:#334155; }
+.opts2.one{ grid-template-columns:1fr; }
+.opts2 .hi{ font-size:9.6pt; }
+table.key{ width:auto; margin:4px 0 8px; }
+table.key td{ text-align:center; padding:3px 9px; border:1px solid var(--line); font-size:10pt; }
+table.key td b{ color:#047857; margin-left:4px; }
+.score{ border:2px dashed var(--acc); border-radius:10px; padding:6px 12px; margin:6px 0 10px; font-family:Poppins; font-size:10pt; }
+.ex{ font-size:9.9pt; padding:4px 0; border-bottom:1px dashed var(--line); break-inside:avoid; }
+.ex b.k{ color:#047857; }
+.ex .hi{ font-size:9.7pt; }

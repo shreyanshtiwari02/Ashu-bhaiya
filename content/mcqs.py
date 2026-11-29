@@ -275,3 +275,15 @@ ONELINERS = [
     "E20 achieved 2025; 2G ethanol from stubble (Panipat); Global Biofuels Alliance (G20, 2023). :: E20 (2025); 2G एथेनॉल; वैश्विक जैव ईंधन गठबंधन।",
     "PM Surya Ghar: 1 crore homes, 300 free units; ISA HQ Gurugram; Energy Conservation Day 14 Dec. :: पीएम सूर्य घर; ISA गुरुग्राम; 14 दिसंबर।",
 ]
+
+# Notes section that teaches each MCQ above (same order), shown as "Revise §" in the question bank.
+MCQ_SECS = [
+    "ii-B", "ii-E", "ii-E", "ii-C", "ii-A", "ii-A", "ii-B", "ii-C", "ii-C", "ii-E", "ii-C", "ii-C", "ii-E", "ii-C",
+    "iii-A", "iii-A", "iii-B", "iii-B", "iii-H", "iii-G", "iii-G", "iii-A", "iii-A", "iii-A", "iii-B", "iii-B", "iii-B",
+    "iii-C", "iii-C", "iii-D", "iii-D", "iii-E", "iii-F", "iii-F", "iii-F", "iii-F", "iii-F", "iii-F", "iii-G", "iii-H",
+    "iii-C", "iii-C", "iii-D", "iii-F", "iii-E", "iii-H", "iii-B", "iii-F",
+    "iv-A", "iv-A", "iv-C", "iv-D", "iv-B", "iv-A", "iv-E", "iv-G", "iv-G", "iv-D", "iv-A", "iv-B", "iv-G", "iv-E", "iv-F",
+    "vi-A", "vi-C", "vi-C", "vi-D", "vi-A", "vi-B", "vi-E", "vi-D", "vi-D", "vi-F", "vi-C", "vi-G", "vi-D",
+    "vii-C", "vii-D", "vii-C", "vii-C", "vii-C", "vii-C", "vii-C", "vii-B", "vii-B", "vii-D", "vii-B", "vii-B", "vii-D", "vii-B", "vii-E",
+]
+assert len(MCQ_SECS) == len(MCQS)

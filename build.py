@@ -84,7 +84,29 @@ for fn in UNIT_FILES:
             SECTIONS[sid] = dict(unit=cur, code=code, en=en, hi=hi)
             UNIT_SECS[cur].append(sid)
 
+# ------------------------------------------------------------------ question bank (100 per unit)
+sys.path.insert(0, str(C / "qbank"))
+from qhelpers import Q as _Q  # noqa: E402
+from collections import Counter  # noqa: E402
+
+BANK = {u: [] for u in UNITS}
+for _q, _sec in zip(MCQS, _m["MCQ_SECS"]):     # the original practice MCQs, re-shuffled like the rest
+    _wrong = [o for k, o in enumerate(_q["opts"]) if k != _q["ci"]]
+    BANK[_q["unit"]].append(_Q(_q["level"], _sec, _q["qe"], _q["qh"], _q["opts"][_q["ci"]], _wrong, _q["we"], _q["wh"]))
+for _u in UNITS:
+    BANK[_u] += runpy.run_path(str(C / "qbank" / f"{_u}.py"))["QUESTIONS"]
+    _order = {sid: i for i, sid in enumerate(UNIT_SECS.get(_u, []))}
+    BANK[_u] = [q for _, q in sorted(enumerate(BANK[_u]), key=lambda t: (t[1]["level"], _order.get(t[1]["sec"], 99), t[0]))]
+    if len(BANK[_u]) != 100:
+        errors.append(f"question bank unit {_u}: {len(BANK[_u])} questions (expected 100)")
+    for q in BANK[_u]:
+        if q["sec"] not in SECTIONS:
+            errors.append(f"question bank unit {_u}: unknown section {q['sec']} in '{q['qe'][:40]}'")
+    _seen = Counter(q["qe"] for q in BANK[_u])
+    errors += [f"duplicate question in {_u}: {t[:50]}" for t, c in _seen.items() if c > 1]
+
 CTX = {"anchor": None, "label": None}
+LINKS = {"on": True}   # False while rendering the separate Question Bank PDF (no glossary/sections inside it)
 
 
 def seclink(sid, full=False):
@@ -93,6 +115,8 @@ def seclink(sid, full=False):
         errors.append(f"unknown section {{{{sec:{sid}}}}} in {CTX['anchor']}")
         return sid
     label = f"{s['unit']}-{s['code']}" + (f" {s['en']}" if full else "")
+    if not LINKS["on"]:
+        return f'<span class="secref">§ {label}</span>'
     return f'<a class="secref" href="#s-{sid}">§ {label}</a>'
 
 
@@ -110,6 +134,8 @@ def inline(t, record=True):
         if not key:
             errors.append(f"unknown term [[{name}]] near {CTX['anchor']}")
             return shown or name
+        if not LINKS["on"]:
+            return shown or name.strip()
         if record and CTX["anchor"]:
             ref = (CTX["anchor"], CTX["label"])
             if ref not in GL[key]["refs"]:
@@ -122,6 +148,8 @@ def inline(t, record=True):
         n = int(m.group(1))
         if n not in PYQ_NUMS:
             errors.append(f"unknown PYQ {n} near {CTX['anchor']}")
+        if not LINKS["on"]:
+            return f'<span class="pyqref">PYQ {n}</span>'
         return f'<a class="pyqref" href="#pyq-{n}">PYQ {n}</a>'
 
     t = re.sub(r"\{\{pyq:(\d+)\}\}", pyq, t)
@@ -171,7 +199,7 @@ def qcard(q, num_label, anchor=None):
     if q.get("read"):
         read = '<div class="read"><span class="small">Read <span class="hi">· पढ़ें</span>:</span>' + "".join(seclink(s, True) for s in q["read"]) + "</div>"
     return (f'<div class="q"{aid}><div class="meta"><span class="num">{num_label}</span>{tag}{lv}</div>'
-            f'<div class="qe">{inline(q["qe"])}</div><div class="qh">{inline(q["qh"])}</div>{opts}'
+            f'<div class="qe">{inline(q["qe"])}</div><div class="qh hi">{inline(q["qh"])}</div>{opts}'
             f'<div class="ans">✔ <b class="k">{ans}</b></div>{why}{read}</div>\n')
 
 
@@ -183,13 +211,10 @@ def unit_end(uid):
     if pq:
         out.append('<h3 class="t"><span class="code">★</span>PYQs from this unit <span class="hi">· इस इकाई से आए प्रश्न</span></h3>')
         out.append('<div class="asked">' + "".join(f'<a class="pyqref" href="#pyq-{q["n"]}">PYQ {q["n"]} · {q["topic"]}</a>' for q in pq) + "</div>")
-    mq = [q for q in MCQS if q["unit"] == uid]
-    if mq:
-        out.append(f'<h3 class="t"><span class="code">✎</span>Practice MCQs: unit {uid} <span class="hi">· अभ्यास प्रश्न</span></h3>')
-        out.append('<p class="note">Sorted Beginner → Advanced. Cover the answer line and attempt first. · प्रारंभिक से उन्नत क्रम में। पहले स्वयं हल करें।</p>')
-        for i, q in enumerate(sorted(mq, key=lambda x: x["level"]), 1):
-            CTX["anchor"], CTX["label"] = f"mcq-{uid}", f"MCQs {uid}"
-            out.append(qcard(q, f"{uid}.{i}"))
+    n = len(BANK.get(uid, []))
+    out.append(f'<div class="box tip"><span class="lbl">Practice · अभ्यास</span>'
+               f'<p class="en"><b>{n} practice questions</b> on this unit (Beginner → Advanced, with answer key and explanations) are in the separate <b>Question Bank</b> PDF, Unit {uid}.</p>'
+               f'<p class="hi">इस इकाई के <b>{n} अभ्यास प्रश्न</b> (उत्तर कुंजी व व्याख्या सहित) अलग <b>प्रश्न बैंक</b> PDF में, इकाई {uid}।</p></div>')
     return "\n".join(out)
 
 
@@ -330,7 +355,7 @@ def front():
   <div class="levels-strip"><div style="background:var(--l1)">L1 · Beginner <span class="hi">प्रारंभिक</span></div><div style="background:var(--l2)">L2 · Intermediate <span class="hi">मध्यम</span></div><div style="background:var(--l3)">L3 · Advanced <span class="hi">उन्नत</span></div></div>
   <div class="chips">
     <div class="chip"><b>{len(PYQS)} PYQs solved</b>each linked to the section that teaches it<br><span class="hi">हर प्रश्न उसके टॉपिक से जुड़ा</span></div>
-    <div class="chip"><b>{len(MCQS)} practice MCQs</b>unit-wise, graded by level<br><span class="hi">इकाई-वार, स्तर अनुसार</span></div>
+    <div class="chip"><b>{sum(len(v) for v in BANK.values())}-question bank</b>100 per unit, in a separate PDF<br><span class="hi">प्रति इकाई 100, अलग PDF में</span></div>
     <div class="chip"><b>{len(GL)} glossary terms</b>every underlined word is clickable<br><span class="hi">हर रेखांकित शब्द पर क्लिक करें</span></div>
     <div class="chip"><b>{len(ONELINERS)} one-liners</b>for the last day<br><span class="hi">अंतिम दिन के लिए</span></div>
   </div>
@@ -340,8 +365,8 @@ def front():
 <section class="page-break u0">
   <div class="unit" style="background:#334155"><div class="no">START HERE · <span class="hi" style="display:inline;font-size:10pt">शुरुआत यहाँ से</span></div><h2>How to use these notes</h2><span class="hi">इन नोट्स का उपयोग कैसे करें</span></div>
   <ul class="bl">
-    <li><span class="en"><b>Three passes.</b> Pass 1: read only the green <b>Level 1</b> blocks of every unit. Pass 2: add the amber <b>Level 2</b> blocks. Pass 3: red <b>Level 3</b> blocks + all PYQs + practice MCQs.</span>
-        <span class="hi"><b>तीन चरण।</b> पहला: हर इकाई के केवल हरे <b>स्तर 1</b> भाग। दूसरा: पीले <b>स्तर 2</b> भाग। तीसरा: लाल <b>स्तर 3</b> भाग + सभी PYQ + अभ्यास प्रश्न।</span></li>
+    <li><span class="en"><b>Three passes.</b> Pass 1: read only the green <b>Level 1</b> blocks of every unit. Pass 2: add the amber <b>Level 2</b> blocks. Pass 3: red <b>Level 3</b> blocks + all PYQs. Then test yourself with the 100 questions per unit in the Question Bank PDF.</span>
+        <span class="hi"><b>तीन चरण।</b> पहला: हर इकाई के केवल हरे <b>स्तर 1</b> भाग। दूसरा: पीले <b>स्तर 2</b> भाग। तीसरा: लाल <b>स्तर 3</b> भाग + सभी PYQ। फिर प्रश्न बैंक PDF के प्रति इकाई 100 प्रश्नों से अभ्यास करें।</span></li>
     <li><span class="en"><b>Underlined words</b> are glossary terms. Click to read the definition, then click a <b>§</b> chip in the glossary to come back. In print, look the term up in the alphabetical glossary at the end.</span>
         <span class="hi"><b>रेखांकित शब्द</b> शब्दावली में हैं। क्लिक करें, परिभाषा पढ़ें, फिर <b>§</b> चिह्न पर क्लिक कर वापस आएँ। प्रिंट में अंत की वर्णानुक्रम शब्दावली देखें।</span></li>
     <li><span class="en"><b>§ chips</b> (like § iii-F) link to the one place where a fact is explained, so nothing is written twice. <b>PYQ chips</b> show where the paper has already asked from.</span>
@@ -411,6 +436,96 @@ def oneliner_section():
             '<p class="hi">हर उत्तर के पीछे का "क्यों" समझें। यह प्रश्नपत्र रटने से अधिक समझ को पुरस्कृत करता है।</p></div></section>')
 
 
+
+# ------------------------------------------------------------------ question bank PDF
+KIND = {"stmt": ("Statements", "कथन"), "ar": ("Assertion–Reason", "अभिकथन–कारण")}
+
+
+def _optlen(o):
+    return len(re.sub(r"<[^>]+>", "", o.split(" · ")[0]))
+
+
+def bank_doc():
+    LINKS["on"] = False
+    CTX["anchor"] = None
+    units = list(UNIT_META)
+    out = []
+    rows = ""
+    for u in units:
+        lv = Counter(q["level"] for q in BANK[u])
+        kd = Counter(q["kind"] for q in BANK[u])
+        ab = Counter("ABCD"[q["ci"]] for q in BANK[u])
+        rows += (f'<tr><td><a href="#bank-{u}"><b>{u}</b> {UNIT_META[u]["en"]}</a></td><td>{len(BANK[u])}</td>'
+                 f'<td>{lv[1]} / {lv[2]} / {lv[3]}</td><td>{kd["stmt"] + kd["ar"]}</td>'
+                 f'<td>{ab["A"]} / {ab["B"]} / {ab["C"]} / {ab["D"]}</td></tr>')
+    chips = "".join(f'<div class="chip"><b>Unit {u}</b>{UNIT_META[u]["en"]}<br><span class="hi">{UNIT_META[u]["hi"]}</span></div>' for u in units)
+    total = sum(len(BANK[u]) for u in units)
+    out.append(f"""
+<section class="cover">
+  <div><span class="tag">GENERAL STUDIES · PAPER II · PART "A" &nbsp;|&nbsp; <span class="hi">सामान्य अध्ययन · प्रश्नपत्र II · भाग "क"</span></span></div>
+  <h1>Question Bank <span class="hi">प्रश्न बैंक</span></h1>
+  <div class="sub">{total} MCQs: 100 for each of points ii, iii, iv, vi &amp; vii. Beginner → Advanced, in the style of the previous-year paper, with answer keys and explanations.<br>
+    <span class="hi">{total} बहुविकल्पीय प्रश्न: बिंदु ii, iii, iv, vi व vii में से प्रत्येक के 100। प्रारंभिक → उन्नत, पिछले प्रश्नपत्र की शैली में, उत्तर कुंजी व व्याख्या सहित।</span></div>
+  <div class="levels-strip"><div style="background:var(--l1)">L1 · Beginner <span class="hi">प्रारंभिक</span></div><div style="background:var(--l2)">L2 · Intermediate <span class="hi">मध्यम</span></div><div style="background:var(--l3)">L3 · Advanced <span class="hi">उन्नत</span></div></div>
+  <div class="chips">{chips}</div>
+  <div class="foot"><span>Companion to the GS Paper II Notes · <span class="hi">नोट्स का साथी</span></span><span>Updated: Nov 2026</span></div>
+</section>
+<section class="page-break u0">
+  <div class="unit" style="background:#334155"><div class="no">START HERE · <span class="hi" style="display:inline;font-size:10pt">शुरुआत यहाँ से</span></div><h2>How to use this question bank</h2><span class="hi">इस प्रश्न बैंक का उपयोग कैसे करें</span></div>
+  <ul class="bl">
+    <li><span class="en">Each unit has <b>100 questions sorted Level 1 → Level 3</b>, followed by an <b>answer key</b> and <b>explanations</b>. Attempt a block without looking, then check.</span>
+        <span class="hi">हर इकाई में <b>स्तर 1 → स्तर 3 क्रम में 100 प्रश्न</b>, फिर <b>उत्तर कुंजी</b> और <b>व्याख्या</b>। पहले बिना देखे हल करें, फिर जाँचें।</span></li>
+    <li><span class="en">Click a <b>question number</b> to jump to its explanation, and the number in the explanation to jump back.</span>
+        <span class="hi">प्रश्न संख्या पर क्लिक कर उसकी व्याख्या पर जाएँ; व्याख्या की संख्या से वापस आएँ।</span></li>
+    <li><span class="en">Each explanation ends with a <b>§ chip</b> (e.g., § iii-F). It names the section of the <b>Notes PDF</b> to revise if you got it wrong.</span>
+        <span class="hi">हर व्याख्या के अंत में <b>§ चिह्न</b> (जैसे § iii-F) बताता है कि गलत होने पर <b>नोट्स PDF</b> का कौन-सा खंड दोहराना है।</span></li>
+    <li><span class="en">Question types match the real paper: direct, "which is NOT", <b>statement-based</b> ("which is/are correct") and <b>assertion–reason</b>.</span>
+        <span class="hi">प्रश्नों के प्रकार वास्तविक प्रश्नपत्र जैसे: सीधे, "कौन-सा नहीं", <b>कथन-आधारित</b> और <b>अभिकथन–कारण</b>।</span></li>
+  </ul>
+  <h3 class="t"><span class="code">≡</span>Units <span class="hi">· इकाइयाँ</span></h3>
+  <table><tr><th>Unit</th><th>Questions</th><th>L1 / L2 / L3</th><th>Statement &amp; A–R</th><th>Answers A / B / C / D</th></tr>{rows}</table>
+  <div class="box tip"><span class="lbl">Target · लक्ष्य</span>
+    <p class="en">Aim for 90%+ on Level 1, 75%+ on Level 2 and 60%+ on Level 3 before the exam. Re-read the § section for every wrong answer.</p>
+    <p class="hi">परीक्षा से पहले स्तर 1 में 90%+, स्तर 2 में 75%+, स्तर 3 में 60%+ का लक्ष्य रखें। हर गलत उत्तर पर § खंड दोबारा पढ़ें।</p></div>
+</section>""")
+    for u in units:
+        m = UNIT_META[u]
+        qs = BANK[u]
+        lv = Counter(q["level"] for q in qs)
+        out.append(f'<section class="page-break {m["cls"]}" id="bank-{u}"><div class="unit"><div class="no">UNIT {u} · 100 QUESTIONS '
+                   f'<span class="hi" style="display:inline;font-size:inherit">· इकाई {u} · 100 प्रश्न</span></div><h2>{m["en"]}</h2><span class="hi">{m["hi"]}</span>'
+                   f'<div class="syl">Level 1: {lv[1]} · Level 2: {lv[2]} · Level 3: {lv[3]} · <a href="#key-{u}" style="text-decoration:underline">Answer key →</a></div></div>')
+        cur = None
+        for n, q in enumerate(qs, 1):
+            if q["level"] != cur:
+                cur = q["level"]
+                en, hi = LEVEL[cur]
+                out.append(f'<div class="lvl l{cur}"><span class="pill">{en}</span><span class="hi">{hi}</span><span class="bar"></span></div>')
+            kind = KIND.get(q["kind"])
+            ktag = f'<span class="tagk">{kind[0]} <span class="hi">· {kind[1]}</span></span>' if kind else ""
+            one = q["kind"] in ("stmt", "ar") or max(_optlen(o) for o in q["opts"]) > 38
+            opts = "".join(f"<div>({'ABCD'[k]}) {inline(o)}</div>" for k, o in enumerate(q["opts"]))
+            out.append(f'<div class="bq" id="q-{u}-{n}"><div class="meta"><a class="num" href="#a-{u}-{n}">{n}</a>{level_pill(q["level"])}{ktag}</div>'
+                       f'<div class="qe">{inline(q["qe"])}</div><div class="qh hi">{inline(q["qh"])}</div>'
+                       f'<div class="opts2{" one" if one else ""}">{opts}</div></div>')
+        # answer key grid
+        cells = "".join(
+            ("<tr>" if i % 10 == 0 else "") + f'<td><a href="#a-{u}-{i + 1}">{i + 1}<b>{"ABCD"[q["ci"]]}</b></a></td>' + ("</tr>" if i % 10 == 9 else "")
+            for i, q in enumerate(qs))
+        out.append(f'<div class="page-break" id="key-{u}"></div><h3 class="t"><span class="code">✔</span>Answer key: unit {u} <span class="hi">· उत्तर कुंजी</span></h3>'
+                   f'<table class="key">{cells}</table>'
+                   f'<div class="score">Score <span class="hi">· अंक</span>: &nbsp; L1 ____ / {lv[1]} &nbsp;·&nbsp; L2 ____ / {lv[2]} &nbsp;·&nbsp; L3 ____ / {lv[3]} &nbsp;·&nbsp; <b>Total ____ / {len(qs)}</b></div>'
+                   f'<h3 class="t"><span class="code">?</span>Explanations <span class="hi">· व्याख्या</span></h3><div class="exl">')
+        for n, q in enumerate(qs, 1):
+            ans = re.sub(r" · [^·]*$", "", q["opts"][q["ci"]]) if q["kind"] in ("stmt", "ar") else q["opts"][q["ci"]]
+            out.append(f'<div class="ex" id="a-{u}-{n}"><a class="num" href="#q-{u}-{n}">{n}</a> '
+                       f'<b class="k">({"ABCD"[q["ci"]]}) {inline(ans)}</b> — {inline(q["we"])}'
+                       + (f' <span class="hi">{inline(q["wh"])}</span>' if q.get("wh") else "")
+                       + f' {seclink(q["sec"], True)}</div>')
+        out.append("</div></section>")
+    LINKS["on"] = True
+    return "\n".join(out)
+
 # ------------------------------------------------------------------ assemble
 units_html = render_units()
 fr = front()
@@ -426,13 +541,18 @@ if unused:
     print(f"note: {len(unused)} glossary terms not linked from notes: {', '.join(unused[:40])}")
 
 css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
-for name, body_cls, foot in [("Bilingual", "", "GS Paper II · Part A · Bilingual Notes · द्विभाषी नोट्स"),
-                             ("English", "en-only", "GS Paper II · Part A · Notes (English)")]:
+bank_body = bank_doc()
+notes_body = f"{fr}{units_html}{pq}{ol}{gl}"
+for stem, title, body, name, body_cls, foot in [
+        ("Notes", "GS Paper II Notes", notes_body, "Bilingual", "", "GS Paper II · Part A · Bilingual Notes · द्विभाषी नोट्स"),
+        ("Notes", "GS Paper II Notes", notes_body, "English", "en-only", "GS Paper II · Part A · Notes (English)"),
+        ("Question_Bank", "GS Paper II Question Bank", bank_body, "Bilingual", "", "GS Paper II · Question Bank · प्रश्न बैंक"),
+        ("Question_Bank", "GS Paper II Question Bank", bank_body, "English", "en-only", "GS Paper II · Question Bank (English)")]:
     doc = (f'<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-           f'<title>GS Paper II Notes</title><style>{css}</style></head><body class="{body_cls}">'
-           f"{fr}{units_html}{pq}{ol}{gl}</body></html>")
-    html_path = ROOT / f"GS_Paper2_Notes_{name}.html"
+           f'<title>{title}</title><style>{css}</style></head><body class="{body_cls}">'
+           f"{body}</body></html>")
+    html_path = ROOT / f"GS_Paper2_{stem}_{name}.html"
     html_path.write_text(doc, encoding="utf-8")
     if "--html-only" not in sys.argv:
         subprocess.run(["node", str(ROOT / "render.js"), str(html_path), str(html_path.with_suffix(".pdf")), foot], check=True)
-print(f"built: {len(PYQS)} PYQs, {len(MCQS)} MCQs, {len(GL)} terms, {len(SECTIONS)} sections")
+print(f"built: {len(PYQS)} PYQs, {sum(len(v) for v in BANK.values())} bank questions, {len(GL)} terms, {len(SECTIONS)} sections")

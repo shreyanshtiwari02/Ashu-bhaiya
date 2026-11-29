@@ -6,21 +6,24 @@ Notes for syllabus points **ii, iii, iv, vi, vii** (science and tech, IT/AI/robo
 |---|---|
 | `GS_Paper2_Notes_Bilingual.pdf` | Main notes, English + हिन्दी |
 | `GS_Paper2_Notes_English.pdf` | The same notes, English only |
-| `*.html` | The same notes as web pages |
+| `GS_Paper2_Question_Bank_Bilingual.pdf` | 500 MCQs (100 per unit) with answer keys and explanations |
+| `GS_Paper2_Question_Bank_English.pdf` | The same question bank, English only |
+| `*.html` | The same documents as web pages |
 
 ## How the notes are organised
 - Every topic is split into **Level 1 Beginner → Level 2 Intermediate → Level 3 Advanced**.
 - Every underlined term links to the **glossary**. Each glossary entry links back to every place the term is used.
 - **§ chips** link to the one section where a fact is explained, so nothing is written twice.
 - Each **PYQ** links to the section that teaches it, and each section shows which PYQs came from it.
-- Each unit ends with practice MCQs, sorted by level.
+- A separate question bank has 100 MCQs per unit, sorted Level 1 → 3, with an answer key, explanations and the notes section (§) to revise for each question.
 
 ## Editing
 Content lives in `content/`:
 - `u2.txt`, `u3a.txt`, `u3b.txt`, `u3c.txt`, `u4.txt`, `u6.txt`, `u7.txt`: the unit notes
 - `glossary.txt`: one line per term, `Term; alias | हिंदी | unit | English :: Hindi`
 - `pyqs.py`: the previous-year questions
-- `mcqs.py`: practice MCQs and one-liners
+- `mcqs.py`: the first 91 practice MCQs (with their § sections) and the one-liners
+- `qbank/<unit>.py`: the remaining question-bank items, written with the helpers in `qbank/qhelpers.py` (`Q` = single answer, `S` = statements, `AR` = assertion–reason). Options are shuffled deterministically. The build checks that each unit has exactly 100 questions.
 
 Markup used in the unit files:
 
