@@ -1,0 +1,47 @@
+# GS Paper I · travellers & books glossary.  Term; alias | हिंदी | chapter | English :: Hindi
+# Every [[term]] in content/p1/ch*.txt must match a name or alias here (case-insensitive).
+
+Travelogue; travel account; travelogues | यात्रा-वृत्तांत | T1 | A first-hand account of a journey and the lands seen, written or dictated by the traveller. :: किसी यात्रा और देखे गए देशों का प्रत्यक्ष विवरण, जिसे यात्री ने स्वयं लिखा या लिखवाया।
+Rihla | रिह्ला | T1 | Arabic word for a travel account; also the usual name of Ibn Battuta's book (1355). :: यात्रा-वृत्तांत के लिए अरबी शब्द; इब्न बतूता के ग्रंथ का प्रचलित नाम भी।
+Safarnama | सफ़रनामा | T1 | Persian word for a travelogue. :: फ़ारसी में यात्रा-वृत्तांत।
+Hindu (word); al-Hind | हिंदू / अल-हिंद | T1 | 'Hindu' began as a Persian geographical word for the people beyond the Sindhu (Indus); Arabs called the land 'al-Hind'. Al-Biruni used it in this sense. :: 'हिंदू' मूलतः सिंधु के पार के लोगों हेतु फ़ारसी भौगोलिक शब्द; अरब इस भूमि को 'अल-हिंद' कहते थे।
+Friar; friars | फ़्रायर | T4 | A Catholic monk of a preaching order (Franciscan or Dominican) who travelled among the people; Odoric and Jordanus were friars. :: प्रचार करने वाले कैथोलिक भिक्षु (फ़्रांसिस्कन या डोमिनिकन); ओडोरिक व जॉर्डनस।
+Chandala; Chandalas | चांडाल | T2 | A group treated as untouchable, made to live outside settlements and to warn others of their approach (Faxian, Xuanzang, Al-Biruni). :: अस्पृश्य माना गया वर्ग, बस्ती के बाहर रहने और आगमन की सूचना देने को बाध्य।
+Untouchability | अस्पृश्यता | T2 | Exclusion of groups considered 'polluting' by birth: separate living, no touch, no sharing of water or food. :: जन्म से 'अपवित्र' माने गए समूहों का बहिष्कार: अलग बस्ती, स्पर्श व भोजन-जल पर रोक।
+Sanskritisation; Sanskritization | संस्कृतीकरण | T2 | M.N. Srinivas's term (1950s) for lower castes or tribes adopting upper-caste customs to rise in status. It is not segregation. :: एम.एन. श्रीनिवास (1950 का दशक) का शब्द: निचली जातियों/जनजातियों द्वारा ऊँची जातियों की रीतियाँ अपनाकर दर्जा बढ़ाना।
+Balhara | बल्हारा | T2 | Arab name for the Rashtrakuta king, from Sanskrit 'Vallabharaja' (beloved king). :: राष्ट्रकूट राजा का अरबी नाम, संस्कृत 'वल्लभराज' से।
+Indologist; Indology | भारतविद् | T3 | A scholar of India's languages, religions and history. Al-Biruni is often called the first Indologist. :: भारत की भाषाओं, धर्मों व इतिहास का विद्वान; अल-बिरूनी को पहला भारतविद् कहा जाता है।
+Kitab-ul-Hind; Tahqiq-i-Hind; Tarikh-ul-Hind | किताब-उल-हिंद | T3 | Al-Biruni's Arabic book on India (c. 1030): 80 chapters on religion, philosophy, science, customs and society. :: अल-बिरूनी का अरबी ग्रंथ (लगभग 1030): धर्म, दर्शन, विज्ञान, रीति-रिवाज पर 80 अध्याय।
+Varna; varnas | वर्ण | T3 | The four-fold order of Brahmana, Kshatriya, Vaishya and Shudra laid down in Sanskrit texts. :: संस्कृत ग्रंथों में वर्णित ब्राह्मण, क्षत्रिय, वैश्य, शूद्र की चतुर्विध व्यवस्था।
+Antyaja; antyajas | अंत्यज | T3 | 'Born outside' the four varnas. Al-Biruni lists eight guilds of them, living near but outside villages and towns. :: चार वर्णों के 'बाहर जन्मे'; अल-बिरूनी के अनुसार 8 श्रेणियाँ, गाँव-नगर के पास पर बाहर रहने वाले।
+Mleccha | म्लेच्छ | T3 | Sanskrit word for foreigners or outsiders regarded as impure. Al-Biruni noted that Hindus called foreigners mleccha and avoided contact with them. :: विदेशियों/बाहरी लोगों हेतु संस्कृत शब्द, जिन्हें अपवित्र माना जाता था।
+Tabula Rogeriana; Book of Roger; Kitab Rujar; Nuzhat al-Mushtaq | तबुला रोजेरियाना | T3 | Al-Idrisi's world map (1154) made with his book Nuzhat al-Mushtaq for King Roger II of Sicily; seven climate zones, south at the top. :: अल-इदरीसी का विश्व मानचित्र (1154), सिसली के रोजर द्वितीय हेतु; सात जलवायु कटिबंध, दक्षिण ऊपर।
+Rajatarangini | राजतरंगिणी | T3 | Kalhana's Sanskrit verse history of the kings of Kashmir (1148–49), in 8 tarangas (books). :: कल्हण का कश्मीर के राजाओं का संस्कृत पद्य-इतिहास (1148–49), 8 तरंग।
+Maabar | माबर | T4 | Arab and Marco Polo's name (meaning 'crossing place') for the Coromandel (Tamil) coast, the Pandya country. :: कोरोमंडल (तमिल) तट, पांड्य देश का अरबी नाम ('पार करने का स्थान')।
+Malabar | मालाबार | T4 | The south-western (Kerala) coast, famous for pepper, with the ports of Calicut, Quilon and Cochin. :: दक्षिण-पश्चिमी (केरल) तट, काली मिर्च के लिए प्रसिद्ध।
+Il Milione; The Travels of Marco Polo | इल मिलियोने | T4 | Marco Polo's book, dictated to Rustichello da Pisa in a Genoese prison (1298–99). :: मार्को पोलो का ग्रंथ, जेनोआ की जेल में रुस्टिकेलो को लिखवाया।
+Devadasi; devadasis | देवदासी | T4 | 'Servant of the god': a girl dedicated by her parents to a temple deity, who sang and danced in temple rituals. Marco Polo gave the first detailed foreign account. :: 'देवता की सेविका': माता-पिता द्वारा मंदिर के देवता को समर्पित कन्या, जो अनुष्ठानों में नाचती-गाती थी।
+Horse trade | घोड़ों का व्यापार | T4 | Import of Arab and Persian horses through western and southern ports. It drained wealth from South Indian kingdoms (Marco Polo, Wassaf). :: पश्चिमी व दक्षिणी बंदरगाहों से अरबी-फ़ारसी घोड़ों का आयात।
+Mirabilia Descripta; Wonders of the East | मिराबिलिया डिस्क्रिप्टा | T4 | Friar Jordanus's Latin book (c. 1330) on the plants, animals and customs of western India and Malabar. :: फ़्रायर जॉर्डनस का लैटिन ग्रंथ (लगभग 1330), पश्चिमी भारत व मालाबार।
+Dakhma; tower of silence | दख़्मा | T4 | A roofless tower where Parsis lay out their dead for birds of prey; described by Jordanus. :: बिना छत की मीनार जिसमें पारसी शव रखते हैं; जॉर्डनस ने वर्णन किया।
+Qazi; qadi | क़ाज़ी | T4 | A judge who decides cases under Islamic law; Ibn Battuta was the qazi of Delhi. :: इस्लामी विधि से न्याय करने वाला न्यायाधीश; इब्न बतूता दिल्ली के क़ाज़ी थे।
+Uluq | उलूक़ | T4 | Horse post of the Delhi Sultanate: royal horses stationed every four miles (Ibn Battuta). :: दिल्ली सल्तनत की घुड़ डाक: हर चार मील पर शाही घोड़े।
+Dawa | दावा | T4 | Foot post: runners with three stations per mile, each carrying a rod with copper bells (Ibn Battuta). :: पैदल डाक: प्रति मील तीन चौकियाँ, घंटियों वाली छड़ी।
+Paan; betel | पान | T4 | Betel leaf chewed with areca nut and lime; noticed by Marco Polo, Ibn Battuta and Abdur Razzaq. :: सुपारी व चूने के साथ खाया जाने वाला पत्ता।
+Muslin | मलमल | T4 | Very fine cotton cloth, highly prized abroad; Bengal and Sironj muslins were famous. :: बहुत महीन सूती कपड़ा; बंगाल व सिरोंज की मलमल प्रसिद्ध।
+Khurasani; Khurasanis | ख़ुरासानी | T4 | Persians and Central Asians at the Delhi Sultanate's court; Muhammad bin Tughlaq favoured them. :: दिल्ली सल्तनत के दरबार में फ़ारसी व मध्य एशियाई लोग।
+Yogi; yogis; jogi | योगी | T4 | An ascetic who practises yoga; Ibn Battuta met yogis at Khajuraho and admired their powers. :: योग साधना करने वाला तपस्वी; इब्न बतूता खजुराहो के योगियों से मिले।
+Dola; palanquin | डोला (पालकी) | T4 | A covered litter carried on poles, often by slaves (Ibn Battuta). :: डंडों पर ढोई जाने वाली ढकी पालकी।
+Jauhar | जौहर | T4 | Mass self-immolation by women of a besieged fort to avoid capture; Ibn Battuta recorded one at Kampili. :: घेराबंदी में क़िले की स्त्रियों का सामूहिक आत्मदाह।
+Sati | सती | T8 | A widow burning herself on her husband's pyre; described by Al-Biruni, Marco Polo, Ibn Battuta, Conti, Bernier and others. :: विधवा का पति की चिता पर जलना।
+Purdah | पर्दा | T8 | The seclusion of women from public view, common among elite families. :: स्त्रियों को सार्वजनिक दृष्टि से अलग रखना।
+Mahanavami | महानवमी | T5 | The nine-day royal festival at Vijayanagara, described by Abdur Razzaq and Paes. :: विजयनगर का नौ-दिवसीय शाही उत्सव।
+Nayaka; nayakas; amara-nayaka | नायक | T5 | A Vijayanagara military chief who held land and paid dues and troops to the king (Nuniz). :: विजयनगर का सैन्य प्रमुख, जो भूमि रखता और राजा को कर व सेना देता।
+Mansab; mansabdar | मनसब | T6 | A Mughal rank that fixed pay and military duties; Hawkins received a mansab of 400. :: मुग़ल पद जो वेतन व सैन्य दायित्व तय करता।
+Farman | फ़रमान | T6 | A royal order of a Mughal emperor, e.g., one granting trading rights. :: मुग़ल सम्राट का शाही आदेश।
+Factory | फ़ैक्टरी (व्यापारिक कोठी) | T6 | A European trading post (warehouse and office), e.g., the English factory at Surat won with Roe's help. :: यूरोपीय व्यापारिक कोठी (गोदाम व कार्यालय), जैसे सूरत की अंग्रेज़ी फ़ैक्टरी।
+Peacock Throne; Takht-i-Taus | मयूर सिंहासन | T6 | Shah Jahan's jewelled throne, described by Tavernier; carried off by Nadir Shah in 1739. :: शाहजहाँ का रत्नजड़ित सिंहासन; 1739 में नादिरशाह ले गया।
+Crown ownership; crown ownership of land | भूमि पर राजकीय स्वामित्व | T6 | Bernier's belief that the Mughal emperor owned all the land, so there was no private property in land. :: बर्नियर का विचार कि सारी भूमि सम्राट की थी।
+Karkhana; karkhanas | कारख़ाना | T6 | A royal or noble workshop where artisans made goods for the court (Bernier). :: शाही या अमीरों की कार्यशाला।
+Oriental despotism | प्राच्य निरंकुशता | T6 | European idea (Montesquieu) of all-powerful Asian rulers over powerless subjects; it drew on Bernier. :: एशियाई शासकों की असीम शक्ति की यूरोपीय धारणा।
+Asiatic mode of production | एशियाई उत्पादन पद्धति | T6 | Karl Marx's idea of self-sufficient villages whose surplus is taken by the state; it drew on Bernier. :: मार्क्स का विचार: आत्मनिर्भर गाँव, अधिशेष राज्य लेता है।

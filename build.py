@@ -8,8 +8,11 @@ Sources (content/):
   mcqs.py   - practice MCQs (MCQS) and one-liners (ONELINERS)
 
   ca/       - Current Affairs 2025-26 bank (meta.py + one file per section A–J)
+  p1/       - GS Paper I: travellers' accounts & history books (ch*.txt notes, glossary.txt,
+              meta.py = solved PYQs + one-liners, practice.py = practice MCQs)
 
-Outputs (each Bilingual + English): GS_Paper2_Notes_*, GS_Paper2_Question_Bank_*, GS_Paper2_Current_Affairs_*
+Outputs (each Bilingual + English): GS_Paper2_Notes_*, GS_Paper2_Question_Bank_*, GS_Paper2_Current_Affairs_*,
+GS_Paper1_Travellers_*
 Every [[term]] becomes a link to the glossary; every glossary entry links back to
 the sections that use it. Unknown terms, sections or PYQ numbers stop the build.
 """
@@ -19,6 +22,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 C = ROOT / "content"
 UNIT_FILES = ["u2.txt", "u3a.txt", "u3b.txt", "u3c.txt", "u4.txt", "u6.txt", "u7.txt"]
 UNITS = {"ii": "u2", "iii": "u3", "iv": "u4", "vi": "u6", "vii": "u7"}
+P1_FILES = ["p1/ch1-2.txt", "p1/ch3-4.txt", "p1/ch5-6.txt", "p1/ch7-8.txt"]   # Paper I: travellers & books
 LEVEL = {1: ("LEVEL 1 · BEGINNER", "स्तर 1 · प्रारंभिक"),
          2: ("LEVEL 2 · INTERMEDIATE", "स्तर 2 · मध्यम"),
          3: ("LEVEL 3 · ADVANCED", "स्तर 3 · उन्नत")}
@@ -43,48 +47,54 @@ def slug(s):
 
 # ------------------------------------------------------------------ glossary
 GL, ALIAS = {}, {}
-for i, line in enumerate((C / "glossary.txt").read_text(encoding="utf-8").splitlines(), 1):
-    line = line.strip()
-    if not line or line.startswith("#"):
-        continue
-    try:
-        names, hi, unit, defs = [x.strip() for x in line.split("|", 3)]
-        en, hd = [x.strip() for x in defs.split("::", 1)]
-    except ValueError:
-        errors.append(f"glossary.txt:{i}: malformed line")
-        continue
-    nl = [n.strip() for n in names.split(";") if n.strip()]
-    key = "g-" + slug(nl[0])
-    if key in GL:
-        errors.append(f"glossary.txt:{i}: duplicate term {nl[0]}")
-    GL[key] = dict(term=nl[0], aliases=nl[1:], hi=hi, unit=unit, en=en, hd=hd, refs=[])
-    for n in nl:
-        if n.lower() in ALIAS and ALIAS[n.lower()] != key:
-            errors.append(f"glossary.txt:{i}: alias '{n}' already used")
-        ALIAS[n.lower()] = key
+for _gfile, _doc, _pfx in [("glossary.txt", "p2", "g-"), ("p1/glossary.txt", "p1", "t-")]:
+    for i, line in enumerate((C / _gfile).read_text(encoding="utf-8").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        try:
+            names, hi, unit, defs = [x.strip() for x in line.split("|", 3)]
+            en, hd = [x.strip() for x in defs.split("::", 1)]
+        except ValueError:
+            errors.append(f"{_gfile}:{i}: malformed line")
+            continue
+        nl = [n.strip() for n in names.split(";") if n.strip()]
+        key = _pfx + slug(nl[0])
+        if key in GL:
+            errors.append(f"{_gfile}:{i}: duplicate term {nl[0]}")
+        GL[key] = dict(term=nl[0], aliases=nl[1:], hi=hi, unit=unit, en=en, hd=hd, refs=[], doc=_doc)
+        for n in nl:
+            if n.lower() in ALIAS and ALIAS[n.lower()] != key:
+                errors.append(f"{_gfile}:{i}: alias '{n}' already used")
+            ALIAS[n.lower()] = key
 
 PYQS = runpy.run_path(str(C / "pyqs.py"))["PYQS"]
 _m = runpy.run_path(str(C / "mcqs.py"))
 MCQS, ONELINERS = _m["MCQS"], _m["ONELINERS"]
 PYQ_NUMS = {q["n"] for q in PYQS}
+_p1 = runpy.run_path(str(C / "p1" / "meta.py"))
+TQ, P1_ONELINERS = _p1["TQ"], _p1["ONELINERS"]          # Paper I: solved traveller/book PYQs, one-liners
+TQ_NUMS = {q["n"] for q in TQ}
 
 # ------------------------------------------------------------------ pass 1: sections
 SECTIONS = {}          # "iii-F" -> dict(unit, code, en, hi)
 UNIT_META = {}         # "iii" -> dict
 UNIT_SECS = {}         # "iii" -> [sec ids]
 cur = None
-for fn in UNIT_FILES:
+for fn in UNIT_FILES + P1_FILES:
     for line in (C / fn).read_text(encoding="utf-8").splitlines():
         if line.startswith("@unit "):
             uid, cls, en, hi, syl = [x.strip() for x in line[6:].split("|", 4)]
             cur = uid
-            UNIT_META[uid] = dict(cls=cls, en=en, hi=hi, syl=syl)
+            UNIT_META[uid] = dict(cls=cls, en=en, hi=hi, syl=syl, doc="p1" if fn in P1_FILES else "p2")
             UNIT_SECS.setdefault(uid, [])
         elif line.startswith("@section "):
             code, en, hi = [x.strip() for x in line[9:].split("|", 2)]
             sid = f"{cur}-{code}"
             SECTIONS[sid] = dict(unit=cur, code=code, en=en, hi=hi)
             UNIT_SECS[cur].append(sid)
+P2U = [u for u, m in UNIT_META.items() if m["doc"] == "p2"]    # Paper II units (ii, iii, …)
+P1U = [u for u, m in UNIT_META.items() if m["doc"] == "p1"]    # Paper I chapters (T1, T2, …)
 
 # ------------------------------------------------------------------ question bank (100 per unit)
 sys.path.insert(0, str(C / "qbank"))
@@ -120,7 +130,15 @@ for _code, _file, *_rest in CA_SECS:
 _seen = Counter(q["qe"] for _v in CA.values() for q in _v)
 errors += [f"duplicate CA question: {t[:50]}" for t, c in _seen.items() if c > 1]
 
-CTX = {"anchor": None, "label": None}
+# ------------------------------------------------------------------ Paper I practice MCQs (travellers & books)
+P1Q = runpy.run_path(str(C / "p1" / "practice.py"))["QUESTIONS"]
+errors += [f"p1 practice: unknown section {q['sec']}: {q['qe'][:40]}" for q in P1Q if q["sec"] not in SECTIONS or not q["sec"].startswith("T")]
+_ch = {u: i for i, u in enumerate(P1U)}
+P1Q = [q for _, q in sorted(enumerate(P1Q), key=lambda t: (_ch.get(t[1]["sec"].split("-")[0], 99), t[1]["level"], t[0]))]
+_seen = Counter(q["qe"] for q in P1Q)
+errors += [f"duplicate p1 practice question: {t[:50]}" for t, c in _seen.items() if c > 1]
+
+CTX = {"anchor": None, "label": None, "doc": "p2"}   # doc: which paper's glossary [[terms]] may link to
 LINKS = {"on": True}   # False while rendering the separate Question Bank PDF (no glossary/sections inside it)
 
 
@@ -151,6 +169,8 @@ def inline(t, record=True):
             return shown or name
         if not LINKS["on"]:
             return shown or name.strip()
+        if GL[key]["doc"] != CTX["doc"]:
+            errors.append(f"[[{name}]] is in the other paper's glossary (near {CTX['anchor']})")
         if record and CTX["anchor"]:
             ref = (CTX["anchor"], CTX["label"])
             if ref not in GL[key]["refs"]:
@@ -168,6 +188,16 @@ def inline(t, record=True):
         return f'<a class="pyqref" href="#pyq-{n}">PYQ {n}</a>'
 
     t = re.sub(r"\{\{pyq:(\d+)\}\}", pyq, t)
+
+    def tq(m):
+        n = int(m.group(1))
+        if n not in TQ_NUMS:
+            errors.append(f"unknown Paper I PYQ {n} near {CTX['anchor']}")
+        if not LINKS["on"]:
+            return f'<span class="pyqref">PYQ {n}</span>'
+        return f'<a class="pyqref" href="#tq-{n}">PYQ {n}</a>'
+
+    t = re.sub(r"\{\{tq:(\d+)\}\}", tq, t)
     t = re.sub(r"\{\{sec:([\w-]+)\}\}", lambda m: seclink(m.group(1)), t)
     # "English · हिंदी" without "::" → Hindi part hidden in the English-only edition
     t = AUTO_HI.sub(lambda m: f' <span class="hi">· {m.group(1)}</span>', t)
@@ -227,14 +257,15 @@ def unit_end(uid):
         out.append('<h3 class="t"><span class="code">★</span>PYQs from this unit <span class="hi">· इस इकाई से आए प्रश्न</span></h3>')
         out.append('<div class="asked">' + "".join(f'<a class="pyqref" href="#pyq-{q["n"]}">PYQ {q["n"]} · {q["topic"]}</a>' for q in pq) + "</div>")
     n = len(BANK.get(uid, []))
-    out.append(f'<div class="box tip"><span class="lbl">Practice · अभ्यास</span>'
+    out.append(f'<div class="box tip"><span class="lbl">Practice <span class="hi">· अभ्यास</span></span>'
                f'<p class="en"><b>{n} practice questions</b> on this unit (Beginner → Advanced, with answer key and explanations) are in the separate <b>Question Bank</b> PDF, Unit {uid}.</p>'
                f'<p class="hi">इस इकाई के <b>{n} अभ्यास प्रश्न</b> (उत्तर कुंजी व व्याख्या सहित) अलग <b>प्रश्न बैंक</b> PDF में, इकाई {uid}।</p></div>')
     return "\n".join(out)
 
 
-def render_units():
+def render_units(files=UNIT_FILES, doc="p2"):
     out, cur_unit = [], None
+    ue = unit_end if doc == "p2" else unit_end_p1
     st = dict(ul=False, table=False, box=False, cards=False, card=False)
 
     def close_ul():
@@ -247,7 +278,7 @@ def render_units():
             out.append("</div>")
             st["card"] = False
 
-    for fn in UNIT_FILES:
+    for fn in files:
         for ln, raw in enumerate((C / fn).read_text(encoding="utf-8").splitlines(), 1):
             line = raw.strip()
             where = f"{fn}:{ln}"
@@ -258,17 +289,21 @@ def render_units():
                 if line.startswith("@unit "):
                     close_ul()
                     if cur_unit:
-                        out.append(unit_end(cur_unit) + "</section>")
+                        out.append(ue(cur_unit) + "</section>")
                     uid = line[6:].split("|")[0].strip()
                     cur_unit, m = uid, UNIT_META[uid]
                     CTX["anchor"], CTX["label"] = f"u-{uid}", f"Unit {uid}"
                     syl_en, _, syl_hi = m["syl"].partition("::")
+                    lab = (f'CHAPTER {uid[1:]} <span class="hi" style="display:inline;font-size:inherit">· अध्याय {uid[1:]}</span>' if doc == "p1"
+                           else f'POINT {uid} <span class="hi" style="display:inline;font-size:inherit">· बिंदु {uid}</span>')
                     out.append(f'<section class="page-break {m["cls"]}" id="u-{uid}">'
-                               f'<div class="unit"><div class="no">POINT {uid} <span class="hi" style="display:inline;font-size:inherit">· बिंदु {uid}</span></div><h2>{m["en"]}</h2>'
+                               f'<div class="unit"><div class="no">{lab}</div><h2>{m["en"]}</h2>'
                                f'<span class="hi">{m["hi"]}</span><div class="syl">{inline(syl_en.strip())}'
                                + (f' <span class="hi">· {inline(syl_hi.strip())}</span>' if syl_hi.strip() else "") + "</div></div>")
                     out.append('<div class="minitoc">' + "".join(
                         f'<a href="#s-{s}">{SECTIONS[s]["code"]} · {SECTIONS[s]["en"]}</a>' for s in UNIT_SECS[uid]) + "</div>")
+                    if doc == "p1":
+                        out.append(unit_top_p1(uid))
                 elif line.startswith("@section "):
                     close_ul()
                     code = line[9:].split("|")[0].strip()
@@ -298,6 +333,10 @@ def render_units():
                     close_ul()
                     nums = [int(x) for x in re.split(r"[ ,]+", line[5:].strip()) if x]
                     out.append('<div class="asked"><span class="lab">ASKED <span class="hi">· पूछा गया</span></span>' + "".join(inline(f"{{{{pyq:{n}}}}}") for n in nums) + "</div>")
+                elif line.startswith("@tq "):
+                    close_ul()
+                    nums = [int(x) for x in re.split(r"[ ,]+", line[4:].strip()) if x]
+                    out.append('<div class="asked"><span class="lab">ASKED <span class="hi">· पूछा गया</span></span>' + "".join(inline(f"{{{{tq:{n}}}}}") for n in nums) + "</div>")
                 elif line.startswith("@box "):
                     close_ul()
                     kind, _, label = ppart(line[5:])
@@ -345,7 +384,7 @@ def render_units():
             except Exception as e:  # noqa
                 errors.append(f"{where}: {e!r}")
         close_ul()
-    out.append(unit_end(cur_unit) + "</section>")
+    out.append(ue(cur_unit) + "</section>")
     return "\n".join(out)
 
 
@@ -355,12 +394,12 @@ def front():
         f'<div class="row"><span class="pill" style="background:var(--{UNIT_META[u]["cls"]})">{u}</span><div>'
         f'<a href="#u-{u}"><b>{UNIT_META[u]["en"]}</b></a><br><span class="hi">{UNIT_META[u]["hi"]}</span>'
         f'<div class="secs">' + "".join(f'<a href="#s-{s}"><b>{SECTIONS[s]["code"]}</b> {SECTIONS[s]["en"]}</a>' for s in UNIT_SECS[u]) + "</div></div></div>"
-        for u in UNIT_META)
-    counts = {u: sum(1 for q in PYQS if q["unit"] == u) for u in UNIT_META}
+        for u in P2U)
+    counts = {u: sum(1 for q in PYQS if q["unit"] == u) for u in P2U}
     pyq_rows = "".join(
         f'<tr><td><b>{u}</b> {UNIT_META[u]["en"]}</td><td>' + " ".join(
             f'<a class="pyqref" href="#pyq-{q["n"]}">{q["n"]} · {q["topic"]}</a>' for q in PYQS if q["unit"] == u)
-        + f"</td><td>{counts[u]}</td></tr>" for u in UNIT_META)
+        + f"</td><td>{counts[u]}</td></tr>" for u in P2U)
     return f"""
 <section class="cover">
   <div><span class="tag">GENERAL STUDIES · PAPER II · PART "A" &nbsp;|&nbsp; <span class="hi">सामान्य अध्ययन · प्रश्नपत्र II · भाग "क"</span></span></div>
@@ -371,7 +410,7 @@ def front():
   <div class="chips">
     <div class="chip"><b>{len(PYQS)} PYQs solved</b>each linked to the section that teaches it<br><span class="hi">हर प्रश्न उसके टॉपिक से जुड़ा</span></div>
     <div class="chip"><b>{sum(len(v) for v in BANK.values())}-question bank</b>100 per unit, in a separate PDF<br><span class="hi">प्रति इकाई 100, अलग PDF में</span></div>
-    <div class="chip"><b>{len(GL)} glossary terms</b>every underlined word is clickable<br><span class="hi">हर रेखांकित शब्द पर क्लिक करें</span></div>
+    <div class="chip"><b>{sum(1 for g in GL.values() if g["doc"] == "p2")} glossary terms</b>every underlined word is clickable<br><span class="hi">हर रेखांकित शब्द पर क्लिक करें</span></div>
     <div class="chip"><b>{len(ONELINERS)} one-liners</b>for the last day<br><span class="hi">अंतिम दिन के लिए</span></div>
   </div>
   <div class="foot"><span>Made for Ashu Bhaiya · <span class="hi">आशु भैया के लिए</span></span><span>Updated: Nov 2026</span></div>
@@ -390,8 +429,8 @@ def front():
         <span class="hi"><b>बॉक्स:</b> पीला = परीक्षा टिप · बैंगनी = याद करने की ट्रिक · लाल = आम गलती · नीला = करेंट अफ़ेयर्स · इकाई रंग = PYQ दृष्टिकोण।</span></li>
   </ul>
   <h3 class="t"><span class="code">★</span>What the previous paper asked <span class="hi">· पिछले प्रश्नपत्र में क्या पूछा गया</span></h3>
-  <table><tr><th style="width:26%">Syllabus point</th><th>Questions · प्रश्न</th><th style="width:8%">No.</th></tr>{pyq_rows}</table>
-  <div class="box tip"><span class="lbl">Strategy · रणनीति</span>
+  <table><tr><th style="width:26%">Syllabus point</th><th>Questions <span class="hi">· प्रश्न</span></th><th style="width:8%">No.</th></tr>{pyq_rows}</table>
+  <div class="box tip"><span class="lbl">Strategy <span class="hi">· रणनीति</span></span>
     <p class="en">Point iii gave more than half the questions, at a B.Sc./intro-engineering level. Questions ask <b>why</b> something works or <b>which concept</b> fits a situation, so the Level 2 and 3 "how it works" parts matter more than lists of facts.</p>
     <p class="hi">बिंदु iii से आधे से अधिक प्रश्न आए, स्तर B.Sc./इंजीनियरिंग-परिचय जैसा। प्रश्न पूछते हैं कि कोई चीज़ <b>क्यों</b> काम करती है या कौन-सी <b>अवधारणा</b> लागू होती है, इसलिए स्तर 2 व 3 के "कैसे काम करता है" भाग तथ्यों की सूची से अधिक महत्वपूर्ण हैं।</p></div>
   <h3 class="t"><span class="code">≡</span>Contents <span class="hi">· विषय-सूची</span></h3>
@@ -416,13 +455,14 @@ def pyq_section():
     return "\n".join(out)
 
 
-def glossary_section():
-    out = ['<section class="page-break u0" id="glossary"><div class="unit" style="background:linear-gradient(120deg,#334155,#4338ca)">'
+def glossary_section(doc="p2", sid="glossary"):
+    terms = {k: g for k, g in GL.items() if g["doc"] == doc}
+    out = [f'<section class="page-break u0" id="{sid}"><div class="unit" style="background:linear-gradient(120deg,#334155,#4338ca)">'
            '<div class="no">TERMINOLOGY · <span class="hi" style="display:inline;font-size:10pt">शब्दावली</span></div>'
-           f'<h2>Glossary: {len(GL)} terms</h2><span class="hi">पारिभाषिक शब्द: सरल व्याख्या सहित</span>'
+           f'<h2>Glossary: {len(terms)} terms</h2><span class="hi">पारिभाषिक शब्द: सरल व्याख्या सहित</span>'
            '<div class="syl">§ chips under each term link back to every place it is used. <span class="hi">· हर शब्द के नीचे § चिह्न उन सभी स्थानों से जोड़ते हैं जहाँ वह आया है।</span></div></div><div class="gl">']
     letter = None
-    for key, g in sorted(GL.items(), key=lambda kv: kv[1]["term"].lower()):
+    for key, g in sorted(terms.items(), key=lambda kv: kv[1]["term"].lower()):
         L = g["term"][0].upper()
         if not L.isalpha():
             L = "#"
@@ -432,8 +472,10 @@ def glossary_section():
         CTX["anchor"] = None
         aka = f' <span class="small">({", ".join(g["aliases"])})</span>' if g["aliases"] else ""
         uses = "".join(f'<a href="#{a}">§ {lab}</a>' for a, lab in g["refs"])
-        out.append(f'<div class="ge" id="{key}"><span class="t">{g["term"]}</span>{aka} · <span class="th">{g["hi"]}</span> '
-                   f'<span class="tagu t{UNITS.get(g["unit"], "u3")[1:]} u">{g["unit"]}</span>'
+        utag = (f'<span class="tagk u">{g["unit"]}</span>' if doc == "p1"
+                else f'<span class="tagu t{UNITS.get(g["unit"], "u3")[1:]} u">{g["unit"]}</span>')
+        out.append(f'<div class="ge" id="{key}"><span class="t">{g["term"]}</span>{aka} <span class="hi">· <span class="th">{g["hi"]}</span></span> '
+                   f'{utag}'
                    f'<div class="d">{inline(g["en"], record=False)}</div><div class="dh hi">{inline(g["hd"], record=False)}</div>'
                    + (f'<div class="uses">Used in: {uses}</div>' if uses else "") + "</div>")
     out.append("</div></section>")
@@ -447,7 +489,7 @@ def oneliner_section():
             '<div class="no">LAST-DAY REVISION · <span class="hi" style="display:inline;font-size:10pt">अंतिम दिन का रिवीज़न</span></div>'
             f'<h2>{len(ONELINERS)} one-liners</h2><span class="hi">याद रखने योग्य वन-लाइनर</span></div>'
             f'<ol class="oneliners">{items}</ol>'
-            '<div class="box tip"><span class="lbl">All the best · शुभकामनाएँ</span><p class="en">Read the "why" behind every answer. This paper rewards understanding over rote facts.</p>'
+            '<div class="box tip"><span class="lbl">All the best <span class="hi">· शुभकामनाएँ</span></span><p class="en">Read the "why" behind every answer. This paper rewards understanding over rote facts.</p>'
             '<p class="hi">हर उत्तर के पीछे का "क्यों" समझें। यह प्रश्नपत्र रटने से अधिक समझ को पुरस्कृत करता है।</p></div></section>')
 
 
@@ -463,7 +505,7 @@ def _optlen(o):
 def bank_doc():
     LINKS["on"] = False
     CTX["anchor"] = None
-    units = list(UNIT_META)
+    units = P2U
     out = []
     rows = ""
     for u in units:
@@ -499,7 +541,7 @@ def bank_doc():
   </ul>
   <h3 class="t"><span class="code">≡</span>Units <span class="hi">· इकाइयाँ</span></h3>
   <table><tr><th>Unit</th><th>Questions</th><th>L1 / L2 / L3</th><th>Statement &amp; A–R</th><th>Answers A / B / C / D</th></tr>{rows}</table>
-  <div class="box tip"><span class="lbl">Target · लक्ष्य</span>
+  <div class="box tip"><span class="lbl">Target <span class="hi">· लक्ष्य</span></span>
     <p class="en">Aim for 90%+ on Level 1, 75%+ on Level 2 and 60%+ on Level 3 before the exam. Re-read the § section for every wrong answer.</p>
     <p class="hi">परीक्षा से पहले स्तर 1 में 90%+, स्तर 2 में 75%+, स्तर 3 में 60%+ का लक्ष्य रखें। हर गलत उत्तर पर § खंड दोबारा पढ़ें।</p></div>
 </section>""")
@@ -661,40 +703,182 @@ def ca_doc():
     LINKS["on"] = True
     return "\n".join(out)
 
+
+# ------------------------------------------------------------------ Paper I: travellers' accounts & books PDF
+def unit_top_p1(uid):
+    """One line under a chapter's mini-contents: the PYQs it answers and its practice questions."""
+    pq = [p for p in TQ if any(s.split("-")[0] == uid for s in p["read"])]
+    nums = [i for i, q in enumerate(P1Q, 1) if q["sec"].split("-")[0] == uid]
+    chips = "".join(f'<a class="pyqref" href="#tq-{p["n"]}">PYQ {p["n"]} · {p["topic"]}</a>' for p in pq)
+    if nums:
+        chips += (f'<a class="pyqref" href="#tp-{nums[0]}" style="background:#fffbea;color:#92400e">Practice Q{nums[0]}–{nums[-1]} '
+                  f'<span class="hi">· अभ्यास</span></a>')
+    lab = '<span class="lab">PYQs &amp; PRACTICE <span class="hi">· प्रश्न व अभ्यास</span></span>' if pq else '<span class="lab">PRACTICE <span class="hi">· अभ्यास</span></span>'
+    return f'<div class="asked">{lab}{chips}</div>' if chips else ""
+
+
+def unit_end_p1(uid):
+    return ""
+
+
+def tq_card(p):
+    CTX["anchor"], CTX["label"] = f"tq-{p['n']}", f"PYQ {p['n']}"
+    opts = (_opts_html(p["opts"]) if p.get("opts") else
+            '<div class="small">Options are not visible in the photo. <span class="hi">· विकल्प फ़ोटो में नहीं दिखे।</span></div>')
+    ans = p.get("ansx") or f'({"ABCD"[p["ans"]]}) {p["opts"][p["ans"]]}'
+    read = "".join(seclink(s, True) for s in p["read"])
+    return (f'<div class="q" id="tq-{p["n"]}"><div class="meta"><span class="num">PYQ {p["n"]}</span><span class="qid">Q-ID {p["qid"]}</span>'
+            f'<span class="tagk">{inline(p["format"])}</span><span class="when">{p["era"]}</span><span class="cand">Sheet: {inline(p["cand"])}</span></div>'
+            f'<div class="qe">{inline(p["qe"])}</div><div class="qh hi">{inline(p["qh"])}</div>{opts}'
+            f'<div class="ans">✔ <b class="k">{inline(ans)}</b></div>'
+            f'<div class="why">{inline(p["we"])}<span class="hi">{inline(p["wh"])}</span></div>'
+            f'<div class="read"><span class="small">Read <span class="hi">· पढ़ें</span>:</span>{read}</div></div>\n')
+
+
+def p1_doc():
+    CTX["doc"] = "p1"
+    chapters = render_units(P1_FILES, "p1")      # first, so glossary back-links are collected
+    lv = Counter(q["level"] for q in P1Q)
+    n_terms = sum(1 for g in GL.values() if g["doc"] == "p1")
+    chips = "".join(f'<div class="chip"><b>{u[1:]} · {UNIT_META[u]["en"]}</b><span class="hi">{UNIT_META[u]["hi"]}</span></div>' for u in P1U)
+    out = [f"""
+<section class="cover p1">
+  <div><span class="tag">GS PAPER I · PART "A" · POINT (i) · HISTORY &nbsp;|&nbsp; <span class="hi">सामान्य अध्ययन · प्रश्नपत्र I · भाग "क"</span></span></div>
+  <h1>Travellers' Accounts &amp; History Books <span class="hi">यात्रियों के विवरण एवं ऐतिहासिक ग्रंथ</span></h1>
+  <div class="sub">"Accounts of social life given by travellers who came to the subcontinent in the 11th–14th centuries" in full depth, plus every earlier and later traveller and book the paper asks about. {len(TQ)} PYQs solved · {len(P1Q)} practice MCQs · {n_terms} glossary terms · {len(P1_ONELINERS)} one-liners.<br>
+    <span class="hi">"11वीं से 14वीं शताब्दी में उपमहाद्वीप में आए यात्रियों द्वारा दिए गए सामाजिक जीवन के विवरण" पूरी गहराई से, साथ में पहले व बाद के वे सभी यात्री और ग्रंथ जो पेपर में पूछे जाते हैं।</span></div>
+  <div class="levels-strip"><div style="background:var(--l1)">L1 · Beginner <span class="hi">प्रारंभिक</span></div><div style="background:var(--l2)">L2 · Intermediate <span class="hi">मध्यम</span></div><div style="background:var(--l3)">L3 · Advanced <span class="hi">उन्नत</span></div></div>
+  <div class="chips">{chips}</div>
+  <div class="foot"><span>Made for Ashu Bhaiya · <span class="hi">आशु भैया के लिए</span></span><span>Updated: Nov 2026</span></div>
+</section>"""]
+    rows = "".join(f'<tr><td><a href="#tq-{p["n"]}"><b>{p["n"]}</b></a></td><td>{inline(p["asked"])}</td><td><b>{inline(p["key"])}</b></td>'
+                   f'<td>{inline(p["format"])}</td><td>{p["era"]}</td><td>{inline(p["cand"])}</td></tr>' for p in TQ)
+    toc = "".join(
+        f'<div class="row"><span class="pill {UNIT_META[u]["cls"]}" style="background:var(--acc)">{u[1:]}</span><div>'
+        f'<a href="#u-{u}"><b>{UNIT_META[u]["en"]}</b></a><br><span class="hi">{UNIT_META[u]["hi"]}</span>'
+        f'<div class="secs">' + "".join(f'<a href="#s-{s}"><b>{SECTIONS[s]["code"]}</b> {SECTIONS[s]["en"]}</a>' for s in UNIT_SECS[u]) + "</div></div></div>"
+        for u in P1U)
+    out.append(f"""
+<section class="page-break u0">
+  <div class="unit" style="background:#7c2d12"><div class="no">START HERE · <span class="hi" style="display:inline;font-size:10pt">शुरुआत यहाँ से</span></div><h2>What the paper asked, and how to use these notes</h2><span class="hi">पेपर में क्या पूछा गया, और इन नोट्स का उपयोग कैसे करें</span></div>
+  <table class="tqt"><tr><th>PYQ</th><th>Asked <span class="hi">· प्रश्न</span></th><th>Answer <span class="hi">· उत्तर</span></th><th>Format <span class="hi">· प्रकार</span></th><th>Period <span class="hi">· काल</span></th><th>Sheet <span class="hi">· उत्तर-पत्रक</span></th></tr>{rows}</table>
+  <h3 class="t"><span class="code">!</span>Five lessons from these questions <span class="hi">· इन प्रश्नों से पाँच सबक़</span></h3>
+  <ul class="bl">
+    <li><span class="en"><b>The syllabus line is asked literally, and deeply.</b> Four of the eight questions sit inside the 11th–14th century window (Rajatarangini, Tabula Rogeriana, the devadasi account, Mirabilia Descripta), and three of them go beyond the NCERT chapter. Expect Odoric, Montecorvino, Marignolli, Zhao Rugua, Wassaf, al-Umari and the fine detail of Al-Biruni, Marco Polo and Ibn Battuta. <a class="secref" href="#u-T3">Chapters 3–4</a></span>
+        <span class="hi"><b>पाठ्यक्रम की पंक्ति शब्दशः और गहराई से पूछी जाती है।</b> आठ में से चार प्रश्न 11वीं–14वीं सदी से थे, और उनमें से तीन NCERT अध्याय से आगे के। ओडोरिक, मॉन्टेकोर्विनो, मारिग्नोली, झाओ रुगुआ, वस्साफ़, अल-उमरी और अल-बिरूनी, मार्को पोलो व इब्न बतूता की बारीकियाँ अपेक्षित।</span></li>
+    <li><span class="en"><b>"Work → author" is the main format</b> (6 of 8). Learn every traveller as one card: name + country + book + language + patron. The wrong options always come from the same family: four Aurangzeb historians, four foreign travellers, four traveller–book pairs. <a class="secref" href="#u-T7">Chapter 7</a></span>
+        <span class="hi"><b>"कृति → लेखक" मुख्य प्रारूप है</b> (8 में से 6)। हर यात्री को एक कार्ड की तरह याद करें: नाम + देश + ग्रंथ + भाषा + संरक्षक। ग़लत विकल्प हमेशा उसी परिवार से आते हैं।</span></li>
+    <li><span class="en"><b>"Whom did he serve?"</b> Bernier → Prince Dara Shikoh; Buchanan → Governor-General Wellesley. Know the patron or employer of every traveller: Seleucus, Mahmud of Ghazni, Roger II, Muhammad bin Tughlaq, Shah Rukh, James I, Dara Shikoh, Wellesley.</span>
+        <span class="hi"><b>"वह किसकी सेवा में था?"</b> बर्नियर → दारा शिकोह; बुकानन → वेलेज़्ली। हर यात्री का संरक्षक/नियोक्ता याद रखें।</span></li>
+    <li><span class="en"><b>One question was interpretive:</b> an observation → what it demonstrates. Answer with the big social theme (caste-based segregation), not a fancy modern term (Sanskritisation). <a class="secref" href="#u-T8">Chapter 8</a> arranges every traveller's observations by theme.</span>
+        <span class="hi"><b>एक प्रश्न व्याख्यात्मक था:</b> अवलोकन → यह क्या दर्शाता है। बड़े सामाजिक विषय (जातिगत पृथक्करण) से उत्तर दें, आधुनिक शब्द (संस्कृतीकरण) से नहीं। अध्याय 8 में विषयवार अवलोकन।</span></li>
+    <li><span class="en"><b>The answer sheet:</b> of the five questions whose answers are visible, three were right (Rajatarangini, Maasir-i-Alamgiri, Mirabilia), one wrong (Xuanzang) and one skipped (Buchanan). Both lost questions were <b>outside</b> the 11th–14th century, so learn the full timeline (<a class="secref" href="#s-T1-B">T1-B</a>) too. Question IDs 122695–122699 run in a block: the setter writes several traveller questions together.</span>
+        <span class="hi"><b>उत्तर-पत्रक:</b> जिन पाँच प्रश्नों के उत्तर दिखते हैं, उनमें तीन सही, एक ग़लत (ह्वेनसांग), एक छोड़ा (बुकानन)। दोनों गँवाए प्रश्न 11वीं–14वीं सदी के <b>बाहर</b> थे, अतः पूरी समयरेखा भी याद करें। प्रश्न-ID 122695–122699 एक साथ हैं: पेपर-सेटर कई यात्री-प्रश्न एक साथ बनाता है।</span></li>
+  </ul>
+  <div class="box tip"><span class="lbl">How to use <span class="hi">· उपयोग कैसे करें</span></span>
+    <p class="en">Pass 1: Chapter 1 (big picture + master timeline) and the green Level 1 blocks of every chapter. Pass 2: amber Level 2. Pass 3: red Level 3, the solved PYQs and Chapter 8. Then do the practice questions chapter by chapter. Underlined words open the glossary; § chips link to the one place a fact is explained. Boxes: yellow = tip, purple = memory trick, red = common trap, blue = Madhya Pradesh link, chapter colour = PYQ angle.</p>
+    <p class="hi">पहला चरण: अध्याय 1 (समग्र दृष्टि + मुख्य समयरेखा) और हर अध्याय के हरे स्तर 1 भाग। दूसरा: पीले स्तर 2। तीसरा: लाल स्तर 3, हल PYQ और अध्याय 8। फिर अध्यायवार अभ्यास प्रश्न। रेखांकित शब्द शब्दावली खोलते हैं; § चिह्न उस एक स्थान से जोड़ते हैं जहाँ तथ्य समझाया गया है। बॉक्स: पीला = टिप, बैंगनी = ट्रिक, लाल = आम गलती, नीला = मध्य प्रदेश संबंध, अध्याय रंग = PYQ दृष्टिकोण।</p></div>
+  <h3 class="t"><span class="code">≡</span>Contents <span class="hi">· विषय-सूची</span></h3>
+  <div class="toc">{toc}
+    <div class="row"><span class="pill" style="background:#334155">★</span><div><a href="#tpyqs"><b>PYQs solved</b></a> · <a href="#tpractice"><b>Practice MCQs</b></a> · <a href="#toneliners"><b>One-liners</b></a> · <a href="#tglossary"><b>Glossary</b></a><br><span class="hi">हल PYQ · अभ्यास प्रश्न · वन-लाइनर · शब्दावली</span></div></div>
+  </div>
+</section>""")
+    out.append(chapters)
+    # ---- solved PYQs
+    out.append('<section class="page-break u0" id="tpyqs"><div class="unit" style="background:linear-gradient(120deg,#3b1406,#7c2d12)">'
+               '<div class="no">PREVIOUS YEAR PAPER · <span class="hi" style="display:inline;font-size:10pt">पिछले वर्ष का प्रश्नपत्र</span></div>'
+               '<h2>The traveller and book PYQs, solved</h2><span class="hi">यात्री व ग्रंथ वाले PYQ: हल, व्याख्या और टॉपिक-लिंक सहित</span>'
+               '<div class="syl">In order of period. "Sheet" = the answer marked on the answer sheet in the photos. "Read" chips open the section that teaches it.'
+               ' <span class="hi">· काल-क्रम में। "Sheet" = फ़ोटो वाले उत्तर-पत्रक का उत्तर। "पढ़ें" पर क्लिक कर संबंधित टॉपिक खोलें।</span></div></div>')
+    out += [tq_card(p) for p in TQ]
+    out.append("</section>")
+    # ---- practice MCQs, chapter by chapter, then one key and the explanations
+    CTX["anchor"] = None
+    out.append(f'<section class="page-break u0" id="tpractice"><div class="unit" style="background:linear-gradient(120deg,#7c2d12,#4338ca)">'
+               f'<div class="no">PRACTICE · {len(P1Q)} MCQs <span class="hi" style="display:inline;font-size:10pt">· अभ्यास प्रश्न</span></div>'
+               f'<h2>Practice questions, chapter by chapter</h2><span class="hi">अध्यायवार अभ्यास प्रश्न</span>'
+               f'<div class="syl">Level 1: {lv[1]} · Level 2: {lv[2]} · Level 3: {lv[3]}. In the style of the paper: work → author, traveller → ruler, "what does this show?", statements and assertion–reason. '
+               f'<a href="#tkey" style="text-decoration:underline">Answer key →</a></div></div>')
+    cur = None
+    for n, q in enumerate(P1Q, 1):
+        u = q["sec"].split("-")[0]
+        if u != cur:
+            cur = u
+            m = UNIT_META[u]
+            out.append(f'<h3 class="t {m["cls"]}"><span class="code">{u[1:]}</span>{m["en"]} <span class="hi">· {m["hi"]}</span></h3>')
+        kind = KIND.get(q["kind"])
+        ktag = f'<span class="tagk">{kind[0]} <span class="hi">· {kind[1]}</span></span>' if kind else ""
+        one = q["kind"] in ("stmt", "ar") or max(_optlen(o) for o in q["opts"]) > 38
+        opts = "".join(f"<div>({'ABCD'[k]}) {inline(o)}</div>" for k, o in enumerate(q["opts"]))
+        out.append(f'<div class="bq" id="tp-{n}"><div class="meta"><a class="num" href="#ta-{n}">{n}</a>{level_pill(q["level"])}{ktag}</div>'
+                   f'<div class="qe">{inline(q["qe"])}</div><div class="qh hi">{inline(q["qh"])}</div>'
+                   f'<div class="opts2{" one" if one else ""}">{opts}</div></div>')
+    cells = "".join(
+        ("<tr>" if i % 10 == 0 else "") + f'<td><a href="#ta-{i + 1}">{i + 1}<b>{"ABCD"[q["ci"]]}</b></a></td>' + ("</tr>" if i % 10 == 9 else "")
+        for i, q in enumerate(P1Q))
+    if len(P1Q) % 10:
+        cells += "</tr>"
+    out.append(f'<div class="page-break" id="tkey"></div><h3 class="t"><span class="code">✔</span>Answer key <span class="hi">· उत्तर कुंजी</span></h3>'
+               f'<table class="key">{cells}</table>'
+               f'<div class="score">Score <span class="hi">· अंक</span>: &nbsp; L1 ____ / {lv[1]} &nbsp;·&nbsp; L2 ____ / {lv[2]} &nbsp;·&nbsp; L3 ____ / {lv[3]} &nbsp;·&nbsp; <b>Total ____ / {len(P1Q)}</b></div>'
+               f'<h3 class="t"><span class="code">?</span>Explanations <span class="hi">· व्याख्या</span></h3><div class="exl">')
+    for n, q in enumerate(P1Q, 1):
+        ans = re.sub(r" · [^·]*$", "", q["opts"][q["ci"]]) if q["kind"] in ("stmt", "ar") else q["opts"][q["ci"]]
+        out.append(f'<div class="ex" id="ta-{n}"><a class="num" href="#tp-{n}">{n}</a> '
+                   f'<b class="k">({"ABCD"[q["ci"]]}) {inline(ans)}</b> — {inline(q["we"])}'
+                   + (f' <span class="hi">{inline(q["wh"])}</span>' if q.get("wh") else "")
+                   + f' {seclink(q["sec"], True)}</div>')
+    out.append("</div></section>")
+    # ---- one-liners + glossary
+    CTX["anchor"], CTX["label"] = "toneliners", "One-liners"
+    items = "".join(f"<li>{bi(x)}</li>" for x in P1_ONELINERS)
+    out.append('<section class="page-break u0" id="toneliners"><div class="unit" style="background:linear-gradient(120deg,#0f766e,#7c2d12)">'
+               '<div class="no">LAST-DAY REVISION · <span class="hi" style="display:inline;font-size:10pt">अंतिम दिन का रिवीज़न</span></div>'
+               f'<h2>{len(P1_ONELINERS)} one-liners</h2><span class="hi">याद रखने योग्य वन-लाइनर</span></div>'
+               f'<ol class="oneliners">{items}</ol></section>')
+    out.append(glossary_section("p1", "tglossary"))
+    CTX["doc"] = "p2"
+    return "\n".join(out)
+
 # ------------------------------------------------------------------ assemble
 units_html = render_units()
 fr = front()
 pq = pyq_section()
 ol = oneliner_section()
 gl = glossary_section()   # last, so all refs are collected
+p1_body = p1_doc()        # Paper I: travellers & books (its own chapters, glossary and back-links)
+bank_body = bank_doc()
+ca_body = ca_doc()
 
 if errors:
     print("BUILD ERRORS:", *errors, sep="\n  ")
     sys.exit(1)
-unused = [g["term"] for g in GL.values() if not g["refs"]]
-if unused:
-    print(f"note: {len(unused)} glossary terms not linked from notes: {', '.join(unused[:40])}")
+for _d, _what in (("p2", "Paper II"), ("p1", "Paper I travellers")):
+    unused = [g["term"] for g in GL.values() if g["doc"] == _d and not g["refs"]]
+    if unused:
+        print(f"note: {len(unused)} {_what} glossary terms not linked from the notes: {', '.join(unused[:40])}")
 
 css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
-bank_body = bank_doc()
-ca_body = ca_doc()
 notes_body = f"{fr}{units_html}{pq}{ol}{gl}"
 only = next((a.split("=", 1)[1].lower() for a in sys.argv if a.startswith("--only=")), None)   # e.g. --only=current
 for stem, title, body, name, body_cls, foot in [
-        ("Notes", "GS Paper II Notes", notes_body, "Bilingual", "", "GS Paper II · Part A · Bilingual Notes · द्विभाषी नोट्स"),
-        ("Notes", "GS Paper II Notes", notes_body, "English", "en-only", "GS Paper II · Part A · Notes (English)"),
-        ("Question_Bank", "GS Paper II Question Bank", bank_body, "Bilingual", "", "GS Paper II · Question Bank · प्रश्न बैंक"),
-        ("Question_Bank", "GS Paper II Question Bank", bank_body, "English", "en-only", "GS Paper II · Question Bank (English)"),
-        ("Current_Affairs", "Current Affairs 2025-26", ca_body, "Bilingual", "", "Current Affairs 2025–26 · करेंट अफ़ेयर्स प्रश्न बैंक"),
-        ("Current_Affairs", "Current Affairs 2025-26", ca_body, "English", "en-only", "Current Affairs 2025–26 · Question Bank (English)")]:
+        ("GS_Paper2_Notes", "GS Paper II Notes", notes_body, "Bilingual", "", "GS Paper II · Part A · Bilingual Notes · द्विभाषी नोट्स"),
+        ("GS_Paper2_Notes", "GS Paper II Notes", notes_body, "English", "en-only", "GS Paper II · Part A · Notes (English)"),
+        ("GS_Paper2_Question_Bank", "GS Paper II Question Bank", bank_body, "Bilingual", "", "GS Paper II · Question Bank · प्रश्न बैंक"),
+        ("GS_Paper2_Question_Bank", "GS Paper II Question Bank", bank_body, "English", "en-only", "GS Paper II · Question Bank (English)"),
+        ("GS_Paper2_Current_Affairs", "Current Affairs 2025-26", ca_body, "Bilingual", "", "Current Affairs 2025–26 · करेंट अफ़ेयर्स प्रश्न बैंक"),
+        ("GS_Paper2_Current_Affairs", "Current Affairs 2025-26", ca_body, "English", "en-only", "Current Affairs 2025–26 · Question Bank (English)"),
+        ("GS_Paper1_Travellers", "Travellers and Books", p1_body, "Bilingual", "", "GS Paper I · Travellers' Accounts &amp; Books · यात्री व ग्रंथ"),
+        ("GS_Paper1_Travellers", "Travellers and Books", p1_body, "English", "en-only", "GS Paper I · Travellers' Accounts &amp; Books (English)")]:
     if only and only not in stem.lower():
         continue
     doc = (f'<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
            f'<title>{title}</title><style>{css}</style></head><body class="{body_cls}">'
            f"{body}</body></html>")
-    html_path = ROOT / f"GS_Paper2_{stem}_{name}.html"
+    html_path = ROOT / f"{stem}_{name}.html"
     html_path.write_text(doc, encoding="utf-8")
     if "--html-only" not in sys.argv:
         subprocess.run(["node", str(ROOT / "render.js"), str(html_path), str(html_path.with_suffix(".pdf")), foot], check=True)
 print(f"built: {len(PYQS)} PYQs, {sum(len(v) for v in BANK.values())} bank questions, {len(GL)} terms, {len(SECTIONS)} sections, "
-      f"{sum(len(v) for v in CA.values())} current-affairs questions ({', '.join(f'{k}:{len(v)}' for k, v in CA.items())})")
+      f"{sum(len(v) for v in CA.values())} current-affairs questions ({', '.join(f'{k}:{len(v)}' for k, v in CA.items())}); "
+      f"Paper I travellers: {len(P1U)} chapters, {len(TQ)} PYQs, {len(P1Q)} practice MCQs, {sum(1 for g in GL.values() if g['doc'] == 'p1')} terms")

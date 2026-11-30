@@ -1,0 +1,204 @@
+@unit T7 | p1g | Books and Authors: Ancient to Mughal | ग्रंथ और लेखक: प्राचीन से मुग़ल | The paper asked Rajatarangini and Maasir-i-Alamgiri. Learn each book with its author, language and the ruler it describes :: राजतरंगिणी और मआसिर-ए-आलमगीरी पूछे गए; हर ग्रंथ को लेखक, भाषा और संबंधित शासक के साथ याद करें
+
+# =====================================================================
+@section A | Ancient and early medieval books | प्राचीन और पूर्व-मध्यकालीन ग्रंथ
+@level 1
+@table Book · ग्रंथ | Author · लेखक | Remember · याद रखें
+| Arthashastra :: अर्थशास्त्र | Kautilya (Chanakya) :: कौटिल्य | Statecraft, Mauryan age (Sanskrit) :: शासन-कला, मौर्य युग |
+| Indica :: इंडिका | Megasthenes :: मेगस्थनीज़ | Greek; Chandragupta Maurya's India :: यूनानी |
+| Mudrarakshasa :: मुद्राराक्षस | Vishakhadatta :: विशाखदत्त | Play on Chanakya and Chandragupta :: नाटक |
+| Mrichchhakatika :: मृच्छकटिकम् | Shudraka :: शूद्रक | Play about city life :: नगर-जीवन पर नाटक |
+| Abhijnanashakuntalam, Meghaduta, Raghuvamsha :: अभिज्ञानशाकुंतलम्, मेघदूत, रघुवंश | Kalidasa :: कालिदास | Gupta age (Chandragupta II) :: गुप्त काल |
+| Harshacharita, Kadambari :: हर्षचरित, कादंबरी | **Banabhatta** :: बाणभट्ट | Court poet of **Harsha** :: हर्ष के दरबारी कवि |
+| Ratnavali, Priyadarshika, Nagananda :: रत्नावली, प्रियदर्शिका, नागानंद | Harshavardhana :: हर्षवर्धन | Plays written by the king himself :: स्वयं राजा के नाटक |
+| Aihole inscription :: ऐहोल अभिलेख | Ravikirti :: रविकीर्ति | Pulakeshin II defeated Harsha :: पुलकेशिन द्वितीय |
+| Prayag Prashasti (Allahabad pillar) :: प्रयाग प्रशस्ति | Harishena :: हरिषेण | Samudragupta's conquests :: समुद्रगुप्त की विजयें |
+| Vikramankadevacharita :: विक्रमांकदेवचरित | **Bilhana** :: बिल्हण | The Chalukya king **Vikramaditya VI** of Kalyani :: कल्याणी के चालुक्य विक्रमादित्य षष्ठ |
+| **Rajatarangini** :: राजतरंगिणी | **Kalhana** :: कल्हण | Kings of Kashmir, **1148–49** :: कश्मीर के राजा |
+| Ramacharita :: रामचरित | Sandhyakara Nandi :: संध्याकर नंदी | The Pala king Ramapala :: पाल राजा रामपाल |
+| Prithviraj Raso :: पृथ्वीराज रासो | Chand Bardai :: चंद बरदाई | Prithviraj Chauhan :: पृथ्वीराज चौहान |
+| Gita Govinda :: गीत गोविंद | Jayadeva :: जयदेव | Sena court, Bengal :: सेन दरबार, बंगाल |
+| Mitakshara :: मिताक्षरा | Vijnaneshwara :: विज्ञानेश्वर | Law; Chalukya court of Kalyani :: विधि |
+| Dayabhaga :: दायभाग | Jimutavahana :: जीमूतवाहन | Inheritance law (Bengal) :: उत्तराधिकार विधि |
+| Kavirajamarga :: कविराजमार्ग | Amoghavarsha I :: अमोघवर्ष प्रथम | Early Kannada work on poetics :: कन्नड़ काव्यशास्त्र |
+| Lilavati (part of Siddhanta Shiromani) :: लीलावती | Bhaskaracharya :: भास्कराचार्य | Mathematics, 12th c. :: गणित |
+@endtable
+@box pyq | PYQ angle · PYQ दृष्टिकोण
+- {{tq:2}}: Rajatarangini → **Kalhana** ✔ (the answer sheet got it right). Bilhana, Banabhatta and Megasthenes come from the same 'court biography' family above. :: {{tq:2}}: राजतरंगिणी → **कल्हण** ✔। बिल्हण, बाणभट्ट और मेगस्थनीज़ इसी 'दरबारी जीवनी' परिवार से हैं।
+@endbox
+
+# =====================================================================
+@section B | Sultanate-age and regional books (11th–16th c.) | सल्तनतकालीन और क्षेत्रीय ग्रंथ (11वीं–16वीं सदी)
+@level 1
+@table Book · ग्रंथ | Author · लेखक | Remember · याद रखें
+| Kitab-ul-Hind (Tahqiq-i-Hind) :: किताब-उल-हिंद | **Al-Biruni** :: अल-बिरूनी | Arabic, c. 1030 :: अरबी |
+| Tarikh-i-Yamini :: तारीख़-ए-यमीनी | Al-Utbi :: अल-उत्बी | Mahmud of Ghazni :: महमूद ग़ज़नवी |
+| Shahnama :: शाहनामा | Firdausi :: फ़िरदौसी | Persian epic, at Mahmud's court :: फ़ारसी महाकाव्य |
+| Kashf-ul-Mahjub :: कश्फ़-उल-महजूब | Al-Hujwiri (Data Ganj Bakhsh), Lahore :: अल-हुजवीरी | Oldest Persian book on Sufism :: सूफ़ीवाद पर सबसे पुराना फ़ारसी ग्रंथ |
+| Taj-ul-Maasir :: ताज-उल-मआसिर | Hasan Nizami :: हसन निज़ामी | Qutbuddin Aibak's reign :: क़ुतुबुद्दीन ऐबक |
+| Tabaqat-i-Nasiri :: तबक़ात-ए-नासिरी | Minhaj-us-Siraj :: मिन्हाज-उस-सिराज | Up to 1260; dedicated to Nasiruddin Mahmud :: नासिरुद्दीन महमूद को समर्पित |
+| Khazain-ul-Futuh, Nuh Sipihr, Qiran-us-Sadain, Tughlaqnama :: ख़ज़ाइन-उल-फ़ुतूह, नूह सिपिहर, क़िरान-उस-सादैन, तुग़लक़नामा | **Amir Khusrau** :: अमीर ख़ुसरो | Alauddin's conquests; praise of India (Nuh Sipihr) :: अलाउद्दीन की विजयें; भारत-प्रशंसा |
+| Tarikh-i-Firoz Shahi, Fatawa-i-Jahandari :: तारीख़-ए-फ़िरोज़शाही, फ़तवा-ए-जहाँदारी | **Ziauddin Barani** :: ज़ियाउद्दीन बरनी | Balban to Firoz; political ideas :: बलबन से फ़िरोज़ तक |
+| Tarikh-i-Firoz Shahi (a second book of this name) :: तारीख़-ए-फ़िरोज़शाही (दूसरी) | Shams-i-Siraj Afif :: शम्स-ए-सिराज अफ़ीफ़ | Firoz Shah Tughlaq's reign :: फ़िरोज़ शाह तुग़लक़ |
+| Futuh-us-Salatin :: फ़ुतूह-उस-सलातीन | Isami :: इसामी | Verse history; critical of Muhammad bin Tughlaq :: पद्य इतिहास |
+| Futuhat-i-Firoz Shahi :: फ़ुतूहात-ए-फ़िरोज़शाही | Firoz Shah Tughlaq :: फ़िरोज़ शाह | His own account :: स्वयं का विवरण |
+| Rihla :: रिह्ला | **Ibn Battuta** :: इब्न बतूता | Arabic travelogue :: अरबी यात्रा-वृत्तांत |
+| Fawaid-ul-Fuad :: फ़वाइद-उल-फ़ुआद | Amir Hasan Sijzi :: अमीर हसन सिज्ज़ी | Sayings of **Nizamuddin Auliya** :: निज़ामुद्दीन औलिया के वचन |
+| Tarikh-i-Mubarak Shahi :: तारीख़-ए-मुबारकशाही | Yahya bin Ahmad Sirhindi :: याह्या सरहिंदी | Sayyid dynasty :: सैयद वंश |
+| Padmavat :: पद्मावत | Malik Muhammad Jayasi (1540) :: मलिक मुहम्मद जायसी | Awadhi poem on Padmini and Alauddin :: अवधी काव्य |
+| Amuktamalyada :: आमुक्तमाल्यदा | **Krishnadeva Raya** :: कृष्णदेव राय | Telugu; also statecraft :: तेलुगु |
+| Madhura Vijayam :: मधुरा विजयम् | Gangadevi :: गंगादेवी | Kumara Kampana's conquest of Madurai :: मदुरै विजय |
+| Burhan-i-Maasir :: बुरहान-ए-मआसिर | Ali Tabataba :: अली तबातबा | Bahmani and Nizam Shahi history :: बहमनी इतिहास |
+| Tarikh-i-Farishta :: तारीख़-ए-फ़रिश्ता | Muhammad Qasim Farishta :: फ़रिश्ता | Bijapur (Ibrahim Adil Shah II) :: बीजापुर |
+@endtable
+@level 2
+- **An Indian view to set beside the foreigners':** in *Nuh Sipihr* (1318) Amir Khusrau praises India above Khurasan and Rum: its learning, its many languages, its climate and its parrots. :: **विदेशियों के साथ एक भारतीय दृष्टि:** *नूह सिपिहर* (1318) में अमीर ख़ुसरो भारत को ख़ुरासान और रूम से श्रेष्ठ बताते हैं: इसकी विद्या, अनेक भाषाएँ, जलवायु और तोते।
+
+# =====================================================================
+@section C | Mughal-age books | मुग़लकालीन ग्रंथ
+@level 1
+@table Book · ग्रंथ | Author · लेखक | Remember · याद रखें
+| Baburnama (Tuzuk-i-Baburi) :: बाबरनामा | **Babur** :: बाबर | Memoir in **Chagatai Turkish** :: चग़ताई तुर्की में |
+| Humayun-nama :: हुमायूँनामा | **Gulbadan Begum** :: गुलबदन बेगम | Babur's daughter; women's life at court :: बाबर की पुत्री |
+| Qanun-i-Humayuni :: क़ानून-ए-हुमायूँनी | Khwandamir :: ख़्वांदमीर | Humayun's rules and buildings :: हुमायूँ के नियम |
+| Tazkirat-ul-Waqiat :: तज़्किरात-उल-वाक़ियात | Jauhar Aftabchi :: जौहर आफ़ताबची | Humayun's ewer-bearer :: हुमायूँ का आबदार |
+| Tarikh-i-Sher Shahi :: तारीख़-ए-शेरशाही | Abbas Khan Sarwani :: अब्बास ख़ान सरवानी | Sher Shah :: शेरशाह |
+| **Akbarnama**, **Ain-i-Akbari** :: अकबरनामा, आइन-ए-अकबरी | **Abul Fazl** :: अबुल फ़ज़ल | Akbar's official history; the Ain covers administration and statistics :: अकबर का आधिकारिक इतिहास |
+| Tabaqat-i-Akbari :: तबक़ात-ए-अकबरी | Nizamuddin Ahmad :: निज़ामुद्दीन अहमद | Akbar :: अकबर |
+| Muntakhab-ut-Tawarikh :: मुंतख़ब-उत-तवारीख़ | **Abdul Qadir Badauni** :: बदायूँनी | Critical of Akbar's religious policy :: अकबर की धार्मिक नीति का आलोचक |
+| Tuzuk-i-Jahangiri :: तुज़ुक-ए-जहाँगीरी | **Jahangir** :: जहाँगीर | Memoir (Persian) :: आत्मकथा |
+| Iqbalnama-i-Jahangiri :: इक़बालनामा-ए-जहाँगीरी | Mutamad Khan :: मुतमद ख़ान | Jahangir :: जहाँगीर |
+| **Padshahnama** :: बादशाहनामा | **Abdul Hamid Lahori** :: अब्दुल हमीद लाहौरी | Shah Jahan's official history :: शाहजहाँ का आधिकारिक इतिहास |
+| Shahjahannama :: शाहजहाँनामा | Inayat Khan :: इनायत ख़ान | Shah Jahan :: शाहजहाँ |
+| Amal-i-Salih :: अमल-ए-सालेह | Muhammad Salih Kamboh :: मुहम्मद सालेह कंबोह | Shah Jahan :: शाहजहाँ |
+| Majma-ul-Bahrain, Sirr-i-Akbar :: मजमा-उल-बहरैन, सिर्र-ए-अकबर | **Dara Shikoh** :: दारा शिकोह | 'Mingling of two oceans' (Sufism and Vedanta); Persian translation of the Upanishads :: दो सागरों का मिलन; उपनिषदों का फ़ारसी अनुवाद |
+| Alamgirnama :: आलमगीरनामा | **Mirza Muhammad Kazim** :: मिर्ज़ा मुहम्मद काज़िम | Aurangzeb's first 10 years only :: औरंगज़ेब के केवल पहले 10 वर्ष |
+| **Maasir-i-Alamgiri** :: मआसिर-ए-आलमगीरी | **Saqi Mustaid Khan** :: साक़ी मुस्तैद ख़ान | Aurangzeb's whole reign, written after his death (**1710**) :: पूरा शासनकाल, मृत्यु के बाद (1710) |
+| Muntakhab-ul-Lubab :: मुंतख़ब-उल-लुबाब | **Khafi Khan** :: ख़ाफ़ी ख़ान | Written in secret, because Aurangzeb had stopped official history-writing :: गुप्त रूप से लिखा |
+| Futuhat-i-Alamgiri :: फ़ुतूहात-ए-आलमगीरी | **Ishwardas Nagar** :: ईश्वरदास नागर | Aurangzeb's reign; the Rajput wars :: राजपूत युद्ध |
+| Nuskha-i-Dilkusha :: नुस्ख़ा-ए-दिलकुशा | **Bhimsen** (Saxena) of **Burhanpur** :: भीमसेन (बुरहानपुर) | The Deccan wars, seen by a soldier :: दक्कन युद्ध |
+| Khulasat-ut-Tawarikh :: ख़ुलासत-उत-तवारीख़ | Sujan Rai Bhandari :: सुजान राय भंडारी | A general history of India (1695) :: भारत का सामान्य इतिहास |
+| Fatawa-i-Alamgiri :: फ़तवा-ए-आलमगीरी | Ulema led by Sheikh Nizam :: उलेमा | Code of Islamic law :: इस्लामी विधि-संहिता |
+| Maasir-ul-Umara :: मआसिर-उल-उमरा | Shahnawaz Khan :: शाहनवाज़ ख़ान | Biographies of Mughal nobles :: अमीरों की जीवनियाँ |
+| Siyar-ul-Mutakhkherin :: सियर-उल-मुताख़्ख़िरीन | Ghulam Husain Tabatabai :: ग़ुलाम हुसैन तबातबाई | 18th c.; Bengal and Plassey :: 18वीं सदी; बंगाल |
+@endtable
+@box pyq | PYQ angle · PYQ दृष्टिकोण
+- {{tq:7}}: Maasir-i-Alamgiri → **Saqi Mustaid Khan** ✔. All four options wrote on **Aurangzeb's reign**: Khafi Khan (Muntakhab-ul-Lubab), Ishwardas Nagar (Futuhat-i-Alamgiri), Bhimsen (Nuskha-i-Dilkusha) and Saqi Mustaid Khan (Maasir-i-Alamgiri). Learn the four as one set. :: {{tq:7}}: मआसिर-ए-आलमगीरी → **साक़ी मुस्तैद ख़ान** ✔। चारों विकल्प **औरंगज़ेब के शासन** पर लिखने वाले थे। चारों को एक समूह में याद करें।
+@endbox
+@box trick | Memory trick · याद रखने की ट्रिक
+- Aurangzeb's historians in pairs: **K**azim – **A**lamgirnama (first 10 years); **S**aqi – **M**aasir (whole reign, 1710); **K**hafi – **M**untakhab-ul-Lubab (secret); **I**shwardas – **F**utuhat; **B**himsen – **N**uskha. Say it as "**KA SM KM IF BN**". :: औरंगज़ेब के इतिहासकार जोड़ों में: काज़िम – आलमगीरनामा; साक़ी – मआसिर; ख़ाफ़ी – मुंतख़ब-उल-लुबाब; ईश्वरदास – फ़ुतूहात; भीमसेन – नुस्ख़ा।
+@endbox
+@level 3
+- **Abul Fazl**, author of the Akbarnama, was killed in **1602** near **Narwar (Gwalior region, Madhya Pradesh)** by **Bir Singh Deo Bundela** of Orchha, at Prince Salim's instigation. :: **अकबरनामा** के लेखक **अबुल फ़ज़ल** की **1602** में **नरवर (ग्वालियर क्षेत्र, मध्य प्रदेश)** के पास ओरछा के **बीर सिंह देव बुंदेला** ने शहज़ादा सलीम के कहने पर हत्या की।
+
+# =====================================================================
+@section D | Travellers' books: reverse lookup | यात्रियों के ग्रंथ: उल्टी तालिका
+@level 1
+@table Book · ग्रंथ | Traveller · यात्री | Language · भाषा
+| Indica | Megasthenes | Greek |
+| Fo-kuo-ki | Faxian | Chinese |
+| Si-yu-ki | Xuanzang | Chinese |
+| Akhbar al-Sin wa al-Hind (Silsilat-ut-Tawarikh) | Sulaiman | Arabic |
+| Muruj al-Dhahab | Al-Masudi | Arabic |
+| Kitab-ul-Hind | Al-Biruni | Arabic |
+| Nuzhat al-Mushtaq + Tabula Rogeriana | Al-Idrisi | Arabic |
+| Zhu Fan Zhi | Zhao Rugua | Chinese |
+| Il Milione | Marco Polo | Old French (Franco-Italian) |
+| Relatio | Odoric | Latin |
+| Mirabilia Descripta | Jordanus | Latin |
+| Rihla | Ibn Battuta | Arabic |
+| Masalik al-Absar | al-Umari | Arabic |
+| Matla-us-Sadain | Abdur Razzaq | Persian |
+| Voyage Beyond Three Seas | Nikitin | Russian |
+| Yingya Shenglan | Ma Huan | Chinese |
+| Remonstrantie | Pelsaert | Dutch |
+| Six Voyages | Tavernier | French |
+| Travels in the Mogul Empire | Bernier | French |
+| Storia do Mogor | Manucci | Portuguese, Italian and French |
+@endtable
+
+@unit T8 | p1h | Social Life Through Travellers' Eyes: Theme-wise Revision | यात्रियों की नज़र से सामाजिक जीवन: विषयवार दोहराई | For "what does this observation show?" questions: who said what about caste, women, slavery, food, cities, trade and kings, plus quotes, firsts, confusing pairs and Madhya Pradesh links :: "यह अवलोकन क्या दर्शाता है?" जैसे प्रश्नों हेतु: जाति, स्त्रियाँ, दास प्रथा, भोजन, नगर, व्यापार, राजा
+
+# =====================================================================
+@section A | Caste, untouchability and religion | जाति, अस्पृश्यता और धर्म
+@level 1
+@table Theme · विषय | Traveller → observation · यात्री → अवलोकन | What it shows · क्या दर्शाता है
+| [[Untouchability]] :: अस्पृश्यता | Faxian: Chandalas strike wood to warn others. Xuanzang: executioners and scavengers live outside the city. Al-Biruni: Hadi, Doma, Chandala outside all castes. :: फ़ाह्यान, ह्वेनसांग, अल-बिरूनी | **Continuity and institutionalisation of caste segregation** over 600 years ({{tq:1}}). :: 600 वर्षों तक जातिगत पृथक्करण की निरंतरता |
+| The varna order :: वर्ण व्यवस्था | Megasthenes: seven classes. Al-Biruni: four varnas plus [[antyaja|antyajas]]; Vaishya and Shudra close together. Xuanzang: Shudras as farmers. :: मेगस्थनीज़, अल-बिरूनी, ह्वेनसांग | Outsiders saw **occupation-based groups**, and varna roles changed over time. :: व्यवसाय-आधारित समूह; समय के साथ परिवर्तन |
+| Purity and pollution :: शुद्धता और अपवित्रता | Al-Biruni rejected it using nature (the sun, salt). :: अल-बिरूनी | A **rational, comparative critique** by an outsider. :: बाहरी व्यक्ति की तार्किक आलोचना |
+| Religious tolerance :: धार्मिक सहिष्णुता | Barbosa on Vijayanagara; Muslims learning from yogis at Khajuraho (Ibn Battuta). :: बारबोसा, इब्न बतूता | Coexistence and exchange. :: सह-अस्तित्व और आदान-प्रदान |
+| Honesty :: ईमानदारी | Megasthenes (unlocked houses), Al-Idrisi (justice), Marco Polo (Brahmin merchants), Jordanus (truthful). :: मेगस्थनीज़, इदरीसी, पोलो, जॉर्डनस | An **outsiders' stereotype** repeated for 1,500 years. :: बार-बार दोहराई गई धारणा |
+@endtable
+@box tip | Exam tip · परीक्षा टिप
+- In "what does it demonstrate" questions, pick the option that names the **broad, long-term social pattern** the observation shows (segregation, hierarchy, tolerance, inequality). Reject options that bring in a **modern term** (Sanskritisation), an idea **not in the quote** (Buddhist egalitarianism) or a **conflict** the quote does not mention. :: "क्या दर्शाता है" वाले प्रश्नों में वह विकल्प चुनें जो अवलोकन से दिखने वाले **व्यापक, दीर्घकालिक सामाजिक पैटर्न** (पृथक्करण, पदानुक्रम, सहिष्णुता, असमानता) को बताए। **आधुनिक शब्द** (संस्कृतीकरण), उद्धरण में **न दिया गया विचार** या **संघर्ष** वाले विकल्प छोड़ें।
+@endbox
+
+# =====================================================================
+@section B | Women, family and slavery | स्त्रियाँ, परिवार और दास प्रथा
+@level 1
+@table Theme · विषय | Who described it · किसने | Key detail · मुख्य बात
+| [[Sati]] :: सती | Al-Biruni, Marco Polo, Odoric, Jordanus, Ibn Battuta, Conti, Nuniz, della Valle, Bernier | Praised as honour (Marco Polo); not compulsory (Ibn Battuta); 2,000–3,000 queens bound to it (Conti); forced on a child widow (Bernier). :: सम्मान (पोलो); अनिवार्य नहीं (इब्न बतूता); 2–3 हज़ार रानियाँ (कोंटी); बाल-विधवा पर ज़बरदस्ती (बर्नियर) |
+| [[Devadasi|Devadasis]] :: देवदासी | **Marco Polo** (first detailed account, Maabar); Paes (Vijayanagara) | Girls dedicated by parents to deities; sang and danced before the idol. :: माता-पिता द्वारा देवता को समर्पित कन्याएँ; मूर्ति के सामने नृत्य-गान |
+| Widowhood and early marriage :: वैधव्य और बाल-विवाह | Al-Biruni | Marriage at a young age; no remarriage of widows. :: कम आयु में विवाह; विधवा पुनर्विवाह नहीं |
+| Women at work :: कामकाजी स्त्रियाँ | Ibn Battuta (slave musicians, spies); Nuniz (palace women as wrestlers, accountants); Bernier (women in farming and crafts) | Women's labour was visible and varied. :: स्त्रियों का श्रम दिखता और विविध था |
+| [[Purdah]] and the harem :: पर्दा और हरम | Ibn Battuta, Bernier, Manucci | Elite women were secluded. :: अभिजात स्त्रियाँ पर्दे में |
+| Slavery :: दास प्रथा | Megasthenes said there was none (wrong); **Ibn Battuta**: cheap, varied, domestic | Slaves as gifts, labour and entertainers. :: उपहार, श्रम और मनोरंजन हेतु दास |
+@endtable
+
+# =====================================================================
+@section C | Food, cities, trade and government | भोजन, नगर, व्यापार और शासन
+@level 1
+@table Theme · विषय | Traveller → observation · यात्री → अवलोकन
+| Food and habits :: भोजन और आदतें | Faxian: no meat, onion, garlic or liquor (except Chandalas). Marco Polo: the right hand, bathing twice a day, drinking without touching the lips. Ibn Battuta: paan and coconut. :: फ़ाह्यान; मार्को पोलो; इब्न बतूता |
+| Cities :: नगर | Megasthenes: Pataliputra. Ibn Battuta: Delhi (28 gates) and Daulatabad. Abdur Razzaq and Paes: Vijayanagara. Fitch: Agra and Fatehpur Sikri. Bernier: 'camp towns'. :: मेगस्थनीज़; इब्न बतूता; अब्दुर रज़्ज़ाक, पेस; फ़िच; बर्नियर |
+| Trade and ports :: व्यापार और बंदरगाह | Arabs: Cambay, Sindh. Marco Polo: Kayal, Quilon, horses. Ibn Battuta: Calicut, textiles. Nikitin and Paes: horses. Tavernier: diamonds. :: अरब; मार्को पोलो; इब्न बतूता; निकितिन, पेस; टैवर्नियर |
+| Government :: शासन | Xuanzang: Harsha's land in four parts. Ibn Battuta: the postal system, the Sultan's gifts and cruelty. Abdur Razzaq: police paid from taxes. Bernier: the emperor owns the land. :: ह्वेनसांग; इब्न बतूता; अब्दुर रज़्ज़ाक; बर्नियर |
+| Rich and poor :: अमीर और ग़रीब | Nikitin (miserable peasants, opulent nobles), Pelsaert ('stark want'), Bernier (no middle class). :: निकितिन, पेलसार्ट, बर्नियर |
+@endtable
+
+# =====================================================================
+@section D | Quick revision: quotes, firsts and confusing pairs | त्वरित दोहराई: कथन, 'प्रथम' और भ्रमित जोड़े
+@level 1
+@h Who said it? | यह किसने कहा?
+@table Quote or description · कथन | Said by · वक्ता
+| "No country but theirs, no nation like theirs, no kings like theirs, no religion like theirs, no science like theirs" | **Al-Biruni** |
+| "Indians are naturally inclined to justice… their good faith, honesty and fidelity are well known" | **Al-Idrisi** |
+| Bengal is "a hell full of good things" | **Ibn Battuta** (quoting the Khurasanis) |
+| Muhammad bin Tughlaq is "of all men the fondest of making gifts and of shedding blood" | **Ibn Battuta** |
+| "The pupil of the eye has never seen a place like it" (Vijayanagara) | **Abdur Razzaq** |
+| Vijayanagara is "as large as Rome", "the best-provided city in the world" | **Domingo Paes** |
+| "Every man may come and go and live according to his own creed" | **Duarte Barbosa** |
+| Peasants "very miserable", nobles "extremely opulent" (Bahmani kingdom) | **Afanasy Nikitin** |
+| The common people live in "stark want" | **Francisco Pelsaert** |
+| Agra and Fatehpur Sikri are each greater than London | **Ralph Fitch** |
+| Kashmir is "the paradise of the Indies"; the king owns all the land | **François Bernier** |
+| Indians are truthful in speech and eminent in justice | **Friar Jordanus** |
+@endtable
+@h Firsts and superlatives | प्रथम और सर्वोच्च
+- **Often called the first Indologist:** Al-Biruni. **First true history in Sanskrit:** Kalhana's Rajatarangini. :: **पहला भारतविद् (प्रायः):** अल-बिरूनी। **संस्कृत का पहला वास्तविक इतिहास:** कल्हण की राजतरंगिणी।
+- **First detailed foreign account of devadasis in South Indian temples:** Marco Polo. **First Catholic bishop in India** (Quilon, 1329): Jordanus. :: **दक्षिण भारतीय मंदिरों की देवदासी प्रथा का पहला विस्तृत विदेशी विवरण:** मार्को पोलो। **भारत के पहले कैथोलिक बिशप** (क्विलोन, 1329): जॉर्डनस।
+- **First English traveller-merchant:** Ralph Fitch. **First English ambassador to the Mughal court:** Sir Thomas Roe. **First Russian visitor:** Afanasy Nikitin. :: **पहले अंग्रेज़ व्यापारी-यात्री:** राल्फ़ फ़िच। **मुग़ल दरबार में पहले अंग्रेज़ राजदूत:** सर टॉमस रो। **पहले रूसी यात्री:** अफ़नासी निकितिन।
+@h Confusing pairs | भ्रमित करने वाले जोड़े
+@table Pair · जोड़ा | How to tell them apart · अंतर
+| Faxian vs Xuanzang :: फ़ाह्यान बनाम ह्वेनसांग | 5th c., Chandragupta II, Fo-kuo-ki **vs** 7th c., Harsha, Si-yu-ki |
+| Al-Masudi vs Al-Biruni vs Al-Idrisi :: मसूदी, बिरूनी, इदरीसी | 10th c., visited **vs** 11th c., lived here and learnt Sanskrit **vs** 12th c., never came (map) |
+| Odoric vs Jordanus :: ओडोरिक बनाम जॉर्डनस | Italian Franciscan, *Relatio* **vs** French Dominican, *Mirabilia*, bishop of Quilon |
+| Marco Polo vs Conti :: मार्को पोलो बनाम कोंटी | 13th c., Pandyas **vs** 15th c., Vijayanagara (both Venetians) |
+| Nikitin vs Nuniz :: निकितिन बनाम नूनिज़ | Russian, Bahmani kingdom (1470) **vs** Portuguese, Vijayanagara (1535) |
+| Paes vs Barbosa :: पेस बनाम बारबोसा | City "as large as Rome" **vs** religious freedom (both under Krishnadeva Raya) |
+| Hawkins vs Roe :: हॉकिन्स बनाम रो | Mansab, 'English Khan', failed **vs** ambassador, Surat factory, Mandu |
+| Bernier vs Tavernier vs Manucci :: बर्नियर, टैवर्नियर, मनूची | Physician and land theory **vs** jeweller and diamonds **vs** Dara's gunner, Storia do Mogor |
+| Buchanan vs Rennell vs Mackenzie :: बुकानन, रेनेल, मैकेंज़ी | Wellesley's surgeon and surveys **vs** maps (Bengal Atlas) **vs** first Surveyor General |
+@endtable
+
+# =====================================================================
+@section E | Madhya Pradesh in travellers' accounts | यात्रियों के विवरण में मध्य प्रदेश
+@level 1
+@box ca | MP links to remember · याद रखने योग्य मप्र संबंध
+- **Xuanzang:** **Malwa** and Magadha were India's two great centres of learning; he also visited **Ujjain**. :: **ह्वेनसांग:** **मालवा** और मगध भारत के दो बड़े विद्या-केंद्र; वे **उज्जैन** भी गए।
+- **Al-Biruni:** Indian astronomers counted longitude from the meridian of **Ujjain**. :: **अल-बिरूनी:** भारतीय खगोलशास्त्री **उज्जैन** की याम्योत्तर रेखा से देशांतर गिनते थे।
+- **Ibn Battuta:** passed through **Gwalior, Chanderi, Dhar** (chief city of Malwa) and **Ujjain**; met yogis at **Khajuraho** ('Kajarra'); saw preparations for sati at **Amjhera** (Dhar). :: **इब्न बतूता:** **ग्वालियर, चंदेरी, धार** (मालवा का मुख्य नगर) और **उज्जैन** से गुज़रे; **खजुराहो** ('कजर्रा') में योगी; **अमझेरा** (धार) में सती।
+- **Sir Thomas Roe and Edward Terry:** with Jahangir at **Mandu (1617)**; Roe also met Prince Parvez at **Burhanpur**. :: **टॉमस रो और एडवर्ड टेरी:** जहाँगीर के साथ **मांडू (1617)**; रो ने **बुरहानपुर** में शहज़ादा परवेज़ से भेंट की।
+- **The Surat–Agra road** ran through **Burhanpur, Sironj and Gwalior**; 17th-century travellers such as Peter Mundy and Tavernier used it. Sironj was famous for fine cotton cloth. :: **सूरत–आगरा मार्ग** **बुरहानपुर, सिरोंज और ग्वालियर** से होकर जाता था; पीटर मुंडी और टैवर्नियर जैसे 17वीं सदी के यात्री इसी से गए। सिरोंज महीन सूती वस्त्र के लिए प्रसिद्ध था।
+- **Books:** Bhimsen of **Burhanpur** wrote *Nuskha-i-Dilkusha*; Abul Fazl was killed near **Narwar** (1602). :: **ग्रंथ:** **बुरहानपुर** के भीमसेन ने *नुस्ख़ा-ए-दिलकुशा* लिखी; अबुल फ़ज़ल की हत्या **नरवर** के पास (1602)।
+@endbox

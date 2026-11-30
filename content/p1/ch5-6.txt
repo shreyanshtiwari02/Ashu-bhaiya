@@ -1,0 +1,100 @@
+@unit T5 | p1e | 15th–16th Century: Visitors to Vijayanagara and the Bahmani Kingdom | 15वीं–16वीं शताब्दी: विजयनगर और बहमनी राज्य के यात्री | Just after the core window. Two of these names were wrong options in the Mirabilia PYQ :: मुख्य अवधि के ठीक बाद; मिराबिलिया PYQ में इनमें से दो नाम ग़लत विकल्प थे
+
+# =====================================================================
+@section A | 15th century: Conti, Abdur Razzaq, Nikitin, Ma Huan | 15वीं शताब्दी: कोंटी, अब्दुर रज़्ज़ाक, निकितिन, मा हुआन
+@level 1
+@table Traveller · यात्री | When, where · कब, कहाँ | What he described · क्या लिखा
+| **Niccolò de' Conti** (Venice) :: निकोलो दे कोंटी (वेनिस) | c. **1420**, Vijayanagara under **Deva Raya I** :: लगभग 1420, देवराय प्रथम | A city **60 miles** round; a king with **12,000 wives**, of whom 2,000–3,000 were to burn with him at his death; festivals with countless oil lamps. His story was written down by the papal secretary **Poggio Bracciolini**. :: **60 मील** परिधि का नगर; राजा की **12,000 पत्नियाँ**, जिनमें 2–3 हज़ार को उसकी मृत्यु पर साथ जलना था; असंख्य दीपों वाले त्योहार। पोप के सचिव **पोज्जियो ब्राचोलिनी** ने कथा लिखी। |
+| **Abdur Razzaq** (Persian envoy of the Timurid ruler **Shah Rukh**) :: अब्दुर रज़्ज़ाक (तैमूरी शाहरुख़ का दूत) | **1442–43**: Calicut (the Zamorin), then Vijayanagara under **Deva Raya II** :: कालीकट (ज़मोरिन), फिर देवराय द्वितीय | "The pupil of the eye has never seen a place like it": **seven fortified walls** with fields and gardens between them; the [[Mahanavami]] festival; betel; a city police force paid from taxes on brothels. Book: **Matla-us-Sadain wa Majma-ul-Bahrain**. :: "आँख की पुतली ने ऐसा स्थान नहीं देखा": **सात क़िलेबंद दीवारें**, बीच में खेत-बाग़; [[Mahanavami|महानवमी]] उत्सव; पान; वेश्यालयों के कर से नगर-पुलिस का वेतन। ग्रंथ: **मतला-उस-सादैन**। |
+| **Afanasy (Athanasius) Nikitin** (Tver, Russia) :: अफ़नासी निकितिन (रूस) | **1469–72**, **Bahmani** kingdom under Muhammad Shah III; capital **Bidar** (minister Mahmud Gawan) :: बहमनी राज्य, राजधानी बीदर | "The land is overstocked with people; but those in the country are **very miserable**, while the **nobles are extremely opulent**." Horse trade; Hindu and Muslim customs. Book: **Voyage Beyond Three Seas**. :: "देश में लोग बहुत; पर ग्रामीण **अत्यंत दुखी**, जबकि **अमीर अत्यंत वैभवशाली**।" ग्रंथ: **तीन समुद्रों के पार की यात्रा**। |
+| **Ma Huan** (China) :: मा हुआन (चीन) | Sailed with Admiral **Zheng He**'s fleets (1413–33) :: एडमिरल झेंग हे के बेड़े के साथ | Calicut, Cochin and Bengal: trade, weights, the Chetti merchants and the honest dealing of Calicut's market. Book: **Yingya Shenglan**. :: कालीकट, कोचीन, बंगाल का व्यापार। ग्रंथ: **यिंग्या शेंगलान**। |
+@endtable
+@level 2
+@box pyq | PYQ angle · PYQ दृष्टिकोण
+- **Niccolò de' Conti** was a wrong option in {{tq:5}}. Remember the two Venetians: **Marco Polo** (13th c., Pandyas) and **Conti** (15th c., Vijayanagara). :: {{tq:5}} में **निकोलो दे कोंटी** ग़लत विकल्प था। दो वेनिसवासी याद रखें: **मार्को पोलो** (13वीं, पांड्य) और **कोंटी** (15वीं, विजयनगर)।
+@endbox
+@level 3
+- Abdur Razzaq wrote that the pay of the city's **12,000 policemen** came from the tax on brothels. His mission to Calicut and Vijayanagara was a Timurid embassy, and he complained about the hot climate and the betel-chewing he saw everywhere. :: अब्दुर रज़्ज़ाक ने लिखा कि नगर के **12,000 पुलिसकर्मियों** का वेतन वेश्यालयों पर कर से आता था। कालीकट और विजयनगर की उनकी यात्रा तैमूरी दूतावास थी।
+
+# =====================================================================
+@section B | 16th century: the Portuguese at Vijayanagara | 16वीं शताब्दी: विजयनगर में पुर्तगाली
+@level 1
+- After **Vasco da Gama** reached **Calicut (1498)**, Portuguese traders and horse dealers visited Vijayanagara. Their reports lay forgotten in Lisbon until **Robert Sewell** published them in **A Forgotten Empire (1900)**. :: **वास्को द गामा** के **कालीकट (1498)** पहुँचने के बाद पुर्तगाली व्यापारी और घोड़ा-विक्रेता विजयनगर आए। उनके विवरण लिस्बन में भुला दिए गए थे, जब तक **रॉबर्ट सीवेल** ने उन्हें **ए फ़ॉरगॉटन एम्पायर (1900)** में प्रकाशित नहीं किया।
+@table Traveller · यात्री | When, king · कब, राजा | Remember · याद रखें
+| **Ludovico di Varthema** (Italy) :: लुडोविको दि वर्थेमा (इटली) | 1502–08 | Visited Vijayanagara and Calicut; book *Itinerario* (1510). :: विजयनगर व कालीकट; *इटिनरारियो* (1510)। |
+| **Duarte Barbosa** (Portugal) :: दुआर्ते बारबोसा (पुर्तगाल) | 1500–16, **Krishnadeva Raya** :: कृष्णदेव राय | **Religious freedom**: "the king allows such freedom that every man may come and go and live according to his own creed". Also described the Nairs and Brahmins of Malabar. :: **धार्मिक स्वतंत्रता**: "राजा ऐसी स्वतंत्रता देता है कि हर व्यक्ति अपने धर्म के अनुसार आ-जा और रह सकता है"। मालाबार के नायर व ब्राह्मण। |
+| **Domingo Paes** (Portugal) :: डोमिंगो पेस (पुर्तगाल) | **1520–22**, **Krishnadeva Raya** :: कृष्णदेव राय | The city "**as large as Rome**" and "**the best-provided city in the world**"; Krishnadeva Raya "the most feared and perfect king"; the Mahanavami festival; markets full of goods; women dancing in the temples. :: नगर "**रोम जितना बड़ा**" और "**संसार का सबसे सुसज्जित नगर**"; कृष्णदेव राय "सबसे भयावह और पूर्ण राजा"; महानवमी; भरे बाज़ार; मंदिरों में नाचती स्त्रियाँ। |
+| **Fernão Nunes (Nuniz)** (Portugal, horse trader) :: फ़र्नाओ नूनिज़ (पुर्तगाली घोड़ा-व्यापारी) | **1535–37**, **Achyuta Deva Raya** :: अच्युत देवराय | A **history of Vijayanagara** from its founding; the [[nayaka|nayakas]] and their dues; palace women who worked as wrestlers, astrologers, accountants and guards; sati. :: स्थापना से विजयनगर का **इतिहास**; [[nayaka|नायक]] और उनके कर; महल की स्त्रियाँ पहलवान, ज्योतिषी, लेखाकार और रक्षक; सती। |
+@endtable
+@box trick | Memory trick · याद रखने की ट्रिक
+- Vijayanagara visitors in order: "**C**an **A**ll **B**oys **P**lay **N**ow?" = **C**onti (Deva Raya I) → **A**bdur Razzaq (Deva Raya II) → **B**arbosa → **P**aes (Krishnadeva Raya) → **N**uniz (Achyuta Raya). :: विजयनगर के यात्री क्रम से: कोंटी (देवराय I) → अब्दुर रज़्ज़ाक (देवराय II) → बारबोसा → पेस (कृष्णदेव राय) → नूनिज़ (अच्युत राय)।
+@endbox
+@level 2
+- **The devadasi link:** Paes saw women dancing in the temples and at the Mahanavami, more than two centuries after Marco Polo's first detailed account of temple dancers ({{sec:T4-A}}). :: **देवदासी संबंध:** पेस ने मंदिरों और महानवमी में नाचती स्त्रियाँ देखीं — मार्को पोलो के पहले विस्तृत विवरण के दो सौ वर्ष से अधिक बाद।
+- **Social life in their accounts:** busy markets of precious stones and horses, betel-chewing everywhere, sati treated as an honour (with memorial sati stones), rich temple life and a huge army. Paes saw Krishnadeva Raya begin his day before dawn with sesame oil, exercise and wrestling. :: **सामाजिक जीवन:** रत्नों और घोड़ों के व्यस्त बाज़ार, हर जगह पान, सती सम्मान के रूप में (सती-पत्थर), समृद्ध मंदिर-जीवन, विशाल सेना। पेस ने कृष्णदेव राय को भोर से पहले तिल के तेल, व्यायाम और कुश्ती से दिन शुरू करते देखा।
+@level 3
+- **Horses again:** Vijayanagara and the Bahmani kingdom competed to buy Arab and Persian horses through the western ports, first from Arab and then from Portuguese traders, which explains why Nikitin and Nuniz were horse traders. :: **फिर घोड़े:** विजयनगर और बहमनी राज्य पश्चिमी बंदरगाहों से अरबी-फ़ारसी घोड़े ख़रीदने में होड़ करते थे, पहले अरब और फिर पुर्तगाली व्यापारियों से — इसीलिए निकितिन और नूनिज़ घोड़ों के व्यापारी थे।
+
+@unit T6 | p1f | 16th–19th Century: Mughal-era Travellers and Colonial Surveyors | 16वीं–19वीं शताब्दी: मुग़लकालीन यात्री और औपनिवेशिक सर्वेक्षक | The Bernier and Buchanan PYQs came from here :: बर्नियर और बुकानन वाले PYQ यहीं से
+
+# =====================================================================
+@section A | English and Dutch visitors at the Mughal court | मुग़ल दरबार में अंग्रेज़ और डच
+@level 1
+@table Traveller · यात्री | When, emperor · कब, सम्राट | Remember · याद रखें
+| **Ralph Fitch** (England) :: राल्फ़ फ़िच (इंग्लैंड) | 1583–91, **Akbar** | The **first English traveller-merchant** in India; found **Agra and Fatehpur Sikri** each **greater than London**. :: भारत आने वाले **पहले अंग्रेज़ व्यापारी-यात्री**; **आगरा और फ़तेहपुर सीकरी** को **लंदन से बड़ा** पाया। |
+| **William Hawkins** (England) :: विलियम हॉकिन्स (इंग्लैंड) | 1608–11, **Jahangir** | Brought a letter from James I; spoke Turkish; received a [[mansab]] of 400 and the title "**English Khan**", but failed to win trading rights. :: जेम्स प्रथम का पत्र लाए; तुर्की बोलते थे; **400 का [[mansab|मनसब]]** और "**इंग्लिश ख़ान**" उपाधि मिली, पर व्यापारिक अधिकार नहीं। |
+| **Sir Thomas Roe** (England) :: सर टॉमस रो (इंग्लैंड) | **1615–19**, **Jahangir** | Ambassador of **James I**; met Jahangir at **Ajmer**, followed him to **Mandu (Madhya Pradesh, 1617)**; won permission (a [[farman]]) for an English [[factory]] at **Surat**; kept a journal. :: **जेम्स प्रथम** के राजदूत; **अजमेर** में भेंट, **मांडू (मध्य प्रदेश, 1617)** तक साथ गए; **सूरत** में अंग्रेज़ी [[factory|फ़ैक्टरी]] की अनुमति ([[farman|फ़रमान]]); डायरी लिखी। |
+| **Edward Terry** (England) :: एडवर्ड टेरी (इंग्लैंड) | 1616–19 | Roe's **chaplain**; *A Voyage to East-India*; described Mandu and Mughal customs. :: रो के **पादरी**; मांडू और मुग़ल रीतियों का वर्णन। |
+| **Francisco Pelsaert** (Dutch VOC) :: फ़्रांसिस्को पेलसार्ट (डच) | 1620–27, Jahangir; Agra | *Remonstrantie* (1626): the common people lived in "**stark want**" while the nobles lived in luxury; prices, wages and trade. :: *रिमॉन्स्ट्रान्टी* (1626): आम जनता "**घोर अभाव**" में, अमीर विलासिता में। |
+| **Peter Mundy** (England) :: पीटर मुंडी (इंग्लैंड) | 1628–34, **Shah Jahan** | Saw the **famine of 1630–32** in Gujarat and the Deccan, and the **Taj Mahal being built**. :: **1630–32 का अकाल** और **ताजमहल का निर्माण** देखा। |
+| **Pietro della Valle** (Italy) :: पिएत्रो देल्ला वाल्ले (इटली) | 1623–24 | The western coast and Ikkeri; a vivid account of a **sati**. :: पश्चिमी तट और इक्केरी; **सती** का सजीव वर्णन। |
+@endtable
+@box trap | Common trap · आम गलती
+- **Hawkins** came first (1608) and failed; **Roe** came as an official ambassador (1615) and succeeded. Both were at Jahangir's court, so "Jahangir" alone does not tell them apart. :: **हॉकिन्स** पहले (1608) आए और विफल रहे; **रो** आधिकारिक राजदूत (1615) बनकर आए और सफल हुए। दोनों जहाँगीर के दरबार में थे।
+@endbox
+
+# =====================================================================
+@section B | François Bernier and other Frenchmen | फ़्रांस्वा बर्नियर और अन्य फ़्रांसीसी
+@level 1
+- **François Bernier** was a French **doctor, political philosopher and historian**, in India from **1656 to 1668**. He was **physician to Prince Dara Shikoh**, the eldest son of Shah Jahan, and later worked as a scholar with **Danishmand Khan**, an Armenian noble at Aurangzeb's court. {{tq:6}} :: **फ़्रांस्वा बर्नियर** फ़्रांसीसी **चिकित्सक, राजनीतिक दार्शनिक और इतिहासकार** थे, भारत में **1656 से 1668** तक। वे शाहजहाँ के ज्येष्ठ पुत्र **शहज़ादा दारा शिकोह के चिकित्सक** थे, और बाद में औरंगज़ेब के दरबार के आर्मेनियाई अमीर **दानिशमंद ख़ान** के साथ विद्वान के रूप में रहे।
+- He saw the **war of succession** (1657–58) and wrote **Travels in the Mogul Empire** (1670), dedicated to **Louis XIV**, with letters to the French minister **Colbert**. :: उन्होंने **उत्तराधिकार युद्ध** (1657–58) देखा और **ट्रैवल्स इन द मुग़ल एम्पायर** (1670) लिखी, जो **लुई चौदहवें** को समर्पित है, साथ में मंत्री **कोलबर्ट** को पत्र।
+@h His central idea: Mughal India versus Europe | केंद्रीय विचार: मुग़ल भारत बनाम यूरोप
+- Bernier compared India with France **at every step**, and always presented India as the opposite of Europe, and inferior. :: बर्नियर ने **हर क़दम पर** भारत की तुलना फ़्रांस से की और भारत को सदा यूरोप का विपरीत और निम्नतर दिखाया।
+- **No private property in land:** he believed the **emperor owned all the land** ([[crown ownership]]) and gave it to nobles for its revenue. So neither peasants nor nobles cared to improve the land, which led to the **ruin of agriculture**, oppression of the peasants and decline. :: **भूमि पर निजी स्वामित्व नहीं:** उनके अनुसार **सारी भूमि सम्राट की** थी ([[crown ownership|राजकीय स्वामित्व]]), जो अमीरों को राजस्व हेतु देता था। इसलिए न किसान न अमीर भूमि सुधारते थे, परिणाम: **कृषि का विनाश**, किसानों का शोषण और पतन।
+- Society, he said, had **no middle class**: only a small, very rich ruling class and a vast poor population. :: उनके अनुसार समाज में **मध्यम वर्ग नहीं** था: केवल छोटा, अत्यंत धनी शासक वर्ग और विशाल ग़रीब जनता।
+- Mughal cities were "**camp towns**", living off the imperial camp and rising or declining with it. :: मुग़ल नगर "**शिविर नगर**" थे, जो शाही शिविर पर निर्भर थे और उसी के साथ बढ़ते-घटते थे।
+@level 2
+- **Why it mattered:** his ideas fed the European theories of [[Oriental despotism]] (Montesquieu) and Karl Marx's [[Asiatic mode of production]]. NCERT points out that the picture was distorted: Mughal records show **rights in land** held by zamindars and peasants, and an active merchant class. :: **महत्व:** उनके विचारों ने यूरोप के [[Oriental despotism|प्राच्य निरंकुशता]] (मॉन्टेस्क्यू) और मार्क्स के [[Asiatic mode of production|एशियाई उत्पादन पद्धति]] सिद्धांतों को प्रभावित किया। NCERT बताता है कि यह चित्र विकृत था: मुग़ल अभिलेख ज़मींदारों व किसानों के **भूमि-अधिकार** और सक्रिय व्यापारी वर्ग दिखाते हैं।
+- He admitted contradictions: India had **skilled artisans** working in [[karkhana|karkhanas]], huge exports of cloth, and gold and silver flowing in from all over the world. :: उन्होंने विरोधाभास भी माने: भारत में [[karkhana|कारख़ानों]] में **कुशल शिल्पी**, भारी वस्त्र-निर्यात, और संसार भर से आता सोना-चाँदी।
+- **Women:** he described a young widow of about twelve being forced onto the pyre at Lahore, and he also noted women's work in farming and crafts. :: **स्त्रियाँ:** उन्होंने लाहौर में लगभग बारह वर्ष की एक विधवा को ज़बरदस्ती चिता पर चढ़ाए जाने का वर्णन किया, और कृषि व शिल्प में स्त्रियों के श्रम का भी उल्लेख किया।
+- He travelled with Aurangzeb to **Kashmir (1665)** and called it the "paradise of the Indies". :: वे औरंगज़ेब के साथ **कश्मीर (1665)** गए और उसे "भारत का स्वर्ग" कहा।
+@h Other European visitors of the Mughal age | मुग़ल युग के अन्य यूरोपीय यात्री
+@table Traveller · यात्री | When · कब | Remember · याद रखें
+| **Jean-Baptiste Tavernier** (France, jeweller) :: ज्यां-बैप्टिस्ट टैवर्नियर (फ़्रांसीसी जौहरी) | 1640s–1660s (six voyages to the East) :: छह यात्राएँ | A **diamond merchant**; described the diamond mines of **Golconda (Kollur)** and Shah Jahan's [[Peacock Throne]], and sold a great blue diamond to Louis XIV. Book: **Six Voyages** (1676). :: **हीरा-व्यापारी**; **गोलकुंडा (कोल्लूर)** की हीरे की खानें और शाहजहाँ का [[Peacock Throne|मयूर सिंहासन]]; लुई चौदहवें को एक बड़ा नीला हीरा बेचा। ग्रंथ: **सिक्स वॉयेजेज़** (1676)। |
+| **Niccolao Manucci** (Venice) :: निकोलाओ मनूची (वेनिस) | 1656–c. 1717 | Joined **Dara Shikoh's artillery**, later worked as a physician; lived about 60 years in India. Book: **Storia do Mogor** (inside stories of the Mughal court). :: **दारा शिकोह के तोपख़ाने** में, बाद में चिकित्सक; लगभग 60 वर्ष भारत में। ग्रंथ: **स्टोरिया दो मोगोर**। |
+| **Jean de Thévenot** (France) :: ज्यां दे थेवेनो (फ़्रांस) | 1666–67 | Surat and Golconda; cities and roads. :: सूरत, गोलकुंडा; नगर और मार्ग। |
+| **John Fryer** (England, doctor) :: जॉन फ़्रायर (अंग्रेज़ चिकित्सक) | 1672–81 | Bombay and Surat; *A New Account of East India and Persia*. :: बंबई, सूरत। |
+| **Gemelli Careri** (Italy) :: जेमेली करेरी (इटली) | 1695 | Met **Aurangzeb** at his camp at **Galgala** in the Deccan. :: दक्कन के **गलगला** शिविर में **औरंगज़ेब** से भेंट। |
+@endtable
+@box trap | Common trap · आम गलती
+- **Bernier** = physician (Dara Shikoh) + the land-ownership theory. **Tavernier** = jeweller (diamonds, Peacock Throne). **Manucci** = Dara's gunner, Storia do Mogor. All three were in India in the 1650s–60s, so the paper likes to mix them. Some books also call Bernier a physician at Aurangzeb's court; if Dara Shikoh is an option, choose Dara Shikoh (the NCERT answer). :: **बर्नियर** = चिकित्सक (दारा शिकोह) + भूमि-स्वामित्व सिद्धांत। **टैवर्नियर** = जौहरी (हीरे, मयूर सिंहासन)। **मनूची** = दारा का तोपची, स्टोरिया दो मोगोर। तीनों 1650–60 के दशक में भारत में थे। कुछ पुस्तकें बर्नियर को औरंगज़ेब के दरबार का चिकित्सक भी कहती हैं; विकल्प में दारा शिकोह हो तो वही चुनें (NCERT उत्तर)।
+@endbox
+
+# =====================================================================
+@section C | Colonial surveyors: Francis Buchanan and others | औपनिवेशिक सर्वेक्षक: फ्रांसिस बुकानन और अन्य
+@level 1
+- **Francis Buchanan** (1762–1829), a **Scottish physician**, served in the **Bengal Medical Service from 1794 to 1815**. For some years he was **surgeon to the Governor-General, Lord Wellesley**. {{tq:8}} :: **फ्रांसिस बुकानन** (1762–1829), **स्कॉटिश चिकित्सक**, **1794 से 1815 तक बंगाल मेडिकल सर्विस** में रहे। कुछ वर्ष वे **गवर्नर-जनरल लॉर्ड वेलेज़्ली के शल्य-चिकित्सक** थे।
+- In Calcutta he **organised a zoo** that became the **Alipore Zoo**, and was briefly in charge of the Botanical Gardens. At the request of the Bengal government he made **detailed surveys** of the East India Company's lands: Mysore (1800) and Bengal and Bihar (1807–14). :: कलकत्ता में उन्होंने एक **चिड़ियाघर** बनाया जो **अलीपुर ज़ू** बना, और कुछ समय वनस्पति उद्यान के प्रभारी रहे। बंगाल सरकार के अनुरोध पर कंपनी के क्षेत्रों का **विस्तृत सर्वेक्षण** किया: मैसूर (1800) और बंगाल-बिहार (1807–14)।
+- When he inherited his mother's property he took her family name, so he is also called **Buchanan-Hamilton**. :: माँ की संपत्ति विरासत में मिलने पर उन्होंने उनका पारिवारिक नाम अपनाया, इसलिए वे **बुकानन-हैमिल्टन** भी कहलाते हैं।
+@level 2
+- **What he recorded:** landscapes, soils, minerals, crops, markets, castes and tribes. In the **Rajmahal hills** he described the **Paharias** (shifting cultivators and hunters) and the newly settled **Santhals**, who cleared forests for plough farming. He saw land as a resource to be **made productive for the Company**: a colonial way of looking. :: **क्या दर्ज किया:** भू-दृश्य, मिट्टी, खनिज, फ़सलें, बाज़ार, जातियाँ, जनजातियाँ। **राजमहल पहाड़ियों** में **पहाड़िया** (झूम खेती व शिकार) और नए बसे **संथालों** (जंगल साफ़ कर हल-खेती) का वर्णन किया। उनकी दृष्टि: भूमि को **कंपनी के लिए उत्पादक** बनाना — औपनिवेशिक दृष्टि।
+@box trap | Common trap · आम गलती
+- Buchanan was surgeon to **Wellesley** (Governor-General **1798–1805**), not Cornwallis (1786–93), Hastings (1813–23) or Dalhousie (1848–56). Link: Tipu Sultan fell in 1799 under Wellesley, and Buchanan surveyed Mysore in 1800. :: बुकानन **वेलेज़्ली** (गवर्नर-जनरल **1798–1805**) के शल्य-चिकित्सक थे, कॉर्नवालिस, हेस्टिंग्स या डलहौज़ी के नहीं। जोड़: वेलेज़्ली के समय 1799 में टीपू का पतन, और 1800 में बुकानन का मैसूर सर्वेक्षण।
+@endbox
+@level 3
+@table Name · नाम | Remember · याद रखें
+| **James Rennell** :: जेम्स रेनेल | *Bengal Atlas* (1779) and *Map of Hindoostan* (1782); called the father of Indian geography. :: "भारतीय भूगोल के जनक"। |
+| **Colin Mackenzie** :: कॉलिन मैकेंज़ी | Surveyed Mysore; collected manuscripts and inscriptions; first **Surveyor General of India** (1815). :: पहले **सर्वेयर जनरल** (1815)। |
+| **Abbé J.A. Dubois** :: अब्बे दुबोआ | French missionary; *Hindu Manners, Customs and Ceremonies* (early 19th c.), on caste in South India. :: *हिंदू मैनर्स, कस्टम्स एंड सेरेमनीज़*। |
+| **Fanny Parkes**, **Emily Eden** :: फ़ैनी पार्क्स, एमिली ईडन | British women travellers of the 1830s who wrote about Indian women and courts. :: 1830 के दशक की ब्रिटिश महिला यात्री। |
+@endtable

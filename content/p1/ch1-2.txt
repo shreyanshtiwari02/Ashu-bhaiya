@@ -1,0 +1,146 @@
+@unit T1 | p1a | Travellers' Accounts: The Big Picture | यात्रियों के विवरण: समग्र दृष्टि | Syllabus point (i): "accounts of social life given by travellers who came to the subcontinent in the 11th–14th centuries". Why these accounts matter, how to read them, and the master timeline :: बिंदु (i): "11वीं से 14वीं शताब्दी में उपमहाद्वीप में आए यात्रियों द्वारा दिए गए सामाजिक जीवन के विवरण"
+
+# =====================================================================
+@section A | Why travellers' accounts matter | यात्रा-वृत्तांत क्यों महत्वपूर्ण हैं
+@level 1
+- A [[travelogue]] is a first-hand account written (or dictated) by someone who travelled through a land. Arab writers called it a [[rihla]]; Persian writers a [[safarnama]]. :: [[travelogue|यात्रा-वृत्तांत]] = किसी देश में यात्रा करने वाले व्यक्ति का प्रत्यक्ष विवरण। अरबी में [[rihla|रिह्ला]], फ़ारसी में [[safarnama|सफ़रनामा]]।
+- **Why historians use them:** court chronicles praise kings and inscriptions record grants, but travellers describe **everyday life** — food, dress, markets, caste, women, festivals, prices — because these looked new to an outsider. :: **इतिहासकार इन्हें क्यों पढ़ते हैं:** दरबारी इतिहास राजाओं की प्रशंसा करते हैं, अभिलेख दान दर्ज करते हैं, पर यात्री **रोज़मर्रा का जीवन** लिखते हैं — भोजन, वस्त्र, बाज़ार, जाति, स्त्रियाँ, त्योहार, क़ीमतें — क्योंकि बाहरी व्यक्ति को ये नई लगती थीं।
+- **Why they came:** trade (Arab merchants, Marco Polo, Nikitin, Tavernier), religion (Chinese Buddhist pilgrims, Christian [[friar|friars]]), diplomacy (Megasthenes, Abdur Razzaq, Thomas Roe), a career (Ibn Battuta as a judge, Bernier as a physician) or conquest (Al-Biruni came with Mahmud of Ghazni's armies). :: **क्यों आए:** व्यापार (अरब व्यापारी, मार्को पोलो, निकितिन, टैवर्नियर), धर्म (चीनी बौद्ध तीर्थयात्री, ईसाई [[friar|फ़्रायर]]), कूटनीति (मेगस्थनीज़, अब्दुर रज़्ज़ाक, टॉमस रो), नौकरी (इब्न बतूता क़ाज़ी, बर्नियर चिकित्सक) या विजय (अल-बिरूनी महमूद ग़ज़नवी की सेना के साथ)।
+- The word **'Hindu'** itself came from outsiders: Persians used it for the people beyond the Sindhu (Indus), and Arabs called the land [[al-Hind]]. For Al-Biruni it was a geographical word. :: **'हिंदू'** शब्द भी बाहर से आया: फ़ारसी लोग सिंधु के पार के निवासियों को यह कहते थे, और अरब इस भूमि को [[al-Hind|अल-हिंद]]। अल-बिरूनी के लिए यह भौगोलिक शब्द था।
+@h The 11th–14th century window | 11वीं–14वीं शताब्दी की अवधि
+- In these four centuries India was linked to two worlds: the **Islamic world** by land (Ghaznavids, then the Delhi Sultanate) and the **Indian Ocean trade** by sea (Arabs, Persians, Chinese, Venetians). So the travellers of this age are a Central Asian scholar, Arab geographers, a Venetian merchant, Christian friars and a Moroccan judge. :: इन चार शताब्दियों में भारत दो दुनियाओं से जुड़ा था: स्थल मार्ग से **इस्लामी जगत** (ग़ज़नवी, फिर दिल्ली सल्तनत) और समुद्र से **हिंद महासागर व्यापार** (अरब, फ़ारसी, चीनी, वेनिस)। इसलिए इस युग के यात्री हैं: एक मध्य एशियाई विद्वान, अरब भूगोलवेत्ता, वेनिस का व्यापारी, ईसाई फ़्रायर और मोरक्को का एक क़ाज़ी।
+@table When · कब | Traveller · यात्री | From · देश | Ruler / region · शासक / क्षेत्र | Book · ग्रंथ
+| c. 1017–1030 | **Al-Biruni** :: अल-बिरूनी | Khwarizm (Uzbekistan) :: ख़्वारिज़्म (उज़्बेकिस्तान) | Came with Mahmud of Ghazni; Punjab :: महमूद ग़ज़नवी के साथ; पंजाब | [[Kitab-ul-Hind]] (Arabic) |
+| 1154 | **Al-Idrisi** (never visited) :: अल-इदरीसी (कभी नहीं आए) | North Africa → Sicily :: उत्तर अफ़्रीका → सिसली | Wrote for King Roger II of Sicily :: सिसली के राजा रोजर द्वितीय हेतु | Nuzhat al-Mushtaq + map [[Tabula Rogeriana]] |
+| c. 1292–93 | **Marco Polo** :: मार्को पोलो | Venice (Italy) :: वेनिस (इटली) | Pandyas of [[Maabar]]; Kakatiya queen Rudramadevi :: पांड्य; काकतीय रानी रुद्रमादेवी | [[Il Milione]] |
+| c. 1321–1330 | **Odoric**, **Jordanus** :: ओडोरिक, जॉर्डनस | Italy, France :: इटली, फ़्रांस | Thana, Broach, [[Malabar]], Quilon :: ठाणे, भरूच, मालाबार, क्विलोन | *Relatio*; [[Mirabilia Descripta]] |
+| 1333–c. 1347 | **Ibn Battuta** :: इब्न बतूता | Tangier (Morocco) :: तंजियर (मोरक्को) | Muhammad bin Tughlaq made him [[qazi]] of Delhi :: मुहम्मद बिन तुग़लक़ ने दिल्ली का क़ाज़ी बनाया | [[Rihla]] (Arabic) |
+@endtable
+@box pyq | PYQ angle · PYQ दृष्टिकोण
+- Of the eight traveller and book questions in the paper, **four sit inside this window**: Rajatarangini ({{tq:2}}, 1148), Tabula Rogeriana ({{tq:3}}, 1154), the devadasi account ({{tq:4}}, 1290s) and Mirabilia Descripta ({{tq:5}}, c. 1330). The other four came from before (Xuanzang, {{tq:1}}) and after (Bernier, Maasir-i-Alamgiri, Buchanan: {{tq:6}} {{tq:7}} {{tq:8}}). So learn this window deeply and the rest as a timeline. :: पेपर के आठ यात्री/ग्रंथ प्रश्नों में से **चार इसी अवधि** से थे; बाकी चार पहले (ह्वेनसांग) और बाद (बर्नियर, मआसिर-ए-आलमगीरी, बुकानन) के। अतः इस अवधि को गहराई से और शेष को समयरेखा के रूप में पढ़ें।
+@endbox
+@level 2
+@h Reading a travelogue critically | यात्रा-वृत्तांत को आलोचनात्मक दृष्टि से पढ़ना
+- **Strengths:** eyewitness detail; they noticed what locals took for granted; they compared India with their homeland; they recorded prices, distances and numbers. :: **गुण:** प्रत्यक्षदर्शी विवरण; जो बातें स्थानीय लोगों के लिए सामान्य थीं, उन्हें दर्ज किया; भारत की तुलना अपने देश से; क़ीमतें, दूरियाँ, संख्याएँ।
+- **Limits:** few knew local languages (Al-Biruni, who learnt Sanskrit, is the exception); they relied on interpreters and a few informants, often Brahmins or courtiers; they **generalised** from one region to all of India; they looked for the strange and wonderful (*mirabilia* means 'wonders'); some wrote years later from memory (Marco Polo in prison, Ibn Battuta back in Morocco). :: **सीमाएँ:** स्थानीय भाषा का कम ज्ञान (अल-बिरूनी अपवाद, उन्होंने संस्कृत सीखी); दुभाषियों और कुछ सूचनादाताओं (प्रायः ब्राह्मण या दरबारी) पर निर्भरता; एक क्षेत्र से पूरे भारत का **सामान्यीकरण**; "अजीब" और "अद्भुत" की खोज (*मिराबिलिया* = 'अजूबे'); कुछ ने वर्षों बाद स्मृति से लिखा (मार्को पोलो जेल में, इब्न बतूता मोरक्को लौटकर)।
+- **The 'difference' lens:** each traveller described India by comparing it with home. Al-Biruni compared caste with ancient Persia; Ibn Battuta compared Indian cities with the Islamic cities he knew; Bernier compared Mughal India with France and always found India worse. :: **'भिन्नता' का चश्मा:** हर यात्री ने अपने देश से तुलना करके भारत का वर्णन किया। अल-बिरूनी ने जाति की तुलना प्राचीन फ़ारस से की; इब्न बतूता ने भारतीय नगरों की तुलना इस्लामी नगरों से; बर्नियर ने मुग़ल भारत की फ़्रांस से, और भारत को सदा पिछड़ा बताया।
+@box trick | Memory trick · याद रखने की ट्रिक
+- For every traveller learn a **5-W card**: **W**ho (name, country) – **W**hen (century, years) – **W**hose court (ruler or patron) – **W**here (region visited) – **W**ork (book and its language). Every PYQ so far asked one of these five. :: हर यात्री के लिए **5-W कार्ड**: कौन (नाम, देश) – कब (शताब्दी) – किसका दरबार (शासक/संरक्षक) – कहाँ (क्षेत्र) – कृति (ग्रंथ व भाषा)। अब तक का हर PYQ इन्हीं पाँच में से एक पर था।
+@endbox
+@level 3
+- **The NCERT frame:** Class 12, *Themes in Indian History* Part II, Chapter 5 'Through the Eyes of Travellers: Perceptions of Society (c. tenth to seventeenth century)' studies three travellers in depth: **Al-Biruni** (11th c.), **Ibn Battuta** (14th c.) and **François Bernier** (17th c.), one each from the Ghaznavid, Tughlaq and Mughal ages. The MP syllabus line is built on this chapter, but the paper goes beyond it. :: **NCERT ढाँचा:** कक्षा 12, *भारतीय इतिहास के कुछ विषय* भाग II, अध्याय 5 'यात्रियों के नज़रिए' तीन यात्रियों को विस्तार से पढ़ाता है: **अल-बिरूनी** (11वीं), **इब्न बतूता** (14वीं) और **बर्नियर** (17वीं)। MP का पाठ्यक्रम इसी अध्याय पर आधारित है, पर पेपर इससे आगे जाता है।
+- **Who travelled vs who compiled:** Al-Idrisi, Zhao Rugua and al-Umari never came to India; they compiled the reports of merchants and travellers. A question saying "described India" does not always mean "visited India". :: **यात्रा करने वाले बनाम संकलनकर्ता:** अल-इदरीसी, झाओ रुगुआ और अल-उमरी भारत नहीं आए; उन्होंने व्यापारियों व यात्रियों की जानकारी संकलित की। "भारत का वर्णन किया" का अर्थ हमेशा "भारत आए" नहीं होता।
+
+# =====================================================================
+@section B | Master timeline: every traveller the paper can ask | मुख्य समयरेखा: पूछे जा सकने वाले सभी यात्री
+@level 1
+- Read this table once a day in the last month. **Bold** = asked in the paper or most likely to be asked. Chapters 2–6 explain each name. :: अंतिम माह में यह तालिका रोज़ एक बार पढ़ें। **मोटे अक्षर** = पूछा जा चुका या सर्वाधिक संभावित। अध्याय 2–6 में हर नाम की व्याख्या है।
+@table Period · काल | Traveller (country) · यात्री (देश) | Indian ruler / place · शासक / स्थान | Book · ग्रंथ
+| c. 302–298 BCE | **Megasthenes** (Greek; envoy of Seleucus Nicator) | **Chandragupta Maurya**, Pataliputra | Indica |
+| 3rd c. BCE | Deimachus (from Antiochus I of Syria); Dionysius (from Ptolemy II of Egypt) | Bindusara | — |
+| 399–414 CE | **Faxian (Fa-Hien)** (China) | **Chandragupta II** | Fo-kuo-ki |
+| 629–645 | **Xuanzang (Hiuen Tsang)** (China) | **Harshavardhana**; Pulakeshin II | Si-yu-ki |
+| 671–695 | Yijing (I-Tsing) (China) | Nalanda | Record of the Buddhist Religion |
+| 851 | Sulaiman the merchant (Arab) | Rashtrakuta, Pratihara, Pala | Akhbar al-Sin wa al-Hind |
+| c. 870 | Ibn Khurdadbeh (Persian) | — | Kitab al-Masalik wa'l-Mamalik |
+| 915–916 | **Al-Masudi** (Baghdad) | Rashtrakuta; Multan, Cambay | **Muruj al-Dhahab** |
+| c. 1017–1030 | **Al-Biruni** (Khwarizm) | **Mahmud of Ghazni** | **Kitab-ul-Hind** |
+| 1154 | **Al-Idrisi** (never came) | made for **Roger II of Sicily** | **Nuzhat al-Mushtaq; Tabula Rogeriana** |
+| 1225 | Zhao Rugua (China; never came) | — | Zhu Fan Zhi |
+| c. 1292–93 | **Marco Polo** (Venice) | Pandyas; **Rudramadevi** (Kakatiya) | **Il Milione** |
+| 1291–92 | John of Montecorvino (Italy) | Mylapore | Letter |
+| c. 1321–22 | **Odoric of Pordenone** (Italy) | Thana, Malabar | Relatio |
+| c. 1321–30 | **Friar Jordanus** (France) | Thana, Broach, Quilon | **Mirabilia Descripta** |
+| 1333–c. 1347 | **Ibn Battuta** (Morocco) | **Muhammad bin Tughlaq** | **Rihla** |
+| 1348–49 | John de Marignolli (Italy) | Quilon | (in his Chronicle) |
+| c. 1420 | **Niccolò de' Conti** (Venice) | **Deva Raya I**, Vijayanagara | told to Poggio Bracciolini |
+| 1442–43 | **Abdur Razzaq** (envoy of Shah Rukh, Herat) | Zamorin of Calicut; **Deva Raya II** | Matla-us-Sadain |
+| 1469–72 | **Afanasy Nikitin** (Russia) | Bahmani (Muhammad Shah III), Bidar | Voyage Beyond Three Seas |
+| 1500–1516 | Duarte Barbosa (Portugal) | Krishnadeva Raya | Book of Duarte Barbosa |
+| 1520–22 | **Domingo Paes** (Portugal) | **Krishnadeva Raya** | Chronicle |
+| 1535–37 | Fernão Nunes (Nuniz) (Portugal) | Achyuta Deva Raya | Chronicle |
+| 1583–91 | Ralph Fitch (England) | Akbar | — |
+| 1608–11 | William Hawkins (England) | Jahangir | — |
+| 1615–19 | **Sir Thomas Roe** (England; envoy of James I) | **Jahangir** (Ajmer, Mandu) | Journal |
+| 1620–27 | Francisco Pelsaert (Dutch) | Jahangir; Agra | Remonstrantie |
+| 1628–34 | Peter Mundy (England) | Shah Jahan | Travels |
+| 1640s–60s | Jean-Baptiste Tavernier (France) | Shah Jahan, Aurangzeb | Six Voyages |
+| 1656–c. 1717 | Niccolao Manucci (Venice) | Dara Shikoh, Aurangzeb | Storia do Mogor |
+| 1656–68 | **François Bernier** (France) | **Dara Shikoh**; Aurangzeb's court | Travels in the Mogul Empire |
+| 1794–1815 | **Francis Buchanan** (Scotland) | **Lord Wellesley** (Governor-General) | Survey reports |
+@endtable
+@level 2
+@box trick | Memory trick · याद रखने की ट्रिक
+- Order of the core window: "**B**ig **I**deas **M**ake **J**ourneys **I**mmortal" = **B**iruni (c. 1030) → **I**drisi (1154) → **M**arco Polo (c. 1292) → **J**ordanus (c. 1330) → **I**bn Battuta (1333–47). :: मुख्य अवधि का क्रम: **बि**रूनी → **इ**दरीसी → **मा**र्को पोलो → **जॉ**र्डनस → **इ**ब्न बतूता ("बि-इ-मा-जॉ-इ")।
+- **Two Venetians:** Marco Polo (13th c., Pandyas) and Conti (15th c., Vijayanagara). **Two Moroccan-born Arabic writers:** Al-Idrisi (born at Ceuta, 12th c.) and Ibn Battuta (Tangier, 14th c.). :: **दो वेनिसवासी:** मार्को पोलो (13वीं, पांड्य) और कोंटी (15वीं, विजयनगर)। **मोरक्को में जन्मे दो अरबी लेखक:** अल-इदरीसी (सेउटा, 12वीं) और इब्न बतूता (तंजियर, 14वीं)।
+@endbox
+@box trap | Common trap · आम गलती
+- Marco Polo is often dated "1288 and 1293" in Indian books; both mean the same visit at the end of the 13th century. If an option says the 15th century or Vijayanagara, it is wrong for Marco Polo. :: भारतीय पुस्तकों में मार्को पोलो की तिथि प्रायः "1288 और 1293" लिखी होती है; दोनों 13वीं सदी के अंत की ही यात्रा हैं। विकल्प में 15वीं सदी या विजयनगर हो तो वह मार्को पोलो के लिए ग़लत है।
+@endbox
+
+@unit T2 | p1b | Before the 11th Century: Greeks, Chinese Pilgrims and Early Arabs | 11वीं शताब्दी से पहले: यूनानी, चीनी तीर्थयात्री और प्रारंभिक अरब | Background for the core window. The Xuanzang–Chandala PYQ came from here :: मुख्य अवधि की पृष्ठभूमि; ह्वेनसांग–चांडाल वाला PYQ यहीं से
+
+# =====================================================================
+@section A | Greek and Roman writers | यूनानी और रोमन लेखक
+@level 1
+- **Megasthenes** was the Greek ambassador of **Seleucus Nicator** at the court of **Chandragupta Maurya** in **Pataliputra** (c. 302–298 BCE). His book **Indica** is lost; we know it only through quotations by later writers (Strabo, Arrian, Diodorus, Pliny). :: **मेगस्थनीज़** **सेल्यूकस निकेटर** का यूनानी राजदूत था, **चंद्रगुप्त मौर्य** के दरबार, **पाटलिपुत्र** में (लगभग 302–298 ई.पू.)। उसकी **इंडिका** लुप्त है; केवल बाद के लेखकों (स्ट्रैबो, एरियन, डियोडोरस, प्लिनी) के उद्धरणों से ज्ञात है।
+- **On society:** Indians were divided into **seven classes** (philosophers, farmers, herdsmen and hunters, artisans and traders, soldiers, overseers or spies, councillors); there was **no slavery** (he was wrong: slavery existed); people were honest, seldom went to court and left houses unguarded; famine was rare. :: **समाज पर:** भारतीय **सात वर्गों** में बँटे थे (दार्शनिक, कृषक, पशुपालक-शिकारी, शिल्पी-व्यापारी, सैनिक, निरीक्षक/गुप्तचर, सलाहकार); **दास प्रथा नहीं** थी (यह ग़लत था); लोग ईमानदार, मुक़दमे कम, घरों में पहरा नहीं; अकाल दुर्लभ।
+- **Pataliputra** in the Indica: a city on the Ganga and the Son with a wooden wall of **570 towers and 64 gates**, run by **six committees of five members** each. :: इंडिका में **पाटलिपुत्र**: गंगा–सोन तट पर, लकड़ी की दीवार में **570 बुर्ज और 64 द्वार**; **5-5 सदस्यों की 6 समितियाँ** नगर चलाती थीं।
+@level 2
+- Other Greek envoys: **Deimachus** (sent by Antiochus I of Syria to Bindusara) and **Dionysius** (sent by Ptolemy II Philadelphus of Egypt). :: अन्य यूनानी दूत: **डाइमेकस** (सीरिया के एंटियोकस प्रथम द्वारा बिंदुसार के पास) और **डायोनिसियस** (मिस्र के टॉलेमी द्वितीय फ़िलाडेल्फ़स द्वारा)।
+- The **Periplus of the Erythraean Sea** (1st century CE, by an unknown Greek sailor) is a guide to Indian Ocean ports such as Barygaza (Bharuch) and Muziris (Kerala coast). **Pliny**'s *Natural History* complained that trade with India drained Rome of gold, and **Ptolemy**'s *Geography* (2nd century CE) listed Indian places with coordinates. :: **पेरिप्लस ऑफ़ द एरिथ्रियन सी** (पहली सदी ई., अज्ञात यूनानी नाविक) हिंद महासागर के बंदरगाहों की मार्गदर्शिका है (बरिगाज़ा = भरूच, मुज़िरिस = केरल तट)। **प्लिनी** ने शिकायत की कि भारत से व्यापार रोम का सोना खींच रहा है; **टॉलेमी** के *भूगोल* (दूसरी सदी) में भारतीय स्थानों के निर्देशांक हैं।
+@box trap | Common trap · आम गलती
+- Megasthenes listed **seven** classes, not the four varnas, and wrongly said there was no slavery. He was the envoy of **Seleucus**, not Alexander. Kautilya's *Arthashastra*, not the Indica, is the Indian text on Mauryan statecraft. :: मेगस्थनीज़ ने **सात** वर्ग बताए, चार वर्ण नहीं, और ग़लती से कहा कि दास प्रथा नहीं थी। वह **सेल्यूकस** का दूत था, सिकंदर का नहीं। मौर्य शासन का भारतीय ग्रंथ कौटिल्य का *अर्थशास्त्र* है, इंडिका नहीं।
+@endbox
+
+# =====================================================================
+@section B | Chinese Buddhist pilgrims | चीनी बौद्ध तीर्थयात्री
+@level 1
+- They came to visit the holy places of the Buddha and to collect texts. Learn the three in order: **Faxian (5th c.) → Xuanzang (7th c.) → Yijing (7th c., by sea)**. :: ये बुद्ध के पवित्र स्थलों के दर्शन और ग्रंथ एकत्र करने आए। क्रम: **फ़ाह्यान (5वीं) → ह्वेनसांग (7वीं) → इत्सिंग (7वीं, समुद्री मार्ग)**।
+@cards
+@card Faxian (Fa-Hien) | फ़ाह्यान
+- **399–414 CE**, in the reign of **Chandragupta II** (he never names the king). Came overland, returned by sea via Sri Lanka. Book: **Fo-kuo-ki** ('A Record of Buddhist Kingdoms'). :: **399–414 ई.**, चंद्रगुप्त द्वितीय का काल (राजा का नाम नहीं लिखा)। स्थल मार्ग से आए, श्रीलंका होकर समुद्र से लौटे। ग्रंथ: **फ़ो-क्वो-की**।
+- Saw mild punishments (fines; no death penalty); people did not kill animals, drink liquor or eat onion and garlic, **except the Chandalas**; free hospitals at Pataliputra. :: देखा: हल्के दंड (जुर्माना; मृत्युदंड नहीं); लोग जीव-हत्या, मदिरा, प्याज़-लहसुन से दूर, **चांडालों को छोड़कर**; पाटलिपुत्र में निःशुल्क चिकित्सालय।
+- **[[Chandala|Chandalas]]** lived apart and had to **strike a piece of wood** when entering a town or market, so that others could keep away from them. :: **[[Chandala|चांडाल]]** अलग रहते थे और नगर या बाज़ार में प्रवेश पर **लकड़ी ठोकते** थे, ताकि लोग उनसे दूर रहें।
+@card Xuanzang (Hiuen Tsang) | ह्वेनसांग
+- **629–645 CE**, in the reign of **Harshavardhana**; he also wrote about **Pulakeshin II**. Called the 'Prince of Pilgrims'. Studied at **Nalanda** under Shilabhadra. Book: **Si-yu-ki** ('Records of the Western World'); his disciple Hui Li wrote his biography. :: **629–645 ई.**, हर्षवर्धन का काल; पुलकेशिन द्वितीय का भी वर्णन। "तीर्थयात्रियों के राजकुमार"। नालंदा में शीलभद्र से अध्ययन। ग्रंथ: **सी-यू-की**; शिष्य ह्वी ली ने जीवनी लिखी।
+- Saw Harsha's assemblies at **Kannauj** and **Prayag** (at Prayag Harsha gave away his wealth); the four varnas; butchers, fishermen, **executioners and scavengers living outside the city**, with their houses marked. :: देखा: हर्ष की **कन्नौज** और **प्रयाग** सभाएँ (प्रयाग में हर्ष ने सब दान किया); चार वर्ण; क़साई, मछुआरे, **जल्लाद और सफ़ाईकर्मी नगर के बाहर**, उनके घरों पर चिह्न।
+- Called **Malava (Malwa)** in the south-west and **Magadha** in the north-east the two regions of India most noted for learning. :: दक्षिण-पश्चिम में **मालवा** और उत्तर-पूर्व में **मगध** को भारत के विद्या के लिए सबसे प्रसिद्ध दो क्षेत्र बताया।
+@card Yijing (I-Tsing) | इत्सिंग
+- **671–695 CE**, came **by sea** via Srivijaya (Sumatra). Studied about ten years at **Nalanda**. :: **671–695 ई.**, **समुद्री मार्ग** से (श्रीविजय, सुमात्रा होकर)। लगभग दस वर्ष **नालंदा** में अध्ययन।
+- Book: *A Record of the Buddhist Religion as Practised in India and the Malay Archipelago*: monastic rules, education at Nalanda, the daily life of monks. :: ग्रंथ: *भारत और मलय द्वीपसमूह में प्रचलित बौद्ध धर्म का विवरण*: भिक्षु-नियम, नालंदा की शिक्षा, भिक्षुओं का दैनिक जीवन।
+@endcards
+@box pyq | PYQ angle · PYQ दृष्टिकोण
+- {{tq:1}} quoted "Chandalas lived outside villages, announced their approach by striking wood, and were avoided by upper castes" and asked what it **demonstrates**. Answer: the **continuation and institutionalisation of caste-based social segregation** ([[untouchability]]). The answer sheet chose "Sanskritisation of tribes" ✗. :: {{tq:1}} में यह अवलोकन देकर पूछा कि यह क्या **दर्शाता है**। उत्तर: **जाति-आधारित सामाजिक भेदभाव का निरंतर जारी रहना और संस्थागत रूप लेना** ([[untouchability|अस्पृश्यता]])। उत्तर-पत्रक में "जनजातियों का संस्कृतीकरण" चुना गया ✗।
+@endbox
+@box tip | Who said it first? · पहले किसने कहा?
+- The wood-striking detail is in **Faxian's** account (5th c.); NCERT pairs it with **Xuanzang's** remark that executioners and scavengers lived outside the city. The paper credited it to Xuanzang. Either way the lesson is the same: untouchability was old, hereditary and enforced by custom. :: लकड़ी ठोकने का विवरण **फ़ाह्यान** (5वीं सदी) का है; NCERT इसे **ह्वेनसांग** के कथन के साथ देता है कि जल्लाद और सफ़ाईकर्मी नगर के बाहर रहते थे। पेपर ने इसे ह्वेनसांग का बताया। निष्कर्ष वही: अस्पृश्यता पुरानी, वंशानुगत और रीति से लागू थी।
+@endbox
+@level 2
+@box trap | Common trap · आम गलती
+- [[Sanskritisation]] is a modern sociological term (M.N. Srinivas, 1950s) for lower castes or tribes copying upper-caste customs to rise in status. An account of Chandalas being **kept out** shows exclusion, not imitation, so "Sanskritisation" is the wrong option. :: [[Sanskritisation|संस्कृतीकरण]] आधुनिक समाजशास्त्रीय शब्द है (एम.एन. श्रीनिवास, 1950 का दशक): निचली जातियों या जनजातियों का ऊँची जातियों की रीतियाँ अपनाकर दर्जा बढ़ाना। चांडालों को **दूर रखने** का विवरण बहिष्कार दिखाता है, अनुकरण नहीं।
+@endbox
+- **Law and order:** Faxian found **mild punishments and safe roads**; Xuanzang found punishments harsher and was himself **robbed by bandits** more than once. :: **क़ानून-व्यवस्था:** फ़ाह्यान ने **हल्के दंड और सुरक्षित मार्ग** पाए; ह्वेनसांग ने कठोर दंड पाए और स्वयं कई बार **डाकुओं से लुटे**।
+- **Harsha's government** (Xuanzang): taxes were light, forced labour limited, and the royal land was divided into **four parts**: for the affairs of state, for paying officials, for rewarding scholars, and for religious gifts. :: **हर्ष का शासन** (ह्वेनसांग): कर हल्के, बेगार सीमित, और राजकीय भूमि **चार भागों** में: राजकाज, अधिकारियों का वेतन, विद्वानों का पुरस्कार, धार्मिक दान।
+- Xuanzang described **Shudras as farmers** (and Vaishyas as traders), a sign that varna roles had changed by the 7th century. :: ह्वेनसांग ने **शूद्रों को कृषक** (और वैश्यों को व्यापारी) बताया — 7वीं सदी तक वर्ण-भूमिकाओं में बदलाव का संकेत।
+@level 3
+- Xuanzang took **657 texts** and many relics back to China and translated a large number; his biographer Hui Li says Nalanda had about **10,000** students and monks. He also visited **Ujjain** in Malwa. :: ह्वेनसांग **657 ग्रंथ** और अनेक अवशेष चीन ले गए और बहुतों का अनुवाद किया; उनके जीवनी लेखक ह्वी ली के अनुसार नालंदा में लगभग **10,000** विद्यार्थी व भिक्षु थे। वे मालवा के **उज्जैन** भी गए।
+- Faxian described a yearly **procession of Buddha images on wheeled cars** at Pataliputra, and noticed that Buddhism was declining in some areas while Brahmanical worship was growing. :: फ़ाह्यान ने पाटलिपुत्र में बुद्ध प्रतिमाओं की वार्षिक **रथयात्रा** का वर्णन किया, और देखा कि कुछ क्षेत्रों में बौद्ध धर्म घट रहा था जबकि ब्राह्मण उपासना बढ़ रही थी।
+
+# =====================================================================
+@section C | Early Arab and Persian travellers (9th–10th century) | प्रारंभिक अरब व फ़ारसी यात्री (9वीं–10वीं सदी)
+@level 1
+- After the Arab conquest of **Sindh (712 CE, Muhammad bin Qasim)**, Arab traders sailed regularly to India's west coast. Their accounts describe the three big powers of the time: the **Rashtrakutas** (Deccan), the **Gurjara-Pratiharas** (north) and the **Palas** (east). :: **सिंध** पर अरब विजय (712 ई., मुहम्मद बिन क़ासिम) के बाद अरब व्यापारी नियमित रूप से भारत के पश्चिमी तट पर आने लगे। उनके विवरण उस समय की तीन बड़ी शक्तियों का वर्णन करते हैं: **राष्ट्रकूट** (दक्कन), **गुर्जर-प्रतिहार** (उत्तर) और **पाल** (पूर्व)।
+@table Traveller · यात्री | When · कब | Book · ग्रंथ | Remember · याद रखें
+| **Sulaiman** the merchant :: सुलेमान (व्यापारी) | 851 | *Akhbar al-Sin wa al-Hind* (Accounts of China and India), also called *Silsilat-ut-Tawarikh* | Counted the **[[Balhara]]** (the Rashtrakuta king, Amoghavarsha I) among the **four great kings of the world** with the Caliph and the Chinese and Byzantine emperors. The Pratihara king had the best cavalry and was hostile to the Arabs. :: बल्हारा (राष्ट्रकूट अमोघवर्ष प्रथम) को ख़लीफ़ा, चीनी और बाइज़ेंटाइन सम्राटों के साथ विश्व के **चार महान राजाओं** में गिना; प्रतिहार राजा की घुड़सेना सर्वश्रेष्ठ, अरबों से शत्रुता। |
+| **Ibn Khurdadbeh** :: इब्न ख़ुर्दादबेह | c. 870 | *Kitab al-Masalik wa'l-Mamalik* (Book of Roads and Kingdoms) | Listed **seven classes** of Indians, an idea later repeated by Al-Idrisi. :: भारतीयों के **सात वर्ग** बताए, जिन्हें बाद में अल-इदरीसी ने दोहराया। |
+| **Al-Masudi** :: अल-मसूदी | visited 915–916 | **Muruj al-Dhahab** (Meadows of Gold) | The 'Herodotus of the Arabs' from Baghdad; visited Multan, Sindh and Cambay; praised the Rashtrakuta Balhara as India's greatest king and kind to Muslim traders. :: बग़दाद के 'अरबों के हेरोडोटस'; मुल्तान, सिंध, खंभात गए; राष्ट्रकूट बल्हारा को भारत का सबसे बड़ा राजा और मुस्लिम व्यापारियों के प्रति उदार बताया। |
+| Ibn Hauqal, Al-Istakhri :: इब्न हौक़ल, अल-इस्तख़री | 10th c. | Geographies (*Surat al-Ard* etc.) | Described Sindh, Multan and the coast. :: सिंध, मुल्तान और तट का वर्णन। |
+| Buzurg ibn Shahriyar :: बुज़ुर्ग इब्न शहरयार | c. 950 | *Ajaib al-Hind* (Wonders of India) | Sailors' tales, many of them fanciful. :: नाविकों की कहानियाँ, कई काल्पनिक। |
+@endtable
+@level 2
+@box pyq | PYQ angle · PYQ दृष्टिकोण
+- In {{tq:4}} (the devadasi question) all four options were **traveller + book** pairs: Marco Polo – Il Milione, **Al-Masudi – Muruj-ul-Zahab**, Al-Idrisi – Nuzhat al-Mushtaq, Al-Biruni – Kitab-ul-Hind. So the paper expects you to know which book belongs to whom. :: {{tq:4}} (देवदासी प्रश्न) में चारों विकल्प **यात्री + ग्रंथ** के जोड़े थे: मार्को पोलो – इल मिलियोने, **अल-मसूदी – मुरूज-उल-ज़हब**, अल-इदरीसी – नुज़हत अल-मुश्ताक़, अल-बिरूनी – किताब-उल-हिंद। अतः कौन-सा ग्रंथ किसका है, यह याद होना चाहिए।
+@endbox
+- **Balhara** is the Arab form of **Vallabharaja** ('beloved king'), a title of the Rashtrakuta kings of Manyakheta. :: **बल्हारा** = **वल्लभराज** ('प्रिय राजा') का अरबी रूप, मान्यखेट के राष्ट्रकूट राजाओं की उपाधि।
+- The **Chachnama** (1216) is Ali Kufi's Persian translation of an Arabic history of the conquest of Sindh. It is a history, not a travelogue. :: **चचनामा** (1216) सिंध विजय के एक अरबी इतिहास का अली कूफ़ी द्वारा फ़ारसी अनुवाद है। यह इतिहास है, यात्रा-वृत्तांत नहीं।
