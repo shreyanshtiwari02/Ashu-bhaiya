@@ -35,6 +35,22 @@
 @level 3
 - **Horses again:** Vijayanagara and the Bahmani kingdom competed to buy Arab and Persian horses through the western ports, first from Arab and then from Portuguese traders, which explains why Nikitin and Nuniz were horse traders. :: **फिर घोड़े:** विजयनगर और बहमनी राज्य पश्चिमी बंदरगाहों से अरबी-फ़ारसी घोड़े ख़रीदने में होड़ करते थे, पहले अरब और फिर पुर्तगाली व्यापारियों से — इसीलिए निकितिन और नूनिज़ घोड़ों के व्यापारी थे।
 
+# =====================================================================
+@section C | One-glance card: Vijayanagara visitors | एक नज़र में: विजयनगर के यात्री
+@level 1
+- The strategy video singles out these visitors. For each, know the **five answers**: who, when, under which king, which book, and what he said. :: रणनीति वीडियो इन यात्रियों पर विशेष ज़ोर देता है। हर एक के **पाँच उत्तर** याद रखें: कौन, कब, किस राजा के समय, कौन-सा ग्रंथ, क्या कहा।
+@table Who (from) · कौन | When · कब | King · राजा | Work · ग्रंथ | What he said · क्या कहा
+| **Niccolò de' Conti** (Venice) :: कोंटी (वेनिस) | c. 1420 | Deva Raya I :: देवराय I | Told to Poggio Bracciolini (in *De Varietate Fortunae*) :: पोज्जियो ब्राचोलिनी को सुनाया | City 60 miles round; 12,000 wives, thousands bound to sati; lamp festivals :: 60 मील परिधि; 12,000 पत्नियाँ; दीपोत्सव |
+| **Abdur Razzaq** (Herat; envoy of Shah Rukh) :: अब्दुर रज़्ज़ाक | 1442–43 | Deva Raya II :: देवराय II | *Matla-us-Sadain wa Majma-ul-Bahrain* (Persian) :: मतला-उस-सादैन | "Pupil of the eye never saw such a place"; seven walls; Mahanavami; police paid from brothel tax :: सात दीवारें; महानवमी |
+| **Afanasy Nikitin** (Russia) :: निकितिन (रूस) | 1469–72 | Bahmani Muhammad Shah III (Bidar) :: बहमनी मुहम्मद शाह III | *Voyage Beyond Three Seas* :: तीन समुद्रों के पार | Peasants miserable, nobles opulent; horse trade :: किसान दुखी, अमीर वैभवशाली |
+| **Duarte Barbosa** (Portugal) :: बारबोसा | 1500–16 | Krishnadeva Raya :: कृष्णदेव राय | *The Book of Duarte Barbosa* :: बारबोसा की पुस्तक | Freedom for every creed :: हर धर्म को स्वतंत्रता |
+| **Domingo Paes** (Portugal) :: डोमिंगो पेस | 1520–22 | Krishnadeva Raya :: कृष्णदेव राय | Chronicle (published by Sewell, 1900) :: वृत्तांत (सीवेल, 1900) | City "as large as Rome", "best-provided"; king's dawn routine of oil, exercise, wrestling :: "रोम जितना बड़ा" |
+| **Fernão Nuniz** (Portugal, horse trader) :: नूनिज़ | 1535–37 | Achyuta Deva Raya :: अच्युत देवराय | Chronicle: history of the kings (Sewell, 1900) :: राजाओं का इतिहास | Nayakas and their dues; palace women as wrestlers, astrologers, accountants :: नायक; महल की स्त्रियाँ |
+@endtable
+@box trick | Memory trick · याद रखने की ट्रिक
+- Kings in order: **Deva Raya I → Deva Raya II → (Bahmani) → Krishnadeva Raya ×2 → Achyuta**. Visitors: **Conti → Razzaq → Nikitin → Barbosa → Paes → Nuniz**. Only Nikitin went to the Bahmani side. :: राजा क्रम से: देवराय I → देवराय II → (बहमनी) → कृष्णदेव राय ×2 → अच्युत। यात्री: कोंटी → रज़्ज़ाक → निकितिन → बारबोसा → पेस → नूनिज़। केवल निकितिन बहमनी गए।
+@endbox
+
 @unit T6 | p1f | 16th–19th Century: Mughal-era Travellers and Colonial Surveyors | 16वीं–19वीं शताब्दी: मुग़लकालीन यात्री और औपनिवेशिक सर्वेक्षक | The Bernier and Buchanan PYQs came from here :: बर्नियर और बुकानन वाले PYQ यहीं से
 
 # =====================================================================

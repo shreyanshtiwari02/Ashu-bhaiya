@@ -13,6 +13,8 @@
 | `GS_Paper2_Current_Affairs_English.pdf` | The same current-affairs bank, English only |
 | `GS_Paper1_Travellers_Bilingual.pdf` | **Paper I: travellers' accounts and history books.** 8 chapters (big picture and master timeline; before the 11th c.; Al-Biruni and Al-Idrisi; Marco Polo, the friars and Ibn Battuta; Vijayanagara and Bahmani visitors; Mughal-era travellers and colonial surveyors; books and authors; theme-wise revision with MP links), the 8 solved traveller/book PYQs, 136 practice MCQs, one-liners and a glossary |
 | `GS_Paper1_Travellers_English.pdf` | The same Paper I notes, English only |
+| `GS_Mains_Plan_Bilingual.pdf` | **Mains strategy and 60-day plan**: the advice of the video "MPSI mains 2 month full strategy" unit by unit, corrections to the video, what our PDFs cover and what is missing, and a day-by-day plan for both papers |
+| `GS_Mains_Plan_English.pdf` | The same plan, English only |
 | `*.html` | The same documents as web pages |
 
 ## How the notes are organised
@@ -32,6 +34,7 @@ Content lives in `content/`:
 - `ca/<a–j>_*.py`: current-affairs questions, written with `ca/cahelpers.py` (`CQ`, `CS`, `CAR` = the qbank helpers plus an event date such as `"Feb 2026"`). Questions dated Aug–Nov 2026 appear automatically on the "last four months" page.
 - `p1/ch1-2.txt`, `p1/ch3-4.txt`, `p1/ch5-6.txt`, `p1/ch7-8.txt`: the Paper I travellers chapters T1–T8 (same markup; `{{tq:3}}` links a Paper I PYQ and `@tq 3, 5` adds an "asked" row)
 - `p1/glossary.txt`: Paper I terms (kept separate from the Paper II glossary); `p1/meta.py`: the solved PYQs (`TQ`) and one-liners; `p1/practice.py`: the practice MCQs, written with the `Q`, `S`, `AR` helpers
+- `plan/plan.txt`: the mains strategy and 60-day plan (same markup)
 - `qbank/<unit>.py`: the remaining question-bank items, written with the helpers in `qbank/qhelpers.py` (`Q` = single answer, `S` = statements, `AR` = assertion–reason). Options are shuffled deterministically. The build checks that each unit has exactly 100 questions.
 
 Markup used in the unit files:
@@ -46,4 +49,4 @@ Markup used in the unit files:
 inline: **bold**  *italic*  [[glossary term]]  [[term|shown text]]  {{sec:iii-F}}  {{pyq:13}}
 ```
 
-To rebuild, run `python3 build.py` (add `--only=current`, `--only=notes`, `--only=question` or `--only=travellers` to render just one PDF pair, or `--html-only` to skip PDFs). It needs Node with Playwright and the Mukta, Poppins and Noto Sans Devanagari fonts. The build stops with an error if any link points to a glossary term, section or PYQ that doesn't exist.
+To rebuild, run `python3 build.py` (add `--only=current`, `--only=notes`, `--only=question`, `--only=travellers` or `--only=plan` to render just one PDF pair, or `--html-only` to skip PDFs). It needs Node with Playwright and the Mukta, Poppins and Noto Sans Devanagari fonts. The build stops with an error if any link points to a glossary term, section or PYQ that doesn't exist.

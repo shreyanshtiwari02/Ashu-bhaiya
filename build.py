@@ -23,6 +23,7 @@ C = ROOT / "content"
 UNIT_FILES = ["u2.txt", "u3a.txt", "u3b.txt", "u3c.txt", "u4.txt", "u6.txt", "u7.txt"]
 UNITS = {"ii": "u2", "iii": "u3", "iv": "u4", "vi": "u6", "vii": "u7"}
 P1_FILES = ["p1/ch1-2.txt", "p1/ch3-4.txt", "p1/ch5-6.txt", "p1/ch7-8.txt"]   # Paper I: travellers & books
+PLAN_FILES = ["plan/plan.txt"]                                                  # mains strategy + 60-day plan
 LEVEL = {1: ("LEVEL 1 · BEGINNER", "स्तर 1 · प्रारंभिक"),
          2: ("LEVEL 2 · INTERMEDIATE", "स्तर 2 · मध्यम"),
          3: ("LEVEL 3 · ADVANCED", "स्तर 3 · उन्नत")}
@@ -81,12 +82,13 @@ SECTIONS = {}          # "iii-F" -> dict(unit, code, en, hi)
 UNIT_META = {}         # "iii" -> dict
 UNIT_SECS = {}         # "iii" -> [sec ids]
 cur = None
-for fn in UNIT_FILES + P1_FILES:
+DOC_OF = {**{f: "p2" for f in UNIT_FILES}, **{f: "p1" for f in P1_FILES}, **{f: "p3" for f in PLAN_FILES}}
+for fn in UNIT_FILES + P1_FILES + PLAN_FILES:
     for line in (C / fn).read_text(encoding="utf-8").splitlines():
         if line.startswith("@unit "):
             uid, cls, en, hi, syl = [x.strip() for x in line[6:].split("|", 4)]
             cur = uid
-            UNIT_META[uid] = dict(cls=cls, en=en, hi=hi, syl=syl, doc="p1" if fn in P1_FILES else "p2")
+            UNIT_META[uid] = dict(cls=cls, en=en, hi=hi, syl=syl, doc=DOC_OF[fn])
             UNIT_SECS.setdefault(uid, [])
         elif line.startswith("@section "):
             code, en, hi = [x.strip() for x in line[9:].split("|", 2)]
@@ -95,6 +97,7 @@ for fn in UNIT_FILES + P1_FILES:
             UNIT_SECS[cur].append(sid)
 P2U = [u for u, m in UNIT_META.items() if m["doc"] == "p2"]    # Paper II units (ii, iii, …)
 P1U = [u for u, m in UNIT_META.items() if m["doc"] == "p1"]    # Paper I chapters (T1, T2, …)
+P3U = [u for u, m in UNIT_META.items() if m["doc"] == "p3"]    # plan parts (S1, S2, …)
 
 # ------------------------------------------------------------------ question bank (100 per unit)
 sys.path.insert(0, str(C / "qbank"))
@@ -265,7 +268,7 @@ def unit_end(uid):
 
 def render_units(files=UNIT_FILES, doc="p2"):
     out, cur_unit = [], None
-    ue = unit_end if doc == "p2" else unit_end_p1
+    ue = {"p2": unit_end, "p1": unit_end_p1}.get(doc, lambda _u: "")
     st = dict(ul=False, table=False, box=False, cards=False, card=False)
 
     def close_ul():
@@ -294,8 +297,9 @@ def render_units(files=UNIT_FILES, doc="p2"):
                     cur_unit, m = uid, UNIT_META[uid]
                     CTX["anchor"], CTX["label"] = f"u-{uid}", f"Unit {uid}"
                     syl_en, _, syl_hi = m["syl"].partition("::")
-                    lab = (f'CHAPTER {uid[1:]} <span class="hi" style="display:inline;font-size:inherit">· अध्याय {uid[1:]}</span>' if doc == "p1"
-                           else f'POINT {uid} <span class="hi" style="display:inline;font-size:inherit">· बिंदु {uid}</span>')
+                    lab = {"p1": f'CHAPTER {uid[1:]} <span class="hi" style="display:inline;font-size:inherit">· अध्याय {uid[1:]}</span>',
+                           "p3": f'PART {uid[1:]} <span class="hi" style="display:inline;font-size:inherit">· भाग {uid[1:]}</span>'}.get(
+                        doc, f'POINT {uid} <span class="hi" style="display:inline;font-size:inherit">· बिंदु {uid}</span>')
                     out.append(f'<section class="page-break {m["cls"]}" id="u-{uid}">'
                                f'<div class="unit"><div class="no">{lab}</div><h2>{m["en"]}</h2>'
                                f'<span class="hi">{m["hi"]}</span><div class="syl">{inline(syl_en.strip())}'
@@ -840,6 +844,28 @@ def p1_doc():
     CTX["doc"] = "p2"
     return "\n".join(out)
 
+# ------------------------------------------------------------------ mains strategy + 60-day plan PDF
+def plan_doc():
+    CTX["doc"] = "p3"
+    body = render_units(PLAN_FILES, "p3")
+    toc = "".join(
+        f'<div class="row"><span class="pill {UNIT_META[u]["cls"]}" style="background:var(--acc)">{u[1:]}</span><div>'
+        f'<a href="#u-{u}"><b>{UNIT_META[u]["en"]}</b></a><br><span class="hi">{UNIT_META[u]["hi"]}</span>'
+        f'<div class="secs">' + "".join(f'<a href="#s-{s}"><b>{SECTIONS[s]["code"]}</b> {SECTIONS[s]["en"]}</a>' for s in UNIT_SECS[u]) + "</div></div></div>"
+        for u in P3U)
+    cover = f"""
+<section class="cover p1">
+  <div><span class="tag">MP SI MAINS · GS PAPER I &amp; II &nbsp;|&nbsp; <span class="hi">मेंस की 2 माह की रणनीति</span></span></div>
+  <h1>Mains Strategy &amp; 60-Day Plan <span class="hi">मेंस रणनीति और 60-दिवसीय योजना</span></h1>
+  <div class="sub">The advice of the video "MPSI mains 2 month full strategy" (SI Ankit Patel with Manish Patel, All-MP rank 2, 503/600 in mains), unit by unit, checked against the syllabus and matched to the PDFs we have made, with a gap list, corrections and a day-by-day plan.<br>
+    <span class="hi">वीडियो "MPSI mains 2 month full strategy" की सलाह इकाईवार, पाठ्यक्रम से जाँची गई और हमारी PDF से मिलाई गई; कमियों की सूची, सुधार और दिन-प्रतिदिन की योजना सहित।</span></div>
+  <div class="toc" style="margin-top:10mm;background:#ffffff14;border-color:#ffffff44">{toc}</div>
+  <div class="foot"><span>Made for Ashu Bhaiya · <span class="hi">आशु भैया के लिए</span></span><span>Updated: Dec 2026</span></div>
+</section>"""
+    CTX["doc"] = "p2"
+    return cover + body
+
+
 # ------------------------------------------------------------------ assemble
 units_html = render_units()
 fr = front()
@@ -847,6 +873,7 @@ pq = pyq_section()
 ol = oneliner_section()
 gl = glossary_section()   # last, so all refs are collected
 p1_body = p1_doc()        # Paper I: travellers & books (its own chapters, glossary and back-links)
+plan_body = plan_doc()    # mains strategy + 60-day plan
 bank_body = bank_doc()
 ca_body = ca_doc()
 
@@ -869,7 +896,9 @@ for stem, title, body, name, body_cls, foot in [
         ("GS_Paper2_Current_Affairs", "Current Affairs 2025-26", ca_body, "Bilingual", "", "Current Affairs 2025–26 · करेंट अफ़ेयर्स प्रश्न बैंक"),
         ("GS_Paper2_Current_Affairs", "Current Affairs 2025-26", ca_body, "English", "en-only", "Current Affairs 2025–26 · Question Bank (English)"),
         ("GS_Paper1_Travellers", "Travellers and Books", p1_body, "Bilingual", "", "GS Paper I · Travellers' Accounts &amp; Books · यात्री व ग्रंथ"),
-        ("GS_Paper1_Travellers", "Travellers and Books", p1_body, "English", "en-only", "GS Paper I · Travellers' Accounts &amp; Books (English)")]:
+        ("GS_Paper1_Travellers", "Travellers and Books", p1_body, "English", "en-only", "GS Paper I · Travellers' Accounts &amp; Books (English)"),
+        ("GS_Mains_Plan", "Mains Strategy and 60-Day Plan", plan_body, "Bilingual", "", "MP SI Mains · Strategy &amp; 60-Day Plan · मेंस योजना"),
+        ("GS_Mains_Plan", "Mains Strategy and 60-Day Plan", plan_body, "English", "en-only", "MP SI Mains · Strategy &amp; 60-Day Plan (English)")]:
     if only and only not in stem.lower():
         continue
     doc = (f'<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'

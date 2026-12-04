@@ -202,3 +202,35 @@
 - **The Surat–Agra road** ran through **Burhanpur, Sironj and Gwalior**; 17th-century travellers such as Peter Mundy and Tavernier used it. Sironj was famous for fine cotton cloth. :: **सूरत–आगरा मार्ग** **बुरहानपुर, सिरोंज और ग्वालियर** से होकर जाता था; पीटर मुंडी और टैवर्नियर जैसे 17वीं सदी के यात्री इसी से गए। सिरोंज महीन सूती वस्त्र के लिए प्रसिद्ध था।
 - **Books:** Bhimsen of **Burhanpur** wrote *Nuskha-i-Dilkusha*; Abul Fazl was killed near **Narwar** (1602). :: **ग्रंथ:** **बुरहानपुर** के भीमसेन ने *नुस्ख़ा-ए-दिलकुशा* लिखी; अबुल फ़ज़ल की हत्या **नरवर** के पास (1602)।
 @endbox
+
+# =====================================================================
+@section F | Who described it? Fact → traveller lookup | किसने वर्णन किया? तथ्य → यात्री
+@level 1
+- The video's example: "a foreign traveller described **paan**; who?" Questions like this give a thing, custom or place and ask for the traveller. Cover the right column and test yourself. :: वीडियो का उदाहरण: "**पान** का वर्णन किस विदेशी यात्री ने किया?" ऐसे प्रश्न कोई वस्तु, रीति या स्थान देकर यात्री पूछते हैं। दायाँ कॉलम ढककर स्वयं को जाँचें।
+@table Thing described · किसका वर्णन | Traveller · यात्री
+| **Paan (betel)**: "cultivated like a grape-vine", grown only for its leaves :: **पान**: "अंगूर की बेल की तरह", केवल पत्तों के लिए | **Ibn Battuta** (also noted by Marco Polo and Abdur Razzaq) :: इब्न बतूता (मार्को पोलो, अब्दुर रज़्ज़ाक भी) |
+| Coconut "like a man's head" :: नारियल "मनुष्य के सिर जैसा" | Ibn Battuta :: इब्न बतूता |
+| Horse post (uluq) and foot post (dawa) :: घुड़ डाक और पैदल डाक | Ibn Battuta :: इब्न बतूता |
+| Delhi's 28 gates; Daulatabad's Tarababad music market :: दिल्ली के 28 दरवाज़े; तरबाबाद | Ibn Battuta :: इब्न बतूता |
+| Bengal, "a hell full of good things"; yogis at Khajuraho :: बंगाल; खजुराहो के योगी | Ibn Battuta :: इब्न बतूता |
+| Devadasis in South Indian temples (first detailed account) :: दक्षिण भारतीय मंदिरों की देवदासियाँ | Marco Polo :: मार्को पोलो |
+| Pearl fishing in the Gulf of Mannar; queen Rudramadevi; the 'valley of diamonds' :: मन्नार की खाड़ी में मोती; रुद्रमादेवी; हीरों की घाटी | Marco Polo :: मार्को पोलो |
+| Parsis' towers of silence; mango and jackfruit of western India :: पारसी 'टावर ऑफ़ साइलेंस'; आम और कटहल | Friar Jordanus :: फ़्रायर जॉर्डनस |
+| Caste compared with Persia; pollution rejected; Ujjain's meridian :: फ़ारस से तुलना; अपवित्रता का खंडन; उज्जैन की याम्योत्तर | Al-Biruni :: अल-बिरूनी |
+| Seven classes of Indians; "no slavery"; Pataliputra's 64 gates :: सात वर्ग; "दास प्रथा नहीं"; पाटलिपुत्र | Megasthenes :: मेगस्थनीज़ |
+| Chandalas striking wood; free hospitals at Pataliputra :: लकड़ी ठोकते चांडाल; निःशुल्क चिकित्सालय | Faxian :: फ़ाह्यान |
+| Harsha's Prayag assembly; Malwa and Magadha as seats of learning :: प्रयाग सभा; मालवा व मगध | Xuanzang :: ह्वेनसांग |
+| Rashtrakuta king among the world's four great kings :: राष्ट्रकूट राजा विश्व के चार महान राजाओं में | Sulaiman :: सुलेमान |
+| Seven fortified walls; Mahanavami; police paid from brothel tax :: सात दीवारें; महानवमी; पुलिस वेतन | Abdur Razzaq :: अब्दुर रज़्ज़ाक |
+| 12,000 royal wives and mass sati; a city 60 miles round :: 12,000 रानियाँ; 60 मील का नगर | Niccolò de' Conti :: कोंटी |
+| City "as large as Rome"; Krishnadeva Raya's dawn routine :: "रोम जितना बड़ा"; कृष्णदेव राय की दिनचर्या | Domingo Paes :: डोमिंगो पेस |
+| Freedom of religion in Vijayanagara :: विजयनगर में धार्मिक स्वतंत्रता | Duarte Barbosa :: बारबोसा |
+| Palace women as wrestlers, astrologers and accountants :: महल की स्त्रियाँ पहलवान, ज्योतिषी, लेखाकार | Fernão Nuniz :: नूनिज़ |
+| Miserable peasants and opulent nobles in the Bahmani kingdom :: बहमनी राज्य में दुखी किसान, वैभवशाली अमीर | Afanasy Nikitin :: निकितिन |
+| Agra and Fatehpur Sikri bigger than London :: आगरा व फ़तेहपुर सीकरी लंदन से बड़े | Ralph Fitch :: राल्फ़ फ़िच |
+| The common people's "stark want" under Jahangir :: जनता का "घोर अभाव" | Francisco Pelsaert :: पेलसार्ट |
+| Famine of 1630–32; the Taj Mahal being built :: 1630–32 का अकाल; ताजमहल का निर्माण | Peter Mundy :: पीटर मुंडी |
+| Peacock Throne; Golconda diamond mines :: मयूर सिंहासन; गोलकुंडा की खानें | Jean-Baptiste Tavernier :: टैवर्नियर |
+| Emperor owns all land; no middle class; "camp towns"; Kashmir as paradise; child-widow sati at Lahore :: भूमि सम्राट की; मध्यम वर्ग नहीं; शिविर नगर; कश्मीर स्वर्ग | François Bernier :: बर्नियर |
+| Paharias and Santhals of the Rajmahal hills :: राजमहल पहाड़ियों के पहाड़िया व संथाल | Francis Buchanan :: फ्रांसिस बुकानन |
+@endtable
