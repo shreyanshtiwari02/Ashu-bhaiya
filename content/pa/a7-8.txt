@@ -1,0 +1,127 @@
+@unit A7 | p1g | Demography of India and MP; Tribes of Madhya Pradesh | भारत व मप्र की जनसांख्यिकी; मध्य प्रदेश की जनजातियाँ | Syllabus point (iv). The video: census and demography (IMR, MMR, age structure) of India and MP, MP's tribes and their demography, and MP's reorganisation; not the whole of MP GK :: बिंदु (iv): जनगणना व जनसांख्यिकी, मप्र की जनजातियाँ
+
+# =====================================================================
+@section A | Census and demography: the basics | जनगणना और जनसांख्यिकी: मूल बातें
+@level 1
+- **Census** = a count of people with basic data (population, density, sex ratio, literacy, workers) every ten years. **Demography** goes further: births, deaths, migration, **IMR, MMR, TFR, life expectancy, age structure**, health and education. :: **जनगणना** = हर दस वर्ष में जनसंख्या, घनत्व, लिंगानुपात, साक्षरता की गणना। **जनसांख्यिकी** इससे आगे: जन्म, मृत्यु, प्रवास, **शिशु व मातृ मृत्यु दर, प्रजनन दर, जीवन प्रत्याशा, आयु संरचना**।
+- **History:** first census **1872** (Lord Mayo, not synchronous); first **synchronous census 1881** (Lord Ripon); **1921** is the 'year of the great divide' (the only decade, 1911–21, when population fell). The **Census Act 1948**; the **Registrar General and Census Commissioner** works under the Home Ministry. **2011** was the 15th census (7th after independence). :: **इतिहास:** पहली जनगणना **1872** (लॉर्ड मेयो); पहली **समकालिक 1881** (लॉर्ड रिपन); **1921** 'महाविभाजन वर्ष'। **जनगणना अधिनियम 1948**; महापंजीयक गृह मंत्रालय के अधीन। **2011**: 15वीं जनगणना।
+- **Census 2027:** the 16th census, the **first digital one** (with self-enumeration), and it will **count caste**. Houselisting ran from April to September 2026; population enumeration is in **February 2027** with reference date **1 March 2027** (1 October 2026 for snow-bound areas). :: **जनगणना 2027:** 16वीं, **पहली डिजिटल**, **जाति गणना** सहित। मकान-सूचीकरण अप्रैल–सितंबर 2026; जनसंख्या गणना **फ़रवरी 2027**, संदर्भ तिथि **1 मार्च 2027**।
+@table Measure · माप | Meaning · अर्थ | India · भारत
+| Sex ratio :: लिंगानुपात | Females per 1,000 males :: प्रति 1,000 पुरुष स्त्रियाँ | **943** (2011); child (0–6) **918** :: 943; शिशु 918 |
+| IMR :: शिशु मृत्यु दर | Infant deaths (under 1 year) per 1,000 live births :: प्रति 1,000 जीवित जन्म | About **27–28** (SRS 2020–21) :: लगभग 27–28 |
+| MMR :: मातृ मृत्यु अनुपात | Maternal deaths per 1 lakh live births :: प्रति 1 लाख जीवित जन्म | **97** (SRS 2018–20) :: 97 |
+| TFR :: कुल प्रजनन दर | Average children per woman :: प्रति महिला बच्चे | **2.0** (NFHS-5, 2019–21); replacement level is 2.1 :: 2.0; प्रतिस्थापन स्तर 2.1 |
+| Dependency ratio :: निर्भरता अनुपात | (0–14 + 65+) per 100 people aged 15–64 :: आश्रित / कार्यशील | Falling: the **demographic dividend** :: घट रहा: **जनसांख्यिकीय लाभांश** |
+@endtable
+
+# =====================================================================
+@section B | India and Madhya Pradesh in Census 2011 | जनगणना 2011 में भारत और मप्र
+@level 1
+@table Indicator · संकेतक | India · भारत | Madhya Pradesh · मध्य प्रदेश
+| Population :: जनसंख्या | **121.09 crore** :: 121.09 करोड़ | **7.26 crore** (6.0% of India; 6th in 2011, 5th after Andhra Pradesh was divided) :: **7.26 करोड़** (6.0%) |
+| Decadal growth 2001–11 :: दशकीय वृद्धि | 17.7% | 20.3% |
+| Density (per sq km) :: घनत्व | **382** | **236** |
+| Sex ratio :: लिंगानुपात | **943** | **931** |
+| Child sex ratio (0–6) :: शिशु लिंगानुपात | 918 | 918 |
+| Literacy :: साक्षरता | **74.04%** (provisional; final 72.98%); male 82.1, female 65.5 :: 74.04% | **69.3%**; male 78.7, female 59.2 :: 69.3% |
+| Urban population :: नगरीय जनसंख्या | **31.2%** | **27.6%** |
+| Scheduled Castes :: अनुसूचित जाति | 16.6% | 15.6% |
+| Scheduled Tribes :: अनुसूचित जनजाति | 8.6% | **21.1%** (1.53 crore, the **largest ST population of any state**) :: **21.1%** (सबसे अधिक जनजातीय जनसंख्या) |
+| Area :: क्षेत्रफल | 32.87 lakh sq km :: 32.87 लाख वर्ग किमी | 3.08 lakh sq km, **2nd largest** (after Rajasthan) :: 3.08 लाख, **दूसरा** |
+@endtable
+@table MP districts, Census 2011 · मप्र के ज़िले | Highest · सर्वाधिक | Lowest · न्यूनतम
+| Population :: जनसंख्या | **Indore** :: इंदौर | **Harda** :: हरदा |
+| Density :: घनत्व | **Bhopal** (855) :: भोपाल | **Dindori** (94) :: डिंडोरी |
+| Sex ratio :: लिंगानुपात | **Balaghat** (1021) :: बालाघाट | **Bhind** (837) :: भिंड |
+| Literacy :: साक्षरता | **Jabalpur** (81.1%) :: जबलपुर | **Alirajpur** (36.1%) :: अलीराजपुर |
+| ST share :: जनजातीय प्रतिशत | **Alirajpur** (about 89%), then Jhabua :: अलीराजपुर, फिर झाबुआ | **Bhind** :: भिंड |
+@endtable
+@level 2
+- **States, 2011:** most populous **Uttar Pradesh**, least **Sikkim**; highest density **Bihar** (1,106), lowest **Arunachal Pradesh** (17); highest sex ratio **Kerala** (1,084), lowest **Haryana** (879); highest literacy **Kerala** (94%), lowest **Bihar** (61.8%); highest ST share **Mizoram**. :: **राज्य, 2011:** सर्वाधिक जनसंख्या **उप्र**, न्यूनतम **सिक्किम**; घनत्व **बिहार** / **अरुणाचल**; लिंगानुपात **केरल** / **हरियाणा**; साक्षरता **केरल** / **बिहार**; जनजातीय प्रतिशत **मिज़ोरम**।
+- **MP's health demography:** MP has had the **highest IMR** among states in recent SRS reports (over 40 per 1,000), and an MMR of about **173** (SRS 2018–20), among the highest; its TFR fell to **2.0** in NFHS-5. :: **मप्र का स्वास्थ्य:** हाल की SRS रिपोर्टों में मप्र की **शिशु मृत्यु दर सबसे अधिक** (40 से ऊपर); मातृ मृत्यु अनुपात लगभग **173** (2018–20); प्रजनन दर **2.0** (NFHS-5)।
+@box pyq | Asked in the paper · पेपर में पूछा गया
+- One answer-sheet photo shows a Paper I question tagged 'MP Tribes' with options **Dindori, Balaghat, Shahdol, Mandla**: the key was **Dindori** and the sheet chose Mandla ✗ (question text not visible). Dindori fits both likely questions: it has MP's **lowest population density** (94) and contains the **Baiga Chak**, the home of the Baiga tribe. :: उत्तर-पत्रक की एक फ़ोटो में 'MP Tribes' प्रश्न: विकल्प **डिंडोरी, बालाघाट, शहडोल, मंडला**; उत्तर **डिंडोरी**, चुना गया मंडला ✗। डिंडोरी में मप्र का **न्यूनतम घनत्व** (94) और **बैगा चक** दोनों हैं।
+@endbox
+
+# =====================================================================
+@section C | Tribes of Madhya Pradesh | मध्य प्रदेश की जनजातियाँ
+@level 1
+- MP has **46 notified Scheduled Tribes** and the **largest tribal population** in India (21.1% of the state, about 14.7% of India's STs). The **Bhil** are the largest group, the **Gond** second. **Three PVTGs** (Particularly Vulnerable Tribal Groups): **Baiga, Bharia and Sahariya**. :: मप्र में **46 अधिसूचित जनजातियाँ** और देश की **सबसे बड़ी जनजातीय आबादी**। **भील** सबसे बड़ी, **गोंड** दूसरी। **तीन PVTG: बैगा, भारिया, सहरिया**।
+@table Tribe · जनजाति | Main districts · मुख्य ज़िले | Remember · याद रखें
+| **Bhil** (incl. Bhilala) :: **भील** (भिलाला सहित) | **Jhabua, Alirajpur, Dhar, Barwani, Khargone, Ratlam** :: झाबुआ, अलीराजपुर, धार, बड़वानी, खरगोन, रतलाम | Largest tribe of MP; **Bhagoria** haat-festival before Holi; **Pithora** painting; **Bhuri Bai** (Bhil artist, Padma Shri); staple food maize and coarse grains; scattered hamlets (*phalia*) :: सबसे बड़ी; **भगोरिया**; **पिथौरा** चित्रकला; **भूरी बाई**; भोजन मक्का व मोटे अनाज |
+| **Gond** :: **गोंड** | **Mandla, Dindori, Seoni, Chhindwara, Betul, Balaghat, Shahdol** :: मंडला, डिंडोरी, सिवनी, छिंदवाड़ा, बैतूल, बालाघाट, शहडोल | Largest tribe of India; Gond kingdoms (Garha-Mandla: **Rani Durgavati**, died fighting Akbar's general Asaf Khan, 1564); **Gond painting** (Jangarh Singh Shyam, Durga Bai Vyam); **Karma** and **Saila** dances; **Pardhan** are their bards :: भारत की सबसे बड़ी; **रानी दुर्गावती** (1564); **गोंड चित्रकला**; **करमा, सैला** नृत्य; **परधान** चारण |
+| **Baiga** (PVTG) :: **बैगा** | **Dindori, Mandla, Balaghat**, Shahdol, Umaria, Anuppur :: डिंडोरी, मंडला, बालाघाट | **Baiga Chak** (Dindori); traditional shifting cultivation ('**bewar**'); famous for **tattoos (godna)** and herbal healing :: **बैगा चक**; '**बेवर**' खेती; **गोदना** |
+| **Bharia** (PVTG) :: **भारिया** | **Chhindwara** (Patalkot valley) :: छिंदवाड़ा (पातालकोट) | Bharia-Bhumia of the deep **Patalkot** valley; forest herbs :: **पातालकोट** घाटी |
+| **Sahariya** (PVTG) :: **सहरिया** | **Sheopur, Shivpuri, Guna, Gwalior, Datia, Ashoknagar** :: श्योपुर, शिवपुरी, गुना, ग्वालियर | Gwalior–Chambal region; among the poorest; forest produce :: ग्वालियर–चंबल; सबसे निर्धन में |
+| **Korku** :: **कोरकू** | **Betul, Khandwa, Harda, Burhanpur, Narmadapuram** :: बैतूल, खंडवा, हरदा, बुरहानपुर | Satpura hills; speak a **Munda (Austro-Asiatic)** language :: सतपुड़ा; **मुंडा** भाषा |
+| **Kol** :: **कोल** | **Rewa, Satna, Sidhi, Shahdol, Jabalpur** :: रीवा, सतना, सीधी | Vindhya–Baghelkhand region :: विंध्य–बघेलखंड |
+| Agaria, Panika, Mawasi, Saur, Khairwar :: अगरिया, पनिका, मवासी, सौर, खैरवार | Mandla–Shahdol belt, Bundelkhand :: मंडला–शहडोल | **Agaria** are traditional **iron smelters** :: **अगरिया** लोहा गलाने वाले |
+@endtable
+@level 2
+@box ca | Tribal heroes, days and schemes · जनजातीय नायक, दिवस, योजनाएँ
+- **Heroes:** Rani Durgavati; **Shankar Shah and Raghunath Shah** (1857, Jabalpur); **Bhima Nayak** (Nimar); **Tantya Bhil** ('Tantya Mama'); **Badal Bhoi** (Jungle Satyagraha, Chhindwara); **Ganjan Singh Korku** (Betul). Bhopal's Habibganj station was renamed **Rani Kamlapati** (a Gond queen) in 2021. :: **नायक:** रानी दुर्गावती; **शंकर शाह–रघुनाथ शाह**; **भीमा नायक**; **टंट्या भील**; **बादल भोई**; **गंजन सिंह कोरकू**। हबीबगंज स्टेशन का नाम **रानी कमलापति** (2021)।
+- **Days and laws:** **Janjatiya Gaurav Divas, 15 November** (Birsa Munda's birth anniversary, since 2021); MP's **PESA Rules (November 2022)**; the **Fifth Schedule** applies to MP's scheduled areas (89 tribal blocks). **Tribal Museum, Bhopal** (2013). :: **दिवस व क़ानून:** **जनजातीय गौरव दिवस, 15 नवंबर**; मप्र **पेसा नियम (नवंबर 2022)**; **पाँचवीं अनुसूची** (89 जनजातीय विकासखंड); **जनजातीय संग्रहालय, भोपाल** (2013)।
+- **Schemes:** MP's **Aahar Anudan Yojana** pays ₹1,000 a month to women of Baiga, Bharia and Sahariya families; **PM JANMAN** (2023) for PVTGs nationally. :: **योजनाएँ:** **आहार अनुदान योजना** (बैगा, भारिया, सहरिया महिलाओं को ₹1,000 मासिक); **पीएम जनमन** (2023)।
+@endbox
+
+@unit A8 | p1h | Women, Population, Poverty and Urbanisation | महिलाएँ, जनसंख्या, गरीबी और शहरीकरण | Syllabus point (v): the role of women and women's organisations, population and related issues, poverty and developmental issues, urbanisation, their problems and remedies. Laws and schemes are in the Part B notes, chapter 6 :: बिंदु (v); क़ानून व योजनाएँ भाग ख नोट्स अध्याय 6 में
+
+# =====================================================================
+@section A | Role of women and women's organisations | महिलाओं और महिला संगठनों की भूमिका
+@level 1
+- **Status and problems:** a low sex ratio and **sex-selective abortion**; dowry and domestic violence; child marriage; poor nutrition (57% of women anaemic, NFHS-5); a low but rising **female labour force participation** (from about 23% in 2017–18 to about 40% recently, PLFS); little land ownership; under-representation in legislatures. :: **स्थिति व समस्याएँ:** कम लिंगानुपात, **लिंग-चयनात्मक गर्भपात**; दहेज, घरेलू हिंसा; बाल विवाह; कुपोषण (57% महिलाएँ एनीमिक); कम पर बढ़ती **श्रम भागीदारी** (2017–18 में ~23% से हाल में ~40%); भूमि-स्वामित्व कम; विधायिका में कम प्रतिनिधित्व।
+- **Remedies:** education of girls; economic independence through **self-help groups** (DAY-NRLM, 'Lakhpati Didi'); laws against dowry, domestic violence and harassment; **reservation** (50% in MP's local bodies; one-third in Parliament and assemblies by the 106th Amendment); health and nutrition schemes. :: **उपाय:** बालिका शिक्षा; **स्वयं सहायता समूहों** से आर्थिक स्वतंत्रता; दहेज, घरेलू हिंसा, उत्पीड़न विरोधी क़ानून; **आरक्षण** (मप्र स्थानीय निकायों में 50%; 106वें संशोधन से एक-तिहाई); स्वास्थ्य योजनाएँ।
+@table Organisation or movement · संगठन / आंदोलन | Year, founder · वर्ष, संस्थापक | Work · कार्य
+| Arya Mahila Samaj; Sharada Sadan :: आर्य महिला समाज; शारदा सदन | 1882, 1889; **Pandita Ramabai** :: पंडिता रमाबाई | Education of widows and women :: विधवाओं व महिलाओं की शिक्षा |
+| First girls' school, Pune :: पहला बालिका विद्यालय, पुणे | 1848; **Savitribai and Jyotiba Phule** :: सावित्रीबाई व ज्योतिबा फुले | Girls' and Dalit education :: बालिका व दलित शिक्षा |
+| Bharat Stree Mahamandal :: भारत स्त्री महामंडल | 1910; **Sarala Devi Chaudhurani** :: सरला देवी चौधरानी | Considered the first all-India women's organisation :: पहला अखिल भारतीय महिला संगठन |
+| Women's Indian Association :: वीमेन्स इंडियन एसोसिएशन | **1917**; Annie Besant, **Margaret Cousins**, Dorothy Jinarajadasa :: एनी बेसेंट, मार्गरेट कज़िन्स | Votes for women :: महिला मताधिकार |
+| **All India Women's Conference (AIWC)** :: **अखिल भारतीय महिला सम्मेलन** | **1927**; Margaret Cousins :: 1927 | Education, Sarda Act (1929) on child marriage :: शिक्षा; शारदा अधिनियम (1929) |
+| **SEWA** (Self-Employed Women's Association) :: **सेवा** | **1972**, Ahmedabad; **Ela Bhatt** :: इला भट्ट | Union and bank for informal women workers :: असंगठित महिला श्रमिक |
+| **Chipko movement** :: **चिपको आंदोलन** | 1973–74; **Gaura Devi** (Reni village) :: गौरा देवी | Women hugged trees to save forests :: पेड़ों से लिपटकर वन रक्षा |
+| Anti-arrack movement :: शराब-विरोधी आंदोलन | 1990s, Andhra Pradesh :: आंध्र प्रदेश | Rural women against liquor :: ग्रामीण महिलाएँ |
+| Gulabi Gang :: गुलाबी गैंग | 2006, Banda (UP); Sampat Pal :: संपत पाल | Against domestic violence :: घरेलू हिंसा के विरुद्ध |
+@endtable
+@level 2
+- **Reports and bodies:** '**Towards Equality**' (1974), the report of the Committee on the Status of Women in India; the **National Commission for Women** (1992); the National Policy for the Empowerment of Women (2001). :: **रिपोर्ट व निकाय:** '**टुवर्ड्स इक्वालिटी**' (1974); **राष्ट्रीय महिला आयोग** (1992); महिला सशक्तीकरण नीति (2001)।
+
+# =====================================================================
+@section B | Population and related issues | जनसंख्या और संबंधित मुद्दे
+@level 1
+- India became the **world's most populous country** in **2023** (UN estimate), overtaking China. India was the **first country with a national family planning programme (1952)**. The **National Population Policy 2000** aimed at replacement-level fertility and a stable population by 2045. :: भारत **2023** में **विश्व का सर्वाधिक जनसंख्या वाला देश** बना (संयुक्त राष्ट्र अनुमान)। **राष्ट्रीय परिवार नियोजन कार्यक्रम (1952)** वाला पहला देश। **राष्ट्रीय जनसंख्या नीति 2000**।
+- **Issues:** pressure on resources, jobs and services; unemployment; regional imbalance (high fertility in Bihar and UP, low in the south); a falling sex ratio at birth; an **ageing** population in the south; migration to cities; the chance of a **demographic dividend** (a large working-age population) if people are healthy, skilled and employed. :: **मुद्दे:** संसाधनों व रोज़गार पर दबाव; क्षेत्रीय असंतुलन (बिहार–उप्र में ऊँची प्रजनन दर); जन्म पर लिंगानुपात; दक्षिण में **वृद्धावस्था**; प्रवास; **जनसांख्यिकीय लाभांश** का अवसर।
+- **Demographic transition theory:** stage 1 high births and deaths; stage 2 deaths fall (population explosion); stage 3 births fall; stage 4 low births and deaths. India is now in the late third stage. **NFHS-5 (2019–21):** TFR **2.0**; sex ratio of the population **1,020** (survey figure); sex ratio at birth 929. :: **जनसांख्यिकीय संक्रमण:** चरण 1 उच्च जन्म-मृत्यु; 2 मृत्यु घटी (विस्फोट); 3 जन्म घटा; 4 दोनों कम। भारत तीसरे चरण के अंत में। **NFHS-5:** TFR **2.0**; लिंगानुपात **1,020**; जन्म पर 929।
+
+# =====================================================================
+@section C | Poverty and developmental issues | गरीबी और विकासात्मक मुद्दे
+@level 1
+@table Concept · अवधारणा | Meaning · अर्थ
+| **Absolute poverty** :: **निरपेक्ष गरीबी** | Income below a fixed minimum for food, clothing, shelter (poverty line) :: न्यूनतम आवश्यकताओं से कम आय |
+| **Relative poverty** :: **सापेक्ष गरीबी** | Being poor compared with others in the same society (inequality) :: समाज के अन्य लोगों की तुलना में गरीब |
+| **Subsistence poverty** :: **जीवन-निर्वाह गरीबी** | Not having enough to meet the **minimum needs to stay alive and healthy** (food, shelter, clothing); B.S. Rowntree's York studies (1901) :: **जीवित व स्वस्थ रहने की न्यूनतम आवश्यकताओं** का अभाव; रॉनट्री |
+| **Culture of poverty** :: **गरीबी की संस्कृति** | **Oscar Lewis**: the poor develop values (fatalism, short-term outlook) that keep them poor across generations :: **ऑस्कर लुईस**: गरीबी पीढ़ियों तक |
+| **Vicious circle of poverty** :: **गरीबी का दुष्चक्र** | **Ragnar Nurkse**: low income → low saving → low investment → low income :: **रैगनर नर्क्से** |
+| **Multidimensional poverty** :: **बहुआयामी गरीबी** | Deprivation in **health, education and living standards** (Alkire–Foster method; NITI Aayog's MPI with 12 indicators) :: **स्वास्थ्य, शिक्षा, जीवन-स्तर** में अभाव |
+@endtable
+@box pyq | Asked in the paper · पेपर में पूछा गया
+- One answer-sheet photo shows a question with the options 'Cultural poverty', 'Subsistence poverty' and others; the key and the sheet both gave **Subsistence poverty** ✓ (question text not visible). Learn the definitions in this table: a question describing 'lack of the minimum food, shelter and clothing needed to survive' means **subsistence poverty**. :: फ़ोटो में 'सांस्कृतिक गरीबी', 'जीवन निर्वाह गरीबी' विकल्प; उत्तर **जीवन निर्वाह गरीबी** ✓। 'जीवित रहने हेतु न्यूनतम भोजन, आवास, वस्त्र का अभाव' = **जीवन-निर्वाह गरीबी**।
+@endbox
+- **Causes in India:** low farm productivity and small holdings, unemployment and informal work, illiteracy, poor health, caste and gender discrimination, regional imbalance, rapid population growth, and indebtedness. **Developmental issues:** displacement by dams and mines (e.g., the **Narmada** dams in MP), regional disparities, environmental damage, and the gap between growth and human development (HDI). :: **कारण:** कम कृषि उत्पादकता, बेरोज़गारी, निरक्षरता, ख़राब स्वास्थ्य, जाति व लैंगिक भेदभाव, क्षेत्रीय असंतुलन, जनसंख्या वृद्धि, ऋणग्रस्तता। **विकास संबंधी मुद्दे:** बाँधों व खदानों से विस्थापन (जैसे मप्र में **नर्मदा** बाँध), क्षेत्रीय विषमता, पर्यावरण क्षति।
+- **Measurement and programmes** (Tendulkar, Rangarajan, NITI Aayog MPI, NFSA, MGNREGA, NRLM) are in the **Part B notes, chapter 6E**. :: **मापन व कार्यक्रम** **भाग ख नोट्स, अध्याय 6E** में।
+
+# =====================================================================
+@section D | Urbanisation: problems and remedies | शहरीकरण: समस्याएँ और उपचार
+@level 1
+- **Census definition of urban:** (a) **statutory towns** (with a municipality, corporation, cantonment board, etc.) and (b) **census towns** with population **5,000+**, at least **75% of male main workers outside agriculture** and density of at least **400 per sq km**. :: **जनगणना में नगर:** (क) **वैधानिक नगर** और (ख) **जनगणना नगर**: जनसंख्या **5,000+**, **75% पुरुष मुख्य कामगार गैर-कृषि**, घनत्व **400 प्रति वर्ग किमी**।
+- **Census 2011:** **31.2%** urban (37.7 crore), **53 million-plus cities**; Greater Mumbai the largest urban agglomeration. **MP: 27.6% urban**, with four million-plus cities in 2011: **Indore, Bhopal, Jabalpur, Gwalior**. **Indore** was India's **cleanest city** in the Swachh Survekshan seven years running (2017–2023) and was moved to a separate 'Super Swachh League' in 2024–25. :: **जनगणना 2011:** **31.2%** नगरीय, **53 दस लाखी शहर**। **मप्र: 27.6%**; चार दस लाखी: **इंदौर, भोपाल, जबलपुर, ग्वालियर**। **इंदौर** लगातार सात वर्ष (2017–2023) **सबसे स्वच्छ शहर**; 2024–25 में 'सुपर स्वच्छ लीग' में।
+@table Problem · समस्या | Remedy / scheme · उपाय / योजना
+| Slums and housing shortage (about 6.5 crore slum dwellers, 2011) :: झुग्गियाँ, आवास की कमी | **PMAY-Urban** (2015); slum upgrading :: **प्रधानमंत्री आवास (शहरी)** |
+| Water supply, sewerage, drainage, urban floods :: जल, सीवर, बाढ़ | **AMRUT** (2015) and AMRUT 2.0 (2021) :: **अमृत** |
+| Solid waste, sanitation :: कचरा, स्वच्छता | **Swachh Bharat Mission-Urban** (2 October 2014) :: **स्वच्छ भारत मिशन (शहरी)** |
+| Traffic, pollution, poor planning :: यातायात, प्रदूषण | **Smart Cities Mission** (25 June 2015; 100 cities, including **7 in MP**: Bhopal, Indore, Jabalpur, Gwalior, Ujjain, Sagar, Satna); metro rail; master plans :: **स्मार्ट सिटी मिशन** (मप्र के 7) |
+| Informal work, street vendors :: असंगठित कार्य | **PM SVANidhi** (2020) loans for street vendors; DAY-NULM :: **पीएम स्वनिधि** |
+| Weak city governments :: कमज़ोर नगर शासन | **74th Amendment** (1992): elected municipalities, 12th Schedule :: **74वाँ संशोधन** |
+| Heritage cities :: धरोहर नगर | **HRIDAY** (2015) :: **हृदय** योजना |
+@endtable
+@level 2
+- **Terms:** **over-urbanisation** (cities growing faster than jobs and services), **pseudo-urbanisation** (growth from rural poverty pushing people out, not from industry), **counter-urbanisation** (moving from cities to smaller towns), **suburbanisation**, **urban sprawl**, **primate city** (one city far larger than the rest), **urban heat island**. Earlier programme: **JNNURM** (2005). :: **शब्द:** **अति-नगरीकरण**, **छद्म-नगरीकरण**, **प्रति-नगरीकरण**, **उपनगरीकरण**, **नगरीय फैलाव**, **प्रधान नगर**, **नगरीय ऊष्मा द्वीप**। पूर्व योजना: **JNNURM** (2005)।

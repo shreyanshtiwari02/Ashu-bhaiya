@@ -2,6 +2,7 @@
 
 - **GS Paper II (Part A):** notes for syllabus points **ii, iii, iv, vi, vii** (science and tech, IT/AI/robotics/nano/bio/space/IPR, environment and EIA, new tech applications, energy), built from the previous-year PYQ set, plus a question bank and a current-affairs bank.
 - **GS Paper I (Part A), point (i):** the line "accounts of social life given by travellers who came to the subcontinent in the 11th–14th centuries", with the earlier and later travellers and the books and authors the paper asks about.
+- **GS Paper I Part A (rest) and Part B:** modern India and Indian society; the Constitution, polity and social justice, article by article.
 
 | File | What it is |
 |---|---|
@@ -13,6 +14,10 @@
 | `GS_Paper2_Current_Affairs_English.pdf` | The same current-affairs bank, English only |
 | `GS_Paper1_Travellers_Bilingual.pdf` | **Paper I: travellers' accounts and history books.** 8 chapters (big picture and master timeline; before the 11th c.; Al-Biruni and Al-Idrisi; Marco Polo, the friars and Ibn Battuta; Vijayanagara and Bahmani visitors; Mughal-era travellers and colonial surveyors; books and authors; theme-wise revision with MP links), the 8 solved traveller/book PYQs, 136 practice MCQs, one-liners and a glossary |
 | `GS_Paper1_Travellers_English.pdf` | The same Paper I notes, English only |
+| `GS_Paper1_PartA_Notes_Bilingual.pdf` | **Paper I Part A: modern India and society.** Company rule, wars and land systems; 1857 and colonial cities; Gandhi; making of the Constitution; integration and reorganisation (MP's formation); Indian society, diversity and globalisation; demography of India and MP, MP tribes; women, population, poverty and urbanisation. 97 MCQs, one-liners |
+| `GS_Paper1_PartA_Notes_English.pdf` | The same, English only |
+| `GS_Paper1_PartB_Notes_Bilingual.pdf` | **Paper I Part B: Constitution, polity and social justice.** Sources and structure, rights and duties, Union and States, judiciary, Centre–State, elections, emergency and amendments, Panchayati Raj and municipalities, bodies, pressure groups, vulnerable sections and MP schemes, poverty and hunger, and an articles master sheet. 97 MCQs, one-liners |
+| `GS_Paper1_PartB_Notes_English.pdf` | The same, English only |
 | `GS_Mains_Plan_Bilingual.pdf` | **Mains strategy and 60-day plan**: the advice of the video "MPSI mains 2 month full strategy" unit by unit, corrections to the video, what our PDFs cover and what is missing, and a day-by-day plan for both papers |
 | `GS_Mains_Plan_English.pdf` | The same plan, English only |
 | `*.html` | The same documents as web pages |
@@ -35,6 +40,7 @@ Content lives in `content/`:
 - `p1/ch1-2.txt`, `p1/ch3-4.txt`, `p1/ch5-6.txt`, `p1/ch7-8.txt`: the Paper I travellers chapters T1–T8 (same markup; `{{tq:3}}` links a Paper I PYQ and `@tq 3, 5` adds an "asked" row)
 - `p1/glossary.txt`: Paper I terms (kept separate from the Paper II glossary); `p1/meta.py`: the solved PYQs (`TQ`) and one-liners; `p1/practice.py`: the practice MCQs, written with the `Q`, `S`, `AR` helpers
 - `plan/plan.txt`: the mains strategy and 60-day plan (same markup)
+- `pa/a*.txt`, `pb/b*.txt`: Paper I Part A and Part B chapters (same markup); `pa/practice.py`, `pb/practice.py`: their MCQs, one-liners (`ONELINERS`) and answer-sheet notes (`PYQ_NOTES`)
 - `qbank/<unit>.py`: the remaining question-bank items, written with the helpers in `qbank/qhelpers.py` (`Q` = single answer, `S` = statements, `AR` = assertion–reason). Options are shuffled deterministically. The build checks that each unit has exactly 100 questions.
 
 Markup used in the unit files:
@@ -49,4 +55,4 @@ Markup used in the unit files:
 inline: **bold**  *italic*  [[glossary term]]  [[term|shown text]]  {{sec:iii-F}}  {{pyq:13}}
 ```
 
-To rebuild, run `python3 build.py` (add `--only=current`, `--only=notes`, `--only=question`, `--only=travellers` or `--only=plan` to render just one PDF pair, or `--html-only` to skip PDFs). It needs Node with Playwright and the Mukta, Poppins and Noto Sans Devanagari fonts. The build stops with an error if any link points to a glossary term, section or PYQ that doesn't exist.
+To rebuild, run `python3 build.py` (add `--only=current`, `--only=notes`, `--only=question`, `--only=travellers`, `--only=parta`, `--only=partb` or `--only=plan` to render just one PDF pair, or `--html-only` to skip PDFs). It needs Node with Playwright and the Mukta, Poppins and Noto Sans Devanagari fonts. The build stops with an error if any link points to a glossary term, section or PYQ that doesn't exist.

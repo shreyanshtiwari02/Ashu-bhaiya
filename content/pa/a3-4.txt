@@ -1,0 +1,95 @@
+@unit A3 | p1c | Mahatma Gandhi and the National Movement | महात्मा गांधी और राष्ट्रीय आंदोलन | The video: Gandhi's whole life, the movements he led, his jail terms and the people around him :: वीडियो: गांधी का पूरा जीवन, आंदोलन, जेल और सहयोगी
+
+# =====================================================================
+@section A | Early life and South Africa | प्रारंभिक जीवन और दक्षिण अफ़्रीका
+@level 1
+- **Mohandas Karamchand Gandhi**, born **2 October 1869** at **Porbandar** (Gujarat); studied law in London (1888–91). In **1893** he went to **South Africa** for a case (Dada Abdullah & Co.) and was thrown off a train at **Pietermaritzburg**. :: **मोहनदास करमचंद गांधी**, जन्म **2 अक्टूबर 1869**, **पोरबंदर**; लंदन में क़ानून की पढ़ाई। **1893** में **दक्षिण अफ़्रीका** गए; **पीटरमैरिट्ज़बर्ग** में ट्रेन से उतारे गए।
+- **In South Africa (1893–1914):** founded the **Natal Indian Congress (1894)**, the newspaper **Indian Opinion** (1903), **Phoenix Settlement (1904)** and **Tolstoy Farm (1910)**; first **satyagraha (1906)** against the registration law for Indians. He wrote **Hind Swaraj** (1909). :: **दक्षिण अफ़्रीका में (1893–1914):** **नेटाल इंडियन कांग्रेस (1894)**, **इंडियन ओपिनियन** (1903), **फ़ीनिक्स आश्रम (1904)**, **टॉल्स्टॉय फ़ार्म (1910)**; पहला **सत्याग्रह (1906)**; **हिंद स्वराज** (1909)।
+- He returned to India on **9 January 1915** (now **Pravasi Bharatiya Divas**). His political guru was **Gopal Krishna Gokhale**. He set up an ashram at Kochrab (1915), which moved to **Sabarmati (1917)**. :: **9 जनवरी 1915** को भारत लौटे (**प्रवासी भारतीय दिवस**)। राजनीतिक गुरु **गोपाल कृष्ण गोखले**। कोचरब (1915), फिर **साबरमती (1917)** आश्रम।
+
+# =====================================================================
+@section B | Movements in India | भारत में आंदोलन
+@level 1
+@table Movement · आंदोलन | Year · वर्ष | Key facts · मुख्य तथ्य
+| **Champaran** :: **चंपारण** | **1917** | First satyagraha in India; indigo farmers forced under the **tinkathia** system; invited by **Rajkumar Shukla**; Rajendra Prasad joined :: भारत में पहला सत्याग्रह; नील किसान, **तिनकठिया**; **राजकुमार शुक्ल** |
+| **Ahmedabad mill strike** :: **अहमदाबाद मिल हड़ताल** | **1918** | Gandhi's **first hunger strike**; Anasuya Sarabhai; 35% wage rise :: **पहला अनशन**; अनसूया साराभाई |
+| **Kheda** :: **खेड़ा** | **1918** | Revenue remission after crop failure; **Vallabhbhai Patel** joined :: लगान माफ़ी; **पटेल** |
+| **Rowlatt Satyagraha** :: **रॉलेट सत्याग्रह** | 1919 | Against the Rowlatt Act ('no appeal, no vakil, no daleel'); **Jallianwala Bagh, 13 April 1919** (General Dyer); Tagore returned his knighthood :: **जलियाँवाला बाग़, 13 अप्रैल 1919** |
+| **Non-Cooperation and Khilafat** :: **असहयोग व ख़िलाफ़त** | **1920–22** | Approved at Calcutta (special session) and **Nagpur (December 1920)**; boycott of schools, courts, foreign cloth; **withdrawn after Chauri Chaura (5 February 1922)** :: नागपुर (1920); **चौरी चौरा (5 फ़रवरी 1922) के बाद वापस** |
+| Belgaum Congress :: बेलगाम कांग्रेस | 1924 | The **only Congress session Gandhi presided over** :: गांधी ने **केवल इसी सत्र** की अध्यक्षता की |
+| **Civil Disobedience: Dandi March** :: **सविनय अवज्ञा: दांडी मार्च** | **12 March – 6 April 1930** | From Sabarmati to Dandi with **78 followers**, about **240 miles**, to break the **salt law**; after the Lahore Congress (1929) declared **Purna Swaraj** (26 January 1930) :: साबरमती से दांडी, **78 साथी**, ~240 मील; **नमक क़ानून** |
+| Gandhi–Irwin Pact :: गांधी–इरविन समझौता | 5 March 1931 | Gandhi attended the **Second Round Table Conference** (1931), the only one he attended :: **दूसरे गोलमेज़ सम्मेलन** में भाग |
+| **Poona Pact** :: **पूना समझौता** | **September 1932** | Gandhi's fast against separate electorates for Depressed Classes (Communal Award); agreement with **Ambedkar**: reserved seats within joint electorates :: **आंबेडकर** से समझौता; संयुक्त निर्वाचन में आरक्षित सीटें |
+| Individual Satyagraha :: व्यक्तिगत सत्याग्रह | 1940 | First satyagrahi **Vinoba Bhave**, second **Nehru** :: पहले **विनोबा**, दूसरे **नेहरू** |
+| **Quit India** :: **भारत छोड़ो** | **8 August 1942** | Resolution at Bombay (Gowalia Tank); "**Do or Die**"; Gandhi jailed at the **Aga Khan Palace, Pune**, where Kasturba (1944) and Mahadev Desai (1942) died :: "**करो या मरो**"; **आगा ख़ाँ महल** |
+@endtable
+- **Death:** shot by **Nathuram Godse** on **30 January 1948** (Martyrs' Day) at Birla House, Delhi. :: **मृत्यु:** **30 जनवरी 1948** (शहीद दिवस), **नाथूराम गोडसे**।
+@level 2
+- **Writings and papers:** *Indian Opinion*, *Young India*, *Navajivan*, *Harijan* (from 1933); books **Hind Swaraj** and his autobiography **The Story of My Experiments with Truth** (written in Gujarati). He founded the Harijan Sevak Sangh (1932) and proposed **Nai Talim (basic education)** at Wardha (1937); Sevagram ashram from 1936. :: **लेखन:** *इंडियन ओपिनियन*, *यंग इंडिया*, *नवजीवन*, *हरिजन*; **हिंद स्वराज**, **सत्य के प्रयोग** (गुजराती)। हरिजन सेवक संघ (1932); **नई तालीम** (वर्धा, 1937); सेवाग्राम (1936)।
+- **Titles:** 'Mahatma' (popularised by **Tagore**); '**Father of the Nation**' (**Subhas Chandra Bose**, radio from Singapore, 1944); Churchill's 'half-naked fakir'. :: **उपाधियाँ:** 'महात्मा' (**टैगोर**); '**राष्ट्रपिता**' (**सुभाष बोस**, 1944); चर्चिल: 'अधनंगा फ़क़ीर'।
+- **Jail terms in India:** 1922 (six-year sentence for sedition, released 1924), 1930–31 (after Dandi), 1932–33, 1942–44 (Aga Khan Palace). NCERT Theme 13 uses his letters, police reports and newspapers as sources. :: **जेल:** 1922 (छह वर्ष की सज़ा, 1924 रिहाई), 1930–31, 1932–33, 1942–44।
+
+# =====================================================================
+@section C | Madhya Pradesh in the national movement | राष्ट्रीय आंदोलन में मध्य प्रदेश
+@level 1
+@box ca | MP links · मप्र संबंध
+- **Jhanda (flag) Satyagraha, 1923**, began at **Jabalpur** and spread to Nagpur. **Tripuri Congress (1939)**, near Jabalpur: **Subhas Bose** re-elected president, defeating Gandhi's candidate **Pattabhi Sitaramayya** ("Pattabhi's defeat is my defeat"). :: **झंडा सत्याग्रह 1923** **जबलपुर** से। **त्रिपुरी कांग्रेस (1939)**: **सुभाष बोस** ने गांधी के उम्मीदवार **पट्टाभि सीतारमैया** को हराया।
+- **Jungle Satyagraha (1930)** in **Betul and Seoni** (Turia); the **Charan Paduka massacre** in **Chhatarpur (14 January 1931)**, called the 'Jallianwala of MP'. :: **जंगल सत्याग्रह (1930)** **बैतूल व सिवनी** (टुरिया); **चरण पादुका नरसंहार**, **छतरपुर (14 जनवरी 1931)**, 'मप्र का जलियाँवाला'।
+- **Chandrashekhar Azad** was born at **Bhabra** (now Chandrashekhar Azad Nagar, Alirajpur). Gandhi presided over the **Hindi Sahitya Sammelan at Indore** (1918 and 1935). :: **चंद्रशेखर आज़ाद** का जन्म **भाबरा** (अलीराजपुर)। गांधी ने **इंदौर में हिंदी साहित्य सम्मेलन** की अध्यक्षता की (1918, 1935)।
+@endbox
+
+@unit A4 | p1d | Making of the Constitution | संविधान का निर्माण | The Acts from 1773 to 1947 and the Constituent Assembly. The video stresses the GoI Acts 1919 and 1935, the Simon Commission, the Wavell Plan and the Cabinet Mission :: 1773 से 1947 तक के अधिनियम और संविधान सभा
+
+# =====================================================================
+@section A | Company and Crown Acts, 1773–1909 | कंपनी व क्राउन के अधिनियम, 1773–1909
+@level 1
+@table Act · अधिनियम | Main provisions · मुख्य उपबंध
+| **Regulating Act 1773** :: **रेगुलेटिंग एक्ट 1773** | First step to control the Company; Governor of Bengal became **Governor-General of Bengal (Warren Hastings)**; **Supreme Court at Calcutta (1774)** :: **बंगाल का गवर्नर-जनरल (वॉरेन हेस्टिंग्स)**; **कलकत्ता में सर्वोच्च न्यायालय (1774)** |
+| Pitt's India Act 1784 :: पिट्स इंडिया एक्ट 1784 | **Board of Control** for political affairs; 'dual government' of the Company and the Crown :: **नियंत्रण बोर्ड**; द्वैध शासन |
+| Charter Act 1813 :: चार्टर एक्ट 1813 | Ended the Company's trade monopoly (except tea and trade with China); **₹1 lakh a year for education** :: व्यापार एकाधिकार समाप्त; **शिक्षा हेतु ₹1 लाख** |
+| Charter Act 1833 :: चार्टर एक्ट 1833 | **Governor-General of India (William Bentinck)**; the Company became purely administrative; centralisation :: **भारत का गवर्नर-जनरल (बेंटिंक)** |
+| Charter Act 1853 :: चार्टर एक्ट 1853 | **Open competition** for civil services; separated legislative and executive work :: सिविल सेवा में **खुली प्रतियोगिता** |
+| **Government of India Act 1858** :: **भारत शासन अधिनियम 1858** | **Crown rule**; Secretary of State for India; Governor-General also **Viceroy (Canning)** :: **क्राउन का शासन**; भारत सचिव; **वायसराय (कैनिंग)** |
+| Indian Councils Act 1861 :: भारतीय परिषद अधिनियम 1861 | Indians nominated to councils; **portfolio system**; ordinances :: भारतीयों का मनोनयन; विभागीय प्रणाली |
+| Indian Councils Act 1892 :: भारतीय परिषद अधिनियम 1892 | Indirect elections (nominations on recommendation); budget discussion :: अप्रत्यक्ष चुनाव |
+| **Indian Councils Act 1909 (Morley–Minto)** :: **मॉर्ले–मिंटो सुधार 1909** | **Separate electorates for Muslims** ('father of communal electorate': Minto) :: **मुसलमानों हेतु पृथक निर्वाचन** |
+@endtable
+
+# =====================================================================
+@section B | From 1919 to independence | 1919 से स्वतंत्रता तक
+@level 1
+@table Step · चरण | Year · वर्ष | Main points · मुख्य बातें
+| **Government of India Act (Montagu–Chelmsford)** :: **भारत शासन अधिनियम (मॉन्टेग्यू–चेम्सफ़ोर्ड)** | **1919** (in force 1921) :: 1919 | **Dyarchy in the provinces** (transferred and reserved subjects); **bicameral** central legislature; direct elections; separate electorates extended to Sikhs, Indian Christians, Anglo-Indians, Europeans; a statutory commission after ten years :: **प्रांतों में द्वैध शासन**; **द्विसदनीय** केंद्रीय विधायिका |
+| **Simon Commission** :: **साइमन कमीशन** | 1927 (arrived February 1928) :: 1927 | **All-white**, so boycotted: "**Simon Go Back**"; **Lala Lajpat Rai** died after a lathi charge at Lahore :: **सभी अंग्रेज़**; "**साइमन वापस जाओ**"; **लाला लाजपत राय** |
+| Nehru Report :: नेहरू रिपोर्ट | 1928 | Indians' own draft (Motilal Nehru): dominion status, fundamental rights :: मोतीलाल नेहरू |
+| Communal Award / Poona Pact :: सांप्रदायिक पंचाट / पूना समझौता | 1932 | MacDonald's award of separate electorates to Depressed Classes; replaced by reserved seats (Poona Pact) :: पृथक निर्वाचन; पूना समझौता |
+| **Government of India Act** :: **भारत शासन अधिनियम** | **1935** | **All-India Federation** (never formed); **provincial autonomy**, dyarchy shifted to the Centre; **three lists**; **Federal Court (1937)**; Reserve Bank (1935); the longest Act (321 sections); the **largest source** of our Constitution :: **अखिल भारतीय संघ**; **प्रांतीय स्वायत्तता**; **तीन सूचियाँ**; **संघीय न्यायालय (1937)**; संविधान का **सबसे बड़ा स्रोत** |
+| August Offer :: अगस्त प्रस्ताव | 1940 | Dominion status 'as the objective'; Indians to frame a constitution after the war :: युद्ध के बाद संविधान |
+| **Cripps Mission** :: **क्रिप्स मिशन** | **1942** | Dominion status after the war, with the right of provinces to opt out; Gandhi: "a post-dated cheque" :: "**पोस्ट-डेटेड चेक**" |
+| **Wavell Plan / Simla Conference** :: **वेवेल योजना / शिमला सम्मेलन** | **June 1945** | An Executive Council of Indians except the Viceroy and C-in-C; failed over the Muslim League's claim to name all Muslim members :: शिमला सम्मेलन; मुस्लिम लीग के दावे पर विफल |
+| **Cabinet Mission** :: **कैबिनेट मिशन** | **March–June 1946** | **Pethick-Lawrence, Stafford Cripps, A.V. Alexander**; rejected Pakistan; three groups of provinces; a **Constituent Assembly** elected by provincial assemblies; **interim government (2 September 1946, Nehru)** :: **पेथिक-लॉरेंस, क्रिप्स, अलेक्ज़ेंडर**; **संविधान सभा**; **अंतरिम सरकार (2 सितंबर 1946)** |
+| Attlee's announcement :: एटली की घोषणा | 20 February 1947 | British would leave India by June 1948 :: जून 1948 तक |
+| **Mountbatten Plan** :: **माउंटबेटन योजना** | **3 June 1947** | Partition; date brought forward to 15 August 1947 :: विभाजन |
+| **Indian Independence Act** :: **भारतीय स्वतंत्रता अधिनियम** | **July 1947** (assent 18 July) :: जुलाई 1947 | Two dominions; Constituent Assemblies became sovereign :: दो अधिराज्य; संविधान सभाएँ संप्रभु |
+@endtable
+@box trap | Common trap · आम गलती
+- The two Acts to learn deeply are **1919 and 1935**, not "1990 / 1930" as the video's captions say. **Dyarchy**: in the **provinces** in 1919, at the **Centre** in 1935 (never fully applied). :: गहराई से पढ़ें **1919 व 1935** के अधिनियम। **द्वैध शासन**: 1919 में **प्रांतों** में, 1935 में **केंद्र** में।
+@endbox
+
+# =====================================================================
+@section C | The Constituent Assembly | संविधान सभा
+@level 1
+- Formed under the **Cabinet Mission Plan (1946)**; members were **indirectly elected by provincial assemblies** (and nominated by princely states). Planned strength **389** (296 British India + 93 princely states); after partition **299**. :: **कैबिनेट मिशन (1946)** के अंतर्गत; प्रांतीय विधानसभाओं द्वारा **अप्रत्यक्ष चुनाव**। प्रस्तावित **389** (296 + 93); विभाजन के बाद **299**।
+- **First meeting: 9 December 1946** (temporary president **Sachchidananda Sinha**); **Dr Rajendra Prasad** elected permanent president (11 December 1946); vice-president **H.C. Mukherjee**; constitutional adviser **B.N. Rau**. **Objectives Resolution** moved by **Nehru on 13 December 1946**, adopted 22 January 1947. :: **पहली बैठक: 9 दिसंबर 1946** (अस्थायी अध्यक्ष **सच्चिदानंद सिन्हा**); स्थायी अध्यक्ष **डॉ. राजेंद्र प्रसाद** (11 दिसंबर 1946); उपाध्यक्ष **एच.सी. मुखर्जी**; संवैधानिक सलाहकार **बी.एन. राव**। **उद्देश्य प्रस्ताव**: **नेहरू, 13 दिसंबर 1946**।
+- **Drafting Committee** (29 August 1947), chairman **Dr B.R. Ambedkar**, 7 members. The Constitution was **adopted on 26 November 1949** and came into force on **26 January 1950**; making it took **2 years, 11 months and 18 days** in 11 sessions. :: **प्रारूप समिति** (29 अगस्त 1947), अध्यक्ष **डॉ. भीमराव आंबेडकर**, 7 सदस्य। **26 नवंबर 1949** को अंगीकृत, **26 जनवरी 1950** को लागू; **2 वर्ष, 11 माह, 18 दिन**।
+@table Committee · समिति | Chairman · अध्यक्ष
+| Drafting Committee :: प्रारूप समिति | **B.R. Ambedkar** :: आंबेडकर |
+| Union Powers; Union Constitution; States (negotiating) :: संघ शक्ति; संघ संविधान; राज्य | **Jawaharlal Nehru** :: नेहरू |
+| Provincial Constitution; Advisory Committee on Fundamental Rights, Minorities and Tribal Areas :: प्रांतीय संविधान; मौलिक अधिकार व अल्पसंख्यक सलाहकार समिति | **Vallabhbhai Patel** :: पटेल |
+| Rules of Procedure; Steering Committee :: प्रक्रिया नियम; संचालन समिति | **Rajendra Prasad** :: राजेंद्र प्रसाद |
+| Fundamental Rights sub-committee :: मौलिक अधिकार उप-समिति | **J.B. Kripalani** :: कृपलानी |
+| Minorities sub-committee :: अल्पसंख्यक उप-समिति | **H.C. Mukherjee** :: एच.सी. मुखर्जी |
+@endtable
+@level 2
+- **Other facts:** the national flag was adopted on **22 July 1947**; the national anthem and song on **24 January 1950**, when Rajendra Prasad was also elected the first President. The Assembly also worked as the first Parliament (Dominion Legislature) until 1952. The **elephant** was its symbol. :: **अन्य तथ्य:** राष्ट्रीय ध्वज **22 जुलाई 1947**; राष्ट्रगान व राष्ट्रगीत **24 जनवरी 1950** (राजेंद्र प्रसाद पहले राष्ट्रपति चुने गए)। सभा 1952 तक अस्थायी संसद भी रही; प्रतीक **हाथी**।
+- **Criticism:** not directly elected, dominated by the Congress, too long, a 'lawyers' paradise', borrowed heavily (Ambedkar defended borrowing as adapting the best). :: **आलोचना:** प्रत्यक्ष निर्वाचित नहीं, कांग्रेस का प्रभुत्व, बहुत लंबा, 'वकीलों का स्वर्ग', उधार लिया हुआ।

@@ -1,0 +1,92 @@
+@unit A1 | p1a | The East India Company and Colonialism up to 1857 | ईस्ट इंडिया कंपनी और 1857 तक उपनिवेशवाद | The video: first factories and Jahangir's permission, the wars and treaties before 1857 (who, when, result, treaty) and the land systems :: वीडियो: पहली फ़ैक्टरियाँ, 1857 से पहले के युद्ध और संधियाँ, भू-राजस्व व्यवस्थाएँ
+
+# =====================================================================
+@section A | The Europeans arrive and the first factories | यूरोपीयों का आगमन और पहली फ़ैक्टरियाँ
+@level 1
+@table Company · कंपनी | Arrived / founded · आगमन / स्थापना | First factories, centres · पहली कोठियाँ, केंद्र
+| **Portuguese** :: **पुर्तगाली** | **Vasco da Gama** reached **Calicut, 1498** (welcomed by the Zamorin) :: वास्को द गामा, कालीकट 1498 | Cochin (1503); **Albuquerque took Goa from Bijapur (1510)** :: कोचीन; अल्बुकर्क ने गोवा जीता (1510) |
+| **Dutch** (VOC) :: **डच** | Company formed **1602** :: 1602 | Masulipatnam (1605), Pulicat; later Nagapattinam :: मसूलीपट्टनम (1605) |
+| **English** (East India Company) :: **अंग्रेज़** | Charter from Queen Elizabeth I, **31 December 1600** :: 31 दिसंबर 1600 | Hawkins at Jahangir's court (1608); **Surat factory with Jahangir's farman (1613)**; Roe (1615–19) won wider trading rights :: **सूरत (1613), जहाँगीर का फ़रमान** |
+| **Danish** :: **डेनिश** | 1616 | Tranquebar (1620), Serampore :: ट्रांक्यूबार, सेरामपुर |
+| **French** :: **फ़्रांसीसी** | Company formed under **Colbert (1664)** :: कोलबर्ट, 1664 | **Surat (1668)**, **Pondicherry (1673)**, Chandernagore :: सूरत (1668), पांडिचेरी (1673) |
+@endtable
+- **Order of arrival:** Portuguese → Dutch → English → Danish → French ("**P**lease **D**o **E**at **D**elicious **F**ood"). :: **आगमन क्रम:** पुर्तगाली → डच → अंग्रेज़ → डेनिश → फ़्रांसीसी।
+- **English bases:** Fort St George, **Madras** (1639–40); **Bombay** came to Charles II as dowry from Portugal (1661) and was leased to the Company (1668); **Calcutta** grew from Job Charnock's settlement (1690) and **Fort William**. Mughal emperor **Farrukhsiyar's farman (1717)**, the Company's 'Magna Carta', gave duty-free trade in Bengal. :: **अंग्रेज़ी ठिकाने:** फ़ोर्ट सेंट जॉर्ज, **मद्रास** (1639–40); **बंबई** दहेज में (1661), कंपनी को पट्टे पर (1668); **कलकत्ता** जॉब चार्नॉक (1690), **फ़ोर्ट विलियम**। **फ़र्रुख़सियर का फ़रमान (1717)**: कंपनी का 'मैग्ना कार्टा', बंगाल में शुल्क-मुक्त व्यापार।
+
+# =====================================================================
+@section B | Wars and treaties before 1857 | 1857 से पहले के युद्ध और संधियाँ
+@level 1
+@table War · युद्ध | Years · वर्ष | Between · किनके बीच | Result, treaty · परिणाम, संधि
+| 1st Carnatic :: पहला कर्नाटक | 1746–48 | English vs French (Dupleix) :: अंग्रेज़ बनाम फ़्रांसीसी (डूप्ले) | Treaty of **Aix-la-Chapelle** (1748); Battle of St Thomé (Adyar) :: एक्स-ला-शैपेल |
+| 2nd Carnatic :: दूसरा कर्नाटक | 1749–54 | Rival claimants backed by each side; **Clive's defence of Arcot (1751)** :: क्लाइव, अर्काट (1751) | Treaty of **Pondicherry** (1754); Dupleix recalled :: पांडिचेरी की संधि |
+| 3rd Carnatic :: तीसरा कर्नाटक | 1758–63 | **Battle of Wandiwash (1760)**: Eyre Coote defeated Lally :: वांडीवाश (1760) | Treaty of **Paris** (1763); French power in India ended :: पेरिस की संधि |
+| **Plassey** :: **प्लासी** | **23 June 1757** | **Robert Clive vs Siraj-ud-Daulah**, Nawab of Bengal; Mir Jafar's betrayal :: **क्लाइव बनाम सिराजुद्दौला** | Mir Jafar made Nawab; the British foothold in Bengal :: मीर जाफ़र नवाब |
+| **Buxar** :: **बक्सर** | **22 October 1764** | **Hector Munro vs Mir Qasim, Shuja-ud-Daula (Awadh) and Shah Alam II** :: **हेक्टर मुनरो बनाम मीर क़ासिम, शुजाउद्दौला, शाह आलम II** | **Treaty of Allahabad (1765)**: Company got the **Diwani** of Bengal, Bihar and Orissa; Clive's 'dual government' (1765–72) :: **इलाहाबाद की संधि (1765)**: दीवानी |
+| 1st Anglo-Mysore :: पहला आंग्ल-मैसूर | 1767–69 | Haider Ali vs English :: हैदर अली | Treaty of **Madras** (1769) :: मद्रास की संधि |
+| 2nd Anglo-Mysore :: दूसरा आंग्ल-मैसूर | 1780–84 | Haider Ali (died 1782), then Tipu :: हैदर, फिर टीपू | Treaty of **Mangalore** (1784) :: मंगलौर की संधि |
+| 3rd Anglo-Mysore :: तीसरा आंग्ल-मैसूर | 1790–92 | Tipu vs **Cornwallis** :: टीपू बनाम कॉर्नवालिस | Treaty of **Seringapatam** (1792): Tipu lost half his kingdom :: श्रीरंगपट्टनम की संधि |
+| 4th Anglo-Mysore :: चौथा आंग्ल-मैसूर | **1799** | Tipu vs **Wellesley** :: टीपू बनाम वेलेज़्ली | **Tipu killed at Seringapatam**; Wodeyars restored :: टीपू मारा गया |
+| 1st Anglo-Maratha :: पहला आंग्ल-मराठा | 1775–82 | Over Raghunath Rao (Treaty of Surat 1775) :: रघुनाथ राव | Treaty of **Salbai** (1782) :: सालबाई की संधि |
+| 2nd Anglo-Maratha :: दूसरा आंग्ल-मराठा | 1803–05 | After **Treaty of Bassein (1802)**, Peshwa Baji Rao II accepted subsidiary alliance; Wellesley :: बसीन की संधि (1802) | Scindia, Bhonsle and Holkar defeated :: सिंधिया, भोंसले, होल्कर पराजित |
+| 3rd Anglo-Maratha :: तीसरा आंग्ल-मराठा | 1817–18 | Lord **Hastings** vs Peshwa and others :: लॉर्ड हेस्टिंग्स | **Peshwaship abolished**; Baji Rao II pensioned to Bithur :: **पेशवा पद समाप्त** |
+| 1st Anglo-Sikh :: पहला आंग्ल-सिख | 1845–46 | After Ranjit Singh's death (1839) :: रणजीत सिंह के बाद | Treaty of **Lahore** (1846) :: लाहौर की संधि |
+| 2nd Anglo-Sikh :: दूसरा आंग्ल-सिख | 1848–49 | **Dalhousie** :: डलहौज़ी | **Punjab annexed (1849)** :: पंजाब का विलय |
+@endtable
+@box pyq | Asked in the paper · पेपर में पूछा गया
+- The answer-sheet photos include "**Who was the Nawab of Bengal defeated at the Battle of Plassey in 1757?**" (Q-ID 122768; options not visible). Answer: **Siraj-ud-Daulah**. :: उत्तर-पत्रक की फ़ोटो में: "1757 में प्लासी के युद्ध में पराजित बंगाल का नवाब कौन था?" उत्तर: **सिराजुद्दौला**।
+@endbox
+@level 2
+@h Policies of expansion | विस्तार की नीतियाँ
+- **Subsidiary Alliance (Wellesley, 1798):** an Indian ruler kept a British force at his own cost, accepted a British Resident and could not deal with other powers. **Hyderabad (Nizam) was the first** to accept (1798); then Mysore, Tanjore, Awadh (1801), the Peshwa (1802), the Bhonsle and Scindia. :: **सहायक संधि (वेलेज़्ली, 1798):** शासक अपने ख़र्च पर ब्रिटिश सेना रखता, रेज़िडेंट स्वीकारता। **हैदराबाद पहला** (1798); फिर मैसूर, तंजौर, अवध, पेशवा।
+- **Doctrine of Lapse (Dalhousie, 1848–56):** a dependent state whose ruler died without a natural heir passed to the Company; adoption not recognised. Annexed: **Satara (1848)**, Jaitpur, Sambalpur (1849), Baghat (1850), Udaipur (1852), **Jhansi (1853–54)**, **Nagpur (1854)**. **Awadh (1856)** was annexed on the ground of misrule, not lapse. :: **व्यपगत का सिद्धांत (डलहौज़ी):** बिना प्राकृतिक उत्तराधिकारी के राज्य कंपनी को। **सतारा (1848)**, **झाँसी**, **नागपुर (1854)**; **अवध (1856)** कुशासन के आधार पर।
+@box trick | Memory trick · याद रखने की ट्रिक
+- Governor-Generals with their big event: **Warren Hastings** (Regulating Act, 1st Maratha war) → **Cornwallis** (Permanent Settlement 1793, 3rd Mysore) → **Wellesley** (Subsidiary Alliance, Tipu killed 1799) → **Hastings** (3rd Maratha war 1818) → **Bentinck** (sati abolished 1829) → **Dalhousie** (Doctrine of Lapse, railways 1853) → **Canning** (1857). :: गवर्नर-जनरल और उनकी घटना: वॉरेन हेस्टिंग्स → कॉर्नवालिस → वेलेज़्ली → हेस्टिंग्स → बेंटिंक → डलहौज़ी → कैनिंग।
+@endbox
+
+# =====================================================================
+@section C | Land revenue systems | भू-राजस्व व्यवस्थाएँ
+@level 1
+@table System · व्यवस्था | Introduced by, year · किसने, कब | Where · कहाँ | Who paid / features · किसने चुकाया, विशेषताएँ
+| **Permanent Settlement (Zamindari)** :: **स्थायी बंदोबस्त (ज़मींदारी)** | **Lord Cornwallis, 1793** :: कॉर्नवालिस, 1793 | Bengal, Bihar, Orissa, Varanasi (about 19% of British India) :: बंगाल, बिहार, उड़ीसा, वाराणसी | **Zamindars** became owners; revenue fixed for ever; the '**sunset law**': lose the estate if revenue not paid by sunset of the due date :: **ज़मींदार** स्वामी; राजस्व सदा के लिए निश्चित; '**सूर्यास्त क़ानून**' |
+| **Ryotwari** :: **रैयतवाड़ी** | **Thomas Munro and Alexander Read**; Madras 1820 :: टॉमस मुनरो, एलेक्ज़ेंडर रीड | Madras, Bombay, Assam (about 51%) :: मद्रास, बंबई, असम | Directly with the **cultivator (ryot)**; revisable every 20–30 years; very high rates :: सीधे **किसान (रैयत)** से |
+| **Mahalwari** :: **महालवाड़ी** | **Holt Mackenzie (1822)**; revised by R.M. Bird and James Thomason (1833) :: होल्ट मैकेंज़ी | North-West Provinces, Punjab, Central India (about 30%) :: उत्तर-पश्चिम प्रांत, पंजाब, मध्य भारत | The **village community (mahal)** jointly responsible :: **ग्राम समुदाय (महाल)** सामूहिक रूप से |
+@endtable
+@level 2
+- **Results:** a new class of absentee landlords, rack-renting of peasants, frequent sale of estates (Bengal), moneylenders' power, and peasant revolts. NCERT's Theme 10 ('Colonialism and the Countryside') shows the Bengal zamindars, the Paharias and Santhals of the Rajmahal hills (described by **Francis Buchanan**) and the Deccan riots of 1875. :: **परिणाम:** अनुपस्थित ज़मींदार, किसानों का शोषण, ज़मींदारियों की नीलामी, साहूकारों की शक्ति, किसान विद्रोह। NCERT थीम 10: बंगाल के ज़मींदार, राजमहल के पहाड़िया व संथाल (बुकानन), दक्कन दंगे (1875)।
+- **Other reforms before 1857:** abolition of sati (**Bentinck, 1829**, with Raja Ram Mohan Roy); Macaulay's Minute (1835) on English education; **Wood's Despatch (1854)**, the 'Magna Carta of English education'; first railway Bombay–Thane (**16 April 1853**); Post Office Act (1854); **Hindu Widows' Remarriage Act (1856)**, backed by Ishwar Chandra Vidyasagar. :: **1857 से पूर्व सुधार:** सती प्रथा का अंत (**बेंटिंक, 1829**, राजा राममोहन राय); मैकाले का विवरण (1835); **वुड का डिस्पैच (1854)**; पहली रेल बंबई–ठाणे (16 अप्रैल 1853); **हिंदू विधवा पुनर्विवाह अधिनियम (1856)**, विद्यासागर।
+
+@unit A2 | p1b | The Revolt of 1857 and Colonial Cities | 1857 का विद्रोह और औपनिवेशिक नगर | Two syllabus lines: the revolt (with its MP centres) and colonial urbanisation and town planning (NCERT Class 12, 'Colonial Cities') :: 1857 का विद्रोह (मप्र केंद्रों सहित) और औपनिवेशिक नगरीकरण व नगर योजना
+
+# =====================================================================
+@section A | The Revolt of 1857 | 1857 का विद्रोह
+@level 1
+- **Causes:** political (Doctrine of Lapse, annexation of **Awadh, 1856**, insult to the Mughal emperor); economic (heavy land revenue, ruin of artisans); social-religious (fear of conversion, reforms seen as interference); military (low pay, the **General Service Enlistment Act 1856** to serve overseas). The immediate cause was the **Enfield rifle cartridges** said to be greased with cow and pig fat. :: **कारण:** राजनीतिक (व्यपगत सिद्धांत, **अवध का विलय 1856**); आर्थिक (भारी लगान, शिल्पियों का विनाश); सामाजिक-धार्मिक (धर्मांतरण का भय); सैनिक (कम वेतन, **सामान्य सेवा भर्ती अधिनियम 1856**)। तात्कालिक कारण: **एनफ़ील्ड राइफ़ल के कारतूस**।
+- **Start:** **Mangal Pandey** attacked officers at **Barrackpore** (29 March 1857); the revolt began at **Meerut on 10 May 1857**, and the sepoys marched to Delhi and proclaimed **Bahadur Shah Zafar** emperor. Governor-General: **Lord Canning**. :: **आरंभ:** **मंगल पांडे**, **बैरकपुर** (29 मार्च 1857); **मेरठ, 10 मई 1857**; सिपाही दिल्ली पहुँचे, **बहादुर शाह ज़फ़र** सम्राट घोषित। गवर्नर-जनरल: **कैनिंग**।
+@table Centre · केंद्र | Leader · नेता | Suppressed by · दमन
+| Delhi :: दिल्ली | Bahadur Shah Zafar; General Bakht Khan :: बहादुर शाह ज़फ़र; बख़्त ख़ान | Nicholson, Hodson (Zafar exiled to Rangoon) :: निकोल्सन, हडसन |
+| Kanpur :: कानपुर | **Nana Saheb**, Tatya Tope :: नाना साहब, तात्या टोपे | Colin Campbell :: कैंपबेल |
+| Lucknow :: लखनऊ | **Begum Hazrat Mahal** :: बेगम हज़रत महल | Colin Campbell :: कैंपबेल |
+| Jhansi :: झाँसी | **Rani Lakshmibai** :: रानी लक्ष्मीबाई | **Hugh Rose** :: ह्यू रोज़ |
+| Bihar (Jagdishpur) :: बिहार (जगदीशपुर) | **Kunwar Singh** :: कुँवर सिंह | William Taylor, Vincent Eyre :: टेलर, आयर |
+| Bareilly / Faizabad :: बरेली / फ़ैज़ाबाद | Khan Bahadur Khan / Maulvi Ahmadullah :: ख़ान बहादुर ख़ान / मौलवी अहमदुल्ला | — |
+@endtable
+@box ca | 1857 in Madhya Pradesh · मध्य प्रदेश में 1857
+- The revolt in MP began at **Neemuch (3 June 1857)**. At **Indore** Saadat Khan attacked the Residency (1 July 1857); **Mhow** rose too. At **Jabalpur** the Gond king **Shankar Shah** and his son **Raghunath Shah** were blown from cannons (**18 September 1857**). **Rani Avantibai Lodhi** of Ramgarh (Mandla–Dindori) fought and died in 1858. **Rani Lakshmibai** fell fighting at **Gwalior (18 June 1858)**; **Tatya Tope** was hanged at **Shivpuri (18 April 1859)**. Raja **Bakhtawar Singh** of **Amjhera** (Dhar) was executed; **Bhima Nayak** led the Bhils of Nimar; **Tantya Bhil** later fought the British in Nimar. :: मप्र में विद्रोह **नीमच (3 जून 1857)** से। **इंदौर**: सआदत ख़ान ने रेज़िडेंसी पर हमला (1 जुलाई 1857); **महू**। **जबलपुर**: गोंड राजा **शंकर शाह** व पुत्र **रघुनाथ शाह** तोप से उड़ाए गए (**18 सितंबर 1857**)। **रानी अवंतीबाई लोधी** (रामगढ़)। **रानी लक्ष्मीबाई** का बलिदान **ग्वालियर (18 जून 1858)**; **तात्या टोपे** को **शिवपुरी (18 अप्रैल 1859)** में फाँसी। **अमझेरा** के राजा **बख़्तावर सिंह**; **भीमा नायक**; **टंट्या भील**।
+@endbox
+@level 2
+- **Results:** the **Government of India Act 1858** ended Company rule; the Crown ruled through a **Secretary of State** and the **Viceroy** (Canning the first). **Queen Victoria's Proclamation (1 November 1858)**, read at Allahabad, promised no more annexations and religious tolerance; the army was reorganised with more Europeans. :: **परिणाम:** **भारत शासन अधिनियम 1858** से कंपनी शासन समाप्त; **भारत सचिव** व **वायसराय** (पहले कैनिंग)। **महारानी की घोषणा (1 नवंबर 1858)**, इलाहाबाद।
+- **How historians describe it:** 'Sepoy Mutiny' (British writers); '**First War of Indian Independence**' (**V.D. Savarkar**, 1909); "neither the first, nor national, nor a war of independence" (**R.C. Majumdar**). NCERT Theme 11 ('Rebels and the Raj') shows how rebel proclamations appealed to all communities. :: **इतिहासकारों के मत:** 'सिपाही विद्रोह' (अंग्रेज़); '**भारत का प्रथम स्वतंत्रता संग्राम**' (**सावरकर**, 1909); "न प्रथम, न राष्ट्रीय, न स्वतंत्रता संग्राम" (**आर.सी. मजूमदार**)।
+
+# =====================================================================
+@section B | Colonial urbanisation and town planning | औपनिवेशिक नगरीकरण और नगर योजना
+@level 1
+- **Old towns declined, new ones rose.** In the 18th–19th centuries Mughal and regional centres such as **Surat, Masulipatnam, Dhaka and Murshidabad** declined (de-urbanisation), while the three **Presidency cities**, **Madras, Bombay and Calcutta**, grew as ports, trading and administrative centres. :: **पुराने नगर घटे, नए बढ़े।** सूरत, मसूलीपट्टनम, ढाका, मुर्शिदाबाद का पतन; तीन **प्रेसिडेंसी नगर** मद्रास, बंबई, कलकत्ता बढ़े।
+- **Types of colonial settlement:** **forts and 'White Towns'** (Europeans) beside '**Black Towns**' (Indians); **cantonments** for troops (e.g., **Mhow, Sagar, Jabalpur** in MP); **hill stations** for health and summer government (**Shimla**, the summer capital from 1864; Darjeeling; **Pachmarhi**, found by Captain James Forsyth in 1857); later **railway towns**. :: **बस्तियों के प्रकार:** **क़िले व 'व्हाइट टाउन'** और '**ब्लैक टाउन**'; **छावनियाँ** (मप्र में **महू, सागर, जबलपुर**); **हिल स्टेशन** (**शिमला**, 1864 से ग्रीष्मकालीन राजधानी; दार्जिलिंग; **पचमढ़ी**, कैप्टन फ़ॉर्सिथ, 1857); रेलवे नगर।
+- **Town planning:** in **Calcutta**, Lord Wellesley's minute (1803) on improvement and the **Lottery Committee (1817)** cleared 'Black Town' areas, built roads and tanks; plague and sanitation fears drove later planning; censuses began (**1872**, the first all-India **synchronous** census in **1881**). :: **नगर योजना:** **कलकत्ता** में वेलेज़्ली का विवरण (1803) और **लॉटरी समिति (1817)**; प्लेग व स्वच्छता के भय से योजना; जनगणना (**1872**; पहली **समकालिक 1881**)।
+@table Style · शैली | Features · विशेषताएँ | Examples · उदाहरण
+| Neo-classical :: नव-शास्त्रीय | Greek and Roman columns and pediments :: यूनानी-रोमन स्तंभ | Town Hall, Bombay; Elphinstone Circle :: टाउन हॉल, बंबई |
+| Neo-Gothic :: नव-गॉथिक | Steep roofs, pointed arches, rich detail :: नुकीले मेहराब | **Victoria Terminus (now CST, 1888, F.W. Stevens)**, Bombay University, Bombay High Court :: **विक्टोरिया टर्मिनस (CST)** |
+| Indo-Saracenic :: इंडो-सारसेनिक | Indian and Islamic domes, chhatris and jalis with European planning :: भारतीय-इस्लामी गुंबद, छतरियाँ | **Gateway of India (1911, completed 1924)**, **Taj Mahal Hotel (1903, J.N. Tata)**, Madras High Court :: **गेटवे ऑफ़ इंडिया**, **ताज होटल** |
+@endtable
+@level 2
+- **New Delhi:** the shift of the capital from Calcutta to Delhi was announced at the **Delhi Durbar of 1911**; **Edwin Lutyens and Herbert Baker** designed New Delhi, which was inaugurated in **1931**. Colonial planning was segregated, with wide avenues and bungalows for the rulers. :: **नई दिल्ली:** राजधानी परिवर्तन की घोषणा **1911 के दिल्ली दरबार** में; **लुटियंस और हर्बर्ट बेकर** ने रूपांकन किया; उद्घाटन **1931**।

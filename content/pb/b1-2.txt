@@ -1,0 +1,174 @@
+@unit B1 | p1e | The Constitution: Sources, Structure, Preamble and Citizenship | संविधान: स्रोत, संरचना, प्रस्तावना और नागरिकता | Part B unit 1: historical basis, evolution, features, amendments, important provisions and basic structure. The Acts and the Constituent Assembly are in the Part A notes, chapter 4 :: भाग ख इकाई 1: ऐतिहासिक आधार, विकास, विशेषताएँ, बुनियादी संरचना
+
+# =====================================================================
+@section A | Salient features and borrowed features | प्रमुख विशेषताएँ और उधार ली गई विशेषताएँ
+@level 1
+- The Constitution was **adopted on 26 November 1949** (Constitution Day) and **came into force on 26 January 1950** (Republic Day). The original text had **395 articles in 22 parts and 8 schedules**; today it has about 470 articles in 25 parts and **12 schedules**. :: संविधान **26 नवंबर 1949** को अंगीकृत (संविधान दिवस) और **26 जनवरी 1950** को लागू हुआ। मूल पाठ: **395 अनुच्छेद, 22 भाग, 8 अनुसूचियाँ**; आज लगभग 470 अनुच्छेद, 25 भाग, **12 अनुसूचियाँ**।
+- **Salient features:** the longest written constitution; a blend of rigidity and flexibility; federal system with a unitary bias ('Union of States'); parliamentary government; independent and integrated judiciary; Fundamental Rights, Directive Principles and Fundamental Duties; universal adult franchise; single citizenship; secular state; emergency provisions; three-tier government (after the 73rd and 74th Amendments). :: **विशेषताएँ:** सबसे लंबा लिखित संविधान; कठोरता व लचीलेपन का मिश्रण; एकात्मक झुकाव वाला संघीय ढाँचा; संसदीय शासन; स्वतंत्र व एकीकृत न्यायपालिका; मौलिक अधिकार, नीति-निदेशक तत्व, मौलिक कर्तव्य; सार्वभौम वयस्क मताधिकार; एकल नागरिकता; पंथनिरपेक्षता; आपात उपबंध; त्रिस्तरीय शासन।
+@table Source · स्रोत | Features borrowed · ली गई विशेषताएँ
+| Government of India Act 1935 :: भारत शासन अधिनियम 1935 | Federal scheme, office of Governor, judiciary, Public Service Commissions, emergency provisions, administrative details (the largest single source) :: संघीय ढाँचा, राज्यपाल, न्यायपालिका, लोक सेवा आयोग, आपात उपबंध (सबसे बड़ा स्रोत) |
+| Britain :: ब्रिटेन | Parliamentary government, rule of law, legislative procedure, single citizenship, cabinet system, prerogative writs, bicameralism :: संसदीय शासन, विधि का शासन, एकल नागरिकता, मंत्रिमंडल, रिट, द्विसदनीयता |
+| USA :: अमेरिका | Fundamental Rights, independent judiciary, judicial review, impeachment of the President, removal of judges, post of Vice-President :: मौलिक अधिकार, न्यायिक पुनरावलोकन, महाभियोग, उपराष्ट्रपति |
+| Ireland :: आयरलैंड | Directive Principles, nomination to Rajya Sabha, method of electing the President :: नीति-निदेशक तत्व, राज्यसभा में मनोनयन, राष्ट्रपति चुनाव पद्धति |
+| Canada :: कनाडा | Federation with a strong Centre, residuary powers with the Centre, Governors appointed by the Centre, advisory jurisdiction of the Supreme Court :: सशक्त केंद्र, अवशिष्ट शक्तियाँ केंद्र को, राज्यपाल की नियुक्ति |
+| Australia :: ऑस्ट्रेलिया | Concurrent List, freedom of trade and commerce, joint sitting of Parliament :: समवर्ती सूची, व्यापार की स्वतंत्रता, संयुक्त बैठक |
+| Weimar Germany :: जर्मनी (वाइमर) | Suspension of Fundamental Rights during emergency :: आपातकाल में मौलिक अधिकारों का निलंबन |
+| USSR :: सोवियत संघ | Fundamental Duties, ideals of justice (social, economic, political) in the Preamble :: मौलिक कर्तव्य, प्रस्तावना में न्याय के आदर्श |
+| France :: फ़्रांस | Republic; liberty, equality and fraternity in the Preamble :: गणराज्य; स्वतंत्रता, समता, बंधुता |
+| South Africa :: दक्षिण अफ़्रीका | Procedure for amendment; election of Rajya Sabha members :: संशोधन प्रक्रिया; राज्यसभा सदस्यों का चुनाव |
+| Japan :: जापान | 'Procedure established by law' :: 'विधि द्वारा स्थापित प्रक्रिया' |
+@endtable
+@box trick | Memory trick · याद रखने की ट्रिक
+- "**I**reland gave **D**irections, **U**SA gave **R**ights, **U**SSR gave **D**uties": DPSP – Ireland, FR – USA, FD – USSR. :: "आयरलैंड = निदेशक तत्व, अमेरिका = अधिकार, सोवियत = कर्तव्य"।
+@endbox
+
+# =====================================================================
+@section B | Parts and Schedules | भाग और अनुसूचियाँ
+@level 1
+@table Part · भाग | Articles · अनुच्छेद | Subject · विषय
+| I | 1–4 | The Union and its territory :: संघ और उसका राज्यक्षेत्र |
+| II | 5–11 | Citizenship :: नागरिकता |
+| III | 12–35 | Fundamental Rights :: मौलिक अधिकार |
+| IV | 36–51 | Directive Principles of State Policy :: नीति-निदेशक तत्व |
+| IVA | 51A | Fundamental Duties :: मौलिक कर्तव्य |
+| V | 52–151 | The Union (executive, Parliament, judiciary, CAG) :: संघ |
+| VI | 152–237 | The States :: राज्य |
+| VIII | 239–242 | Union Territories :: संघ राज्यक्षेत्र |
+| IX | 243–243O | Panchayats :: पंचायतें |
+| IXA | 243P–243ZG | Municipalities :: नगरपालिकाएँ |
+| IXB | 243ZH–243ZT | Co-operative societies :: सहकारी समितियाँ |
+| X | 244–244A | Scheduled and tribal areas :: अनुसूचित व जनजातीय क्षेत्र |
+| XI | 245–263 | Relations between the Union and the States :: संघ–राज्य संबंध |
+| XII | 264–300A | Finance, property, contracts and suits :: वित्त, संपत्ति |
+| XIII | 301–307 | Trade and commerce within India :: व्यापार और वाणिज्य |
+| XIV | 308–323 | Services under the Union and States :: सेवाएँ |
+| XIVA | 323A–323B | Tribunals :: अधिकरण |
+| XV | 324–329A | Elections :: निर्वाचन |
+| XVI | 330–342A | Special provisions for certain classes :: कुछ वर्गों के लिए विशेष उपबंध |
+| XVII | 343–351 | Official language :: राजभाषा |
+| XVIII | 352–360 | Emergency provisions :: आपात उपबंध |
+| XX | 368 | Amendment of the Constitution :: संविधान संशोधन |
+| XXI | 369–392 | Temporary, transitional and special provisions :: अस्थायी व विशेष उपबंध |
+| XXII | 393–395 | Short title, commencement, Hindi text, repeals :: संक्षिप्त नाम, प्रारंभ |
+@endtable
+- Part VII (Part B states) was deleted by the 7th Amendment (1956), and Part XIX contains miscellaneous provisions (361–367). :: भाग VII (भाग ख राज्य) 7वें संशोधन (1956) से हटाया गया; भाग XIX में प्रकीर्ण उपबंध (361–367)।
+@table Schedule · अनुसूची | Contents · विषय
+| 1 | States and Union Territories :: राज्य व संघ राज्यक्षेत्र |
+| 2 | Emoluments of the President, Governors, Speaker, judges, CAG and others :: वेतन-भत्ते |
+| 3 | Forms of oaths and affirmations :: शपथ के प्रारूप |
+| 4 | Allocation of Rajya Sabha seats to States and UTs :: राज्यसभा में सीटों का आवंटन |
+| 5 | Administration of Scheduled Areas and Scheduled Tribes (e.g., MP) :: अनुसूचित क्षेत्र व जनजातियाँ (जैसे मप्र) |
+| 6 | Tribal areas of Assam, Meghalaya, Tripura and Mizoram :: असम, मेघालय, त्रिपुरा, मिज़ोरम के जनजातीय क्षेत्र |
+| 7 | Union, State and Concurrent Lists (originally 97, 66, 47 subjects; now about 98, 59, 52) :: संघ, राज्य, समवर्ती सूची |
+| 8 | 22 scheduled languages (14 originally) :: 22 अनुसूचित भाषाएँ (मूल 14) |
+| 9 | Laws protected from judicial review (1st Amendment, 1951) :: न्यायिक पुनरावलोकन से संरक्षित क़ानून (पहला संशोधन) |
+| 10 | Anti-defection law (52nd Amendment, 1985) :: दल-बदल विरोधी क़ानून (52वाँ संशोधन) |
+| 11 | 29 subjects of Panchayats (73rd Amendment, 1992) :: पंचायतों के 29 विषय |
+| 12 | 18 subjects of Municipalities (74th Amendment, 1992) :: नगरपालिकाओं के 18 विषय |
+@endtable
+@level 2
+- **Languages added to the Eighth Schedule:** Sindhi (21st Amendment, 1967); Konkani, Manipuri, Nepali (71st, 1992); Bodo, Dogri, Maithili, Santhali (92nd, 2003). :: **आठवीं अनुसूची में जोड़ी गई भाषाएँ:** सिंधी (21वाँ, 1967); कोंकणी, मणिपुरी, नेपाली (71वाँ, 1992); बोडो, डोगरी, मैथिली, संथाली (92वाँ, 2003)।
+@box trick | Memory trick · याद रखने की ट्रिक
+- Schedules **9-10-11-12** came by amendments **1-52-73-74**. Read it as "9 at 1, 10 at 52, 11 and 12 at 73 and 74". :: अनुसूची **9-10-11-12** संशोधन **1-52-73-74** से।
+@endbox
+
+# =====================================================================
+@section C | The Preamble and the basic structure | प्रस्तावना और मूल ढाँचा
+@level 1
+- The Preamble is based on Nehru's **Objectives Resolution** (13 December 1946). It declares India a **Sovereign, Socialist, Secular, Democratic Republic** and promises **Justice** (social, economic, political), **Liberty** (of thought, expression, belief, faith and worship), **Equality** (of status and opportunity) and **Fraternity** (assuring the dignity of the individual and the unity and integrity of the Nation). :: प्रस्तावना नेहरू के **उद्देश्य प्रस्ताव** (13 दिसंबर 1946) पर आधारित है। यह भारत को **संप्रभु, समाजवादी, पंथनिरपेक्ष, लोकतांत्रिक गणराज्य** घोषित करती है और **न्याय, स्वतंत्रता, समता, बंधुता** का वचन देती है।
+- 'Socialist', 'Secular' and 'Integrity' were **added by the 42nd Amendment (1976)**; the Preamble has been amended only once. The date in it is **26 November 1949**. :: 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' **42वें संशोधन (1976)** से जोड़े गए; प्रस्तावना केवल एक बार संशोधित हुई। इसमें तिथि **26 नवंबर 1949** है।
+- **Is it part of the Constitution?** *Berubari* (1960): no. *Kesavananda Bharati* (1973): **yes**, and it can be amended, but not its basic structure. *LIC of India* (1995): yes. It is **not enforceable** in courts. :: **क्या यह संविधान का भाग है?** बेरुबारी (1960): नहीं। **केशवानंद भारती (1973): हाँ**, संशोधन संभव पर मूल ढाँचा नहीं। यह न्यायालय में **प्रवर्तनीय नहीं**।
+@level 2
+- **Basic structure doctrine** (*Kesavananda Bharati*, 1973, 13-judge bench, 7:6): Parliament can amend any part under Article 368 but cannot destroy the basic structure. Elements named in later cases include supremacy of the Constitution, sovereignty, secularism, federalism, separation of powers, judicial review, rule of law, free and fair elections, the parliamentary system, and the balance between FRs and DPSP. :: **मूल ढाँचा सिद्धांत** (केशवानंद भारती, 1973, 13 न्यायाधीश, 7:6): संसद अनुच्छेद 368 से कोई भी भाग संशोधित कर सकती है, पर मूल ढाँचा नष्ट नहीं कर सकती। तत्व: संविधान की सर्वोच्चता, पंथनिरपेक्षता, संघवाद, शक्तियों का पृथक्करण, न्यायिक पुनरावलोकन, विधि का शासन, स्वतंत्र-निष्पक्ष चुनाव आदि।
+@table Case · वाद | Year · वर्ष | Held · निर्णय
+| Shankari Prasad :: शंकरी प्रसाद | 1951 | Parliament can amend Fundamental Rights :: संसद मौलिक अधिकार संशोधित कर सकती है |
+| Golaknath :: गोलकनाथ | 1967 | Parliament **cannot** amend Fundamental Rights (reversed by the 24th Amendment, 1971) :: मौलिक अधिकार संशोधित **नहीं** कर सकती |
+| Kesavananda Bharati :: केशवानंद भारती | 1973 | **Basic structure** cannot be amended :: **मूल ढाँचा** अपरिवर्तनीय |
+| Indira Gandhi v. Raj Narain :: इंदिरा गांधी बनाम राज नारायण | 1975 | Free and fair elections are part of the basic structure :: स्वतंत्र-निष्पक्ष चुनाव मूल ढाँचा |
+| Maneka Gandhi :: मेनका गांधी | 1978 | Article 21 needs a procedure that is 'just, fair and reasonable' :: अनुच्छेद 21 में उचित प्रक्रिया |
+| Minerva Mills :: मिनर्वा मिल्स | 1980 | Limited amending power and FR–DPSP balance are basic structure :: सीमित संशोधन शक्ति व संतुलन मूल ढाँचा |
+| S.R. Bommai :: एस.आर. बोम्मई | 1994 | Federalism and secularism are basic structure; limits on Article 356 :: संघवाद व पंथनिरपेक्षता; अनुच्छेद 356 पर सीमा |
+| Indra Sawhney :: इंद्रा साहनी | 1992 | 27% OBC reservation upheld; 50% ceiling; creamy layer excluded :: 27% OBC आरक्षण; 50% सीमा; क्रीमी लेयर बाहर |
+| K.S. Puttaswamy :: के.एस. पुट्टस्वामी | 2017 | Right to privacy is a Fundamental Right (Art. 21) :: निजता मौलिक अधिकार |
+@endtable
+
+# =====================================================================
+@section D | Union, territory and citizenship (Articles 1–11) | संघ, राज्यक्षेत्र और नागरिकता (अनु. 1–11)
+@level 1
+- **Article 1:** "India, that is Bharat, shall be a **Union of States**" (Ambedkar: indestructible union of destructible states). **Article 2:** admission of new states (Sikkim, 1975). **Article 3:** Parliament can form new states, alter boundaries or names, by a simple majority, on the **President's recommendation**; the state legislature's views are **not binding**. :: **अनुच्छेद 1:** "इंडिया, अर्थात भारत, **राज्यों का संघ** होगा"। **अनुच्छेद 2:** नए राज्यों का प्रवेश (सिक्किम, 1975)। **अनुच्छेद 3:** संसद **राष्ट्रपति की सिफ़ारिश** पर साधारण बहुमत से नए राज्य बना सकती है; राज्य विधानमंडल की राय **बाध्यकारी नहीं**।
+- **Citizenship:** Articles 5–8 decided who was a citizen in 1950; **Article 11** lets Parliament make laws on citizenship, which it did in the **Citizenship Act 1955**. Citizenship is acquired by **birth, descent, registration, naturalisation and incorporation of territory**, and lost by renunciation, termination or deprivation. India has **single citizenship**. :: **नागरिकता:** अनुच्छेद 5–8 ने 1950 में नागरिक तय किए; **अनुच्छेद 11** संसद को क़ानून का अधिकार देता है: **नागरिकता अधिनियम 1955**। प्राप्ति: **जन्म, वंश, पंजीकरण, देशीयकरण, क्षेत्र-समावेश**; समाप्ति: त्याग, अंत, वंचन। **एकल नागरिकता**।
+@level 2
+- **Citizenship (Amendment) Act 2019:** faster citizenship for Hindu, Sikh, Buddhist, Jain, Parsi and Christian migrants from Afghanistan, Bangladesh and Pakistan who entered India **on or before 31 December 2014**; its rules were notified in March 2024. **Overseas Citizen of India (OCI)** is not dual citizenship. :: **नागरिकता (संशोधन) अधिनियम 2019:** अफ़ग़ानिस्तान, बांग्लादेश, पाकिस्तान से **31 दिसंबर 2014 तक** आए हिंदू, सिख, बौद्ध, जैन, पारसी, ईसाई प्रवासियों को शीघ्र नागरिकता; नियम मार्च 2024 में अधिसूचित। **OCI** दोहरी नागरिकता नहीं है।
+
+@unit B2 | p1c | Fundamental Rights, Directive Principles and Fundamental Duties | मौलिक अधिकार, नीति-निदेशक तत्व और मौलिक कर्तव्य | Parts III, IV and IVA: the most-asked articles :: भाग III, IV और IVA: सबसे अधिक पूछे जाने वाले अनुच्छेद
+
+# =====================================================================
+@section A | Fundamental Rights (Articles 12–35) | मौलिक अधिकार (अनु. 12–35)
+@level 1
+- Originally **seven** Fundamental Rights; the **right to property** (Art. 31) was removed by the **44th Amendment (1978)** and is now a legal right under **Article 300A**. So there are **six** groups today. FRs are justiciable, and most limit only the State (defined in **Article 12**). **Article 13** makes laws that violate FRs void: the basis of **judicial review**. :: मूलतः **सात** मौलिक अधिकार; **संपत्ति का अधिकार** **44वें संशोधन (1978)** से हटाकर **अनुच्छेद 300A** में विधिक अधिकार बनाया गया। आज **छह** समूह। **अनुच्छेद 12** 'राज्य' की परिभाषा; **अनुच्छेद 13** मौलिक अधिकार-विरोधी क़ानून शून्य: **न्यायिक पुनरावलोकन** का आधार।
+@table Group · समूह | Articles · अनुच्छेद | Key points · मुख्य बातें
+| Right to Equality :: समता का अधिकार | 14–18 | **14** equality before law and equal protection of laws; **15** no discrimination on religion, race, caste, sex or place of birth (15(4) special provisions for SC/ST/backward classes, 15(6) EWS); **16** equality of opportunity in public employment (16(4) reservation, 16(4A) promotion, 16(6) EWS 10%); **17** abolition of untouchability; **18** abolition of titles :: **14** विधि के समक्ष समता; **15** भेदभाव निषेध; **16** लोक नियोजन में अवसर की समता; **17** अस्पृश्यता का अंत; **18** उपाधियों का अंत |
+| Right to Freedom :: स्वतंत्रता का अधिकार | 19–22 | **19** six freedoms: speech and expression, assembly, association, movement, residence, profession; **20** protection in conviction (no ex post facto law, no double jeopardy, no self-incrimination); **21** life and personal liberty; **21A** free and compulsory education for children of 6–14 (86th Amendment, 2002); **22** protection against arrest and detention :: **19** छह स्वतंत्रताएँ; **20** दोषसिद्धि से संरक्षण; **21** प्राण व दैहिक स्वतंत्रता; **21A** 6–14 वर्ष के बच्चों को शिक्षा; **22** गिरफ़्तारी से संरक्षण |
+| Right against Exploitation :: शोषण के विरुद्ध अधिकार | 23–24 | **23** ban on traffic in human beings and forced labour (begar); **24** no child below 14 in factories, mines or hazardous work :: **23** मानव दुर्व्यापार व बेगार निषेध; **24** 14 से कम आयु के बच्चों का ख़तरनाक कार्य निषेध |
+| Right to Freedom of Religion :: धर्म की स्वतंत्रता | 25–28 | **25** freedom of conscience and religion; **26** manage religious affairs; **27** no tax to promote a religion; **28** no religious instruction in wholly state-funded institutions :: **25** अंतःकरण की स्वतंत्रता; **26** धार्मिक कार्यों का प्रबंधन; **27** धर्म हेतु कर नहीं; **28** धार्मिक शिक्षा पर रोक |
+| Cultural and Educational Rights :: सांस्कृतिक व शैक्षिक अधिकार | 29–30 | **29** protection of the language, script and culture of minorities; **30** minorities' right to set up and run educational institutions :: **29** अल्पसंख्यकों की भाषा-संस्कृति; **30** शिक्षण संस्थान |
+| Right to Constitutional Remedies :: संवैधानिक उपचारों का अधिकार | 32 | Move the **Supreme Court** for enforcement of FRs through **writs**; Ambedkar called it the "**heart and soul**" of the Constitution :: **सर्वोच्च न्यायालय** में **रिट**; आंबेडकर: "संविधान का **हृदय और आत्मा**" |
+@endtable
+@level 2
+- **Only for citizens:** Articles **15, 16, 19, 29 and 30**. All others (14, 20, 21, 21A, 22–28) are available to foreigners too (except enemy aliens). :: **केवल नागरिकों के लिए:** अनुच्छेद **15, 16, 19, 29, 30**। अन्य विदेशियों को भी।
+- **Article 21 has grown through cases:** right to privacy, livelihood, shelter, clean environment, speedy trial, free legal aid, dignity, health, sleep, die with dignity (passive euthanasia, 2018). **Articles 20 and 21 cannot be suspended even in an emergency** (44th Amendment). :: **अनुच्छेद 21 का विस्तार:** निजता, आजीविका, आश्रय, स्वच्छ पर्यावरण, त्वरित सुनवाई, निःशुल्क विधिक सहायता, गरिमा, स्वास्थ्य। **अनुच्छेद 20 और 21 आपातकाल में भी निलंबित नहीं** (44वाँ संशोधन)।
+- **Articles 33–35:** Parliament may restrict FRs of the armed forces and police (33), martial law (34), Parliament alone legislates to give effect to certain FRs (35). :: **अनुच्छेद 33–35:** सशस्त्र बलों के अधिकारों पर प्रतिबंध (33), सेना विधि (34), कुछ अधिकारों हेतु क़ानून केवल संसद (35)।
+
+# =====================================================================
+@section B | The five writs | पाँच रिट
+@level 1
+- The Supreme Court issues writs under **Article 32** (only for FRs); High Courts under **Article 226** (for FRs **and** other legal rights, so their writ power is wider). :: सर्वोच्च न्यायालय **अनुच्छेद 32** (केवल मौलिक अधिकार) और उच्च न्यायालय **अनुच्छेद 226** (मौलिक **व** अन्य विधिक अधिकार) के अंतर्गत रिट जारी करते हैं; अतः उच्च न्यायालय का रिट क्षेत्र व्यापक है।
+@table Writ · रिट | Meaning · अर्थ | Used for · कब
+| Habeas Corpus :: बंदी प्रत्यक्षीकरण | 'To have the body' :: 'शरीर प्रस्तुत करो' | Release a person illegally detained; can be issued against private persons too :: अवैध निरुद्ध व्यक्ति की रिहाई; निजी व्यक्ति के विरुद्ध भी |
+| Mandamus :: परमादेश | 'We command' :: 'हम आदेश देते हैं' | Order a public official to do a legal duty; not against the President or Governors, or private persons :: लोक अधिकारी को कर्तव्य पालन का आदेश |
+| Prohibition :: प्रतिषेध | 'To forbid' :: 'मना करना' | A higher court stops a lower court or tribunal from exceeding jurisdiction (while the case is pending) :: निचली अदालत को अधिकार-सीमा लाँघने से रोकना |
+| Certiorari :: उत्प्रेषण | 'To be certified' :: 'प्रमाणित करना' | A higher court quashes an order already passed by a lower court or tribunal :: पारित आदेश को रद्द करना |
+| Quo Warranto :: अधिकार-पृच्छा | 'By what authority' :: 'किस अधिकार से' | Question a person's right to hold a public office :: लोक पद पर बने रहने के अधिकार की जाँच |
+@endtable
+@box trick | Memory trick · याद रखने की ट्रिक
+- **Prohibition = before** the order (stop); **Certiorari = after** the order (quash). Habeas Corpus is the only writ against private persons. :: **प्रतिषेध = आदेश से पहले** (रोकना); **उत्प्रेषण = आदेश के बाद** (रद्द करना)।
+@endbox
+
+# =====================================================================
+@section C | Directive Principles of State Policy (Articles 36–51) | नीति-निदेशक तत्व (अनु. 36–51)
+@level 1
+- Borrowed from **Ireland**; **not justiciable** (Article 37) but "fundamental in the governance of the country". They aim at a **welfare state**. Ambedkar called them a "novel feature". :: **आयरलैंड** से; **न्यायालय में अप्रवर्तनीय** (अनु. 37), पर शासन में मूलभूत। लक्ष्य: **कल्याणकारी राज्य**।
+@table Article · अनुच्छेद | Directive · निदेश | Type · प्रकार
+| 38 | Social order with justice; reduce inequalities of income :: न्यायपूर्ण सामाजिक व्यवस्था | Socialist :: समाजवादी |
+| 39 | Adequate livelihood; equal pay for equal work; no concentration of wealth; protect children :: आजीविका; समान कार्य हेतु समान वेतन | Socialist :: समाजवादी |
+| 39A | Equal justice and **free legal aid** (42nd Amendment) :: समान न्याय व **निःशुल्क विधिक सहायता** | Socialist :: समाजवादी |
+| 40 | Organise **village panchayats** :: **ग्राम पंचायतों** का गठन | Gandhian :: गांधीवादी |
+| 41 | Right to work, education and public assistance in old age, sickness, disability :: काम, शिक्षा, सहायता का अधिकार | Socialist :: समाजवादी |
+| 42 | Just and humane conditions of work and **maternity relief** :: काम की न्यायसंगत दशाएँ व **प्रसूति सहायता** | Socialist :: समाजवादी |
+| 43 | Living wage; promote **cottage industries** :: निर्वाह मज़दूरी; **कुटीर उद्योग** | Socialist + Gandhian :: समाजवादी + गांधीवादी |
+| 43A | Workers' participation in management (42nd) :: प्रबंधन में कामगारों की भागीदारी | Socialist :: समाजवादी |
+| 43B | Promote co-operative societies (97th, 2011) :: सहकारी समितियाँ | Gandhian :: गांधीवादी |
+| 44 | **Uniform Civil Code** :: **समान नागरिक संहिता** | Liberal :: उदार |
+| 45 | Early childhood care and education below 6 years (86th) :: 6 वर्ष से कम आयु की देखभाल व शिक्षा | Liberal :: उदार |
+| 46 | Educational and economic interests of **SCs, STs and weaker sections** :: **अनु. जाति, जनजाति, कमज़ोर वर्ग** | Gandhian :: गांधीवादी |
+| 47 | Nutrition, standard of living, public health; **prohibition** of intoxicating drinks :: पोषण, जन-स्वास्थ्य; **मद्यनिषेध** | Gandhian :: गांधीवादी |
+| 48 | Organise agriculture and animal husbandry; ban **cow slaughter** :: कृषि व पशुपालन; **गोवध निषेध** | Gandhian/liberal :: गांधीवादी |
+| 48A | Protect the **environment**, forests and wildlife (42nd) :: **पर्यावरण** संरक्षण | Liberal :: उदार |
+| 49 | Protect monuments of national importance :: राष्ट्रीय स्मारक | Liberal :: उदार |
+| 50 | Separate the **judiciary from the executive** :: **न्यायपालिका को कार्यपालिका से पृथक** करना | Liberal :: उदार |
+| 51 | Promote international peace and security :: अंतरराष्ट्रीय शांति | Liberal :: उदार |
+@endtable
+@level 2
+- **Added by the 42nd Amendment (1976):** 39(f) children's development, **39A, 43A, 48A**. **44th (1978):** 38(2) reduce inequalities. **86th (2002):** new Article 45. **97th (2011):** 43B. :: **42वें संशोधन से जोड़े गए:** 39(च), **39A, 43A, 48A**। **44वाँ:** 38(2)। **86वाँ:** नया अनु. 45। **97वाँ:** 43B।
+- **DPSP put into effect by laws:** land reforms; 73rd Amendment (Art. 40); MGNREGA (Art. 41); Maternity Benefit Act (Art. 42); Legal Services Authorities Act 1987 (Art. 39A); Wildlife Protection Act 1972 and Environment Protection Act 1986 (Art. 48A); Equal Remuneration Act 1976 (Art. 39(d)). :: **क़ानूनों से लागू:** भूमि सुधार; 73वाँ संशोधन; मनरेगा; मातृत्व लाभ अधिनियम; विधिक सेवा प्राधिकरण अधिनियम 1987; वन्यजीव व पर्यावरण अधिनियम।
+@box trap | Common trap · आम गलती
+- **Village panchayats** are in **Article 40** (a DPSP); the **constitutional status** of panchayats came through Part IX (73rd Amendment). **Free legal aid** is 39A, not 21 (though courts read it into 21 too). :: **ग्राम पंचायतें अनुच्छेद 40** (DPSP) में; **संवैधानिक दर्जा** भाग IX (73वाँ संशोधन) से। **निःशुल्क विधिक सहायता** 39A।
+@endbox
+
+# =====================================================================
+@section D | Fundamental Duties (Article 51A) | मौलिक कर्तव्य (अनु. 51A)
+@level 1
+- Added by the **42nd Amendment (1976)** on the recommendation of the **Swaran Singh Committee**; borrowed from the **USSR**. Originally **10** duties; the **11th** (parents or guardians to provide opportunities for education to children of 6–14) was added by the **86th Amendment (2002)**. They are **not justiciable** and apply only to citizens. :: **स्वर्ण सिंह समिति** की सिफ़ारिश पर **42वें संशोधन (1976)** से जोड़े गए; **सोवियत संघ** से। मूल **10**, **11वाँ** (6–14 वर्ष के बच्चों को शिक्षा का अवसर) **86वें संशोधन (2002)** से। **अप्रवर्तनीय**, केवल नागरिकों पर।
+- **The duties:** abide by the Constitution and respect the flag and anthem; cherish the ideals of the freedom struggle; uphold sovereignty, unity and integrity; defend the country; promote harmony and **renounce practices derogatory to the dignity of women**; preserve our composite culture; protect the natural environment; develop **scientific temper**; safeguard public property and abjure violence; strive towards excellence; provide education to children of 6–14. :: **कर्तव्य:** संविधान, ध्वज, राष्ट्रगान का सम्मान; स्वतंत्रता संग्राम के आदर्श; एकता-अखंडता; देश की रक्षा; सद्भाव व **स्त्रियों के सम्मान के विरुद्ध प्रथाओं का त्याग**; सामासिक संस्कृति; पर्यावरण; **वैज्ञानिक दृष्टिकोण**; सार्वजनिक संपत्ति; उत्कृष्टता; 6–14 वर्ष के बच्चों की शिक्षा।
+@level 2
+- **Enforcement:** the Verma Committee (1999) found laws that already enforce some duties (e.g., the Prevention of Insults to National Honour Act 1971). Duties are a moral obligation, but courts use them to judge the reasonableness of laws. :: वर्मा समिति (1999) ने कुछ कर्तव्यों को लागू करने वाले क़ानून गिनाए (जैसे राष्ट्रीय सम्मान अपमान निवारण अधिनियम 1971)। न्यायालय इनसे क़ानूनों की युक्तियुक्तता परखते हैं।

@@ -1,0 +1,247 @@
+@unit B5 | p1g | Local Government, Constitutional Bodies and Pressure Groups | स्थानीय शासन, संवैधानिक निकाय और दबाव समूह | Panchayati Raj and municipalities article by article (the video's example: District Planning Committee = Art. 243ZD), bodies, and pressure groups (Laxmikant's chapter) :: पंचायत व नगरपालिका अनुच्छेदवार, निकाय, दबाव समूह
+
+# =====================================================================
+@section A | Panchayati Raj (73rd Amendment, Part IX) | पंचायती राज (73वाँ संशोधन, भाग IX)
+@level 1
+@table Committee · समिति | Year · वर्ष | Recommendation · सिफ़ारिश
+| **Balwant Rai Mehta** :: बलवंत राय मेहता | 1957 | **Three-tier** system (village, block, district), 'democratic decentralisation'; first started at **Nagaur, Rajasthan, 2 October 1959** :: **त्रिस्तरीय**; पहली शुरुआत **नागौर, 2 अक्टूबर 1959** |
+| Ashok Mehta :: अशोक मेहता | 1977–78 | **Two-tier** system (Zila Parishad, Mandal Panchayat) :: **द्विस्तरीय** |
+| G.V.K. Rao :: जी.वी.के. राव | 1985 | District as the key unit; called PRIs 'grass without roots' :: ज़िला मुख्य इकाई |
+| L.M. Singhvi :: एल.एम. सिंघवी | 1986 | **Constitutional status** for panchayats; Nyaya Panchayats :: **संवैधानिक दर्जा** |
+@endtable
+- The **73rd Amendment (1992)** came into force on **24 April 1993** (National Panchayati Raj Day). It added **Part IX (Art. 243–243O)** and the **11th Schedule (29 subjects)**. :: **73वाँ संशोधन (1992)** **24 अप्रैल 1993** से लागू (राष्ट्रीय पंचायती राज दिवस); **भाग IX (243–243O)** और **11वीं अनुसूची (29 विषय)**।
+@table Article · अनुच्छेद | Provision · उपबंध
+| 243A | **Gram Sabha**: all registered voters of the village :: **ग्राम सभा**: गाँव के सभी पंजीकृत मतदाता |
+| 243B | **Three tiers**: village, intermediate, district (intermediate tier optional in states below 20 lakh population) :: **तीन स्तर** (20 लाख से कम जनसंख्या वाले राज्यों में मध्यवर्ती वैकल्पिक) |
+| 243C | Direct election of members at all levels :: सभी स्तरों पर सदस्यों का प्रत्यक्ष चुनाव |
+| 243D | **Reservation**: SC/ST in proportion to population; **at least one-third for women** (many states, MP included, give 50%) :: **आरक्षण**: SC/ST जनसंख्या अनुपात में; **महिलाओं हेतु कम से कम एक-तिहाई** (मप्र में 50%) |
+| 243E | **Five-year term**; fresh election within 6 months of dissolution :: **पाँच वर्ष**; भंग होने के 6 माह में चुनाव |
+| 243F | Disqualification; minimum age **21** :: अयोग्यता; न्यूनतम आयु **21** |
+| 243G | Powers and responsibilities (11th Schedule) :: शक्तियाँ (11वीं अनुसूची) |
+| 243H | Taxes and funds :: कर और निधियाँ |
+| 243I | **State Finance Commission** every five years :: **राज्य वित्त आयोग** हर पाँच वर्ष |
+| 243K | **State Election Commission** (appointed by the Governor, removed like a High Court judge) :: **राज्य निर्वाचन आयोग** |
+| 243M | Not applicable to Nagaland, Meghalaya, Mizoram and Sixth Schedule areas; extended to Fifth Schedule areas by **PESA 1996** :: कुछ क्षेत्रों पर लागू नहीं; **पेसा 1996** |
+@endtable
+@level 2
+@box ca | Madhya Pradesh · मध्य प्रदेश
+- MP was the **first state to hold panchayat elections under the 73rd Amendment (1994)**. Its law is the MP Panchayat Raj Avam Gram Swaraj Adhiniyam 1993 (Gram Swaraj from 2001); women get **50% reservation** in panchayats; MP notified its **PESA Rules in November 2022** (Janjatiya Gaurav Divas). :: मप्र **73वें संशोधन के अंतर्गत पंचायत चुनाव कराने वाला पहला राज्य (1994)**; मप्र पंचायत राज एवं ग्राम स्वराज अधिनियम 1993; महिलाओं को **50% आरक्षण**; **पेसा नियम नवंबर 2022**।
+@endbox
+
+# =====================================================================
+@section B | Municipalities (74th Amendment, Part IXA) | नगरपालिकाएँ (74वाँ संशोधन, भाग IXA)
+@level 1
+- The **74th Amendment (1992)**, in force from **1 June 1993**, added **Part IXA (Art. 243P–243ZG)** and the **12th Schedule (18 subjects)**, such as urban planning, water supply, slum improvement and public health. :: **74वाँ संशोधन (1992)**, **1 जून 1993** से; **भाग IXA (243P–243ZG)** और **12वीं अनुसूची (18 विषय)**।
+@table Article · अनुच्छेद | Provision · उपबंध
+| 243Q | Three types: **Nagar Panchayat** (area in transition), **Municipal Council** (smaller urban area), **Municipal Corporation** (larger urban area) :: तीन प्रकार: **नगर पंचायत**, **नगर पालिका परिषद**, **नगर निगम** |
+| 243S | **Wards Committees** in municipalities of 3 lakh or more people :: 3 लाख से अधिक जनसंख्या में **वार्ड समितियाँ** |
+| 243T | Reservation (one-third for women) :: आरक्षण (महिलाओं हेतु एक-तिहाई) |
+| 243U | Five-year term :: पाँच वर्ष |
+| 243W | Powers (12th Schedule) :: शक्तियाँ (12वीं अनुसूची) |
+| 243Y | Finance Commission also reviews municipal finances :: वित्त आयोग नगरपालिका वित्त भी देखता है |
+| 243ZA | State Election Commission conducts municipal elections :: राज्य निर्वाचन आयोग |
+| **243ZD** | **District Planning Committee**: consolidates the plans of panchayats and municipalities; at least 4/5 of members elected from among elected members of the district's panchayat and municipalities :: **ज़िला योजना समिति** |
+| **243ZE** | **Metropolitan Planning Committee**: for metropolitan areas of **10 lakh or more**; at least 2/3 of members elected :: **महानगर योजना समिति**: **10 लाख या अधिक** |
+@endtable
+@box trap | Common trap · आम गलती
+- The District Planning Committee is in the **municipalities** part (Part IXA, **243ZD**), even though it covers rural areas too. The Gram Sabha is **243A**, not 243G. :: ज़िला योजना समिति **नगरपालिका** भाग (**243ZD**) में है, भले ही वह ग्रामीण क्षेत्र भी देखती है। ग्राम सभा **243A** है।
+@endbox
+
+# =====================================================================
+@section C | Constitutional and other bodies | संवैधानिक और अन्य निकाय
+@level 1
+@table Body · निकाय | Basis · आधार | Remember · याद रखें
+| Election Commission :: निर्वाचन आयोग | **Art. 324** :: अनु. 324 | Multi-member since 1993 :: 1993 से बहु-सदस्यीय |
+| UPSC / State PSCs :: संघ/राज्य लोक सेवा आयोग | **Art. 315–323** :: अनु. 315–323 | UPSC members: 6 years or age 65; State PSC: 62. State PSC members are appointed by the Governor but removed by the President. MPPSC: Indore, 1956 :: UPSC 65 वर्ष, राज्य 62; MPPSC इंदौर |
+| Finance Commission :: वित्त आयोग | **Art. 280** :: अनु. 280 | Chairman + 4 members, every 5 years :: अध्यक्ष + 4 सदस्य |
+| Comptroller and Auditor General :: नियंत्रक-महालेखा परीक्षक | **Art. 148–151** :: अनु. 148–151 | 6 years or 65; removed like a Supreme Court judge; 'guardian of the public purse'; reports go to Parliament's PAC :: 'लोक धन का संरक्षक' |
+| Attorney General :: महान्यायवादी | **Art. 76** :: अनु. 76 | Holds office at the President's pleasure :: प्रसादपर्यंत |
+| National Commission for SCs / STs :: राष्ट्रीय अनु. जाति / जनजाति आयोग | **Art. 338 / 338A** :: अनु. 338 / 338A | Separate ST commission by the **89th Amendment (2003)** :: **89वाँ संशोधन (2003)** से पृथक |
+| National Commission for Backward Classes :: राष्ट्रीय पिछड़ा वर्ग आयोग | **Art. 338B** :: अनु. 338B | Constitutional since the 102nd Amendment (2018) :: 102वाँ संशोधन (2018) |
+| Special Officer for Linguistic Minorities :: भाषाई अल्पसंख्यक विशेष अधिकारी | **Art. 350B** :: अनु. 350B | Added by the 7th Amendment (1956) :: 7वाँ संशोधन |
+| GST Council :: GST परिषद | **Art. 279A** :: अनु. 279A | Chaired by the Union Finance Minister :: अध्यक्ष केंद्रीय वित्त मंत्री |
+@endtable
+@level 2
+@table Non-constitutional body · गैर-संवैधानिक निकाय | Created by · आधार | Remember · याद रखें
+| NITI Aayog :: नीति आयोग | Executive resolution, 1 Jan 2015 :: कार्यकारी संकल्प, 2015 | Chaired by the PM :: अध्यक्ष प्रधानमंत्री |
+| National Human Rights Commission :: राष्ट्रीय मानवाधिकार आयोग | Protection of Human Rights Act **1993** :: मानवाधिकार संरक्षण अधिनियम 1993 | Chair: a former CJI or Supreme Court judge :: अध्यक्ष: पूर्व CJI या SC न्यायाधीश |
+| Central Vigilance Commission :: केंद्रीय सतर्कता आयोग | Santhanam Committee (1964); statutory since 2003 :: संथानम समिति; 2003 से वैधानिक | — |
+| CBI :: सीबीआई | Executive resolution (1963); powers from the Delhi Special Police Establishment Act 1946 :: कार्यकारी संकल्प 1963 | Not statutory :: वैधानिक नहीं |
+| Lokpal :: लोकपाल | Lokpal and Lokayuktas Act **2013** :: अधिनियम 2013 | First Lokpal: Justice P.C. Ghose (2019) :: पहले लोकपाल न्यायमूर्ति पी.सी. घोष |
+| National Commission for Women :: राष्ट्रीय महिला आयोग | NCW Act 1990; set up **January 1992** :: 1992 | Statutory :: वैधानिक |
+| Central Information Commission :: केंद्रीय सूचना आयोग | **RTI Act 2005** :: सूचना का अधिकार अधिनियम 2005 | Statutory :: वैधानिक |
+@endtable
+- **MP bodies:** MP **Lokayukta** (Act of 1981), MP Human Rights Commission (1995), MP State Commission for Women, MP SC and ST Commissions. MP's **Public Services Guarantee Act (2010)** was the first such law in India, and MP set up the first **Happiness Department** (2016). :: **मप्र निकाय:** **लोकायुक्त** (1981), मानवाधिकार आयोग (1995), राज्य महिला आयोग, SC/ST आयोग। **लोक सेवा गारंटी अधिनियम (2010)** देश में पहला; पहला **आनंद विभाग** (2016)।
+
+# =====================================================================
+@section D | Pressure groups and associations | दबाव समूह और संघ
+@level 1
+- A **pressure group** is an organised group that tries to **influence public policy** in its own interest **without contesting elections or seeking power**. A political party wants power; a pressure group wants influence. They are also called interest groups. :: **दबाव समूह** वह संगठित समूह है जो **चुनाव लड़े या सत्ता चाहे बिना** अपने हित में **लोक नीति को प्रभावित** करता है। राजनीतिक दल सत्ता चाहता है; दबाव समूह प्रभाव।
+@table Type in India · प्रकार | Examples · उदाहरण
+| Business groups :: व्यावसायिक | FICCI (1927), ASSOCHAM (1920), CII :: फ़िक्की, एसोचैम, सीआईआई |
+| Trade unions :: श्रमिक संघ | AITUC (1920), INTUC (1947), HMS (1948), BMS (1955), CITU (1970) :: एटक, इंटक, बीएमएस, सीटू |
+| Agrarian groups :: कृषक | All India Kisan Sabha (1936), Bharatiya Kisan Union :: अखिल भारतीय किसान सभा, भारतीय किसान यूनियन |
+| Professional associations :: व्यावसायिक संगठन | Indian Medical Association, Bar Council of India :: IMA, बार काउंसिल |
+| Student organisations :: छात्र संगठन | ABVP (1949), NSUI (1971), AISF (1936), SFI :: एबीवीपी, एनएसयूआई |
+| Religious organisations :: धार्मिक | RSS (1925), Vishva Hindu Parishad (1964), Jamaat-e-Islami :: आरएसएस, वीएचपी |
+| Caste, tribal and linguistic groups :: जाति, जनजातीय, भाषाई | Caste associations, tribal and language movements :: जाति सभाएँ, जनजातीय व भाषाई आंदोलन |
+| Ideology-based and movement groups :: विचारधारा/आंदोलन | Narmada Bachao Andolan, Chipko movement, civil liberties groups :: नर्मदा बचाओ, चिपको |
+| Anomic groups :: अनियमित (एनॉमिक) | Spontaneous protests and riots without organisation :: स्वतःस्फूर्त विरोध |
+@endtable
+@level 2
+- **Formal vs informal associations:** formal ones are registered, with a constitution, office-bearers and membership (unions, chambers); informal ones are loose networks of caste, kin, region or community that still shape voting and policy. Almond and Powell classify groups as institutional, associational, non-associational and anomic. :: **औपचारिक बनाम अनौपचारिक:** औपचारिक पंजीकृत, संविधान व पदाधिकारी सहित (श्रमिक संघ, चैंबर); अनौपचारिक जाति, कुटुंब, क्षेत्र के ढीले नेटवर्क। आमंड-पॉवेल: संस्थागत, सहयोगी, गैर-सहयोगी, एनॉमिक।
+- **Methods:** lobbying ministers and officials, memoranda and petitions, demonstrations, strikes and dharnas, public interest litigation, media campaigns, and supporting candidates at elections. **Role:** they voice interests, give expert information, keep governments responsive; but they can push narrow interests, use money power or turn violent. :: **तरीक़े:** लॉबिंग, ज्ञापन, प्रदर्शन, हड़ताल, जनहित याचिका, मीडिया अभियान, चुनाव में समर्थन। **भूमिका:** हितों की अभिव्यक्ति, विशेषज्ञ सूचना; पर संकीर्ण हित, धन-बल, हिंसा भी।
+
+@unit B6 | p1h | Social Justice: Vulnerable Sections, Welfare Schemes, Poverty and Hunger | सामाजिक न्याय: कमज़ोर वर्ग, कल्याणकारी योजनाएँ, गरीबी और भूख | The video: read the laws, commissions and schemes for SCs, STs, women, children, the disabled and transgender persons, MP schemes first, and poverty and hunger in brief :: वीडियो: क़ानून, आयोग, योजनाएँ; पहले मप्र; गरीबी व भूख संक्षेप में
+
+# =====================================================================
+@section A | Scheduled Castes, Scheduled Tribes and Backward Classes | अनुसूचित जाति, जनजाति और पिछड़े वर्ग
+@level 1
+- **Constitutional safeguards:** 15(4), 16(4), 16(4A) (reservation in promotion), **17** (untouchability abolished), **46** (DPSP), **243D/243T** (local bodies), **330/332** (seats in Lok Sabha and assemblies, extended to **2030**), **335** (claims in services), **338/338A/338B** (commissions), **340** (backward classes commission), **341/342** (the President notifies SC/ST lists state-wise; Parliament can change them), **244** with the **5th and 6th Schedules**. :: **संवैधानिक संरक्षण:** 15(4), 16(4), 16(4A), **17**, **46**, **243D/243T**, **330/332** (**2030** तक), **335**, **338/338A/338B**, **340**, **341/342** (राष्ट्रपति सूची अधिसूचित करते हैं), **244** व **5वीं–6ठी अनुसूची**।
+@table Law · क़ानून | Year · वर्ष | Purpose · उद्देश्य
+| Protection of Civil Rights Act (earlier Untouchability (Offences) Act) :: नागरिक अधिकार संरक्षण अधिनियम | 1955 (renamed 1976) :: 1955 | Punishes the practice of untouchability (Art. 17) :: अस्पृश्यता पर दंड |
+| **SC/ST (Prevention of Atrocities) Act** :: **SC/ST अत्याचार निवारण अधिनियम** | **1989**; amended 2015 and 2018 :: 1989 | Special offences and special courts; the 2018 amendment (Sec. 18A) removed preliminary inquiry and anticipatory bail, upheld in 2020 :: विशेष अपराध व न्यायालय; 2018 संशोधन (धारा 18A) |
+| Bonded Labour System (Abolition) Act :: बंधुआ मज़दूरी उन्मूलन अधिनियम | 1976 | Ends bonded labour (Art. 23) :: बंधुआ मज़दूरी का अंत |
+| Panchayats (Extension to Scheduled Areas) Act, **PESA** :: पेसा | **1996** | Gram Sabha powers in Fifth Schedule areas (10 states, MP included) :: अनुसूचित क्षेत्रों में ग्राम सभा की शक्तियाँ |
+| **Forest Rights Act** :: **वन अधिकार अधिनियम** | **2006** | Individual and community forest rights for STs and other traditional forest dwellers :: वनवासियों के व्यक्तिगत व सामुदायिक अधिकार |
+| Prohibition of Employment as Manual Scavengers and their Rehabilitation Act :: हाथ से मैला ढोने का निषेध अधिनियम | 2013 | Bans manual scavenging; rehabilitation :: प्रतिबंध व पुनर्वास |
+@endtable
+@level 2
+- **Backward classes:** Kaka Kalelkar Commission (1953); **Mandal Commission (1979, report 1980)**, implemented in 1990 (27% OBC reservation), upheld in **Indra Sawhney (1992)** with a 50% ceiling and the creamy layer excluded. :: **पिछड़े वर्ग:** काका कालेलकर (1953); **मंडल आयोग (1979, रिपोर्ट 1980)**, 1990 में लागू (27%), **इंद्रा साहनी (1992)** में 50% सीमा व क्रीमी लेयर।
+- **Schemes:** post-matric scholarships; **PM-AJAY** (SC-majority villages); **Eklavya Model Residential Schools** (for ST children); **Van Dhan Yojana** (2018, TRIFED); **Stand-Up India** (2016: bank loans of ₹10 lakh–₹1 crore to SC/ST and women entrepreneurs); **PM JANMAN** (15 November 2023, for the 75 **PVTGs**); **Dharti Aaba Janjatiya Gram Utkarsh Abhiyan** (2024, tribal villages). :: **योजनाएँ:** पोस्ट-मैट्रिक छात्रवृत्ति; **PM-AJAY**; **एकलव्य मॉडल आवासीय विद्यालय**; **वन धन** (2018); **स्टैंड-अप इंडिया** (2016); **पीएम जनमन** (15 नवंबर 2023, 75 PVTG); **धरती आबा जनजातीय ग्राम उत्कर्ष अभियान** (2024)।
+
+# =====================================================================
+@section B | Women and children: laws, bodies and schemes | महिलाएँ और बच्चे: क़ानून, निकाय, योजनाएँ
+@level 1
+@table Law · क़ानून | Year · वर्ष | Key point · मुख्य बात
+| Dowry Prohibition Act :: दहेज प्रतिषेध अधिनियम | **1961** | Giving or taking dowry is an offence (the first joint sitting of Parliament passed it) :: दहेज लेना-देना अपराध |
+| PCPNDT Act :: पीसीपीएनडीटी अधिनियम | 1994 | Bans sex-selective tests :: लिंग चयन जाँच पर रोक |
+| **Protection of Women from Domestic Violence Act** :: **घरेलू हिंसा से महिला संरक्षण अधिनियम** | **2005** | Physical, emotional, sexual and economic abuse; Protection Officers; right to residence :: शारीरिक, भावनात्मक, यौन, आर्थिक हिंसा |
+| Prohibition of Child Marriage Act :: बाल विवाह प्रतिषेध अधिनियम | 2006 | Marriage age 21 for men, 18 for women :: विवाह आयु: पुरुष 21, महिला 18 |
+| **POCSO Act** :: **पॉक्सो अधिनियम** | **2012** (amended 2019) :: 2012 | Sexual offences against children under 18; special courts :: 18 से कम आयु के बच्चों के विरुद्ध यौन अपराध |
+| Sexual Harassment of Women at Workplace (POSH) Act :: कार्यस्थल पर यौन उत्पीड़न अधिनियम | 2013 | Based on the *Vishaka* guidelines (1997); Internal Committees :: विशाखा दिशानिर्देश (1997) |
+| Maternity Benefit (Amendment) Act :: मातृत्व लाभ (संशोधन) | 2017 | Paid maternity leave raised to **26 weeks** :: **26 सप्ताह** |
+| Muslim Women (Protection of Rights on Marriage) Act :: मुस्लिम महिला (विवाह अधिकार संरक्षण) | 2019 | Instant triple talaq made void and punishable :: तत्काल तीन तलाक़ शून्य व दंडनीय |
+| Juvenile Justice Act :: किशोर न्याय अधिनियम | 2015 | 16–18-year-olds accused of heinous crimes can be tried as adults :: जघन्य अपराधों में 16–18 वर्ष के किशोर वयस्क की तरह |
+@endtable
+- **Bodies:** National Commission for Women (1992), National Commission for Protection of Child Rights (2007), MP State Commission for Women. :: **निकाय:** राष्ट्रीय महिला आयोग (1992), राष्ट्रीय बाल अधिकार संरक्षण आयोग (2007), मप्र राज्य महिला आयोग।
+- **Schemes:** **Beti Bachao Beti Padhao** (22 January 2015, Panipat); **Sukanya Samriddhi** (2015); **PM Matru Vandana Yojana** (2017; ₹5,000 for the first child, ₹6,000 for a second child who is a girl); **One Stop Centres ('Sakhi')** (from April 2015, one in every district, under the Nirbhaya Fund) and the **181 Women Helpline**; **Mission Shakti** (2022, with 'Sambal' for safety and 'Samarthya' for empowerment); **Ujjwala** (1 May 2016, LPG connections); **Lakhpati Didi** and **Namo Drone Didi** (self-help-group women). :: **योजनाएँ:** **बेटी बचाओ बेटी पढ़ाओ** (22 जनवरी 2015, पानीपत); **सुकन्या समृद्धि** (2015); **प्रधानमंत्री मातृ वंदना** (2017); **वन स्टॉप सेंटर 'सखी'** (अप्रैल 2015, हर ज़िले में) व **181 हेल्पलाइन**; **मिशन शक्ति** (2022: 'संबल' व 'सामर्थ्य'); **उज्ज्वला** (1 मई 2016); **लखपति दीदी**, **नमो ड्रोन दीदी**।
+
+# =====================================================================
+@section C | Persons with disabilities, the elderly, transgender persons, minorities and workers | दिव्यांगजन, वृद्ध, ट्रांसजेंडर, अल्पसंख्यक और श्रमिक
+@level 1
+- **Disability:** the **Rights of Persons with Disabilities Act 2016** recognises **21 disabilities** (7 under the 1995 Act), with **4% reservation in government jobs** and **5% in higher education** for persons with benchmark disability (40% or more); **Accessible India Campaign** (3 December 2015); UDID card. :: **दिव्यांगता:** **दिव्यांगजन अधिकार अधिनियम 2016**: **21 दिव्यांगताएँ** (1995 में 7); **सरकारी नौकरियों में 4%**, **उच्च शिक्षा में 5%** आरक्षण; **सुगम्य भारत अभियान** (3 दिसंबर 2015); UDID कार्ड।
+- **Elderly:** Maintenance and Welfare of Parents and Senior Citizens Act **2007**; old-age pension under the National Social Assistance Programme; **Ayushman Bharat PM-JAY** (₹5 lakh health cover) extended to **everyone aged 70+** in 2024 (Ayushman Vay Vandana card). :: **वृद्ध:** माता-पिता व वरिष्ठ नागरिक भरण-पोषण अधिनियम **2007**; वृद्धावस्था पेंशन; **आयुष्मान भारत** 2024 से **70+ सभी** के लिए।
+- **Transgender persons:** the Supreme Court's **NALSA judgment (15 April 2014)** recognised the 'third gender'; the **Transgender Persons (Protection of Rights) Act 2019** bans discrimination and set up a National Council; the **SMILE** scheme (2022) gives shelter ('Garima Greh') and skills. **Karnataka** gives 1% reservation in government jobs (2021). :: **ट्रांसजेंडर:** **NALSA निर्णय (15 अप्रैल 2014)** ने 'तृतीय लिंग' माना; **ट्रांसजेंडर व्यक्ति (अधिकार संरक्षण) अधिनियम 2019**; **SMILE** योजना (2022, 'गरिमा गृह'); **कर्नाटक** में 1% आरक्षण (2021)।
+- **Minorities:** six notified under the National Commission for Minorities Act 1992: Muslims, Christians, Sikhs, Buddhists, Parsis, and **Jains (added 2014)**. Sachar Committee (2006) on the condition of Muslims. :: **अल्पसंख्यक:** छह अधिसूचित: मुस्लिम, ईसाई, सिख, बौद्ध, पारसी, **जैन (2014)**। सच्चर समिति (2006)।
+@level 2
+- **Unorganised workers:** **e-Shram** portal (2021); **PM Shram Yogi Maan-dhan** pension (2019); **PM Vishwakarma** (17 September 2023, for 18 traditional trades). The four **Labour Codes** (wages, industrial relations, social security, occupational safety) were brought into force in **November 2025**. :: **असंगठित श्रमिक:** **ई-श्रम** (2021); **पीएम श्रम योगी मानधन** (2019); **पीएम विश्वकर्मा** (17 सितंबर 2023)। चार **श्रम संहिताएँ** **नवंबर 2025** से लागू।
+
+# =====================================================================
+@section D | Madhya Pradesh's welfare schemes | मध्य प्रदेश की कल्याणकारी योजनाएँ
+@level 1
+@table Scheme · योजना | Year · वर्ष | For whom, what · किसके लिए, क्या
+| **Ladli Laxmi Yojana** :: **लाडली लक्ष्मी योजना** | **2007** | Girls: staged payments for schooling and **₹1 lakh at age 21** (if not married before 18) :: बालिकाएँ: पढ़ाई पर किस्तें, **21 वर्ष पर ₹1 लाख** |
+| **Ladli Behna Yojana** :: **लाडली बहना योजना** | **2023** (first payment 10 June 2023) :: 2023 | Women aged 21–60 from families earning under ₹2.5 lakh a year: monthly cash, started at ₹1,000, then ₹1,250, raised to ₹1,500 from November 2025 :: 21–60 वर्ष की महिलाएँ: मासिक राशि ₹1,000 → ₹1,250 → ₹1,500 (नवंबर 2025) |
+| Mukhyamantri Kanya Vivah / Nikah Yojana :: मुख्यमंत्री कन्या विवाह / निकाह योजना | 2006 | Help for the weddings of girls from poor families :: गरीब परिवारों की बेटियों के विवाह में सहायता |
+| Mukhyamantri Jan Kalyan (**Sambal**) Yojana :: मुख्यमंत्री जन कल्याण (**संबल**) योजना | 2018 | Unorganised workers: death and disability aid, maternity help, education :: असंगठित श्रमिक |
+| Mukhyamantri **Seekho Kamao** Yojana :: मुख्यमंत्री **सीखो कमाओ** योजना | 2023 | Youth aged 18–29: on-the-job training with a monthly stipend :: 18–29 वर्ष के युवा: प्रशिक्षण व स्टाइपेंड |
+| Mukhyamantri Tirth Darshan Yojana :: मुख्यमंत्री तीर्थ दर्शन योजना | 2012 | Free pilgrimage for people aged 60+ :: 60+ के लिए निःशुल्क तीर्थ यात्रा |
+| Gaon ki Beti Yojana :: गाँव की बेटी योजना | 2005 | Scholarship for village girls who pass Class 12 in the first division and join college :: प्रथम श्रेणी में 12वीं पास ग्रामीण छात्राओं को छात्रवृत्ति |
+@endtable
+@box tip | Exam tip · परीक्षा टिप
+- The video's advice: read MP schemes before national ones, and look for schemes completing **5, 10 or 25 years** around the exam (e.g., Beti Bachao Beti Padhao and One Stop Centres turned 10 in 2025; Ladli Laxmi turns 20 in 2027). :: वीडियो: पहले मप्र की योजनाएँ; परीक्षा के आसपास **5, 10, 25 वर्ष** पूरे करने वाली योजनाएँ देखें (बेटी बचाओ और वन स्टॉप सेंटर 2025 में 10 वर्ष; लाडली लक्ष्मी 2027 में 20 वर्ष)।
+@endbox
+
+# =====================================================================
+@section E | Poverty and hunger | गरीबी और भूख
+@level 1
+@table Estimate · आकलन | Year · वर्ष | Method and result · पद्धति व परिणाम
+| Dadabhai Naoroji :: दादाभाई नौरोजी | 1901 | *Poverty and Un-British Rule in India*; the first poverty line, based on a jail diet :: पहली गरीबी रेखा |
+| Alagh Task Force :: अलघ टास्क फ़ोर्स | 1979 | Calorie norm: **2,400 rural, 2,100 urban** :: कैलोरी: **ग्रामीण 2,400, शहरी 2,100** |
+| Lakdawala :: लकड़ावाला | 1993 | State-specific poverty lines :: राज्यवार रेखाएँ |
+| **Tendulkar** :: **तेंदुलकर** | 2009 | Basket including health and education; poverty **21.9% in 2011–12** (about ₹27 a day rural, ₹33 urban) :: **2011–12 में 21.9%** |
+| Rangarajan :: रंगराजन | 2014 | Poverty **29.5% in 2011–12** (₹32 rural, ₹47 urban a day); not adopted :: **29.5%**; स्वीकार नहीं |
+| **NITI Aayog Multidimensional Poverty Index** :: **नीति आयोग बहुआयामी गरीबी सूचकांक** | 2023, 2024 | **12 indicators** of health, education and living standards. **24.85% (2015–16) → 14.96% (2019–21)**, about 13.5 crore people out of poverty; a 2024 paper estimates **29.17% (2013–14) → 11.28% (2022–23)**, about 24.8 crore :: **12 संकेतक**; **24.85% → 14.96%**; 2024: **29.17% → 11.28%** |
+@endtable
+- **Hunger:** the **Global Hunger Index 2024** ranked India **105th of 127** ('serious'). **NFHS-5 (2019–21):** children under 5 who are **stunted 35.5%**, wasted 19.3%, underweight 32.1%; **anaemia** in 57% of women and 67.1% of children aged 6–59 months. :: **भूख:** **वैश्विक भूख सूचकांक 2024** में भारत **127 में 105वाँ** ('गंभीर')। **NFHS-5:** बौनापन **35.5%**, दुबलापन 19.3%, कम वज़न 32.1%; **एनीमिया**: महिलाएँ 57%, बच्चे 67.1%।
+@table Programme · कार्यक्रम | Year · वर्ष | Key point · मुख्य बात
+| **National Food Security Act** :: **राष्ट्रीय खाद्य सुरक्षा अधिनियम** | **2013** | Covers **75% rural and 50% urban** people: **5 kg grain per person a month**; Antyodaya households 35 kg; free since January 2023 under PMGKAY (extended for five years from 2024) :: **75% ग्रामीण, 50% शहरी**; **5 किग्रा प्रति व्यक्ति**; अंत्योदय 35 किग्रा; 2023 से निःशुल्क |
+| **One Nation One Ration Card** :: **वन नेशन वन राशन कार्ड** | 2019 (pilot), nationwide by 2022 :: 2019 | Ration from any fair-price shop in India: helps migrants :: देश में कहीं भी राशन |
+| Antyodaya Anna Yojana :: अंत्योदय अन्न योजना | 25 Dec 2000 | The poorest households :: सबसे गरीब परिवार |
+| ICDS / Anganwadi :: आईसीडीएस / आंगनवाड़ी | **2 Oct 1975** | Nutrition, health and pre-school for under-6s and mothers :: 6 वर्ष से कम बच्चे व माताएँ |
+| POSHAN Abhiyaan :: पोषण अभियान | 8 March 2018 | National Nutrition Mission (Jhunjhunu) :: राष्ट्रीय पोषण मिशन |
+| PM POSHAN :: पीएम पोषण | 2021 | Replaced the mid-day meal scheme (1995) :: मध्याह्न भोजन का स्थान |
+| **MGNREGA** :: **मनरेगा** | **2005** (from 2 Feb 2006) :: 2005 | **100 days** of wage work a year for rural households; a third of workers women; wages within 15 days :: **100 दिन** का रोज़गार |
+| DAY-NRLM ('Aajeevika') :: दीनदयाल अंत्योदय–NRLM | 2011 | Self-help groups of rural women :: स्वयं सहायता समूह |
+| PMAY-Gramin / Urban :: प्रधानमंत्री आवास योजना | 2015–16 | Pucca houses for the poor :: पक्के घर |
+@endtable
+@level 2
+- **Note:** in December 2025 Parliament passed a law to replace MGNREGA with a new rural jobs guarantee of 125 days (the 'VB-G RAM G' Act). Check its final name and rules before the exam, and know both. :: **ध्यान दें:** दिसंबर 2025 में संसद ने मनरेगा के स्थान पर 125 दिन की नई ग्रामीण रोज़गार गारंटी का क़ानून ('VB-G RAM G') पारित किया। परीक्षा से पहले नाम व नियम जाँच लें।
+- **MP:** NITI Aayog's MPI report (2023) found MP's poor share fell from **36.57% (2015–16) to 20.63% (2019–21)**, about **1.36 crore** people, among the largest falls in India. :: **मप्र:** नीति आयोग (2023): मप्र में बहुआयामी गरीबी **36.57% → 20.63%**, लगभग **1.36 करोड़** लोग गरीबी से बाहर।
+
+@unit B7 | p1a | Articles Master Sheet | अनुच्छेद मास्टर शीट | The video: 18–19 of 50 Part B questions were on articles. Read this sheet every day in the last month :: वीडियो: भाग ख के 50 में से 18–19 प्रश्न अनुच्छेदों पर। अंतिम माह में रोज़ पढ़ें
+
+# =====================================================================
+@section A | Articles 1–151 | अनुच्छेद 1–151
+@level 1
+@table Art. · अनु. | Subject · विषय | Art. · अनु. | Subject · विषय
+| 1 | Union of States :: राज्यों का संघ | 32 | Constitutional remedies (writs, SC) :: संवैधानिक उपचार |
+| 3 | New states, boundaries, names :: नए राज्य | 36–51 | Directive Principles :: नीति-निदेशक तत्व |
+| 5–11 | Citizenship :: नागरिकता | 39A | Free legal aid :: निःशुल्क विधिक सहायता |
+| 12 | Definition of 'State' :: 'राज्य' की परिभाषा | 40 | Village panchayats :: ग्राम पंचायत |
+| 13 | Laws inconsistent with FRs void :: मौलिक अधिकार विरोधी क़ानून शून्य | 44 | Uniform Civil Code :: समान नागरिक संहिता |
+| 14 | Equality before law :: विधि के समक्ष समता | 45 | Care and education below 6 :: 6 वर्ष से कम बच्चे |
+| 15 | No discrimination :: भेदभाव निषेध | 46 | Interests of SC/ST/weaker sections :: कमज़ोर वर्ग |
+| 16 | Equal opportunity in public jobs :: लोक नियोजन में समता | 47 | Nutrition, health, prohibition :: पोषण, मद्यनिषेध |
+| 17 | Untouchability abolished :: अस्पृश्यता अंत | 48A | Environment, forests, wildlife :: पर्यावरण |
+| 18 | Titles abolished :: उपाधियाँ अंत | 50 | Judiciary separate from executive :: न्यायपालिका पृथक |
+| 19 | Six freedoms :: छह स्वतंत्रताएँ | 51 | International peace :: अंतरराष्ट्रीय शांति |
+| 20 | Protection in conviction :: दोषसिद्धि से संरक्षण | 51A | Fundamental Duties :: मौलिक कर्तव्य |
+| 21 | Life and personal liberty :: प्राण व दैहिक स्वतंत्रता | 52 / 54 | President / election :: राष्ट्रपति / चुनाव |
+| 21A | Education 6–14 :: शिक्षा 6–14 | 61 | Impeachment of the President :: महाभियोग |
+| 22 | Arrest and detention :: गिरफ़्तारी व निरोध | 63 / 64 | Vice-President / Chairman of RS :: उपराष्ट्रपति |
+| 23 | Trafficking, forced labour :: दुर्व्यापार, बेगार | 72 | President's pardon :: क्षमादान |
+| 24 | Child labour below 14 :: बाल श्रम | 74 / 75 | Council of Ministers / PM :: मंत्रिपरिषद / प्रधानमंत्री |
+| 25 | Freedom of religion :: धर्म की स्वतंत्रता | 76 | Attorney General :: महान्यायवादी |
+| 26 | Manage religious affairs :: धार्मिक कार्य प्रबंधन | 79 / 80 / 81 | Parliament / RS / LS :: संसद / राज्यसभा / लोकसभा |
+| 27 | No tax for a religion :: धर्म हेतु कर नहीं | 93 | Speaker :: लोकसभा अध्यक्ष |
+| 28 | Religious instruction :: धार्मिक शिक्षा | 108 | Joint sitting :: संयुक्त बैठक |
+| 29 | Minorities' culture :: अल्पसंख्यक संस्कृति | 110 | Money bill :: धन विधेयक |
+| 30 | Minorities' institutions :: अल्पसंख्यक संस्थान | 112 | Annual financial statement :: बजट |
+| 31 | (Property, repealed 1978) :: (संपत्ति, निरसित) | 123 | Ordinance (President) :: अध्यादेश |
+| 124 | Supreme Court :: सर्वोच्च न्यायालय | 143 | Advisory jurisdiction :: परामर्शी क्षेत्राधिकार |
+| 129 | Court of record :: अभिलेख न्यायालय | 148 | CAG :: नियंत्रक-महालेखा परीक्षक |
+@endtable
+
+# =====================================================================
+@section B | Articles 153–395 | अनुच्छेद 153–395
+@level 1
+@table Art. · अनु. | Subject · विषय | Art. · अनु. | Subject · विषय
+| 153 | Governor :: राज्यपाल | 280 | Finance Commission :: वित्त आयोग |
+| 161 | Governor's pardon :: राज्यपाल का क्षमादान | 300A | Right to property (legal right) :: संपत्ति का अधिकार |
+| 163 / 164 | State ministers / CM :: राज्य मंत्रिपरिषद / मुख्यमंत्री | 312 | All-India Services :: अखिल भारतीय सेवाएँ |
+| 165 | Advocate General :: महाधिवक्ता | 315 | Public Service Commissions :: लोक सेवा आयोग |
+| 169 | Create/abolish Legislative Council :: विधान परिषद | 324 | Election Commission :: निर्वाचन आयोग |
+| 200 / 201 | Governor's assent / reserve bill :: अनुमति / आरक्षण | 326 | Adult suffrage (18) :: वयस्क मताधिकार |
+| 213 | Ordinance (Governor) :: अध्यादेश (राज्यपाल) | 330 / 332 | SC/ST seats in LS / assemblies :: SC/ST सीटें |
+| 214 | High Courts :: उच्च न्यायालय | 330A / 332A | Women's seats (106th) :: महिला सीटें |
+| 226 | Writs by High Courts :: उच्च न्यायालय की रिट | 338 / 338A / 338B | Commissions for SC / ST / BC :: आयोग |
+| 239AA | Delhi :: दिल्ली | 340 | Backward classes commission :: पिछड़ा वर्ग आयोग |
+| 243A | Gram Sabha :: ग्राम सभा | 341 / 342 | SC / ST lists :: SC / ST सूची |
+| 243D | Panchayat reservation :: पंचायत आरक्षण | 343 | Hindi in Devanagari, official language :: राजभाषा हिंदी |
+| 243I | State Finance Commission :: राज्य वित्त आयोग | 350A | Primary education in mother tongue :: मातृभाषा में प्राथमिक शिक्षा |
+| 243K | State Election Commission :: राज्य निर्वाचन आयोग | 350B | Officer for linguistic minorities :: भाषाई अल्पसंख्यक अधिकारी |
+| 243Q | Types of municipalities :: नगरपालिकाओं के प्रकार | 351 | Development of Hindi :: हिंदी का विकास |
+| 243ZD | District Planning Committee :: ज़िला योजना समिति | 352 | National emergency :: राष्ट्रीय आपात |
+| 243ZE | Metropolitan Planning Committee :: महानगर योजना समिति | 356 | President's Rule :: राष्ट्रपति शासन |
+| 243ZH–ZT | Co-operative societies :: सहकारी समितियाँ | 360 | Financial emergency :: वित्तीय आपात |
+| 244 | Scheduled and tribal areas :: अनुसूचित क्षेत्र | 368 | Amendment :: संशोधन |
+| 246 | Seventh Schedule lists :: सातवीं अनुसूची | 370 | J&K (made inoperative in 2019) :: जम्मू-कश्मीर |
+| 249 | Rajya Sabha resolution on State List :: राज्यसभा प्रस्ताव | 371 | Special provisions for some states :: कुछ राज्यों हेतु विशेष उपबंध |
+| 262 / 263 | Water disputes / Inter-State Council :: जल विवाद / अंतरराज्यीय परिषद | 279A | GST Council :: GST परिषद |
+| 266 / 267 | Consolidated / Contingency Fund :: संचित / आकस्मिकता निधि | 395 | Repeals (1935 and 1947 Acts) :: निरसन |
+@endtable
+@box trick | Memory trick · याद रखने की ट्रिक
+- Pairs that move together: **72/161** (pardon), **74/163** (ministers advise), **76/165** (law officer), **123/213** (ordinance), **32/226** (writs), **330/332** (SC/ST seats), **352/356/360** (emergencies), **243ZD/243ZE** (district / metropolitan planning). :: साथ चलने वाले जोड़े: **72/161**, **74/163**, **76/165**, **123/213**, **32/226**, **330/332**, **352/356/360**, **243ZD/243ZE**।
+@endbox

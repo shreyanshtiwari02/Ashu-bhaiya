@@ -1,0 +1,137 @@
+@unit B3 | p1d | The Union and the States: Executive and Legislature | संघ और राज्य: कार्यपालिका और विधायिका | President, Vice-President, Prime Minister, Parliament, Governor, Chief Minister and the state legislature, with article numbers :: राष्ट्रपति, उपराष्ट्रपति, प्रधानमंत्री, संसद, राज्यपाल, मुख्यमंत्री, विधानमंडल, अनुच्छेद सहित
+
+# =====================================================================
+@section A | The President and the Vice-President | राष्ट्रपति और उपराष्ट्रपति
+@level 1
+@table Point · बिंदु | President (Art. 52–62) · राष्ट्रपति | Vice-President (Art. 63–71) · उपराष्ट्रपति
+| Election :: निर्वाचन | **Art. 54**: elected MPs of both Houses + elected MLAs of all States and of Delhi and Puducherry (70th Amendment); proportional representation by single transferable vote, secret ballot (**Art. 55**) :: निर्वाचित सांसद + राज्यों, दिल्ली व पुडुचेरी के निर्वाचित विधायक | **Art. 66**: all members (elected and nominated) of both Houses; **no MLAs** :: दोनों सदनों के सभी सदस्य; **विधायक नहीं** |
+| Qualification :: योग्यता | Citizen, **35 years**, qualified for Lok Sabha (**Art. 58**) :: नागरिक, **35 वर्ष**, लोकसभा हेतु योग्य | Citizen, **35 years**, qualified for Rajya Sabha :: नागरिक, 35 वर्ष, राज्यसभा हेतु योग्य |
+| Term :: कार्यकाल | 5 years (**Art. 56**); resigns to the Vice-President; can be re-elected (**Art. 57**) :: 5 वर्ष; त्यागपत्र उपराष्ट्रपति को | 5 years (**Art. 67**); resigns to the President :: 5 वर्ष; त्यागपत्र राष्ट्रपति को |
+| Oath :: शपथ | Chief Justice of India (**Art. 60**) :: मुख्य न्यायाधीश | President :: राष्ट्रपति |
+| Removal :: हटाना | **Impeachment (Art. 61)** for "violation of the Constitution": either House, 14 days' notice signed by 1/4 of its members, passed by **2/3 of the total membership of each House** :: **महाभियोग**: दोनों सदनों की कुल सदस्यता के 2/3 से | Rajya Sabha resolution by an effective majority, agreed to by Lok Sabha; no impeachment :: राज्यसभा प्रस्ताव + लोकसभा सहमति; महाभियोग नहीं |
+| Other :: अन्य | Vacancy filled within **6 months** (Art. 62) :: रिक्ति 6 माह में | **Ex officio Chairman of Rajya Sabha** (**Art. 64**) :: **राज्यसभा के पदेन सभापति** |
+@endtable
+- **Powers of the President:** executive (appoints PM, ministers, Governors, judges, CAG, Election Commissioners, AG); legislative (summons and prorogues Parliament, dissolves Lok Sabha (**Art. 85**), addresses it (**Art. 87**), nominates 12 to Rajya Sabha, assents to bills (**Art. 111**), issues **ordinances (Art. 123)**); financial (money bills need his recommendation; Contingency Fund); judicial (**pardoning, Art. 72**); emergency (**Art. 352, 356, 360**). :: **राष्ट्रपति की शक्तियाँ:** कार्यकारी (नियुक्तियाँ); विधायी (सत्र आहूत, लोकसभा भंग (अनु. 85), अभिभाषण (87), 12 मनोनयन, विधेयकों पर अनुमति (111), **अध्यादेश (123)**); वित्तीय; न्यायिक (**क्षमादान, अनु. 72**); आपात (352, 356, 360)।
+@level 2
+- **Article 72 (pardon):** pardon, commutation, remission, respite, reprieve; covers **death sentences and court-martial**. The Governor's power (**Art. 161**) does not cover death sentences (only suspend, remit or commute) or court-martial. :: **अनु. 72 (क्षमादान):** क्षमा, लघुकरण, परिहार, विराम, प्रविलंबन; **मृत्युदंड व सैन्य न्यायालय** भी। राज्यपाल (**अनु. 161**) मृत्युदंड क्षमा नहीं कर सकता।
+- **Vetoes on bills:** absolute, suspensive (returns once for reconsideration; must sign if passed again) and **pocket veto** (no time limit; used by Zail Singh in 1986 on the Postal Bill). A money bill cannot be returned; a constitutional amendment bill must be signed (24th Amendment). :: **वीटो:** आत्यंतिक, निलंबनकारी, **जेबी वीटो** (ज्ञानी ज़ैल सिंह, 1986, डाक विधेयक)। धन विधेयक लौटाया नहीं जा सकता; संविधान संशोधन विधेयक पर हस्ताक्षर अनिवार्य (24वाँ संशोधन)।
+- **Ordinances (Art. 123):** only when Parliament is not in session; must be approved within **6 weeks** of Parliament reassembling; can be withdrawn any time. *Cooper case* (1970) and *D.C. Wadhwa* (1987): open to judicial review; repeated re-promulgation is a fraud on the Constitution. :: **अध्यादेश (अनु. 123):** संसद सत्र न होने पर; पुनः समवेत होने के **6 सप्ताह** में अनुमोदन। बार-बार पुनः जारी करना संविधान के साथ छल (डी.सी. वाधवा, 1987)।
+@box ca | Office-holders (December 2026) · पदाधिकारी (दिसंबर 2026)
+- President **Droupadi Murmu** (15th, since July 2022); Vice-President **C.P. Radhakrishnan** (elected September 2025 after Jagdeep Dhankhar resigned); PM Narendra Modi; Lok Sabha Speaker Om Birla; Chief Justice of India **Surya Kant** (53rd, since November 2025); Chief Election Commissioner Gyanesh Kumar. MP: Governor Mangubhai Patel, Chief Minister Dr Mohan Yadav (since December 2023). Check for changes before the exam. :: राष्ट्रपति **द्रौपदी मुर्मू**; उपराष्ट्रपति **सी.पी. राधाकृष्णन** (सितंबर 2025); प्रधानमंत्री नरेंद्र मोदी; लोकसभा अध्यक्ष ओम बिरला; मुख्य न्यायाधीश **सूर्यकांत** (नवंबर 2025 से); मुख्य चुनाव आयुक्त ज्ञानेश कुमार। मप्र: राज्यपाल मंगुभाई पटेल, मुख्यमंत्री डॉ. मोहन यादव। परीक्षा से पहले जाँच लें।
+@endbox
+
+# =====================================================================
+@section B | The Prime Minister, Council of Ministers and Attorney General | प्रधानमंत्री, मंत्रिपरिषद और महान्यायवादी
+@level 1
+- **Art. 74:** a Council of Ministers headed by the PM aids and advises the President, and the advice is **binding** (42nd Amendment); the President can ask for reconsideration once (44th Amendment). **Art. 75:** the President appoints the PM, and others on the PM's advice; ministers hold office during the President's pleasure; the Council is **collectively responsible to the Lok Sabha**; a non-member can be a minister for **6 months**. :: **अनु. 74:** प्रधानमंत्री के नेतृत्व में मंत्रिपरिषद राष्ट्रपति को सलाह देती है, जो **बाध्यकारी** है (42वाँ); राष्ट्रपति एक बार पुनर्विचार हेतु लौटा सकता है (44वाँ)। **अनु. 75:** मंत्रिपरिषद **लोकसभा के प्रति सामूहिक रूप से उत्तरदायी**; गैर-सदस्य **6 माह** तक मंत्री।
+- **91st Amendment (2003):** the Council of Ministers, PM included, cannot exceed **15% of the Lok Sabha's strength** (in a state, 15% of the assembly, minimum 12). **Art. 78:** the PM must keep the President informed. :: **91वाँ संशोधन (2003):** मंत्रिपरिषद **लोकसभा की सदस्य संख्या के 15%** से अधिक नहीं (राज्य में 15%, न्यूनतम 12)। **अनु. 78:** प्रधानमंत्री के राष्ट्रपति के प्रति कर्तव्य।
+- **Attorney General (Art. 76):** the highest law officer, qualified to be a Supreme Court judge, holds office at the President's pleasure; may speak in Parliament but **cannot vote** (Art. 88). The state equivalent is the **Advocate General (Art. 165)**. :: **महान्यायवादी (अनु. 76):** सर्वोच्च विधि अधिकारी; संसद में बोल सकता है पर **मत नहीं दे सकता** (अनु. 88)। राज्य में **महाधिवक्ता (अनु. 165)**।
+
+# =====================================================================
+@section C | Parliament | संसद
+@level 1
+- **Art. 79:** Parliament = **President + Rajya Sabha + Lok Sabha**. :: **अनु. 79:** संसद = **राष्ट्रपति + राज्यसभा + लोकसभा**।
+@table Point · बिंदु | Lok Sabha (Art. 81) · लोकसभा | Rajya Sabha (Art. 80) · राज्यसभा
+| Strength :: सदस्य संख्या | Up to 550 elected (530 states + 20 UTs); now **543**. The two Anglo-Indian nominations ended with the 104th Amendment (2019) :: अधिकतम 550; अभी **543** | Up to **250** (238 elected + **12 nominated** for literature, science, art, social service); now 245 :: अधिकतम **250**; **12 मनोनीत** |
+| Election :: चुनाव | Direct, first-past-the-post :: प्रत्यक्ष | Indirect: elected MLAs, single transferable vote :: अप्रत्यक्ष: विधायक |
+| Term :: अवधि | **5 years**; can be dissolved (**Art. 83**) :: 5 वर्ष; भंग हो सकती है | **Permanent**; 1/3 retire every 2 years; member's term **6 years** :: **स्थायी**; हर 2 वर्ष में 1/3 सेवानिवृत्त |
+| Minimum age :: न्यूनतम आयु | **25** years :: 25 वर्ष | **30** years :: 30 वर्ष |
+| Presiding officer :: पीठासीन | Speaker (**Art. 93**), elected by members :: अध्यक्ष | Vice-President as Chairman (**Art. 64**); Deputy Chairman (**Art. 89**) :: उपराष्ट्रपति सभापति |
+| MP's seats :: मप्र की सीटें | **29** :: **29** | **11** :: **11** |
+@endtable
+@h Bills and money | विधेयक और धन
+- **Money bill (Art. 110):** only in the Lok Sabha, on the President's recommendation; the **Speaker certifies** it; the Rajya Sabha can only recommend changes within **14 days**. **Art. 109:** special procedure. :: **धन विधेयक (अनु. 110):** केवल लोकसभा में; **अध्यक्ष प्रमाणित** करता है; राज्यसभा **14 दिन** में केवल सिफ़ारिश।
+- **Joint sitting (Art. 108):** called by the President to resolve a deadlock on an ordinary bill; presided over by the **Speaker**; **not** for money bills or constitutional amendments. Held only **three times**: Dowry Prohibition Bill (1961), Banking Service Commission (Repeal) Bill (1978), Prevention of Terrorism Bill (2002). :: **संयुक्त बैठक (अनु. 108):** साधारण विधेयक पर गतिरोध; अध्यक्षता **लोकसभा अध्यक्ष**; धन व संशोधन विधेयक हेतु **नहीं**। केवल **तीन बार**: दहेज प्रतिषेध (1961), बैंकिंग सेवा आयोग निरसन (1978), पोटा (2002)।
+- **Budget = 'annual financial statement' (Art. 112)**; appropriation bill (Art. 114); vote on account (Art. 116); **Consolidated Fund (Art. 266)**; **Contingency Fund (Art. 267)**, at the President's disposal. :: **बजट = 'वार्षिक वित्तीय विवरण' (अनु. 112)**; विनियोग (114); लेखानुदान (116); **संचित निधि (266)**; **आकस्मिकता निधि (267)**।
+@level 2
+- **Sessions:** the gap between two sessions cannot exceed **6 months** (Art. 85); quorum is **1/10** of members. **Question Hour** is the first hour; **Zero Hour** (an Indian innovation, 1962) follows it. :: **सत्र:** दो सत्रों में अंतर **6 माह** से अधिक नहीं; गणपूर्ति **1/10**। **प्रश्नकाल** पहला घंटा; **शून्यकाल** (भारतीय नवाचार, 1962)।
+- **Committees:** **Public Accounts Committee** (22 members: 15 Lok Sabha + 7 Rajya Sabha; chaired by the opposition since 1967; examines the CAG's reports); **Estimates Committee** (30, all from the Lok Sabha; the largest); Committee on Public Undertakings (22). :: **समितियाँ:** **लोक लेखा समिति** (22; 1967 से विपक्ष का अध्यक्ष; CAG रिपोर्ट); **प्राक्कलन समिति** (30, सभी लोकसभा से; सबसे बड़ी); सार्वजनिक उपक्रम समिति (22)।
+- **Anti-defection (10th Schedule, 52nd Amendment 1985):** a member is disqualified for giving up party membership or defying the whip; the presiding officer decides (reviewable, *Kihoto Hollohan* 1992); a merger needs **2/3** of the legislators (the 'split' exception was removed by the 91st Amendment). :: **दल-बदल विरोधी (10वीं अनुसूची, 52वाँ संशोधन 1985):** दल छोड़ने या व्हिप तोड़ने पर अयोग्यता; निर्णय पीठासीन अधिकारी का (किहोतो होलोहन, 1992); विलय हेतु **2/3**; 'विभाजन' अपवाद 91वें संशोधन से हटा।
+- **106th Amendment (2023), 'Nari Shakti Vandan Adhiniyam':** **one-third of seats** in the Lok Sabha, state assemblies and the Delhi assembly reserved for women (new **Articles 330A, 332A**), within SC/ST seats too; it takes effect after the **delimitation that follows the next census**, for 15 years. :: **106वाँ संशोधन (2023), 'नारी शक्ति वंदन अधिनियम':** लोकसभा, विधानसभाओं व दिल्ली विधानसभा में महिलाओं हेतु **एक-तिहाई सीटें** (अनु. **330A, 332A**); **अगली जनगणना के बाद परिसीमन** से लागू, 15 वर्ष।
+
+# =====================================================================
+@section D | The State executive and legislature | राज्य कार्यपालिका और विधायिका
+@level 1
+- **Governor:** **Art. 153** (one Governor can serve two or more states, 7th Amendment); appointed by the President (**Art. 155**), holds office during the President's pleasure (**Art. 156**); **35 years** (Art. 157); pardoning (**Art. 161**); ordinances (**Art. 213**); assent to bills or **reserve them for the President (Art. 200–201)**. :: **राज्यपाल:** **अनु. 153**; राष्ट्रपति द्वारा नियुक्त (**155**), प्रसादपर्यंत (**156**); **35 वर्ष**; क्षमादान (**161**); अध्यादेश (**213**); विधेयक राष्ट्रपति हेतु **आरक्षित (200–201)**।
+- **Chief Minister and ministers (Art. 163–164):** the Council of Ministers advises the Governor and is collectively responsible to the **Legislative Assembly**. **Advocate General: Art. 165.** :: **मुख्यमंत्री व मंत्री (अनु. 163–164):** मंत्रिपरिषद **विधानसभा** के प्रति उत्तरदायी। **महाधिवक्ता: अनु. 165।**
+- **Legislature (Art. 168–212):** the assembly has **60–500** members (**Art. 170**). A **Legislative Council** can be created or abolished by Parliament on a resolution of the assembly passed by a special majority (**Art. 169**); six states have one: Uttar Pradesh, Bihar, Maharashtra, Karnataka, Andhra Pradesh and Telangana. :: **विधानमंडल (अनु. 168–212):** विधानसभा **60–500** सदस्य (**170**)। **विधान परिषद** का सृजन/उत्सादन संसद द्वारा, विधानसभा के विशेष बहुमत प्रस्ताव पर (**169**); छह राज्य: उप्र, बिहार, महाराष्ट्र, कर्नाटक, आंध्र, तेलंगाना।
+@box ca | Madhya Pradesh · मध्य प्रदेश
+- MP has a **unicameral** legislature with **230** assembly seats (35 SC, 47 ST), **29** Lok Sabha seats and **11** Rajya Sabha seats. The **MP High Court** sits at **Jabalpur**, with benches at **Indore and Gwalior**. :: मप्र में **एक-सदनीय** विधानमंडल: **230** सीटें (35 SC, 47 ST), लोकसभा **29**, राज्यसभा **11**। **मप्र उच्च न्यायालय: जबलपुर**, खंडपीठ **इंदौर व ग्वालियर**।
+@endbox
+
+@unit B4 | p1f | Judiciary, Centre–State Relations, Elections, Emergency and Amendment | न्यायपालिका, केंद्र–राज्य संबंध, चुनाव, आपात और संशोधन | Includes the syllabus line on separation of powers between the organs of government :: इसमें शासन के अंगों के बीच शक्तियों का पृथक्करण भी
+
+# =====================================================================
+@section A | The Supreme Court, High Courts and separation of powers | सर्वोच्च न्यायालय, उच्च न्यायालय और शक्तियों का पृथक्करण
+@level 1
+- **Supreme Court (Art. 124):** inaugurated **28 January 1950**; originally the CJI + 7 judges, now the **CJI + 33** (34 in all, 2019 law). Judges are appointed by the President through the **collegium system** (Second Judges case, 1993); the **NJAC** (99th Amendment) was struck down in **2015**. They retire at **65** and can be removed only by Parliament by a special majority for proved misbehaviour or incapacity (**Art. 124(4)**). :: **सर्वोच्च न्यायालय (अनु. 124):** उद्घाटन **28 जनवरी 1950**; अब **CJI + 33**। नियुक्ति **कॉलेजियम** से (दूसरा न्यायाधीश वाद, 1993); **NJAC** (99वाँ संशोधन) **2015** में निरस्त। सेवानिवृत्ति **65** वर्ष; हटाना केवल संसद के विशेष बहुमत से।
+@table Article · अनुच्छेद | Supreme Court power · शक्ति
+| 129 | Court of record; can punish for contempt :: अभिलेख न्यायालय; अवमानना हेतु दंड |
+| 131 | **Original** jurisdiction: disputes between the Centre and states, or between states :: **मूल** क्षेत्राधिकार: केंद्र–राज्य विवाद |
+| 132–134 | Appellate jurisdiction (constitutional, civil, criminal) :: अपीलीय क्षेत्राधिकार |
+| 136 | **Special leave to appeal** from any court or tribunal :: **विशेष अनुमति याचिका** |
+| 137 | Review of its own judgments :: अपने निर्णयों का पुनर्विलोकन |
+| 141 | Its law binds all courts :: इसका निर्णय सभी न्यायालयों पर बाध्यकारी |
+| 142 | Orders for "complete justice" :: "पूर्ण न्याय" हेतु आदेश |
+| 143 | **Advisory** jurisdiction: the President may seek its opinion (not binding) :: **परामर्शी** क्षेत्राधिकार |
+@endtable
+- **High Courts (Art. 214):** 25 High Courts; judges retire at **62**; writs under **Art. 226**, superintendence over lower courts under **Art. 227**; a common High Court for two or more states under **Art. 231**. Subordinate courts: **Art. 233–237**. :: **उच्च न्यायालय (अनु. 214):** 25; सेवानिवृत्ति **62**; रिट **226**, अधीक्षण **227**; साझा उच्च न्यायालय **231**; अधीनस्थ न्यायालय **233–237**।
+@level 2
+- **Public Interest Litigation (PIL)** was developed in the late 1970s and 1980s by Justices **P.N. Bhagwati and V.R. Krishna Iyer** (*Hussainara Khatoon*, 1979; *S.P. Gupta*, 1981): any public-spirited person can approach the court for those who cannot. **Lok Adalats** work under the Legal Services Authorities Act 1987. :: **जनहित याचिका** 1970–80 के दशक में न्यायमूर्ति **पी.एन. भगवती और वी.आर. कृष्ण अय्यर** ने विकसित की। **लोक अदालतें**: विधिक सेवा प्राधिकरण अधिनियम 1987।
+- **Separation of powers with checks and balances:** India has no strict separation, but each organ checks the others. The judiciary reviews laws (**Art. 13, 32, 226**) and is kept separate from the executive (**Art. 50**); the legislature removes judges and the President, controls the executive (questions, no-confidence motion) and cannot discuss a judge's conduct except during removal (**Art. 121, 211**); courts cannot question the validity of legislative proceedings (**Art. 122, 212**); the executive issues ordinances and appoints judges. :: **शक्तियों का पृथक्करण व नियंत्रण-संतुलन:** कठोर पृथक्करण नहीं, पर परस्पर नियंत्रण। न्यायपालिका क़ानूनों की समीक्षा करती है (**13, 32, 226**) और कार्यपालिका से पृथक (**50**); विधायिका न्यायाधीशों व राष्ट्रपति को हटा सकती है, कार्यपालिका पर नियंत्रण; न्यायाधीशों के आचरण पर चर्चा निषेध (**121, 211**); न्यायालय विधायी कार्यवाही की वैधता पर प्रश्न नहीं कर सकते (**122, 212**)।
+
+# =====================================================================
+@section B | Centre–State relations | केंद्र–राज्य संबंध
+@level 1
+- **Legislative (Art. 245–255):** the **Seventh Schedule** (**Art. 246**) has the Union, State and Concurrent Lists; **residuary powers** are with Parliament (**Art. 248**). Parliament may make laws on State List subjects: in the national interest after a **Rajya Sabha resolution by 2/3** (**Art. 249**), during an emergency (**Art. 250**), on the request of two or more states (**Art. 252**) and to implement treaties (**Art. 253**). In a conflict on a Concurrent subject the Union law prevails (**Art. 254**). :: **विधायी (अनु. 245–255):** **सातवीं अनुसूची** (**246**); **अवशिष्ट शक्तियाँ** संसद को (**248**)। राज्य सूची पर संसद: **राज्यसभा के 2/3 प्रस्ताव** से (**249**), आपात में (**250**), दो या अधिक राज्यों के अनुरोध पर (**252**), संधियों हेतु (**253**)। विरोध में केंद्रीय क़ानून प्रभावी (**254**)।
+- **Administrative (Art. 256–263):** states must comply with Union laws (**256**); inter-state **water disputes (Art. 262)**; **Inter-State Council (Art. 263)**, set up in 1990 on the Sarkaria Commission's advice and chaired by the PM. :: **प्रशासनिक (अनु. 256–263):** केंद्रीय क़ानूनों का पालन (**256**); अंतरराज्यीय **जल विवाद (262)**; **अंतरराज्यीय परिषद (263)**, 1990, सरकारिया आयोग की सिफ़ारिश, अध्यक्ष प्रधानमंत्री।
+- **Financial:** tax sharing (**Art. 270**), grants-in-aid (**Art. 275**), the **Finance Commission (Art. 280)** every five years (15th: N.K. Singh, 41% share for states, 2021–26; 16th: **Arvind Panagariya**, for 2026–31), and the **GST Council (Art. 279A)**, created by the **101st Amendment (2016)**; GST began on **1 July 2017**. :: **वित्तीय:** कर-विभाजन (**270**), अनुदान (**275**), **वित्त आयोग (280)** हर पाँच वर्ष (15वाँ: एन.के. सिंह, 41%; 16वाँ: **अरविंद पनगढ़िया**, 2026–31), **GST परिषद (279A)**, **101वाँ संशोधन (2016)**; GST **1 जुलाई 2017** से।
+@level 2
+- **Commissions on Centre–State relations:** Rajamannar (Tamil Nadu, 1969), **Sarkaria (1983–88)**, Punchhi (2007–10). **Zonal Councils** (5) were set up under the States Reorganisation Act 1956 and are chaired by the Union Home Minister (MP is in the **Central Zonal Council**). **NITI Aayog** replaced the Planning Commission on **1 January 2015** by an executive resolution. :: **आयोग:** राजमन्नार (1969), **सरकारिया (1983–88)**, पुंछी (2007–10)। **क्षेत्रीय परिषदें** (5), राज्य पुनर्गठन अधिनियम 1956, अध्यक्ष केंद्रीय गृह मंत्री (मप्र **मध्य क्षेत्रीय परिषद** में)। **नीति आयोग** ने **1 जनवरी 2015** को योजना आयोग का स्थान लिया।
+
+# =====================================================================
+@section C | Elections (Articles 324–329) | निर्वाचन (अनु. 324–329)
+@level 1
+- **Art. 324:** the **Election Commission** superintends elections to Parliament, state legislatures and the offices of President and Vice-President. It has been **multi-member since 1993** (a CEC and two Election Commissioners). Under the **2023 Act**, they are chosen by a committee of the **PM, the Leader of the Opposition and a Union minister**. The CEC can be removed only like a Supreme Court judge. :: **अनु. 324:** **निर्वाचन आयोग** संसद, विधानमंडल, राष्ट्रपति व उपराष्ट्रपति के चुनाव कराता है; **1993 से बहु-सदस्यीय**। **2023 अधिनियम** से चयन समिति: **प्रधानमंत्री, विपक्ष के नेता, एक केंद्रीय मंत्री**।
+- **Art. 325:** one general electoral roll, no exclusion on religion, race, caste or sex. **Art. 326:** **adult suffrage at 18** (lowered from 21 by the **61st Amendment, 1988**). **Art. 329:** courts cannot interfere in the electoral process except through an election petition. State Election Commissions conduct **local body** elections (**Art. 243K, 243ZA**). :: **अनु. 325:** एक सामान्य निर्वाचक नामावली। **अनु. 326:** **18 वर्ष पर वयस्क मताधिकार** (**61वाँ संशोधन, 1988**)। **अनु. 329:** न्यायालय का हस्तक्षेप सीमित। स्थानीय निकाय चुनाव: **राज्य निर्वाचन आयोग (243K, 243ZA)**।
+@level 2
+- **Laws and reforms:** Representation of the People Acts **1950** (rolls) and **1951** (conduct of elections, disqualification); NOTA (2013, *PUCL* judgment); VVPAT; the 'One Nation, One Election' report of the **Ram Nath Kovind committee** (March 2024) and the 129th Amendment Bill (December 2024, sent to a Joint Parliamentary Committee). :: **क़ानून व सुधार:** जनप्रतिनिधित्व अधिनियम **1950** व **1951**; NOTA (2013); VVPAT; 'एक राष्ट्र, एक चुनाव' पर **रामनाथ कोविंद समिति** (मार्च 2024), 129वाँ संशोधन विधेयक (दिसंबर 2024, JPC को)।
+
+# =====================================================================
+@section D | Emergency provisions (Part XVIII) | आपात उपबंध (भाग XVIII)
+@level 1
+@table Type · प्रकार | Grounds · आधार | Approval · अनुमोदन | Used · प्रयोग
+| **National (Art. 352)** :: **राष्ट्रीय (352)** | War, external aggression, **armed rebellion** ('internal disturbance' replaced by the 44th Amendment); only on the Cabinet's **written** advice :: युद्ध, बाह्य आक्रमण, **सशस्त्र विद्रोह**; मंत्रिमंडल की **लिखित** सलाह | Both Houses within **1 month**, by special majority; renewed every 6 months :: **1 माह** में, विशेष बहुमत; हर 6 माह | **1962** (China), **1971** (Pakistan), **1975–77** (internal disturbance) :: 1962, 1971, 1975–77 |
+| **President's Rule (Art. 356)** :: **राष्ट्रपति शासन (356)** | Failure of constitutional machinery in a state :: राज्य में संवैधानिक तंत्र की विफलता | Within **2 months**, simple majority; up to **3 years** (beyond 1 year only with conditions) :: **2 माह** में, साधारण बहुमत; अधिकतम **3 वर्ष** | More than 100 times; limited by *S.R. Bommai* (1994) :: 100 से अधिक बार |
+| **Financial (Art. 360)** :: **वित्तीय (360)** | Threat to financial stability or credit :: वित्तीय स्थायित्व को ख़तरा | Within **2 months**, simple majority :: **2 माह** में | **Never** :: **कभी नहीं** |
+@endtable
+- During a national emergency, **Art. 358** suspends **Article 19** automatically (only for war or external aggression), and **Art. 359** lets the President suspend the enforcement of other rights, **except Articles 20 and 21**. **Art. 355:** the Union's duty to protect states. :: राष्ट्रीय आपात में **अनु. 358** से **अनु. 19** स्वतः निलंबित (केवल युद्ध/बाह्य आक्रमण); **अनु. 359** से अन्य अधिकारों का प्रवर्तन निलंबित, **अनु. 20 व 21 को छोड़कर**। **अनु. 355:** राज्यों की रक्षा का कर्तव्य।
+@box ca | Madhya Pradesh · मध्य प्रदेश
+- MP has been under **President's Rule** three times: 1977, 1980 and December 1992 – December 1993 (the Patwa government was dismissed after the Babri Masjid demolition; upheld in principle in *S.R. Bommai*). :: मप्र में **राष्ट्रपति शासन** तीन बार: 1977, 1980 और दिसंबर 1992 – दिसंबर 1993 (बाबरी विध्वंस के बाद पटवा सरकार बर्ख़ास्त)।
+@endbox
+
+# =====================================================================
+@section E | Amendment (Article 368) and key amendments | संशोधन (अनु. 368) और प्रमुख संशोधन
+@level 1
+- **Three methods:** (1) **simple majority** for provisions outside Article 368 (e.g., Articles 2, 3, 169, quorum, salaries); (2) **special majority**: a majority of the **total membership** and **2/3 of members present and voting** in each House (most provisions, including FRs and DPSP); (3) special majority **plus ratification by half the state legislatures** for federal provisions (election of the President, Supreme Court and High Courts, distribution of powers, GST Council, representation of states in Parliament, Article 368 itself). There is **no joint sitting** on an amendment bill, and the President must give assent. :: **तीन विधियाँ:** (1) **साधारण बहुमत** (अनु. 368 से बाहर: 2, 3, 169); (2) **विशेष बहुमत**: **कुल सदस्यता का बहुमत + उपस्थित व मतदान करने वालों का 2/3**; (3) विशेष बहुमत **+ आधे राज्यों का अनुसमर्थन** (संघीय उपबंध)। संशोधन विधेयक पर **संयुक्त बैठक नहीं**; राष्ट्रपति की अनुमति अनिवार्य।
+@table Amendment · संशोधन | Year · वर्ष | Main change · मुख्य परिवर्तन
+| 1st :: पहला | 1951 | **Ninth Schedule**; restrictions on free speech; special provisions for backward classes (15(4)) :: **नौवीं अनुसूची**; 15(4) |
+| 7th :: 7वाँ | 1956 | **States reorganised on linguistic lines**; Part A/B/C/D states abolished; 14 states and 6 UTs :: **भाषाई पुनर्गठन**; 14 राज्य, 6 संघ क्षेत्र |
+| 24th :: 24वाँ | 1971 | Parliament can amend any part, FRs included; President must sign amendment bills :: संसद किसी भी भाग का संशोधन कर सकती है |
+| 42nd :: 42वाँ | 1976 | 'Mini-Constitution': **Socialist, Secular, Integrity** in the Preamble; **Fundamental Duties**; 39A, 43A, 48A; education, forests, wildlife moved to the Concurrent List :: **'लघु संविधान'**: प्रस्तावना में तीन शब्द; मौलिक कर्तव्य |
+| 44th :: 44वाँ | 1978 | Right to property removed from FRs (now **Art. 300A**); 'armed rebellion' in Art. 352; Articles 20 and 21 cannot be suspended :: संपत्ति का अधिकार **300A** में; 'सशस्त्र विद्रोह' |
+| 52nd :: 52वाँ | 1985 | **Anti-defection** (10th Schedule) :: **दल-बदल विरोधी** |
+| 61st :: 61वाँ | 1988 | Voting age **21 → 18** :: मताधिकार आयु **21 → 18** |
+| 73rd / 74th :: 73वाँ / 74वाँ | 1992 (in force 1993) | **Panchayats** (Part IX, 11th Schedule) / **Municipalities** (Part IXA, 12th Schedule) :: **पंचायतें** / **नगरपालिकाएँ** |
+| 86th :: 86वाँ | 2002 | **Art. 21A** (education 6–14), new Art. 45, **51A(k)** :: **अनु. 21A**, 51A(ट) |
+| 91st :: 91वाँ | 2003 | Council of Ministers capped at **15%**; anti-defection tightened :: मंत्रिपरिषद **15%** |
+| 97th :: 97वाँ | 2011 | **Co-operative societies**: Art. 19(1)(c), 43B, Part IXB :: **सहकारी समितियाँ** |
+| 101st :: 101वाँ | 2016 | **GST**; GST Council (Art. 279A) :: **GST** |
+| 102nd :: 102वाँ | 2018 | Constitutional status for the **National Commission for Backward Classes** (Art. 338B) :: **राष्ट्रीय पिछड़ा वर्ग आयोग** को संवैधानिक दर्जा |
+| 103rd :: 103वाँ | 2019 | **10% EWS** reservation (15(6), 16(6)); upheld in 2022 :: **10% EWS** आरक्षण |
+| 104th :: 104वाँ | 2019 | SC/ST seat reservation in legislatures extended to **2030**; Anglo-Indian nomination ended :: SC/ST आरक्षण **2030** तक |
+| 106th :: 106वाँ | 2023 | **One-third reservation for women** in the Lok Sabha and assemblies (Nari Shakti Vandan) :: **महिलाओं हेतु एक-तिहाई आरक्षण** |
+@endtable
+@box trick | Memory trick · याद रखने की ट्रिक
+- "**42 gave, 44 took back**": the 42nd (Emergency era, 1976) widened central power; the 44th (Janata government, 1978) restored safeguards. :: "**42 ने दिया, 44 ने लौटाया**": 42वें (1976) ने केंद्र की शक्ति बढ़ाई; 44वें (1978) ने सुरक्षा उपाय लौटाए।
+@endbox

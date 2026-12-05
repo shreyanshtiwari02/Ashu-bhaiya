@@ -1,0 +1,100 @@
+@unit A5 | p1e | Consolidation and Reorganisation after Independence | स्वतंत्रता के बाद समेकन और पुनर्गठन | Syllabus point (ii): integration of princely states, reorganisation of states, and Madhya Pradesh's own formation in detail :: बिंदु (ii): रियासतों का एकीकरण, राज्यों का पुनर्गठन, मप्र का गठन
+
+# =====================================================================
+@section A | Integration of the princely states | रियासतों का एकीकरण
+@level 1
+- In 1947 there were **over 560 princely states** (about a third of the area). The **States Department** (July 1947) under **Sardar Vallabhbhai Patel**, with secretary **V.P. Menon**, got almost all to sign the **Instrument of Accession** (defence, external affairs, communications) and a **Standstill Agreement** before 15 August 1947. :: 1947 में **560 से अधिक रियासतें**। **सरदार पटेल** के **रियासत विभाग** (जुलाई 1947) और सचिव **वी.पी. मेनन** ने **विलय पत्र** (रक्षा, विदेश, संचार) व **यथास्थिति समझौते** पर हस्ताक्षर कराए।
+@table State · रियासत | Problem · समस्या | How it joined · कैसे जुड़ी
+| **Junagadh** :: **जूनागढ़** | Nawab acceded to Pakistan though most people were Hindu :: नवाब ने पाकिस्तान में विलय चाहा | **Plebiscite (February 1948)** in favour of India :: **जनमत संग्रह (फ़रवरी 1948)** |
+| **Hyderabad** :: **हैदराबाद** | Nizam **Mir Osman Ali Khan** wanted independence; Razakars (Qasim Razvi) :: निज़ाम स्वतंत्र रहना चाहते थे; रज़ाकार | **'Police action' (Operation Polo), 13–18 September 1948** :: **'पुलिस कार्रवाई' (ऑपरेशन पोलो), सितंबर 1948** |
+| **Jammu and Kashmir** :: **जम्मू-कश्मीर** | Maharaja **Hari Singh** undecided; tribal invasion from Pakistan :: महाराजा **हरि सिंह**; क़बायली आक्रमण | **Instrument of Accession, 26 October 1947** :: **विलय पत्र, 26 अक्टूबर 1947** |
+| **Jodhpur** :: **जोधपुर** | Maharaja **Hanwant Singh** was tempted by Pakistan :: महाराजा **हनवंत सिंह** | Acceded to India after Patel's persuasion :: पटेल के समझाने पर भारत में |
+| **Bhopal** :: **भोपाल** | Nawab **Hamidullah Khan** delayed; the **merger (Vilinikaran) movement** :: नवाब **हमीदुल्ला ख़ान**; **विलीनीकरण आंदोलन** | Merged on **1 June 1949** :: **1 जून 1949** को विलय |
+| Manipur :: मणिपुर | — | Merger agreement, September 1949 :: सितंबर 1949 |
+@endtable
+- French and Portuguese areas came later: **Pondicherry** (transferred 1954, by treaty 1962) and **Goa, Daman and Diu (Operation Vijay, December 1961)**. :: फ़्रांसीसी व पुर्तगाली क्षेत्र: **पांडिचेरी** (1954) और **गोवा, दमन व दीव (ऑपरेशन विजय, दिसंबर 1961)**।
+
+# =====================================================================
+@section B | Reorganisation of states | राज्यों का पुनर्गठन
+@level 1
+- **1950:** states were grouped into **Part A** (former British provinces, with Governors), **Part B** (former princely unions under a **Rajpramukh**, e.g., Madhya Bharat), **Part C** (chief commissioner's states, e.g., **Bhopal, Vindhya Pradesh**) and **Part D** (Andaman and Nicobar). :: **1950:** **भाग A** (पूर्व ब्रिटिश प्रांत), **भाग B** (**राजप्रमुख** वाली रियासतें, जैसे मध्य भारत), **भाग C** (मुख्य आयुक्त वाले, जैसे **भोपाल, विंध्य प्रदेश**), **भाग D** (अंडमान-निकोबार)।
+- **Commissions:** **S.K. Dhar Commission (1948)** preferred administrative convenience to language; the **JVP Committee** (Jawaharlal Nehru, Vallabhbhai Patel, Pattabhi Sitaramayya, 1948) also rejected language as the basis. **Potti Sriramulu** died after a 56-day fast (December 1952), and **Andhra State** was formed on **1 October 1953**, the first linguistic state. :: **आयोग:** **एस.के. धर आयोग (1948)**; **JVP समिति** (1948) ने भाषा को आधार नहीं माना। **पोट्टि श्रीरामुलु** का 56 दिन के अनशन में निधन (1952); **आंध्र राज्य 1 अक्टूबर 1953**, पहला भाषाई राज्य।
+- **States Reorganisation Commission (1953–55):** **Fazl Ali** (chairman), **K.M. Panikkar**, **H.N. Kunzru**. It accepted language as a broad basis but rejected 'one language, one state'. The **States Reorganisation Act 1956** and the **7th Amendment** created **14 states and 6 Union Territories** from **1 November 1956**. :: **राज्य पुनर्गठन आयोग (1953–55):** **फ़ज़ल अली**, **के.एम. पणिक्कर**, **एच.एन. कुंज़रू**। **राज्य पुनर्गठन अधिनियम 1956** और **7वाँ संशोधन**: **1 नवंबर 1956** से **14 राज्य, 6 संघ क्षेत्र**।
+@level 2
+@table New state · नया राज्य | Year · वर्ष | Note · टिप्पणी
+| Gujarat, Maharashtra :: गुजरात, महाराष्ट्र | 1960 | Bombay State divided :: बंबई राज्य का विभाजन |
+| Nagaland :: नागालैंड | 1963 | — |
+| Haryana (Punjab divided) :: हरियाणा | 1966 | Shah Commission :: शाह आयोग |
+| Himachal Pradesh :: हिमाचल प्रदेश | 1971 | Full statehood :: पूर्ण राज्य |
+| Manipur, Tripura, Meghalaya :: मणिपुर, त्रिपुरा, मेघालय | 1972 | — |
+| Sikkim :: सिक्किम | 1975 | 36th Amendment :: 36वाँ संशोधन |
+| Mizoram, Arunachal Pradesh, Goa :: मिज़ोरम, अरुणाचल, गोवा | 1987 | — |
+| **Chhattisgarh** (from MP), Uttarakhand, Jharkhand :: **छत्तीसगढ़** (मप्र से), उत्तराखंड, झारखंड | **2000** | 1, 9 and 15 November 2000 :: 1, 9, 15 नवंबर 2000 |
+| Telangana :: तेलंगाना | 2014 | 29th state (2 June 2014) :: 29वाँ राज्य |
+| J&K and Ladakh as UTs :: जम्मू-कश्मीर व लद्दाख संघ क्षेत्र | 2019 | 31 October 2019; now 28 states and 8 UTs :: अब 28 राज्य, 8 संघ क्षेत्र |
+@endtable
+- **Name changes:** Madras → **Tamil Nadu** (1969), Mysore → **Karnataka** (1973), Uttaranchal → **Uttarakhand** (2007), Orissa → **Odisha** (2011). :: **नाम परिवर्तन:** तमिलनाडु (1969), कर्नाटक (1973), उत्तराखंड (2007), ओडिशा (2011)।
+
+# =====================================================================
+@section C | The formation of Madhya Pradesh | मध्य प्रदेश का गठन
+@level 1
+- **Madhya Pradesh was formed on 1 November 1956** (MP Foundation Day) by joining four units: **Mahakoshal** (the Hindi-speaking part of old Madhya Pradesh, a Part A state, capital Nagpur), **Madhya Bharat** (Part B; capitals Gwalior and Indore), **Vindhya Pradesh** (Part C; capital Rewa) and **Bhopal** (Part C), plus the **Sironj** sub-division of Kota (Rajasthan). The Marathi-speaking **Vidarbha** went to Bombay State, and Madhya Bharat's **Sunel** enclave went to Rajasthan. :: **मध्य प्रदेश का गठन 1 नवंबर 1956** (स्थापना दिवस), चार इकाइयों से: **महाकोशल** (पुराने मप्र का हिंदी भाग, भाग A, राजधानी नागपुर), **मध्य भारत** (भाग B; ग्वालियर व इंदौर), **विंध्य प्रदेश** (भाग C; रीवा) और **भोपाल** (भाग C), साथ में कोटा का **सिरोंज**। मराठी **विदर्भ** बंबई को, **सुनेल** राजस्थान को।
+@table First · प्रथम | Name · नाम
+| Capital :: राजधानी | **Bhopal** (chosen over Jabalpur, Gwalior and Indore) :: **भोपाल** |
+| Chief Minister :: मुख्यमंत्री | **Pt. Ravishankar Shukla** :: **पं. रविशंकर शुक्ल** |
+| Governor :: राज्यपाल | **Dr B. Pattabhi Sitaramayya** :: **डॉ. पट्टाभि सीतारमैया** |
+| Assembly Speaker :: विधानसभा अध्यक्ष | **Pt. Kunjilal Dubey** :: **पं. कुंजीलाल दुबे** |
+| Chief Justice (High Court, Jabalpur) :: मुख्य न्यायाधीश | **M. Hidayatullah** :: **एम. हिदायतुल्ला** |
+@endtable
+- **Chhattisgarh** was carved out on **1 November 2000** under the **Madhya Pradesh Reorganisation Act 2000**: 16 of MP's 61 districts went to it, leaving 45. MP remained the **second-largest state by area** (after Rajasthan). It now has **55 districts** (Mauganj, Pandhurna and Maihar formed in 2023) and **10 divisions**. :: **छत्तीसगढ़** **1 नवंबर 2000** को **मप्र पुनर्गठन अधिनियम 2000** से बना: 61 में से 16 ज़िले गए, 45 बचे। मप्र **क्षेत्रफल में दूसरा** (राजस्थान के बाद)। अब **55 ज़िले** (2023 में मऊगंज, पांढुर्ना, मैहर) और **10 संभाग**।
+@level 2
+- **Before 1956:** Madhya Bharat (1948) was a union of Gwalior, Indore and smaller states with **Jiwajirao Scindia** as Rajpramukh; Vindhya Pradesh (1948) united the Bundelkhand and Baghelkhand states; Bhopal State had a Chief Minister, **Dr Shankar Dayal Sharma** (1952–56), later President of India. :: **1956 से पहले:** मध्य भारत (1948), राजप्रमुख **जीवाजीराव सिंधिया**; विंध्य प्रदेश (1948): बुंदेलखंड व बघेलखंड; भोपाल राज्य के मुख्यमंत्री **डॉ. शंकर दयाल शर्मा** (1952–56)।
+@box ca | MP facts often asked · अक्सर पूछे जाने वाले मप्र तथ्य
+- MP's area is about **3.08 lakh sq km** (about **9.4%** of India). The **Fazl Ali Commission** recommended the new MP; Bhopal became capital partly because it was central and had buildings ready. :: मप्र का क्षेत्रफल लगभग **3.08 लाख वर्ग किमी** (भारत का ~**9.4%**)। **फ़ज़ल अली आयोग** ने नए मप्र की सिफ़ारिश की; भोपाल केंद्रीय स्थिति व उपलब्ध भवनों के कारण राजधानी बना।
+@endbox
+
+@unit A6 | p1f | Indian Society: Features, Diversity and Globalisation | भारतीय समाज: विशेषताएँ, विविधता और वैश्वीकरण | Syllabus points (iii) and (vi). The video: simple topics, basic sociology concepts and common sense :: बिंदु (iii) और (vi): सरल टॉपिक, मूल समाजशास्त्र
+
+# =====================================================================
+@section A | Main features of Indian society | भारतीय समाज की मुख्य विशेषताएँ
+@level 1
+- **Unity in diversity:** many races, languages, religions, castes and regions held together by shared culture, pilgrimage networks, festivals, a common history of struggle and the Constitution. :: **विविधता में एकता:** अनेक प्रजातियाँ, भाषाएँ, धर्म, जातियाँ, क्षेत्र; साझा संस्कृति, तीर्थ, त्योहार, स्वतंत्रता संघर्ष और संविधान से बँधे।
+@table Feature · विशेषता | Meaning · अर्थ
+| **Caste** :: **जाति** | **Varna** (four-fold ideal) vs **jati** (thousands of local, endogamous, hereditary groups linked to occupation); purity–pollution; the **jajmani** system of exchange of services in villages :: **वर्ण** बनाम **जाति**; शुद्धता–अशुद्धता; गाँवों में **जजमानी** व्यवस्था |
+| **Family and kinship** :: **परिवार व नातेदारी** | The **joint family** (now becoming nuclear); patrilineal and patrilocal in most regions, matrilineal among the Khasi, Garo and Nairs :: **संयुक्त परिवार**; अधिकतर पितृवंशीय, खासी, गारो, नायर मातृवंशीय |
+| **Village society** :: **ग्रामीण समाज** | Most people still rural (69% in 2011); land, caste and kinship shape life :: अधिकतर ग्रामीण (2011 में 69%) |
+| **Religion** :: **धर्म** | **Census 2011:** Hindu 79.8%, Muslim 14.2%, Christian 2.3%, Sikh 1.7%, Buddhist 0.7%, Jain 0.4% :: **जनगणना 2011:** हिंदू 79.8%, मुस्लिम 14.2%, ईसाई 2.3%, सिख 1.7%, बौद्ध 0.7%, जैन 0.4% |
+| **Patriarchy** :: **पितृसत्ता** | Male control over property and decisions; changing through education, law and work :: संपत्ति व निर्णयों पर पुरुष नियंत्रण |
+| **Tribes** :: **जनजातियाँ** | 8.6% of India's people (2011); over 700 Scheduled Tribes :: भारत की 8.6% आबादी; 700 से अधिक |
+@endtable
+
+# =====================================================================
+@section B | India's diversity | भारत की विविधता
+@level 1
+- **Racial:** H.H. Risley (1901 census) gave seven racial types; **B.S. Guha** gave six racial elements (Negrito, Proto-Australoid, Mongoloid, Mediterranean, Western Brachycephals, Nordic). :: **प्रजातीय:** एच.एच. रिज़ले ने सात प्रकार; **बी.एस. गुहा** ने छह प्रजातीय तत्व बताए।
+- **Linguistic:** four language families: **Indo-Aryan** (about 78% of speakers), **Dravidian** (about 20%), **Austro-Asiatic** (Munda languages such as **Santhali and Korku**, the latter spoken in MP) and **Tibeto-Burman**. **22 scheduled languages**; Hindi is the mother tongue of about **44%** (2011). :: **भाषाई:** चार भाषा-परिवार: **भारोपीय-आर्य** (~78%), **द्रविड़** (~20%), **आस्ट्रो-एशियाटिक** (संथाली, **कोरकू**, मप्र में), **तिब्बती-बर्मी**। **22 अनुसूचित भाषाएँ**; हिंदी मातृभाषा ~**44%**।
+- **Regional and cultural:** food, dress, festivals and art vary by region; **religious** diversity with a long tradition of coexistence (Bhakti and Sufi movements). :: **क्षेत्रीय व सांस्कृतिक:** भोजन, वेश, त्योहार, कला में भिन्नता; धार्मिक सह-अस्तित्व (भक्ति व सूफ़ी)।
+@level 2
+@table Concept · अवधारणा | Given by · प्रतिपादक | Meaning · अर्थ
+| **Sanskritisation** :: **संस्कृतीकरण** | **M.N. Srinivas** :: एम.एन. श्रीनिवास | Lower castes or tribes adopt upper-caste customs to rise in status :: निम्न जातियों द्वारा उच्च जातियों की रीतियाँ अपनाना |
+| **Dominant caste** :: **प्रभु जाति** | M.N. Srinivas (village Rampura) :: श्रीनिवास (रामपुरा) | A caste strong in numbers, land and power in a village :: संख्या, भूमि, शक्ति में प्रबल जाति |
+| **Westernisation** :: **पश्चिमीकरण** | M.N. Srinivas :: श्रीनिवास | Changes from British rule: technology, institutions, values, dress :: ब्रिटिश प्रभाव से परिवर्तन |
+| **Modernisation of Indian tradition** :: **भारतीय परंपरा का आधुनिकीकरण** | **Yogendra Singh** :: योगेंद्र सिंह | Rational, scientific outlook and new institutions :: तार्किक, वैज्ञानिक दृष्टि |
+| **Great and Little traditions** :: **बृहत् व लघु परंपरा** | **Robert Redfield**; applied to India by **McKim Marriott** (universalisation and parochialisation) :: रेडफ़ील्ड; मैकिम मैरियट | Classical, textual culture vs local, folk culture, and their exchange :: शास्त्रीय बनाम लोक संस्कृति |
+| **Cultural lag** :: **सांस्कृतिक विलंबना** | **W.F. Ogburn** :: ऑगबर्न | Values change more slowly than technology :: मूल्य तकनीक से धीरे बदलते हैं |
+@endtable
+
+# =====================================================================
+@section C | Globalisation and Indian society | भारतीय समाज पर वैश्वीकरण का प्रभाव
+@level 1
+- **Globalisation** is the growing flow of goods, money, people, technology and ideas across the world. India opened up through the **LPG reforms of 1991** (Liberalisation, Privatisation, Globalisation) under PM **P.V. Narasimha Rao** and Finance Minister **Manmohan Singh**, after a balance-of-payments crisis. India joined the **WTO** on its founding in **1995**. :: **वैश्वीकरण** = विश्व भर में वस्तुओं, पूँजी, लोगों, तकनीक, विचारों का बढ़ता प्रवाह। भारत में **1991 के LPG सुधार** (प्रधानमंत्री **नरसिम्हा राव**, वित्त मंत्री **मनमोहन सिंह**), भुगतान-संतुलन संकट के बाद। **WTO** (1995) का संस्थापक सदस्य।
+@table Area · क्षेत्र | Positive effects · सकारात्मक | Negative effects · नकारात्मक
+| Economy and jobs :: अर्थव्यवस्था व रोज़गार | IT and services boom, more jobs for the educated, cheaper goods :: IT व सेवाओं का विकास | Informal, insecure work; small industries and artisans under pressure :: असुरक्षित रोज़गार |
+| Family :: परिवार | More nuclear families, individual choice, women's earning :: एकल परिवार, व्यक्तिगत स्वतंत्रता | Care of the elderly weakens; generation gap :: वृद्धों की उपेक्षा |
+| Women :: महिलाएँ | Jobs in services, education, awareness of rights :: नौकरी, शिक्षा | 'Double burden' of home and work; commodification in media :: दोहरा बोझ |
+| Culture :: संस्कृति | Exchange of ideas, yoga and Indian food abroad, **glocalisation** (global brands adapting locally) :: विचारों का आदान-प्रदान, **ग्लोकलाइज़ेशन** | **Westernisation**, consumerism, '**McDonaldisation**' (George Ritzer), threat to local languages :: पश्चिमीकरण, उपभोक्तावाद |
+| Agriculture and tribes :: कृषि व जनजातियाँ | New markets for some crops :: नए बाज़ार | Price volatility, farmer distress, displacement by mines and projects :: किसान संकट, विस्थापन |
+| Migration :: प्रवासन | Remittances, a large diaspora :: प्रेषित धन, प्रवासी भारतीय | **Brain drain**, urban slums :: **प्रतिभा पलायन**, झुग्गियाँ |
+@endtable
+@level 2
+- Key phrases: '**global village**' (**Marshall McLuhan**); cultural **homogenisation** vs **hybridisation**; westernisation of dress (jeans, formal wear), food (fast food) and festivals (Valentine's Day); English as the language of mobility. The video advises answering these questions with **common sense plus the LPG facts**. :: प्रमुख शब्द: '**वैश्विक गाँव**' (**मार्शल मैकलुहान**); सांस्कृतिक **समरूपीकरण** बनाम **संकरण**; पहनावे, भोजन, त्योहारों का पश्चिमीकरण। वीडियो: **सामान्य बुद्धि + LPG तथ्य** से उत्तर।
