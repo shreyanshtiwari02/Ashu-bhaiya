@@ -1,0 +1,63 @@
+@unit C1 | p1b | The Harappan Civilisation | हड़प्पा सभ्यता | Sites, town planning, economy, religion, script and decline (NCERT Class 12, Theme 1 'Bricks, Beads and Bones') :: स्थल, नगर योजना, अर्थव्यवस्था, धर्म, लिपि, पतन
+
+# =====================================================================
+@section A | Discovery, extent and dates | खोज, विस्तार और काल
+@level 1
+- **Harappa** (on the Ravi, Punjab, Pakistan) was excavated by **Daya Ram Sahni in 1921**; **Mohenjo-daro** (on the Indus, Larkana, Sindh) by **R.D. Banerji in 1922**. **Sir John Marshall**, Director-General of the ASI, announced the new civilisation in **1924**. It is also called the **Indus Valley** or **Indus–Saraswati** civilisation and was a **Bronze Age** culture. :: **हड़प्पा** (रावी, पंजाब, पाकिस्तान): **दयाराम साहनी, 1921**; **मोहनजोदड़ो** (सिंधु, लरकाना, सिंध): **आर.डी. बनर्जी, 1922**। **जॉन मार्शल** ने **1924** में घोषणा की। **कांस्य युग** की सभ्यता।
+- **Mature phase: c. 2600–1900 BCE** (NCERT). It was the **largest** of the ancient urban civilisations, from Afghanistan and Baluchistan to Gujarat, Haryana and western UP. :: **परिपक्व चरण: लगभग 2600–1900 ई.पू.**। प्राचीन नगरीय सभ्यताओं में **सबसे विस्तृत**।
+@table Site · स्थल | Where · कहाँ | Known for · किसके लिए प्रसिद्ध
+| **Mohenjo-daro** :: मोहनजोदड़ो | Sindh (Pak), Indus :: सिंध | **Great Bath**, granary, assembly hall, **bronze 'dancing girl'**, 'priest-king' bust, **Pashupati seal** :: **विशाल स्नानागार**, नर्तकी की कांस्य मूर्ति, पशुपति मुहर |
+| **Harappa** :: हड़प्पा | Punjab (Pak), Ravi :: पंजाब | Rows of granaries, cemetery R-37 :: अन्नागार, क़ब्रिस्तान R-37 |
+| **Lothal** :: लोथल | Gujarat, Bhogava river :: गुजरात | **Dockyard** (S.R. Rao), bead-making, rice husk :: **गोदीबाड़ा** |
+| **Kalibangan** :: कालीबंगा | Rajasthan, Ghaggar :: राजस्थान | **Ploughed field**, **fire altars** :: **जुता हुआ खेत**, अग्नि-वेदियाँ |
+| **Dholavira** :: धोलावीरा | Kutch, Gujarat :: कच्छ | Water reservoirs, a signboard in Harappan script; three-part city; **UNESCO site (2021)** :: जलाशय, सूचना-पट्ट; **यूनेस्को (2021)** |
+| **Rakhigarhi** :: राखीगढ़ी | Haryana :: हरियाणा | The **largest Harappan site in India** :: भारत का **सबसे बड़ा** हड़प्पा स्थल |
+| **Chanhudaro** :: चन्हुदड़ो | Sindh :: सिंध | Bead-making factory; **no citadel** :: मनका उद्योग; **दुर्ग नहीं** |
+| Banawali :: बनावली | Haryana :: हरियाणा | Toy plough, barley :: खिलौना हल |
+| Ropar :: रोपड़ | Punjab (India) :: पंजाब | A dog buried with a man :: मनुष्य के साथ कुत्ता दफ़न |
+| Surkotada :: सुरकोटड़ा | Gujarat :: गुजरात | Horse remains (disputed) :: घोड़े के अवशेष |
+| Shortughai :: शोर्तुगई | Afghanistan :: अफ़ग़ानिस्तान | Trading post for **lapis lazuli** :: **लाजवर्द** व्यापार |
+@endtable
+@box trick | Memory trick · याद रखने की ट्रिक
+- Frontier sites: **north Manda** (J&K), **south Daimabad** (Maharashtra, bronze chariot), **east Alamgirpur** (UP), **west Sutkagendor** (Baluchistan). :: सीमांत स्थल: **उत्तर मांडा**, **दक्षिण दैमाबाद**, **पूर्व आलमगीरपुर**, **पश्चिम सुतकागेंडोर**।
+@endbox
+
+# =====================================================================
+@section B | Town planning, economy, religion and decline | नगर योजना, अर्थव्यवस्था, धर्म और पतन
+@level 1
+- **Town planning:** a **citadel** (raised, west) and a **lower town**; roads in a **grid**; **burnt bricks in a standard ratio of 1:2:4** (height : breadth : length); covered **drains** along every street; houses with wells and bathrooms, doors opening into lanes. :: **नगर योजना:** **दुर्ग** और **निचला नगर**; **ग्रिड** सड़कें; **1:2:4 अनुपात** (ऊँचाई : चौड़ाई : लंबाई) की पकी ईंटें; ढकी **नालियाँ**।
+- **Economy:** wheat, barley, pulses, sesame, **cotton (the earliest in the world)**; rice at Lothal; trade with **Mesopotamia ('Meluhha')**; **standardised cubical chert weights** (binary, then decimal); **steatite seals** (the **unicorn** is most common); crafts of beads, shell (Nageshwar, Balakot) and copper (from Khetri, Rajasthan). **No iron**. :: **अर्थव्यवस्था:** गेहूँ, जौ, **कपास (विश्व में सबसे पहले)**; लोथल में चावल; **मेसोपोटामिया ('मेलुहा')** से व्यापार; **चर्ट के मानक बाट**; **सेलखड़ी मुहरें** (**एक-शृंगी** सबसे अधिक); **लोहा नहीं**।
+- **Religion:** Mother Goddess figurines; the **'Proto-Shiva' (Pashupati) seal** with animals; fire altars (Kalibangan); worship of trees and animals; **no temple** found. **Script:** pictographic, about 400 signs, written **right to left**; **not yet deciphered**. :: **धर्म:** मातृदेवी; **'आद्य-शिव' (पशुपति)** मुहर; अग्नि-वेदियाँ; **मंदिर नहीं**। **लिपि:** चित्रात्मक, **दाएँ से बाएँ**, **अपठित**।
+@level 2
+- **Decline (after c. 1900 BCE):** climate change and drying of the Ghaggar–Hakra (Saraswati), floods, shifting rivers, over-use of land; Mortimer Wheeler's '**Aryan invasion**' theory is now rejected. :: **पतन:** जलवायु परिवर्तन, घग्गर–हकरा का सूखना, बाढ़, नदियों का मार्ग बदलना; व्हीलर का '**आर्य आक्रमण**' सिद्धांत अस्वीकृत।
+- **In Madhya Pradesh** the contemporary **Chalcolithic Malwa culture** flourished at **Navdatoli** (on the Narmada, opposite Maheshwar), **Kayatha** and **Eran**. :: **मप्र में** समकालीन **ताम्रपाषाणिक मालवा संस्कृति**: **नवदाटोली** (नर्मदा, महेश्वर के सामने), **कायथा**, **एरण**।
+
+@unit C2 | p1c | The Mauryan Empire | मौर्य साम्राज्य | Chandragupta, Bindusara and Ashoka; administration, Dhamma, art and decline; strong MP links (Sanchi, Ujjain, Gujarra, Rupnath) :: चंद्रगुप्त, बिंदुसार, अशोक; प्रशासन, धम्म, कला
+
+# =====================================================================
+@section A | Rulers and events | शासक और घटनाएँ
+@level 1
+- **Chandragupta Maurya (c. 321–297 BCE):** overthrew **Dhana Nanda** with **Chanakya (Kautilya)**; defeated **Seleucus Nicator** (treaty c. 305 BCE: got lands up to Kandahar, gave 500 elephants); **Megasthenes** came to his court; at the end he became a Jain under **Bhadrabahu** and gave up his life (sallekhana) at **Shravanabelagola** (Karnataka). :: **चंद्रगुप्त मौर्य:** **चाणक्य** की सहायता से **धनानंद** को हटाया; **सेल्यूकस** को हराया (500 हाथी); **मेगस्थनीज़**; अंत में जैन (**भद्रबाहु**), **श्रवणबेलगोला** में सल्लेखना।
+- **Bindusara (c. 297–273 BCE):** called 'Amitraghata' (slayer of enemies) by the Greeks; Deimachus came to his court; followed the Ajivika sect. :: **बिंदुसार:** 'अमित्रघात'; डाइमेकस; आजीवक।
+- **Ashoka (c. 268–232 BCE):** earlier the **viceroy at Ujjain**; married **Devi of Vidisha**. The **Kalinga war (c. 261 BCE)** and its suffering (described in **Major Rock Edict XIII**) led him to Buddhism and **Dhamma**. He sent his son **Mahendra** and daughter **Sanghamitra** to Sri Lanka; the **Third Buddhist Council** met at **Pataliputra** under Moggaliputta Tissa. :: **अशोक:** पहले **उज्जैन के उपराजा**; **विदिशा की देवी** से विवाह। **कलिंग युद्ध (लगभग 261 ई.पू.)** (**शिलालेख XIII**) के बाद बौद्ध धर्म व **धम्म**। **महेंद्र, संघमित्रा** श्रीलंका गए; **तीसरी बौद्ध संगीति** पाटलिपुत्र।
+@table Ashoka's inscriptions · अशोक के अभिलेख | Point · बात
+| Language and script :: भाषा व लिपि | Mostly **Prakrit in Brahmi**; **Kharosthi** in the north-west; **Greek and Aramaic** in Afghanistan (Kandahar) :: अधिकतर **ब्राह्मी में प्राकृत**; पश्चिमोत्तर में **खरोष्ठी**; अफ़ग़ानिस्तान में यूनानी व अरामाइक |
+| Deciphered by :: पढ़ने वाले | **James Prinsep (1837)** :: **जेम्स प्रिंसेप (1837)** |
+| Title used :: उपाधि | '**Devanampiya Piyadassi**'; the name **Ashoka** appears in the minor rock edicts at **Maski**, **Gujarra (Datia, MP)**, Nittur and Udegolam :: '**देवानांपिय पियदसि**'; नाम **अशोक**: **मास्की**, **गुजर्रा (दतिया, मप्र)** |
+| Kalinga war :: कलिंग युद्ध | **Major Rock Edict XIII** :: **शिलालेख XIII** |
+| National emblem :: राष्ट्रीय प्रतीक | The **Lion Capital of Sarnath** (adopted 26 January 1950; motto 'Satyameva Jayate' from the Mundaka Upanishad) :: **सारनाथ का सिंह शीर्ष** |
+@endtable
+@box ca | Madhya Pradesh links · मध्य प्रदेश संबंध
+- **Sanchi Stupa** (Raisen district) was begun by Ashoka (UNESCO site, 1989); Ashoka governed from **Ujjain** (Avanti); minor rock edicts at **Gujarra (Datia)**, **Rupnath (Katni)** and **Saru Maru (Sehore)**. :: **साँची स्तूप** (रायसेन) अशोक ने आरंभ किया (यूनेस्को 1989); **उज्जैन** से शासन; लघु शिलालेख **गुजर्रा (दतिया)**, **रूपनाथ (कटनी)**, **सारू-मारू (सीहोर)**।
+@endbox
+
+# =====================================================================
+@section B | Administration, Dhamma, art and decline | प्रशासन, धम्म, कला और पतन
+@level 1
+- **Sources:** Kautilya's **Arthashastra** (statecraft; the **saptanga** theory of seven limbs of the state), Megasthenes' Indica, Ashoka's inscriptions, Vishakhadatta's Mudrarakshasa (later). :: **स्रोत:** कौटिल्य का **अर्थशास्त्र** (**सप्तांग** सिद्धांत), इंडिका, अशोक के अभिलेख।
+- **Administration:** five major political centres: **Pataliputra** (capital), **Taxila** (north-west), **Ujjayini** (west), **Tosali** (east, Kalinga) and **Suvarnagiri** (south). Officials: **samaharta** (chief revenue collector), **sannidhata** (treasurer), **rajukas** and **yuktas** (district officers), and Ashoka's **dhamma-mahamattas**. Pataliputra had six committees of five members (Megasthenes). :: **प्रशासन:** पाँच केंद्र: **पाटलिपुत्र, तक्षशिला, उज्जयिनी, तोसली, सुवर्णगिरि**। अधिकारी: **समाहर्ता** (राजस्व), **सन्निधाता** (कोषाध्यक्ष), **रज्जुक**, **युक्त**, **धम्म-महामात्र**।
+- **Dhamma:** not a religion but a moral code: respect for elders, kindness to slaves and servants, tolerance of all sects, non-violence towards animals, fewer rituals. :: **धम्म:** धर्म नहीं, नैतिक संहिता: बड़ों का सम्मान, दासों पर दया, सभी संप्रदायों के प्रति सहिष्णुता, अहिंसा।
+@level 2
+- **Art:** highly **polished monolithic pillars** with animal capitals; the **Didarganj Yakshi**; the **Barabar caves** (Bihar) given to the Ajivikas; stupas. :: **कला:** **चमकदार एकाश्म स्तंभ**; **दीदारगंज यक्षी**; **बराबर गुफाएँ** (आजीवकों हेतु); स्तूप।
+- **Decline:** weak successors; the last king **Brihadratha** was killed by his general **Pushyamitra Shunga** (c. 185 BCE), who founded the Shunga dynasty; his son Agnimitra governed from **Vidisha**. :: **पतन:** अंतिम राजा **बृहद्रथ** की उसके सेनापति **पुष्यमित्र शुंग** ने हत्या की (लगभग 185 ई.पू.); शुंग वंश; पुत्र अग्निमित्र **विदिशा** से शासन करता था।
+- **Heliodorus pillar (Besnagar, Vidisha):** set up c. 113 BCE by a Greek envoy who called himself a devotee of Vasudeva; an early record of Bhagavata worship. :: **हेलियोडोरस स्तंभ (बेसनगर, विदिशा):** लगभग 113 ई.पू., यूनानी दूत, वासुदेव भक्त।

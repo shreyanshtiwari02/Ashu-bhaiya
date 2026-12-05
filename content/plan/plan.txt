@@ -18,11 +18,11 @@
 @section B | Paper I · Part A (History and Indian Society): what to read, how deep, from where | प्रश्नपत्र I · भाग क: क्या, कितना गहरा, कहाँ से
 @level 1
 @table Unit · इकाई | What to cover · क्या पढ़ें | Depth · गहराई | Source named in the video · वीडियो का स्रोत | In our PDFs? · हमारी PDF में?
-| (i) Harappa, Maurya, Gupta, Harsha :: हड़प्पा, मौर्य, गुप्त, हर्ष | Revise the prelims topics :: प्रीलिम्स टॉपिक दोहराएँ | Medium :: मध्यम | Lucent or Drishti IAS quick-revision book; Ghatna Chakra for questions :: लुसेंट / दृष्टि; प्रश्न: घटना चक्र | Only the travellers of those ages (Megasthenes, Faxian, Xuanzang, Harsha's assemblies) :: केवल उस काल के यात्री |
+| (i) Harappa, Maurya, Gupta, Harsha :: हड़प्पा, मौर्य, गुप्त, हर्ष | Revise the prelims topics :: प्रीलिम्स टॉपिक दोहराएँ | Medium :: मध्यम | Lucent or Drishti IAS quick-revision book; Ghatna Chakra for questions :: लुसेंट / दृष्टि; प्रश्न: घटना चक्र | **Yes: Ancient &amp; Medieval PDF, ch. 1–3** :: **हाँ: प्राचीन व मध्यकालीन PDF, अध्याय 1–3** |
 | (i) Travellers, 11th–14th century :: यात्री, 11वीं–14वीं सदी | Who, when, whose reign, which book, what he said; 11th to 17th–18th c.; Vijayanagara visitors in detail :: कौन, कब, किसके शासन में, ग्रंथ, क्या कहा | **Deep** :: **गहरा** | NCERT Class 12 or the Lucent foreign-travellers chart :: NCERT कक्षा 12 या लुसेंट का यात्री चार्ट | **Yes: Travellers PDF** (7th–19th c., 136 MCQs) :: **हाँ: यात्री PDF** |
-| (i) Bhakti–Sufi traditions :: भक्ति–सूफ़ी परंपराएँ | Main saints, general points :: प्रमुख संत, सामान्य बातें | Light :: हल्का | Drishti or Lucent :: दृष्टि या लुसेंट | Only Sufi books (Kashf-ul-Mahjub, Fawaid-ul-Fuad) :: केवल सूफ़ी ग्रंथ |
-| (i) Vijayanagara :: विजयनगर | Rulers, administration, visitors; deep questions came :: शासक, प्रशासन, यात्री | Medium–deep :: मध्यम–गहरा | Lucent or the Tamil Nadu board history book :: लुसेंट या तमिलनाडु बोर्ड | Visitors only (Travellers ch. 5) :: केवल यात्री |
-| (i) Mughals :: मुग़ल | From your prelims book :: प्रीलिम्स पुस्तक से | Medium :: मध्यम | Any one book :: कोई एक पुस्तक | Books and travellers only (ch. 6–7) :: केवल ग्रंथ व यात्री |
+| (i) Bhakti–Sufi traditions :: भक्ति–सूफ़ी परंपराएँ | Main saints, general points :: प्रमुख संत, सामान्य बातें | Light :: हल्का | Drishti or Lucent :: दृष्टि या लुसेंट | **Yes: Ancient &amp; Medieval PDF, ch. 4** :: **हाँ: प्राचीन व मध्यकालीन PDF, अध्याय 4** |
+| (i) Vijayanagara :: विजयनगर | Rulers, administration, visitors; deep questions came :: शासक, प्रशासन, यात्री | Medium–deep :: मध्यम–गहरा | Lucent or the Tamil Nadu board history book :: लुसेंट या तमिलनाडु बोर्ड | **Yes: Ancient &amp; Medieval PDF, ch. 5 (visitors: Travellers PDF ch. 5)** :: **हाँ: प्राचीन व मध्यकालीन PDF, अध्याय 5 (visitors: Travellers PDF ch. 5)** |
+| (i) Mughals :: मुग़ल | From your prelims book :: प्रीलिम्स पुस्तक से | Medium :: मध्यम | Any one book :: कोई एक पुस्तक | **Yes: Ancient &amp; Medieval PDF, ch. 6 (books: Travellers PDF ch. 7)** :: **हाँ: प्राचीन व मध्यकालीन PDF, अध्याय 6 (books: Travellers PDF ch. 7)** |
 | (i) East India Company and colonialism :: ईस्ट इंडिया कंपनी और उपनिवेशवाद | First factories and Jahangir's permission; wars and treaties before 1857 (Carnatic, Plassey–Buxar, Anglo-Mysore, Anglo-Maratha, Anglo-Sikh); land systems (zamindari, ryotwari, mahalwari) :: पहली फ़ैक्टरियाँ; 1857 से पहले के युद्ध व संधियाँ; भू-राजस्व व्यवस्थाएँ | Medium: who fought, when, result, treaty :: किसके बीच, कब, परिणाम, संधि | Lucent or Drishti :: लुसेंट या दृष्टि | **Yes: Part A notes, ch. 1** :: **हाँ: भाग क नोट्स, अध्याय 1** |
 | (i) Revolt of 1857 :: 1857 का विद्रोह | Not discussed in the video; still in the syllabus :: वीडियो में चर्चा नहीं; पर पाठ्यक्रम में है | Medium :: मध्यम | Your prelims book :: प्रीलिम्स पुस्तक | **Yes: Part A notes, ch. 2** :: **हाँ: भाग क नोट्स, अध्याय 2** |
 | (i) Colonial urbanisation and town planning :: औपनिवेशिक नगरीकरण और नगर योजना | Colonial cities and architecture, basics only :: औपनिवेशिक नगर व स्थापत्य, मूल बातें | Light :: हल्का | Drishti art and culture book, or NCERT :: दृष्टि आर्ट एंड कल्चर या NCERT | **Yes: Part A notes, ch. 2** :: **हाँ: भाग क नोट्स, अध्याय 2** |
@@ -75,7 +75,7 @@
 | Paper II maths and reasoning :: प्रश्नपत्र II गणित व तर्कशक्ति | Not covered; the speakers' next video is on Paper II :: नहीं; अगला वीडियो प्रश्नपत्र II पर | — |
 | Paper I Part A (i): travellers' accounts :: प्रश्नपत्र I भाग क (i): यात्री | **Done** (7th–19th c., books and authors, 136 MCQs) :: **पूर्ण** | Travellers PDF :: यात्री PDF |
 | Paper I Part A: Company rule, 1857, colonial cities, Gandhi, making of the Constitution; points (ii)–(vi) :: प्रश्नपत्र I भाग क: कंपनी शासन, 1857, औपनिवेशिक नगर, गांधी, संविधान निर्माण; बिंदु (ii)–(vi) | **Done** (97 MCQs) :: **पूर्ण** | Part A notes PDF :: भाग क नोट्स PDF |
-| Paper I Part A: Harappa, Mauryas, Guptas, Harsha, Bhakti–Sufi, Vijayanagara and Mughal political history :: हड़प्पा, मौर्य, गुप्त, हर्ष, भक्ति–सूफ़ी, विजयनगर व मुग़ल राजनीतिक इतिहास | From your prelims book, as the video advises :: वीडियो के अनुसार प्रीलिम्स पुस्तक से | Lucent or Drishti; travellers and books parts are in the Travellers PDF :: लुसेंट/दृष्टि |
+| Paper I Part A: Harappa, Mauryas, Guptas, Harsha, Bhakti–Sufi, Vijayanagara and Mughal history :: हड़प्पा, मौर्य, गुप्त, हर्ष, भक्ति–सूफ़ी, विजयनगर व मुग़ल इतिहास | **Done** (69 MCQs) :: **पूर्ण** | Ancient &amp; Medieval PDF (revise with your prelims book too) :: प्राचीन व मध्यकालीन PDF |
 | Paper I Part B: all units :: प्रश्नपत्र I भाग ख: सभी इकाइयाँ | **Done** (97 MCQs + articles sheet) :: **पूर्ण** | Part B notes PDF :: भाग ख नोट्स PDF |
 @endtable
 
@@ -87,7 +87,7 @@
 - **3. MP pack:** demography and census, tribes (chapter 7) and MP's formation and reorganisation (chapter 5) of the Part A notes. :: **3. मप्र पैक:** भाग क नोट्स, अध्याय 7 और 5।
 - **4. Social justice pack:** laws, commissions, national and MP schemes, poverty and hunger: Part B notes, chapter 6. :: **4. सामाजिक न्याय पैक:** भाग ख नोट्स, अध्याय 6।
 - **5. Modern India pack:** Company wars and land systems (ch. 1), 1857 and colonial cities (ch. 2), Gandhi (ch. 3), the Acts and the Constituent Assembly (ch. 4) of the Part A notes. :: **5. आधुनिक भारत पैक:** भाग क नोट्स, अध्याय 1–4।
-- **Still from your own book (as the video says):** Harappa, Mauryas, Guptas, Harsha, Bhakti–Sufi, Vijayanagara and Mughal political history. :: **अपनी पुस्तक से (वीडियो के अनुसार):** हड़प्पा, मौर्य, गुप्त, हर्ष, भक्ति–सूफ़ी, विजयनगर व मुग़ल राजनीतिक इतिहास।
+- **6. Ancient and medieval pack (added later):** Harappa, Mauryas, Guptas and Harsha, Bhakti–Sufi, Vijayanagara, Mughals: the **Ancient &amp; Medieval PDF**. The video still advises a quick revision from your prelims book as well. :: **6. प्राचीन व मध्यकालीन पैक:** **प्राचीन व मध्यकालीन PDF**; साथ में प्रीलिम्स पुस्तक से दोहराई।
 
 @unit S3 | p1e | The 60-Day Plan | 60-दिवसीय योजना | Days 1–20 finish the syllabus; days 21–45 practice; days 46–60 revise and take mocks, as the video advises :: दिन 1–20 पाठ्यक्रम; 21–45 अभ्यास; 46–60 रिवीजन व मॉक
 
@@ -107,7 +107,7 @@
 @section B | Days 1–20: cover the syllabus | दिन 1–20: पाठ्यक्रम पूरा करें
 @level 1
 @box tip | Where to read each day · हर दिन कहाँ से पढ़ें
-- Days 1–3: Travellers PDF. Days 4–7: your prelims book. Days 8–17: **Part A notes**, chapters 1–8 in order. Days 18–20: **Part B notes**, chapters 1–7. Paper II column: the Paper II Notes PDF. After each chapter, do its practice MCQs (the chip under the chapter title gives the question numbers). :: दिन 1–3: यात्री PDF। 4–7: प्रीलिम्स पुस्तक। 8–17: **भाग क नोट्स**, अध्याय 1–8। 18–20: **भाग ख नोट्स**, अध्याय 1–7। हर अध्याय के बाद उसके अभ्यास प्रश्न।
+- Days 1–3: Travellers PDF. Days 4–7: the **Ancient &amp; Medieval PDF** (with your prelims book). Days 8–17: **Part A notes**, chapters 1–8 in order. Days 18–20: **Part B notes**, chapters 1–7. Paper II column: the Paper II Notes PDF. After each chapter, do its practice MCQs (the chip under the chapter title gives the question numbers). :: दिन 1–3: यात्री PDF। 4–7: **प्राचीन व मध्यकालीन PDF**। 8–17: **भाग क नोट्स**, अध्याय 1–8। 18–20: **भाग ख नोट्स**, अध्याय 1–7। हर अध्याय के बाद उसके अभ्यास प्रश्न।
 @endbox
 @table Day · दिन | Paper I (about 4 h) · प्रश्नपत्र I | Paper II (about 3 h) · प्रश्नपत्र II
 | 1 | Travellers PDF, chapters 1–3 :: यात्री PDF, अध्याय 1–3 | Notes: unit ii, sections A–C :: नोट्स: इकाई ii |

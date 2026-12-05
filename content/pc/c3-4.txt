@@ -1,0 +1,80 @@
+@unit C3 | p1d | The Gupta Empire and Harshavardhana | गुप्त साम्राज्य और हर्षवर्धन | Rulers, administration, the 'golden age' of culture and science, and Harsha of Kannauj; MP links (Udayagiri, Eran, Bagh, Ujjain) :: शासक, प्रशासन, 'स्वर्ण युग', हर्ष
+
+# =====================================================================
+@section A | The Gupta rulers | गुप्त शासक
+@level 1
+@table Ruler · शासक | Key facts · मुख्य तथ्य
+| Sri Gupta :: श्रीगुप्त | Founder :: संस्थापक |
+| **Chandragupta I** (c. 319–335) :: **चंद्रगुप्त प्रथम** | Started the **Gupta era (319–320 CE)**; married the **Licchavi** princess **Kumaradevi**; title 'Maharajadhiraja' :: **गुप्त संवत (319–320 ई.)**; **लिच्छवि** राजकुमारी **कुमारदेवी** |
+| **Samudragupta** (c. 335–375) :: **समुद्रगुप्त** | Conquests recorded in the **Prayag Prashasti** by **Harishena**; uprooted northern kings, made southern kings tributaries; called the '**Napoleon of India**' (V.A. Smith); **coins show him playing the veena**; 'Kaviraja' :: **प्रयाग प्रशस्ति (हरिषेण)**; '**भारत का नेपोलियन**'; **वीणा वाले सिक्के** |
+| **Chandragupta II 'Vikramaditya'** (c. 375–415) :: **चंद्रगुप्त द्वितीय 'विक्रमादित्य'** | Defeated the **Shakas** of western India ('Shakari'); **Ujjain** a second capital; his daughter **Prabhavati** married the **Vakataka** king Rudrasena II; **Faxian** visited; **Kalidasa** at his court; the **Mehrauli iron pillar** :: **शकों** को हराया; **उज्जैन** दूसरी राजधानी; **प्रभावती** का विवाह **वाकाटक**; **फ़ाह्यान**; **कालिदास** |
+| **Kumaragupta I** (c. 415–455) :: **कुमारगुप्त प्रथम** | Founded **Nalanda** university :: **नालंदा** की स्थापना |
+| **Skandagupta** (c. 455–467) :: **स्कंदगुप्त** | **Repelled the Hunas**; his Junagadh inscription records the repair of the **Sudarshan lake** :: **हूणों** को रोका; **सुदर्शन झील** |
+@endtable
+- **Decline:** Huna invasions (**Toramana, Mihirakula**); Mihirakula was defeated by **Yashodharman of Malwa** (Mandsaur inscription) and Narasimhagupta Baladitya; feudatories became independent. :: **पतन:** हूण आक्रमण (**तोरमाण, मिहिरकुल**); मिहिरकुल को **मालवा के यशोधर्मन** (मंदसौर अभिलेख) ने हराया।
+
+# =====================================================================
+@section B | Administration, society and the 'golden age' | प्रशासन, समाज और 'स्वर्ण युग'
+@level 1
+- **Administration:** provinces (**bhukti**) under uparikas, districts (**vishaya**) under vishayapatis; officials called **kumaramatyas**; land grants (**agrahara**) to Brahmins grew, which historians link to the rise of **feudalism**. Gold coins (**dinara**) were the most numerous of any ancient dynasty. :: **प्रशासन:** **भुक्ति** (प्रांत), **विषय** (ज़िला); **कुमारामात्य**; ब्राह्मणों को भूमि-दान (**अग्रहार**), **सामंतवाद** का उदय; सोने के सिक्के (**दीनार**)।
+@table Field · क्षेत्र | Name and work · नाम व कृति
+| Mathematics and astronomy :: गणित व खगोल | **Aryabhata**, *Aryabhatiya* (499 CE): place value, value of pi, the Earth rotates on its axis; **Varahamihira**, *Brihat Samhita* and *Pancha Siddhantika* :: **आर्यभट** (*आर्यभटीय*, 499); **वराहमिहिर** |
+| Literature :: साहित्य | **Kalidasa** (*Abhijnanashakuntalam*, *Meghaduta*, *Raghuvamsha*, *Kumarasambhava*); **Vishakhadatta** (*Mudrarakshasa*); **Shudraka** (*Mrichchhakatika*); **Amarasimha** (*Amarakosha*, a dictionary); Vishnu Sharma (*Panchatantra*) :: **कालिदास**, **विशाखदत्त**, **शूद्रक**, **अमरसिंह** |
+| Temples :: मंदिर | Early stone temples: **Tigawa** (Katni, MP), **Bhumara** (Satna), **Nachna-Kuthara** (Panna), **Dashavatara temple, Deogarh** (UP; first shikhara), Bhitargaon (brick) :: **तिगवा, भूमरा, नचना**, **देवगढ़ का दशावतार मंदिर** |
+| Painting :: चित्रकला | **Ajanta** (mostly the Vakataka period) and **Bagh caves (Dhar, MP)** :: **अजंता**, **बाघ गुफाएँ (धार)** |
+@endtable
+@box ca | Madhya Pradesh links · मध्य प्रदेश संबंध
+- **Udayagiri caves (Vidisha):** the great **Varaha (boar) panel**, made in Chandragupta II's time. **Eran (Sagar):** the **Bhanugupta inscription (510 CE)**, the **earliest inscriptional evidence of sati**, and a huge Varaha image. **Ujjain:** Chandragupta II's second capital and the legendary seat of Vikramaditya's court. **Mandsaur:** Yashodharman's victory pillar. :: **उदयगिरि (विदिशा):** **वराह पैनल** (चंद्रगुप्त II)। **एरण (सागर):** **भानुगुप्त अभिलेख (510 ई.)**, **सती का पहला अभिलेखीय साक्ष्य**। **उज्जैन:** दूसरी राजधानी। **मंदसौर:** यशोधर्मन।
+@endbox
+
+# =====================================================================
+@section C | Harshavardhana (606–647 CE) | हर्षवर्धन (606–647 ई.)
+@level 1
+- Of the **Pushyabhuti (Vardhana)** dynasty of **Thanesar**. After his brother Rajyavardhana was killed by **Shashanka of Gauda (Bengal)**, Harsha became king in **606 CE** (the **Harsha era**), rescued his sister **Rajyashri** and moved the capital to **Kannauj**. :: **थानेसर** के **पुष्यभूति (वर्धन)** वंश के। भाई राज्यवर्धन की **गौड़ के शशांक** द्वारा हत्या के बाद **606 ई.** में राजा (**हर्ष संवत**); बहन **राज्यश्री** को बचाया; राजधानी **कन्नौज**।
+- **Defeated by the Chalukya Pulakeshin II on the Narmada** (recorded in Ravikirti's **Aihole inscription**), so his empire did not cross into the Deccan. :: **नर्मदा पर चालुक्य पुलकेशिन द्वितीय से पराजित** (**ऐहोल अभिलेख**, रविकीर्ति)।
+- **Culture:** court poet **Banabhatta** (*Harshacharita*, *Kadambari*); Harsha wrote the plays **Ratnavali, Priyadarshika and Nagananda**; patron of **Nalanda**; **Xuanzang** visited; the **Kannauj assembly (643)** and the **Prayag** assemblies held every five years. Inscriptions: **Banskhera** and **Madhuban** copper plates. He died in 647 without an heir. :: **संस्कृति:** **बाणभट्ट** (*हर्षचरित*, *कादंबरी*); हर्ष के नाटक **रत्नावली, प्रियदर्शिका, नागानंद**; **नालंदा** संरक्षक; **ह्वेनसांग**; **कन्नौज (643)** व **प्रयाग** सभाएँ; **बांसखेड़ा**, **मधुबन** ताम्रपत्र।
+
+@unit C4 | p1e | Bhakti and Sufi Traditions of Medieval India | मध्यकालीन भारत की भक्ति–सूफ़ी परंपराएँ | The video: general points only, main saints and orders (NCERT Class 12, Theme 6) :: वीडियो: केवल सामान्य बातें, प्रमुख संत व सिलसिले
+
+# =====================================================================
+@section A | The Bhakti movement | भक्ति आंदोलन
+@level 1
+- **Began in Tamil Nadu (6th–9th centuries)** with the **Alvars** (12 devotees of **Vishnu**; hymns collected in the *Nalayira Divyaprabandham*; **Andal** the woman Alvar) and the **Nayanars** (63 devotees of **Shiva**; hymns in the *Tevaram*; **Karaikkal Ammaiyar**). They used Tamil, rejected caste barriers and travelled from shrine to shrine. :: **तमिलनाडु (6वीं–9वीं सदी)** में **आलवार** (12 विष्णु भक्त; *नालायिर दिव्यप्रबंधम*; **आंडाल**) और **नायनार** (63 शिव भक्त; *तेवारम*; **कराईक्काल अम्मैयार**) से आरंभ।
+@table Teacher · आचार्य | Philosophy · दर्शन | Remember · याद रखें
+| **Shankaracharya** (8th c.) :: शंकराचार्य | **Advaita** (non-dualism) :: **अद्वैत** | Born at Kalady (Kerala); met his guru Govinda Bhagavatpada at **Omkareshwar (MP)** by tradition; four mathas :: कालडी; परंपरा अनुसार **ओंकारेश्वर (मप्र)** में गुरु से भेंट |
+| **Ramanuja** (11th–12th c.) :: रामानुज | **Vishishtadvaita** (qualified non-dualism) :: **विशिष्टाद्वैत** | Srirangam :: श्रीरंगम |
+| Madhva :: मध्व | **Dvaita** (dualism) :: **द्वैत** | Udupi :: उडुपी |
+| Nimbarka :: निंबार्क | Dvaitadvaita :: द्वैताद्वैत | Radha–Krishna :: राधा–कृष्ण |
+| Vallabha :: वल्लभ | **Shuddhadvaita**, **Pushtimarg** :: **शुद्धाद्वैत**, **पुष्टिमार्ग** | Krishna worship :: कृष्ण भक्ति |
+| **Basavanna** (12th c.) :: बसवन्ना | **Virashaiva / Lingayat** :: **वीरशैव / लिंगायत** | Karnataka; **vachanas**; rejected caste and rituals :: **वचन**; जाति-विरोध |
+@endtable
+@table Saint · संत | Region · क्षेत्र | Remember · याद रखें
+| **Kabir** (15th c.) :: कबीर | Varanasi :: वाराणसी | **Nirguna** bhakti; a weaver; *dohas* and *sakhis* (in the *Bijak* and the *Adi Granth*); attacked rituals of both Hindus and Muslims :: **निर्गुण**; जुलाहा; *बीजक* |
+| **Guru Nanak** (1469–1539) :: गुरु नानक | Punjab :: पंजाब | Born at Talwandi (Nankana Sahib); one formless God; *langar*; settled at **Kartarpur**; **Guru Arjan** compiled the **Adi Granth (1604)** :: **करतारपुर**; **आदि ग्रंथ (1604)** |
+| Ravidas (Raidas) :: रविदास | Varanasi :: वाराणसी | Cobbler-saint; verses in the Adi Granth :: चर्मकार संत |
+| **Mirabai** (16th c.) :: मीराबाई | Rajasthan :: राजस्थान | Rajput princess of Merta; devotee of **Krishna**; tradition makes Ravidas her guru :: **कृष्ण** भक्त |
+| **Surdas** :: सूरदास | Braj :: ब्रज | *Sursagar*; Krishna; saguna :: *सूरसागर* |
+| **Tulsidas** :: तुलसीदास | Awadh :: अवध | **Ramcharitmanas** in **Awadhi** :: **रामचरितमानस** (**अवधी**) |
+| **Chaitanya** :: चैतन्य | Bengal :: बंगाल | **Kirtan**, Krishna, Gaudiya Vaishnavism :: **कीर्तन** |
+| Shankaradeva :: शंकरदेव | Assam :: असम | Ek-Sharan dharma; **namghar** prayer halls :: **नामघर** |
+| Jnaneshwar, Namdev, Eknath, **Tukaram** :: ज्ञानेश्वर, नामदेव, एकनाथ, **तुकाराम** | Maharashtra :: महाराष्ट्र | **Varkari** tradition; **Vitthala of Pandharpur**; Jnaneshwar's *Jnaneshwari* :: **वारकरी**; **पंढरपुर के विट्ठल** |
+@endtable
+@box trap | Common trap · आम गलती
+- **Nirguna** (God without form): Kabir, Nanak, Ravidas, Dadu. **Saguna** (God with form): Tulsidas (Rama), Surdas and Mirabai (Krishna), Chaitanya. :: **निर्गुण:** कबीर, नानक, रविदास, दादू। **सगुण:** तुलसी, सूर, मीरा, चैतन्य।
+@endbox
+
+# =====================================================================
+@section B | Sufi traditions | सूफ़ी परंपराएँ
+@level 1
+- **Sufism** (*tasawwuf*) is Islamic mysticism: love of God, a **pir/shaikh** guiding **murids** (disciples), a **silsila** (chain of masters), the **khanqah** (hospice), **zikr** (remembrance of God), **sama** (spiritual music) and the **urs** (death anniversary) at the **dargah** (tomb). :: **सूफ़ीवाद** (*तसव्वुफ़*): ईश्वर-प्रेम; **पीर/शेख़** और **मुरीद**; **सिलसिला**; **ख़ानक़ाह**; **ज़िक्र**; **समा**; **दरगाह** पर **उर्स**।
+@table Silsila · सिलसिला | Saints · संत | Attitude · दृष्टिकोण
+| **Chishti** (most popular in India) :: **चिश्ती** | **Khwaja Moinuddin Chishti** (Ajmer, died 1236); **Qutbuddin Bakhtiyar Kaki** (Delhi); **Baba Farid** (Ajodhan; verses in the Adi Granth); **Nizamuddin Auliya** (Delhi; disciple **Amir Khusrau**); Nasiruddin Chiragh-i-Delhi; **Shaikh Salim Chishti** (Fatehpur Sikri) :: **ख़्वाजा मोइनुद्दीन चिश्ती** (अजमेर); **बाबा फ़रीद**; **निज़ामुद्दीन औलिया** (**अमीर ख़ुसरो**); **सलीम चिश्ती** | **Austerity and distance from worldly power** (refused state grants and court posts); sama; open to all :: **सादगी और सांसारिक सत्ता से दूरी**; समा; सबके लिए खुले |
+| Suhrawardi :: सुहरावर्दी | **Bahauddin Zakariya** (Multan) :: बहाउद्दीन ज़करिया | Accepted state grants and posts :: राजकीय अनुदान स्वीकार |
+| Naqshbandi :: नक़्शबंदी | Khwaja Baqi Billah; **Shaikh Ahmad Sirhindi** ('Mujaddid', opposed Akbar's ideas) :: **शेख़ अहमद सरहिंदी** | Orthodox :: रूढ़िवादी |
+| Qadiri :: क़ादिरी | Founded by Abdul Qadir Jilani; **Mian Mir** (Lahore), revered by **Dara Shikoh** :: **मियाँ मीर** | Liberal, mystical :: उदार |
+@endtable
+@box pyq | Asked in the paper · पेपर में पूछा गया
+- An answer-sheet photo shows options including 'Austerity and distance from worldly power', 'Military expansion…' and 'Political dominance…'; the key (and the sheet, ✓) was **'Austerity and distance from worldly power'**, the defining attitude of the **Chishti** Sufis (question text not visible). :: फ़ोटो में उत्तर **'सादगी और सांसारिक सत्ता से दूरी'** ✓, जो **चिश्ती** सूफ़ियों की मुख्य विशेषता है।
+@endbox
+@level 2
+- **Be-shara** Sufis ignored the sharia (qalandars, malangs); **ba-shara** Sufis followed it. **MP links:** **Burhanpur** is named after the Sufi **Shah Burhanuddin Gharib**; the shrine of **Kamal Maula** stands at **Dhar**. :: **बे-शरा** सूफ़ी शरीअत नहीं मानते; **बा-शरा** मानते। **मप्र:** **बुरहानपुर** का नाम सूफ़ी **शाह बुरहानुद्दीन ग़रीब** पर; **धार** में **कमाल मौला** की दरगाह।

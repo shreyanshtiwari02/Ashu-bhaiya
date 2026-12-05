@@ -26,6 +26,7 @@ P1_FILES = ["p1/ch1-2.txt", "p1/ch3-4.txt", "p1/ch5-6.txt", "p1/ch7-8.txt"]   # 
 PLAN_FILES = ["plan/plan.txt"]                                                  # mains strategy + 60-day plan
 PA_FILES = ["pa/a1-2.txt", "pa/a3-4.txt", "pa/a5-6.txt", "pa/a7-8.txt"]          # Paper I Part A: modern India & society
 PB_FILES = ["pb/b1-2.txt", "pb/b3-4.txt", "pb/b5-6.txt"]                         # Paper I Part B: constitution & social justice
+PC_FILES = ["pc/c1-2.txt", "pc/c3-4.txt", "pc/c5-6.txt"]                         # Paper I Part A: ancient & medieval India
 LEVEL = {1: ("LEVEL 1 · BEGINNER", "स्तर 1 · प्रारंभिक"),
          2: ("LEVEL 2 · INTERMEDIATE", "स्तर 2 · मध्यम"),
          3: ("LEVEL 3 · ADVANCED", "स्तर 3 · उन्नत")}
@@ -85,8 +86,8 @@ UNIT_META = {}         # "iii" -> dict
 UNIT_SECS = {}         # "iii" -> [sec ids]
 cur = None
 DOC_OF = {**{f: "p2" for f in UNIT_FILES}, **{f: "p1" for f in P1_FILES}, **{f: "p3" for f in PLAN_FILES},
-          **{f: "pa" for f in PA_FILES}, **{f: "pb" for f in PB_FILES}}
-for fn in UNIT_FILES + P1_FILES + PLAN_FILES + PA_FILES + PB_FILES:
+          **{f: "pa" for f in PA_FILES}, **{f: "pb" for f in PB_FILES}, **{f: "pc" for f in PC_FILES}}
+for fn in UNIT_FILES + P1_FILES + PLAN_FILES + PA_FILES + PB_FILES + PC_FILES:
     for line in (C / fn).read_text(encoding="utf-8").splitlines():
         if line.startswith("@unit "):
             uid, cls, en, hi, syl = [x.strip() for x in line[6:].split("|", 4)]
@@ -103,6 +104,7 @@ P1U = [u for u, m in UNIT_META.items() if m["doc"] == "p1"]    # Paper I chapter
 P3U = [u for u, m in UNIT_META.items() if m["doc"] == "p3"]    # plan parts (S1, S2, …)
 PAU = [u for u, m in UNIT_META.items() if m["doc"] == "pa"]    # Paper I Part A chapters (A1, …)
 PBU = [u for u, m in UNIT_META.items() if m["doc"] == "pb"]    # Paper I Part B chapters (B1, …)
+PCU = [u for u, m in UNIT_META.items() if m["doc"] == "pc"]    # Paper I ancient & medieval chapters (C1, …)
 
 # ------------------------------------------------------------------ question bank (100 per unit)
 sys.path.insert(0, str(C / "qbank"))
@@ -160,7 +162,8 @@ def _load_qs(path, units, prefix):
 
 PAQ, PA_ONE, PA_PYQ = _load_qs(C / "pa" / "practice.py", PAU, "A")
 PBQ, PB_ONE, PB_PYQ = _load_qs(C / "pb" / "practice.py", PBU, "B")
-DOC_Q = {"p1": P1Q, "pa": PAQ, "pb": PBQ}
+PCQ, PC_ONE, PC_PYQ = _load_qs(C / "pc" / "practice.py", PCU, "C")
+DOC_Q = {"p1": P1Q, "pa": PAQ, "pb": PBQ, "pc": PCQ}
 
 CTX = {"anchor": None, "label": None, "doc": "p2"}   # doc: which paper's glossary [[terms]] may link to
 LINKS = {"on": True}   # False while rendering the separate Question Bank PDF (no glossary/sections inside it)
@@ -319,7 +322,7 @@ def render_units(files=UNIT_FILES, doc="p2"):
                     CTX["anchor"], CTX["label"] = f"u-{uid}", f"Unit {uid}"
                     syl_en, _, syl_hi = m["syl"].partition("::")
                     _ch = f'CHAPTER {uid[1:]} <span class="hi" style="display:inline;font-size:inherit">· अध्याय {uid[1:]}</span>'
-                    lab = {"p1": _ch, "pa": _ch, "pb": _ch,
+                    lab = {"p1": _ch, "pa": _ch, "pb": _ch, "pc": _ch,
                            "p3": f'PART {uid[1:]} <span class="hi" style="display:inline;font-size:inherit">· भाग {uid[1:]}</span>'}.get(
                         doc, f'POINT {uid} <span class="hi" style="display:inline;font-size:inherit">· बिंदु {uid}</span>')
                     out.append(f'<section class="page-break {m["cls"]}" id="u-{uid}">'
@@ -974,6 +977,11 @@ pa_body = simple_doc("pa", PA_FILES, PAU, PAQ, PA_ONE, PA_PYQ,
                      "Modern India &amp; Indian Society", "आधुनिक भारत एवं भारतीय समाज",
                      "Company rule to the Constitution, integration and reorganisation, Indian society, demography and MP tribes, women, population, poverty, urbanisation and globalisation: every Part A unit except the ones the strategy video says to revise from your prelims book.",
                      "कंपनी शासन से संविधान तक, एकीकरण व पुनर्गठन, भारतीय समाज, जनसांख्यिकी व मप्र जनजातियाँ, महिलाएँ, जनसंख्या, गरीबी, शहरीकरण और वैश्वीकरण।")
+pc_body = simple_doc("pc", PC_FILES, PCU, PCQ, PC_ONE, PC_PYQ,
+                     'GS PAPER I · PART "A" · POINT (i) &nbsp;|&nbsp; <span class="hi">प्रश्नपत्र I · भाग "क"</span>',
+                     "Ancient &amp; Medieval India", "प्राचीन एवं मध्यकालीन भारत",
+                     "The remaining history topics of point (i): the Harappan civilisation, the Mauryan empire, the Guptas and Harsha, Bhakti and Sufi traditions, the Vijayanagara empire and the Mughal empire, with Madhya Pradesh links. Travellers and books are in the separate Travellers PDF.",
+                     "बिंदु (i) के शेष इतिहास टॉपिक: हड़प्पा सभ्यता, मौर्य साम्राज्य, गुप्त व हर्ष, भक्ति–सूफ़ी परंपराएँ, विजयनगर और मुग़ल साम्राज्य, मध्य प्रदेश संबंधों सहित।")
 pb_body = simple_doc("pb", PB_FILES, PBU, PBQ, PB_ONE, PB_PYQ,
                      'GS PAPER I · PART "B" &nbsp;|&nbsp; <span class="hi">प्रश्नपत्र I · भाग "ख"</span>',
                      "Constitution, Polity &amp; Social Justice", "संविधान, राजव्यवस्था एवं सामाजिक न्याय",
@@ -1004,6 +1012,8 @@ for stem, title, body, name, body_cls, foot in [
         ("GS_Paper1_Travellers", "Travellers and Books", p1_body, "English", "en-only", "GS Paper I · Travellers' Accounts &amp; Books (English)"),
         ("GS_Paper1_PartA_Notes", "Modern India and Indian Society", pa_body, "Bilingual", "", "GS Paper I · Part A · Modern India &amp; Society · आधुनिक भारत व समाज"),
         ("GS_Paper1_PartA_Notes", "Modern India and Indian Society", pa_body, "English", "en-only", "GS Paper I · Part A · Modern India &amp; Society (English)"),
+        ("GS_Paper1_Ancient_Medieval", "Ancient and Medieval India", pc_body, "Bilingual", "", "GS Paper I · Ancient &amp; Medieval India · प्राचीन व मध्यकालीन भारत"),
+        ("GS_Paper1_Ancient_Medieval", "Ancient and Medieval India", pc_body, "English", "en-only", "GS Paper I · Ancient &amp; Medieval India (English)"),
         ("GS_Paper1_PartB_Notes", "Constitution, Polity and Social Justice", pb_body, "Bilingual", "", "GS Paper I · Part B · Constitution &amp; Social Justice · संविधान व सामाजिक न्याय"),
         ("GS_Paper1_PartB_Notes", "Constitution, Polity and Social Justice", pb_body, "English", "en-only", "GS Paper I · Part B · Constitution &amp; Social Justice (English)"),
         ("GS_Mains_Plan", "Mains Strategy and 60-Day Plan", plan_body, "Bilingual", "", "MP SI Mains · Strategy &amp; 60-Day Plan · मेंस योजना"),

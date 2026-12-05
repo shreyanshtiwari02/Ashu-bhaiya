@@ -1,0 +1,64 @@
+@unit C5 | p1f | The Vijayanagara Empire | विजयनगर साम्राज्य | Dynasties, Krishnadeva Raya, administration (amara-nayakas), Hampi's monuments, the Bahmanis and Talikota (NCERT Class 12, Theme 7). Its foreign visitors are in the Travellers PDF :: वंश, कृष्णदेव राय, प्रशासन, हम्पी, बहमनी, तालीकोटा
+
+# =====================================================================
+@section A | Dynasties and rulers | वंश और शासक
+@level 1
+- Founded in **1336** by the brothers **Harihara and Bukka** of the **Sangama** family, with the blessing of the sage **Vidyaranya**, on the **Tungabhadra**; capital **Vijayanagara (Hampi, Karnataka)**. :: **1336** में **संगम** वंश के **हरिहर और बुक्का** ने, संत **विद्यारण्य** के आशीर्वाद से, **तुंगभद्रा** तट पर स्थापना; राजधानी **विजयनगर (हम्पी)**।
+@table Dynasty · वंश | Years · वर्ष | Key ruler, event · प्रमुख शासक, घटना
+| **Sangama** :: **संगम** | 1336–1485 | **Deva Raya II** (Abdur Razzaq visited, 1443) :: **देवराय द्वितीय** |
+| Saluva :: सालुव | 1485–1505 | Saluva Narasimha :: सालुव नरसिंह |
+| **Tuluva** :: **तुलुव** | 1505–1570 | **Krishnadeva Raya (1509–1529)**: won **Raichur (1520)**; wrote **Amuktamalyada** (Telugu); court of the **Ashtadiggajas** (eight poets, incl. **Allasani Peddana**); Paes and Barbosa visited. Then Achyuta and Sadashiva Raya (power with **Aliya Rama Raya**) :: **कृष्णदेव राय**: **रायचूर (1520)**; **आमुक्तमाल्यदा**; **अष्टदिग्गज** |
+| Aravidu :: अरविडु | 1570–1646 | Capitals moved to **Penukonda** and **Chandragiri** :: **पेनुकोंडा**, **चंद्रगिरि** |
+@endtable
+- **Battle of Talikota (Rakshasi–Tangadi), 23 January 1565:** the combined **Deccan sultanates** (Bijapur, Ahmadnagar, Golconda, Bidar) defeated **Rama Raya**; Vijayanagara city was sacked and abandoned. :: **तालीकोटा (राक्षसी–तंगड़ी) का युद्ध, 23 जनवरी 1565:** **दक्कन सल्तनतों** ने **रामराय** को हराया; नगर लूटा गया।
+@level 2
+- **The Bahmani kingdom:** founded in **1347** by **Alauddin Hasan Bahman Shah** (Hasan Gangu); capitals **Gulbarga**, then **Bidar**; minister **Mahmud Gawan** (madrasa at Bidar). It broke into five sultanates: **Bijapur (Adil Shahi), Ahmadnagar (Nizam Shahi), Golconda (Qutb Shahi), Berar (Imad Shahi), Bidar (Barid Shahi)**. Vijayanagara and the Bahmanis fought for the fertile **Raichur Doab** (between the Krishna and Tungabhadra). :: **बहमनी राज्य:** **1347**, **हसन गंगू**; **गुलबर्गा**, फिर **बीदर**; मंत्री **महमूद गवाँ**; पाँच सल्तनतें। **रायचूर दोआब** के लिए संघर्ष।
+
+# =====================================================================
+@section B | Administration and the city of Hampi | प्रशासन और हम्पी नगर
+@level 1
+- **Amara-nayaka system:** military commanders (**nayakas**) received territories (**amaram**) to govern; they kept troops and horses for the king and paid tribute. Later many became independent (the Nayakas of Madurai, Tanjore). **Ayagar system:** twelve hereditary village functionaries paid with land. :: **अमर-नायक व्यवस्था:** सेनानायकों (**नायक**) को क्षेत्र (**अमरम**); सेना व घोड़े रखते, कर देते। **आयगार व्यवस्था:** 12 वंशानुगत ग्राम अधिकारी।
+@table Monument · स्मारक | Point · बात
+| **Mahanavami Dibba** :: **महानवमी डिब्बा** | Huge platform for the Mahanavami festival :: महानवमी उत्सव का चबूतरा |
+| **Virupaksha temple** :: **विरुपाक्ष मंदिर** | Main temple of the guardian deity; **Raya gopurams** (towering gateways) :: संरक्षक देवता; **राय गोपुरम** |
+| **Vitthala temple** :: **विट्ठल मंदिर** | **Stone chariot**; musical pillars :: **पत्थर का रथ**; संगीतमय स्तंभ |
+| **Hazara Rama temple** :: **हज़ार राम मंदिर** | Royal temple; Ramayana panels :: रामायण के दृश्य |
+| Lotus Mahal, elephant stables :: कमल महल, हस्तिशाला | Royal centre; Indo-Islamic arches :: इंडो-इस्लामी मेहराब |
+@endtable
+@level 2
+- Hampi's ruins were mapped by **Colin Mackenzie** (1800). The city had massive walls with fields inside (Abdur Razzaq's 'seven walls'), canals from the Tungabhadra and huge tanks. **Hampi** is a **UNESCO World Heritage Site (1986)**. :: हम्पी के खंडहरों का सर्वेक्षण **कॉलिन मैकेंज़ी** (1800)। सात दीवारें, नहरें, जलाशय। **यूनेस्को (1986)**।
+
+@unit C6 | p1g | The Mughal Empire | मुग़ल साम्राज्य | Rulers and battles, administration (mansabdari, zabti), culture, and MP links (Chanderi, Mandu, Asirgarh, Burhanpur, Dharmat). Mughal books are in the Travellers PDF, chapter 7 :: शासक, युद्ध, प्रशासन, संस्कृति, मप्र संबंध
+
+# =====================================================================
+@section A | Rulers and battles | शासक और युद्ध
+@level 1
+@table Ruler · शासक | Key facts · मुख्य तथ्य
+| **Babur** (1526–30) :: **बाबर** | **First Battle of Panipat (21 April 1526)** beat **Ibrahim Lodi** (artillery, *tulughma* tactics); **Khanwa (1527)** beat **Rana Sanga**; **Chanderi (1528)** beat **Medini Rai**; Ghaghra (1529) beat the Afghans; memoir *Baburnama* in Chagatai Turkish :: **पानीपत I (1526)**: इब्राहिम लोदी; **खानवा (1527)**: राणा सांगा; **चंदेरी (1528)**: मेदिनी राय |
+| **Humayun** (1530–40, 1555–56) :: **हुमायूँ** | Lost to **Sher Shah** at **Chausa (1539)** and **Kannauj (1540)**; exile in Persia; regained Delhi (1555); died falling from the stairs of his library (1556) :: **चौसा (1539)**, **कन्नौज (1540)** में शेरशाह से हार |
+| **Sher Shah Suri** (1540–45) :: **शेरशाह सूरी** | Silver **rupiya**; the **Grand Trunk Road** (Sadak-e-Azam) with sarais; land measurement; died at **Kalinjar** (1545) :: **रुपया**; **ग्रैंड ट्रंक रोड**; **कालिंजर** |
+| **Akbar** (1556–1605) :: **अकबर** | **Second Panipat (5 November 1556)** beat **Hemu** (regent Bairam Khan); **Haldighati (1576)**: Maharana Pratap vs Man Singh; abolished pilgrim tax (1563) and **jizya (1564)**; **Ibadat Khana (1575)**; **Din-i-Ilahi (1582)**; **sulh-i-kul**; mansabdari; Todar Mal's **zabti/dahsala**; Fatehpur Sikri, Buland Darwaza :: **पानीपत II (1556)**: हेमू; **हल्दीघाटी (1576)**; **जज़िया समाप्त (1564)**; **इबादतख़ाना**; **दीन-ए-इलाही**; **सुलह-ए-कुल** |
+| **Jahangir** (1605–27) :: **जहाँगीर** | 'Chain of justice'; **Nur Jahan** (1611); executed **Guru Arjan (1606)**; Hawkins and **Roe**; stayed at **Mandu (1617)**; *Tuzuk-i-Jahangiri*; painting at its peak (Ustad Mansur) :: **न्याय की ज़ंजीर**; **नूरजहाँ**; **गुरु अर्जन**; **मांडू (1617)** |
+| **Shah Jahan** (1628–58) :: **शाहजहाँ** | **Taj Mahal** (architect Ustad Ahmad Lahori), **Red Fort**, Jama Masjid, **Shahjahanabad (1648)**, **Peacock Throne**; war of succession (**Dharmat** near Ujjain and **Samugarh**, 1658); imprisoned at Agra fort till death (1666) :: **ताजमहल**, **लाल क़िला**, **शाहजहाँनाबाद**, **मयूर सिंहासन**; **धरमत** व **सामूगढ़** (1658) |
+| **Aurangzeb** (1658–1707) :: **औरंगज़ेब** | **Reimposed jizya (1679)**; executed **Guru Tegh Bahadur (1675)**; annexed Bijapur (1686) and Golconda (1687); long **Deccan wars** with the Marathas; died at Ahmednagar (1707), buried at Khuldabad :: **जज़िया पुनः (1679)**; **गुरु तेग बहादुर (1675)**; दक्कन युद्ध |
+@endtable
+@level 2
+- **Marathas:** **Shivaji** signed the **Treaty of Purandar (1665)** with Jai Singh, escaped from Agra (1666), was crowned at **Raigad (1674)**, died 1680; his son Sambhaji was executed (1689). **Later Mughals:** **Nadir Shah** sacked Delhi (1739, Battle of Karnal) and took the Peacock Throne and the Koh-i-noor; **Third Panipat (1761)**: Ahmad Shah Abdali defeated the Marathas. :: **मराठा:** **शिवाजी**: **पुरंदर संधि (1665)**, आगरा से पलायन (1666), **रायगढ़ में राज्याभिषेक (1674)**। **नादिरशाह** (1739, करनाल); **पानीपत III (1761)**: अब्दाली ने मराठों को हराया।
+
+# =====================================================================
+@section B | Mughal administration and culture | मुग़ल प्रशासन और संस्कृति
+@level 1
+- **Mansabdari (Akbar):** every officer held a **mansab** (rank) with two numbers: **zat** (personal rank and pay) and **sawar** (cavalry to maintain). Mansabdars were paid in cash or by a **jagir** (revenue assignment), transferable and not hereditary. :: **मनसबदारी (अकबर):** हर अधिकारी का **मनसब**: **ज़ात** (व्यक्तिगत पद) और **सवार** (घुड़सवार)। वेतन नक़द या **जागीर**; हस्तांतरणीय, वंशानुगत नहीं।
+- **Land revenue: zabti / dahsala (Raja Todar Mal, 1580):** land measured; revenue fixed on the average produce and prices of the **previous ten years**; paid in cash. Land was classed as **polaj, parauti, chachar, banjar** by how often it was cultivated. :: **भू-राजस्व: ज़ब्ती / दहसाला (टोडरमल, 1580):** भूमि की माप; **पिछले दस वर्षों** के औसत पर लगान; नक़द। भूमि: **पोलज, परौती, चचर, बंजर**।
+@table Central post · केंद्रीय पद | Work · कार्य
+| Wakil :: वकील | Chief minister (reduced under Akbar) :: प्रधानमंत्री |
+| **Diwan (Wazir)** :: **दीवान (वज़ीर)** | Finance and revenue :: वित्त व राजस्व |
+| **Mir Bakhshi** :: **मीर बख़्शी** | Military pay and the mansab system :: सेना व मनसब |
+| **Sadr-us-Sudur** :: **सद्र-उस-सुदूर** | Religious grants and charity :: धार्मिक अनुदान |
+| Qazi-ul-Quzat :: क़ाज़ी-उल-क़ुज़ात | Chief judge :: मुख्य न्यायाधीश |
+| Suba level :: सूबा स्तर | **Subedar** (governor), diwan, bakhshi; **faujdar** (district), **kotwal** (city police) :: **सूबेदार**, **फ़ौजदार**, **कोतवाल** |
+@endtable
+- **Culture:** Indo-Persian architecture (Humayun's tomb, Fatehpur Sikri, Taj Mahal); miniature painting (Mir Sayyid Ali and Abdus Samad under Humayun and Akbar; the *Hamzanama*); translations of the Mahabharata (*Razmnama*); music (**Tansen**, of **Gwalior**); Persian chronicles (NCERT Theme 9, 'Kings and Chronicles'). :: **संस्कृति:** इंडो-फ़ारसी स्थापत्य; लघुचित्र (मीर सैयद अली, अब्दुस्समद; *हम्ज़ानामा*); *रज़्मनामा*; संगीत (**तानसेन**, **ग्वालियर**)।
+@box ca | Madhya Pradesh in Mughal history · मुग़ल इतिहास में मध्य प्रदेश
+- **Chanderi (1528):** Babur beat Medini Rai. **Malwa (1561–62):** Akbar's forces took **Mandu** from **Baz Bahadur** (the tale of **Rani Roopmati**). **Gondwana (1564):** **Rani Durgavati** died fighting Asaf Khan. **Asirgarh (1601):** the fort near **Burhanpur** was Akbar's **last conquest**. **Mandu (1617):** Jahangir's stay with Thomas Roe. **Burhanpur (1631):** **Mumtaz Mahal died here** and was first buried at Zainabad. **Dharmat (1658):** near Ujjain, Aurangzeb beat Jaswant Singh in the war of succession. **Tansen** is buried at **Gwalior**. :: **चंदेरी (1528)**; **मालवा (1561–62)**: **मांडू**, **बाज़ बहादुर**, **रानी रूपमती**; **गोंडवाना (1564)**: **रानी दुर्गावती**; **असीरगढ़ (1601)**: अकबर की **अंतिम विजय**; **मांडू (1617)**; **बुरहानपुर (1631)**: **मुमताज़ महल का निधन**; **धरमत (1658)**; **तानसेन** की समाधि **ग्वालियर**।
+@endbox
