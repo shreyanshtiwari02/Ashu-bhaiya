@@ -1,0 +1,99 @@
+@unit E1 | p1e | Predicted Questions from the 27 PYQs | 27 PYQ से संभावित प्रश्न | For every PYQ, the two questions the examiner can most easily make next from the same concept, with the answer and where to read it. "Notes" = Paper II Notes PDF, "Gap" = Gap-Filler PDF, "Ch 2" = chapter 2 of this PDF :: हर PYQ से अगले दो सबसे संभावित प्रश्न, उत्तर और कहाँ पढ़ें
+
+# =====================================================================
+@section A | Point (ii): Science, technology and society | बिंदु (ii): विज्ञान, प्रौद्योगिकी और समाज
+@level 2
+@table PYQ | Likely next question · संभावित प्रश्न | Answer · उत्तर | Read · पढ़ें
+| 3 Digital divide :: डिजिटल विभाजन | Using mobile phones without ever having landlines is called? :: लैंडलाइन के बिना सीधे मोबाइल अपनाना? | **Technological leapfrogging** :: **लीपफ़्रॉगिंग** | Ch 2 |
+| 3 Digital divide :: डिजिटल विभाजन | Which schemes attack the rural digital divide? :: ग्रामीण डिजिटल विभाजन पर कौन-सी योजनाएँ? | **BharatNet** (broadband to gram panchayats), **PMGDISHA** (digital literacy) :: **भारतनेट**, **PMGDISHA** | Ch 2 |
+| 6 Regulatory gap :: नियामक अंतराल | "Early on, a technology is easy to control but its harms are unknown; later, harms are known but control is hard." This is? :: यह दुविधा? | **Collingridge dilemma** :: **कॉलिंगरिज दुविधा** | Ch 2 |
+| 6 Regulatory gap :: नियामक अंतराल | A tool that lets new fintech be tested live under relaxed rules? :: नई तकनीक का ढीले नियमों में परीक्षण? | **Regulatory sandbox** (RBI framework 2019) :: **रेगुलेटरी सैंडबॉक्स** | Notes ii-A |
+| 13 Escape velocity :: पलायन वेग | Does escape velocity depend on the mass of the object thrown? :: क्या फेंकी वस्तु के द्रव्यमान पर निर्भर? | **No**: only on the planet's M and R :: **नहीं** | Notes ii-B |
+| 13 Escape velocity :: पलायन वेग | Why has the Moon no atmosphere? :: चंद्रमा पर वायुमंडल क्यों नहीं? | Low escape velocity (**about 2.4 km/s**), so gas molecules escape :: कम पलायन वेग | Ch 2 |
+| 19 Optical fibre :: प्रकाशीय तंतु | A diamond sparkles because of? :: हीरा क्यों चमकता है? | **Total internal reflection** (critical angle only about 24°) :: **पूर्ण आंतरिक परावर्तन** | Ch 2 |
+| 19 Optical fibre :: प्रकाशीय तंतु | A mirage on a hot road is due to? :: गर्म सड़क पर मरीचिका? | Refraction and **total internal reflection** in hot air layers :: **पूर्ण आंतरिक परावर्तन** | Ch 2 |
+| 26 Weightlessness :: भारहीनता | In a lift falling freely, your weighing scale reads? :: स्वतंत्र रूप से गिरती लिफ़्ट में भार? | **Zero** (apparent weight); more than normal when the lift accelerates up :: **शून्य** | Ch 2 |
+| 26 Weightlessness :: भारहीनता | How can a space station create artificial gravity? :: कृत्रिम गुरुत्व कैसे? | By **rotating**; the floor pushes you towards the centre (centripetal force) :: **घूर्णन** से | Ch 2 |
+@endtable
+
+# =====================================================================
+@section B | Point (iii): Computers, AI, robotics, nano, biotech, cyber | बिंदु (iii): कंप्यूटर, एआई, रोबोटिक्स, नैनो, जैव, साइबर
+@level 2
+@table PYQ | Likely next question · संभावित प्रश्न | Answer · उत्तर | Read · पढ़ें
+| 1 Cyber actors :: साइबर एक्टर | An actor attacking for a political or social cause? :: राजनीतिक/सामाजिक कारण से हमला? | **Hacktivist** :: **हैक्टिविस्ट** | Notes iii-B |
+| 1 Cyber actors :: साइबर एक्टर | Malware stealing data through a public USB charging port? :: सार्वजनिक USB चार्जिंग से डेटा चोरी? | **Juice jacking** :: **जूस जैकिंग** | Ch 2 |
+| 2 Nano friction :: नैनो घर्षण | Why do nanoparticles melt at a lower temperature than bulk? :: नैनोकण कम ताप पर क्यों पिघलते? | Many surface atoms with fewer bonds (high surface-to-volume) :: सतही परमाणु अधिक | Notes iii-E |
+| 2 Nano friction :: नैनो घर्षण | Why does colloidal gold look red, not yellow? :: सोने के नैनोकण लाल क्यों? | **Surface plasmon resonance**: optical properties change with size :: **सरफ़ेस प्लाज़्मॉन अनुनाद** | Notes iii-E |
+| 4 AI agent :: एआई एजेंट | An agent acting only on the current percept by condition–action rules? :: केवल वर्तमान अनुभूति पर नियम? | **Simple reflex agent** :: **साधारण प्रतिवर्त एजेंट** | Notes iii-C |
+| 4 AI agent :: एआई एजेंट | The framework of states, actions, rewards and transition probabilities? :: अवस्था, क्रिया, पुरस्कार ढाँचा? | **Markov decision process** (used in reinforcement learning) :: **मार्कोव निर्णय प्रक्रिया** | Ch 2 |
+| 8, 12 Restriction enzymes :: प्रतिबंधन एंज़ाइम | Restriction enzymes recognise which kind of sequence? :: कैसा अनुक्रम पहचानते? | **Palindromic** (reads the same on both strands, 5′→3′) :: **पैलिंड्रोमिक** | Notes iii-F |
+| 8, 12 Restriction enzymes :: प्रतिबंधन एंज़ाइम | Which enzyme joins the cut DNA fragments? :: कटे टुकड़े कौन जोड़ता? | **DNA ligase** ("molecular glue") :: **DNA लाइगेज़** | Notes iii-F |
+| 9 Selectable marker :: चयन चिह्नक | In blue–white screening, recombinant colonies are? :: नीली-सफ़ेद जाँच में पुनर्योगज कॉलोनी? | **White** (lacZ gene inactivated) :: **सफ़ेद** | Notes iii-F |
+| 10 CRISPR :: क्रिस्पर | Who won the 2020 Chemistry Nobel for CRISPR? :: 2020 रसायन नोबेल? | **Charpentier and Doudna** :: **शार्पेंटिए, डाउडना** | Notes iii-F |
+| 10 CRISPR :: क्रिस्पर | India's first genome-edited crop varieties (2025) were of? :: भारत की पहली जीनोम-संपादित किस्में? | **Rice**: DRR Dhan 100 (Kamala) and Pusa DST Rice 1 (ICAR, May 2025) :: **चावल** | Ch 2 |
+| 14 Two's complement :: टूज़ कॉम्प्लीमेंट | 8-bit 11110110 in two's complement equals? :: 11110110 का मान? | **−10** (246 − 256) :: **−10** | Gap ch. 3 |
+| 14 Two's complement :: टूज़ कॉम्प्लीमेंट | Storing the most significant byte at the lowest address is? :: सबसे महत्वपूर्ण बाइट सबसे निचले पते पर? | **Big-endian** (little-endian stores the least significant byte first) :: **बिग-एंडियन** | Ch 2 |
+| 18 Dijkstra :: डाइक्स्ट्रा | Cheapest way to connect all nodes (not a path)? :: सभी नोड सबसे सस्ते में जोड़ना? | **Minimum spanning tree**: Kruskal's or Prim's :: **न्यूनतम स्पैनिंग ट्री** | Notes iii-D |
+| 18 Dijkstra :: डाइक्स्ट्रा | Shortest path when some edges are negative? :: ऋणात्मक भार वाले किनारे? | **Bellman–Ford** (Dijkstra fails) :: **बेलमैन–फ़ोर्ड** | Notes iii-D |
+| 20 Plasmids :: प्लास्मिड | The plasmid used to put genes into plants? :: पौधों में जीन डालने का प्लास्मिड? | **Ti plasmid** of *Agrobacterium tumefaciens* :: **Ti प्लास्मिड** | Notes iii-F |
+| 20 Plasmids :: प्लास्मिड | Who made the first recombinant DNA (1972–73)? :: पहला पुनर्योगज DNA किसने बनाया? | **Stanley Cohen and Herbert Boyer** :: **कोहेन और बॉयर** | Ch 2 |
+| 21 Normalization :: नॉर्मलाइज़ेशन | Which normal form removes transitive dependency? :: कौन-सा NF संक्रमी निर्भरता हटाता? | **3NF** (2NF removes partial dependency) :: **3NF** | Notes iii-A |
+| 21 Normalization :: नॉर्मलाइज़ेशन | Adding redundancy on purpose to make reads faster is? :: पढ़ना तेज़ करने हेतु जानबूझकर दोहराव? | **Denormalization** :: **डीनॉर्मलाइज़ेशन** | Notes iii-A |
+| 24 Nano drug delivery :: नैनो दवा वितरण | Why do nanoparticles collect in tumours on their own? :: नैनोकण ट्यूमर में क्यों जमा होते? | **EPR effect** (leaky tumour vessels, poor drainage) :: **EPR प्रभाव** | Ch 2 |
+| 25 Lithography :: लिथोग्राफ़ी | Lithography and ball milling are which approach? :: लिथोग्राफ़ी, बॉल मिलिंग कौन-सी विधि? | **Top-down** (sol-gel, CVD, self-assembly are bottom-up) :: **टॉप-डाउन** | Notes iii-E |
+| 27 Jacobian :: जैकोबियन | A pose where the Jacobian's determinant is zero is? :: जैकोबियन सारणिक शून्य? | **Singularity** :: **सिंगुलैरिटी** | Gap ch. 3 |
+| 27 Jacobian :: जैकोबियन | The point a walking humanoid keeps inside its foot area to stay balanced? :: ह्यूमनॉइड संतुलन बिंदु? | **Zero moment point (ZMP)** :: **ज़ीरो मोमेंट पॉइंट** | Ch 2 |
+@endtable
+
+# =====================================================================
+@section C | Points (iv), (vi), (vii): environment, tech applications, energy | बिंदु (iv), (vi), (vii)
+@level 2
+@table PYQ | Likely next question · संभावित प्रश्न | Answer · उत्तर | Read · पढ़ें
+| 5 Zero liquid discharge :: शून्य तरल निर्वहन | Which units finally recover water from the reject after RO in ZLD? :: RO के बाद अवशेष से पानी? | **Evaporators and crystallisers** (salts left as solid) :: **वाष्पित्र, क्रिस्टलाइज़र** | Notes iv-C |
+| 5 Zero liquid discharge :: शून्य तरल निर्वहन | Reusing wastes inside the economy instead of dumping is? :: अपशिष्ट का पुनः उपयोग? | **Circular economy** :: **चक्रीय अर्थव्यवस्था** | Notes iv-F |
+| 7 Eutrophication :: सुपोषण | Algal bloom → bacteria use up oxygen → fish die. The low-oxygen zone is? :: ऑक्सीजन-विहीन क्षेत्र? | **Hypoxic "dead zone"** :: **मृत क्षेत्र** | Notes iv-C |
+| 7 Eutrophication :: सुपोषण | Using plants to remove pollutants from soil and water is? :: पौधों से प्रदूषक हटाना? | **Phytoremediation** (e.g., water hyacinth, vetiver) :: **पादप-उपचार** | Ch 2 |
+| 15 Data centres :: डेटा केंद्र | The data-centre efficiency ratio (ideal 1.0)? :: डेटा केंद्र दक्षता अनुपात? | **PUE** = total facility energy ÷ IT energy :: **PUE** | Ch 2 |
+| 15 Data centres :: डेटा केंद्र | Ethereum cut its energy use about 99.9% in 2022 by moving to? :: एथेरियम ने ऊर्जा कैसे घटाई? | **Proof-of-Stake** (from Proof-of-Work) :: **प्रूफ़-ऑफ़-स्टेक** | Notes iv-E |
+| 16 Social media :: सोशल मीडिया | Which IT Act section lets the Centre block online content? :: कौन-सी धारा ब्लॉक करने देती? | **Section 69A** :: **धारा 69A** | Notes iii-B |
+| 17 Watershed :: जलग्रहण | Watershed treatment should start from? :: उपचार कहाँ से शुरू? | **Ridge to valley** :: **शिखर से घाटी** | Notes iv-F |
+| 17 Watershed :: जलग्रहण | Natural wetlands built to clean sewage (like East Kolkata)? :: सीवेज साफ़ करने वाली आर्द्रभूमि? | **Constructed wetlands** :: **निर्मित आर्द्रभूमि** | Ch 2 |
+| 23 EIA :: EIA | The EIA step that fixes the terms of reference? :: संदर्भ शर्तें तय करने का चरण? | **Scoping** (after screening; then public consultation, appraisal) :: **स्कोपिंग** | Ch 2 |
+| 22 GPS segments :: GPS खंड | Minimum satellites for a 3-D position fix? :: 3-D स्थिति हेतु न्यूनतम उपग्रह? | **Four** (three for position, one for the clock error) :: **चार** | Notes vi-C |
+| 22 GPS segments :: GPS खंड | The reference ellipsoid/datum used by GPS? :: GPS का संदर्भ डेटम? | **WGS-84** :: **WGS-84** | Ch 2 |
+| 11 Green hydrogen :: हरित हाइड्रोजन | Why is green ammonia discussed with green hydrogen? :: हरित अमोनिया क्यों? | It **stores and ships hydrogen** easily and makes fertiliser without fossil gas :: हाइड्रोजन वाहक, उर्वरक | Notes vii-D |
+| 11 Green hydrogen :: हरित हाइड्रोजन | Hydrogen's biggest everyday-use hurdle? :: सबसे बड़ी बाधा? | **Storage and transport** (very low density; needs high pressure or −253 °C) :: **भंडारण व परिवहन** | Notes vii-D |
+@endtable
+@box tip | How to use this chapter · कैसे उपयोग करें
+- Cover the "Answer" column and answer each row aloud. If a row with "Notes" or "Gap" feels weak, open that section; rows marked "Ch 2" are explained on the next pages. :: "उत्तर" कॉलम ढककर बोलकर उत्तर दें; कमज़ोर पंक्ति का अनुभाग खोलें; "Ch 2" वाली अगले पेज पर।
+@endbox
+
+# #####################################################################
+@unit E2 | p1c | The Last Gaps | अंतिम कमियाँ | Only the concepts next to the PYQs that were in neither the Paper II Notes nor the Gap-Filler :: केवल वे कॉन्सेप्ट जो न मुख्य नोट्स में थे न गैप-फ़िलर में
+
+# =====================================================================
+@section A | Point (ii) | बिंदु (ii)
+@level 2
+- **Collingridge dilemma** (David Collingridge, 1980): when a technology is new it is easy to change but its effects are unknown; once the effects are clear it is entrenched and hard to change. This is the theory behind the "regulatory gap" PYQ. Responses: regulatory sandboxes, the precautionary principle, adaptive regulation. :: **कॉलिंगरिज दुविधा (1980):** नई तकनीक बदलना आसान पर प्रभाव अज्ञात; प्रभाव स्पष्ट होने तक वह जम चुकी होती। "नियामक अंतराल" PYQ का सिद्धांत। उपाय: सैंडबॉक्स, एहतियाती सिद्धांत।
+- **Technological leapfrogging:** skipping a stage of technology (mobile phones without landlines, UPI without cards). **Bridging the divide:** **BharatNet** (optical-fibre broadband to gram panchayats), **PMGDISHA** (rural digital literacy), Common Service Centres. :: **लीपफ़्रॉगिंग:** बीच का चरण छोड़ना (लैंडलाइन बिना मोबाइल)। **भारतनेट** (ग्राम पंचायतों तक ब्रॉडबैंड), **PMGDISHA** (डिजिटल साक्षरता), CSC।
+- **Apparent weight in a lift:** going up with acceleration a: weight = m(g + a), heavier; going down: m(g − a), lighter; falling freely (a = g): **zero**. Astronauts in orbit are weightless because they are in continuous free fall, not because gravity is absent. **Artificial gravity:** a rotating station pushes people towards the centre; the floor's push feels like weight. :: **लिफ़्ट में आभासी भार:** ऊपर त्वरण m(g + a), नीचे m(g − a), मुक्त पतन **शून्य**। **कृत्रिम गुरुत्व:** घूमता स्टेशन।
+- **Moon:** escape velocity about **2.4 km/s** (Earth 11.2), so it cannot hold an atmosphere. **Diamond** sparkles because its critical angle is very small (about 24°), so light is totally reflected many times inside it; a **mirage** is the same effect in hot air near the ground. :: **चंद्रमा** पलायन वेग ~2.4 km/s, वायुमंडल नहीं। **हीरे** का क्रांतिक कोण ~24°, बार-बार पूर्ण आंतरिक परावर्तन; **मरीचिका** भी।
+
+# =====================================================================
+@section B | Point (iii) | बिंदु (iii)
+@level 2
+- **Expected utility:** a rational agent picks the action with the highest Σ (probability × utility) over outcomes. Example: action A wins 100 with p = 0.3 (EU 30); action B wins 40 with p = 0.9 (EU 36): choose **B**. :: **अपेक्षित उपयोगिता:** Σ (प्रायिकता × उपयोगिता) सबसे अधिक वाला कार्य। उदाहरण: A = 30, B = 36 → **B**।
+- **Markov decision process (MDP):** states, actions, transition probabilities, rewards; the "Markov" property = the next state depends only on the present state. A **policy** maps states to actions; reinforcement learning finds the best policy. :: **MDP:** अवस्था, क्रिया, संक्रमण प्रायिकता, पुरस्कार; अगली अवस्था केवल वर्तमान पर निर्भर; **नीति** = अवस्था → क्रिया।
+- **AI risks to know:** **prompt injection** (hidden instructions in text or web pages hijack an AI assistant), hallucination, deepfakes. **BharatGen** (2024) is the government-funded initiative led by IIT Bombay to build multilingual Indian AI models. :: **प्रॉम्प्ट इंजेक्शन** (छिपे निर्देश एआई को भटकाते)। **भारतजेन** (2024, IIT बॉम्बे): भारतीय भाषाओं के एआई मॉडल।
+- **Cyber words:** **juice jacking** (data theft or malware through public USB charging ports: use your own adapter or a USB data-blocker); **pharming** (DNS or hosts-file poisoning sends you to a fake site even when you type the right address); **vishing/smishing** (voice/SMS phishing). :: **जूस जैकिंग** (सार्वजनिक USB चार्जिंग से चोरी); **फ़ार्मिंग** (सही पता टाइप करने पर भी नकली साइट); **विशिंग/स्मिशिंग**।
+- **Endianness:** big-endian stores the most significant byte at the lowest address (network byte order); little-endian stores the least significant byte first (x86 PCs). :: **एंडियननेस:** बिग-एंडियन (नेटवर्क क्रम), लिटिल-एंडियन (x86)।
+- **Robotics words:** **zero moment point (ZMP)**: a walking humanoid stays balanced while this point stays inside its foot-support area; **teleoperation**: a human drives the robot remotely (da Vinci surgical robot, DRDO's Daksh bomb-disposal robot); **haptics**: touch and force feedback to the operator; **uncanny valley** (Masahiro Mori, 1970): near-human robots feel eerie. :: **ZMP** (ह्यूमनॉइड संतुलन), **टेलीऑपरेशन** (दूर से संचालन: दा विंची, दक्ष), **हैप्टिक्स** (स्पर्श प्रतिक्रिया), **अनकैनी वैली** (मोरी 1970)।
+- **Biotech history and news:** **Cohen and Boyer (1972–73)** made the first recombinant DNA by putting an antibiotic-resistance gene into an *E. coli* plasmid; **Rosie (1997)**, the first transgenic cow, gave milk with human alpha-lactalbumin; **May 2025**: ICAR released India's first **genome-edited rice** varieties, **DRR Dhan 100 (Kamala)** and **Pusa DST Rice 1** (no foreign DNA, so outside GM rules). **EPR effect:** tumours have leaky blood vessels and poor lymph drainage, so nanoparticles build up there passively. :: **कोहेन–बॉयर (1972–73)** पहला पुनर्योगज DNA; **रोज़ी (1997)** पहली ट्रांसजेनिक गाय; **मई 2025** पहली **जीनोम-संपादित चावल** किस्में (कमला, पूसा DST राइस 1); **EPR प्रभाव** से नैनोकण ट्यूमर में जमा।
+
+# =====================================================================
+@section C | Points (iv), (vi), (vii) | बिंदु (iv), (vi), (vii)
+@level 2
+- **EIA stages** (EIA Notification 2006): **screening** (does the project need EIA; category A or B) → **scoping** (terms of reference: what to study) → **public consultation** (public hearing + written comments) → **appraisal** (expert committee recommends) → decision → post-clearance monitoring. :: **EIA चरण:** **स्क्रीनिंग** → **स्कोपिंग** (संदर्भ शर्तें) → **जन परामर्श** → **मूल्यांकन** → निर्णय → निगरानी।
+- **Phytoremediation:** plants absorb or break down pollutants (water hyacinth for heavy metals, vetiver grass, sunflowers at Chernobyl). **Constructed wetlands:** man-made marshes that clean sewage naturally; the **East Kolkata Wetlands** (a Ramsar site) treat much of Kolkata's sewage while growing fish. :: **पादप-उपचार** (जलकुंभी, वेटिवर); **निर्मित आर्द्रभूमि** (पूर्वी कोलकाता आर्द्रभूमि, रामसर)।
+- **Water footprint / virtual water:** the total fresh water used to produce a good (about 2,500–2,700 litres for one cotton T-shirt, on common estimates); exporting rice or cotton means exporting "virtual water". **Data centres:** **PUE** (power usage effectiveness) = total facility energy ÷ IT equipment energy, ideal 1.0; they also use large amounts of cooling water. :: **जल पदचिह्न / आभासी जल**; **PUE** = कुल ऊर्जा ÷ IT ऊर्जा (आदर्श 1.0); डेटा केंद्र पानी भी खपाते।
+- **Datum:** GPS positions are given on the **WGS-84** reference ellipsoid; a map made on a different datum can show the same place shifted by tens to hundreds of metres. :: **डेटम:** GPS **WGS-84** पर; अलग डेटम पर स्थान खिसका दिखता।

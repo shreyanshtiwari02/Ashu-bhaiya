@@ -1,0 +1,374 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Predicted Questions and Last Gaps</title><style>:root{
+  --ink:#1b1f2a; --muted:#5b6475; --line:#e3e7ef; --paper:#ffffff;
+  --hi:#7a2e0e;
+  --u2:#0f766e; --u2s:#e6f6f4;
+  --u3:#4338ca; --u3s:#eef0ff;
+  --u4:#15803d; --u4s:#eaf7ee;
+  --u6:#b45309; --u6s:#fff4e5;
+  --u7:#be123c; --u7s:#fff0f3;
+  --l1:#16a34a; --l2:#d97706; --l3:#dc2626;
+  --acc:#334155; --accs:#f1f5f9;
+}
+@page{ size:A4; margin:14mm 13mm 16mm 13mm; }
+*{ box-sizing:border-box; }
+html,body{ background:var(--paper); color:var(--ink); }
+body{ margin:0; font-family:"Mukta","Noto Sans Devanagari",sans-serif; font-size:11pt; line-height:1.42; }
+h1,h2,h3,h4,h5{ font-family:"Poppins","Mukta",sans-serif; margin:0; line-height:1.4; }
+.hi{ color:var(--hi); }
+b,strong{ font-weight:700; }
+a{ color:inherit; text-decoration:none; }
+a.term{ color:var(--acc); text-decoration:underline dotted; text-decoration-thickness:1px; text-underline-offset:2px; }
+.hi a.term{ color:var(--hi); }
+a.pyqref, a.secref{ font-family:Poppins; font-size:.82em; font-weight:600; background:var(--accs); color:var(--acc); border-radius:6px; padding:0 5px; white-space:nowrap; }
+.page-break{ break-before:page; }
+.en-only .hi{ display:none !important; }
+
+.u2{ --acc:var(--u2); --accs:var(--u2s); } .u3{ --acc:var(--u3); --accs:var(--u3s); }
+.u4{ --acc:var(--u4); --accs:var(--u4s); } .u6{ --acc:var(--u6); --accs:var(--u6s); }
+.u7{ --acc:var(--u7); --accs:var(--u7s); } .u0{ --acc:#334155; --accs:#f1f5f9; }
+
+/* cover */
+.cover{ height:267mm; position:relative; border-radius:16px; overflow:hidden; color:#fff;
+  background: radial-gradient(circle at 85% 10%, #f59e0b55 0, transparent 35%),
+              radial-gradient(circle at 10% 90%, #10b98155 0, transparent 40%),
+              linear-gradient(140deg,#1e1b4b 0%,#312e81 45%,#0f766e 100%);
+  padding:20mm 16mm; display:flex; flex-direction:column; }
+.cover .tag{ display:inline-block; background:#ffffff22; border:1px solid #ffffff55; padding:4px 12px; border-radius:99px; font-size:9.5pt; }
+.cover h1{ font-size:32pt; font-weight:800; margin-top:14mm; }
+.cover h1 .hi{ color:#fde68a; display:block; font-size:26pt; font-family:Mukta; font-weight:800; margin-top:4px; }
+.cover .sub{ font-size:12.5pt; margin-top:7mm; }
+.cover .hi{ color:#fde68a; }
+.chips{ display:flex; flex-wrap:wrap; gap:8px; margin-top:10mm; }
+.chip{ background:#ffffff1a; border:1px solid #ffffff44; border-radius:12px; padding:8px 12px; font-size:10.2pt; width:calc(50% - 4px); }
+.chip b{ font-family:Poppins; font-size:11.5pt; display:block; }
+.levels-strip{ display:flex; gap:8px; margin-top:8mm; }
+.levels-strip div{ flex:1; border-radius:10px; padding:7px 10px; font-family:Poppins; font-size:10pt; font-weight:700; }
+.cover .foot{ margin-top:auto; font-size:10pt; opacity:.85; display:flex; justify-content:space-between; }
+
+/* unit banner */
+.unit{ border-radius:14px; padding:14px 18px; color:#fff; margin:0 0 10px; background:var(--acc); position:relative; overflow:hidden; }
+.unit::after{ content:""; position:absolute; right:-40px; top:-40px; width:160px; height:160px; border-radius:50%; background:#ffffff1f; }
+.unit .no{ font-family:Poppins; font-weight:800; font-size:10.5pt; opacity:.9; letter-spacing:1px; }
+.unit h2{ font-size:19pt; font-weight:800; margin-top:2px; }
+.unit .hi{ color:#fff7d6; font-size:14.5pt; font-weight:700; display:block; }
+.unit .syl{ font-size:9.6pt; margin-top:6px; opacity:.95; }
+.unit .syl .hi{ font-size:9.6pt; font-weight:400; display:inline; }
+.minitoc{ display:flex; flex-wrap:wrap; gap:6px; margin:0 0 10px; }
+.minitoc a{ border:1px solid var(--acc); color:var(--acc); border-radius:8px; padding:2px 8px; font-size:9.6pt; font-family:Poppins; font-weight:600; }
+
+h3.t{ font-size:13.6pt; line-height:1.55; color:var(--acc); border-bottom:2px solid var(--acc); padding:3px 0 3px; margin:14px 0 6px; break-after:avoid; break-inside:avoid; }
+h3.t .code{ background:var(--acc); color:#fff; border-radius:6px; padding:0 7px; margin-right:6px; font-size:11pt; }
+h3.t .hi{ color:var(--acc); opacity:.85; font-weight:700; }
+h4.s{ font-size:11.4pt; margin:9px 0 3px; break-after:avoid; }
+h4.s::before{ content:"▸ "; color:var(--acc); }
+
+.lvl{ display:flex; align-items:center; gap:8px; margin:10px 0 4px; break-after:avoid; }
+.lvl .pill{ font-family:Poppins; font-weight:800; font-size:8.8pt; letter-spacing:.7px; color:#fff; border-radius:99px; padding:2px 10px; }
+.lvl .bar{ flex:1; height:2px; border-radius:2px; }
+.lvl.l1 .pill,.lvl.l1 .bar{ background:var(--l1); } .lvl.l2 .pill,.lvl.l2 .bar{ background:var(--l2); } .lvl.l3 .pill,.lvl.l3 .bar{ background:var(--l3); }
+.lvl .hi{ font-size:9.5pt; font-weight:700; }
+
+ul.bl{ margin:3px 0 6px; padding-left:16px; }
+ul.bl > li{ margin:0 0 4px; break-inside:avoid; }
+ul.bl > li::marker{ color:var(--acc); }
+.bi > .en, .bi > .hi, ul.bl > li > .en, ul.bl > li > .hi{ display:block; }
+ul.bl > li > .hi, .bi > .hi{ font-size:10.4pt; }
+.bi{ margin:3px 0 6px; }
+.note{ font-size:9.4pt; color:var(--muted); margin:2px 0 6px; }
+
+.asked{ display:flex; flex-wrap:wrap; gap:5px; align-items:center; margin:4px 0 6px; font-size:9.4pt; }
+.asked .lab{ font-family:Poppins; font-weight:700; color:#fff; background:#334155; border-radius:6px; padding:0 6px; }
+
+.box{ border-radius:10px; padding:7px 12px; margin:8px 0; break-inside:avoid; border:1px solid var(--line); background:#fafbfd; }
+.box .lbl{ font-family:Poppins; font-size:8.6pt; font-weight:700; letter-spacing:.5px; text-transform:uppercase; display:inline-block; padding:1px 8px; border-radius:99px; margin-bottom:3px; }
+.box ul.bl{ margin:2px 0; }
+.box.tip{ background:#fffbea; border-color:#fde68a; } .box.tip .lbl{ background:#f59e0b; color:#fff; }
+.box.pyq{ background:var(--accs); border-color:transparent; border-left:4px solid var(--acc); } .box.pyq .lbl{ background:var(--acc); color:#fff; }
+.box.trick{ background:#f3e8ff; border-color:#e9d5ff; } .box.trick .lbl{ background:#9333ea; color:#fff; }
+.box.ca{ background:#ecfeff; border-color:#a5f3fc; } .box.ca .lbl{ background:#0891b2; color:#fff; }
+.box.trap{ background:#fef2f2; border-color:#fecaca; } .box.trap .lbl{ background:#dc2626; color:#fff; }
+
+.formula{ font-family:Poppins; background:#fff; border:1px dashed var(--acc); border-radius:8px; padding:4px 10px; display:inline-block; margin:3px 0 5px; font-size:10.2pt; }
+
+table{ width:100%; border-collapse:collapse; margin:5px 0 8px; font-size:10pt; }
+th{ background:var(--acc); color:#fff; text-align:left; padding:4px 7px; font-family:Poppins; font-weight:600; font-size:9.4pt; }
+th .hi{ color:#fff7d6; font-weight:400; }
+td{ border-bottom:1px solid var(--line); padding:4px 7px; vertical-align:top; }
+tr{ break-inside:avoid; }
+tr:nth-child(even) td{ background:#f8fafc; }
+td > .hi{ display:block; font-size:9.6pt; }
+
+.cards{ display:grid; grid-template-columns:1fr 1fr; gap:7px; margin:5px 0 8px; }
+.mini{ border:1px solid var(--line); border-radius:10px; padding:6px 10px; break-inside:avoid; background:#fff; }
+.mini h5{ margin:0 0 3px; font-size:10.2pt; color:var(--acc); }
+.mini h5 .hi{ color:var(--acc); opacity:.85; }
+.mini p{ margin:1px 0; font-size:10pt; }
+.mini p.hi{ font-size:9.8pt; }
+
+/* question cards */
+.q{ border:1px solid var(--line); border-radius:12px; padding:8px 12px; margin:0 0 8px; break-inside:avoid; background:#fff; }
+.q .meta{ display:flex; gap:6px; align-items:center; margin-bottom:3px; flex-wrap:wrap; }
+.q .num{ font-family:Poppins; font-weight:800; color:#fff; background:#334155; border-radius:8px; padding:1px 8px; font-size:9.4pt; }
+.tagu{ font-size:8.4pt; font-weight:700; border-radius:99px; padding:1px 8px; color:#fff; font-family:Poppins; }
+.tagu.t2{ background:var(--u2);} .tagu.t3{ background:var(--u3);} .tagu.t4{ background:var(--u4);} .tagu.t6{ background:var(--u6);} .tagu.t7{ background:var(--u7);}
+.tagl{ font-size:8.4pt; font-weight:700; border-radius:99px; padding:1px 8px; font-family:Poppins; border:1px solid; }
+.tagl.l1{ color:var(--l1);} .tagl.l2{ color:var(--l2);} .tagl.l3{ color:var(--l3);}
+.q .qe{ font-weight:600; } .q .qh{ color:var(--hi); font-size:10.4pt; }
+.opts{ font-size:10pt; margin:2px 0 0; color:#334155; }
+.opts span{ margin-right:12px; display:inline-block; }
+.q .ans{ margin-top:4px; background:#ecfdf5; border-radius:8px; padding:4px 9px; font-size:10.2pt; }
+.q .ans b.k{ color:#047857; }
+.q .why{ font-size:9.9pt; color:var(--muted); margin-top:3px; }
+.q .why .hi{ display:block; }
+.q .read{ margin-top:4px; font-size:9.4pt; display:flex; gap:5px; flex-wrap:wrap; align-items:center; }
+
+/* toc */
+.toc{ border:1px solid var(--line); border-radius:14px; padding:8px 14px; }
+.toc .row{ display:flex; gap:12px; padding:6px 0; border-bottom:1px dashed var(--line); align-items:flex-start; break-inside:avoid; }
+.toc .row:last-child{ border-bottom:0; }
+.toc .pill{ min-width:44px; text-align:center; color:#fff; border-radius:8px; font-family:Poppins; font-weight:800; padding:2px 0; }
+.toc .secs{ font-size:9.6pt; margin-top:2px; }
+.toc .secs a{ margin-right:8px; display:inline-block; color:var(--muted); }
+.toc .secs a b{ color:var(--ink); }
+
+/* glossary */
+.gl{ columns:2; column-gap:14px; }
+.gl h4.letter{ font-size:13pt; color:#fff; background:#334155; border-radius:8px; padding:1px 10px; margin:6px 0 5px; break-after:avoid; display:inline-block; }
+.ge{ break-inside:avoid; border-bottom:1px solid var(--line); padding:4px 0 5px; font-size:9.7pt; }
+.ge .t{ font-family:Poppins; font-weight:700; font-size:10pt; }
+.ge .th{ color:var(--hi); font-weight:700; }
+.ge .u{ font-size:7.8pt; }
+.ge .d{ margin:1px 0; }
+.ge .dh{ color:var(--hi); margin:1px 0; }
+.ge .uses{ font-size:8.4pt; color:var(--muted); }
+.ge .uses a{ color:var(--u3); margin-right:5px; white-space:nowrap; }
+
+ol.oneliners{ padding-left:22px; margin:4px 0; }
+ol.oneliners li{ margin-bottom:3px; break-inside:avoid; }
+ol.oneliners li .hi{ display:block; font-size:10.2pt; }
+.small{ font-size:9.4pt; color:var(--muted); }
+
+.lbl .hi, th .hi, .asked .lab .hi, .levels-strip .hi{ color:inherit; }
+
+/* question bank */
+.bq{ border:1px solid var(--line); border-radius:10px; padding:6px 11px 7px; margin:0 0 6px; break-inside:avoid; background:#fff; }
+.bq .meta{ display:flex; gap:6px; align-items:center; margin-bottom:2px; }
+.bq .num, .ex .num{ font-family:Poppins; font-weight:800; color:#fff; background:var(--acc); border-radius:7px; padding:0 7px; font-size:9.2pt; }
+.bq .qe{ font-weight:600; font-size:10.6pt; }
+.bq .qh{ font-size:10.2pt; }
+.tagk{ font-size:8.2pt; font-weight:700; border-radius:99px; padding:1px 8px; font-family:Poppins; background:var(--accs); color:var(--acc); }
+.tagk .hi{ color:inherit; }
+.opts2{ display:grid; grid-template-columns:1fr 1fr; gap:1px 16px; font-size:10pt; margin-top:3px; color:#334155; }
+.opts2.one{ grid-template-columns:1fr; }
+.opts2 .hi{ font-size:9.6pt; }
+table.key{ width:auto; margin:4px 0 8px; }
+table.key td{ text-align:center; padding:3px 9px; border:1px solid var(--line); font-size:10pt; }
+table.key td b{ color:#047857; margin-left:4px; }
+.score{ border:2px dashed var(--acc); border-radius:10px; padding:6px 12px; margin:6px 0 10px; font-family:Poppins; font-size:10pt; }
+.ex{ font-size:9.9pt; padding:4px 0; border-bottom:1px dashed var(--line); break-inside:avoid; }
+.ex b.k{ color:#047857; }
+.ex .hi{ font-size:9.7pt; }
+
+/* current affairs bank */
+.cover.ca{ background: radial-gradient(circle at 85% 10%, #fbbf2455 0, transparent 35%),
+              radial-gradient(circle at 10% 90%, #f8717155 0, transparent 40%),
+              linear-gradient(140deg,#450a0a 0%,#7c2d12 45%,#1e3a8a 100%); }
+.cover.ca .chip{ padding:6px 10px; font-size:9.4pt; }
+.cover.ca .chip b{ font-size:10.4pt; }
+.when{ font-size:8pt; font-weight:700; border-radius:99px; padding:0 7px; font-family:Poppins; border:1px solid var(--acc); color:var(--acc); white-space:nowrap; }
+.cand{ font-size:8.4pt; font-weight:700; padding:0 8px; border-radius:99px; background:#fef3c7; color:#92400e; font-family:Poppins; }
+.kind-recent{ color:#b91c1c; font-weight:700; } .kind-static{ color:#1d4ed8; font-weight:700; }
+table.pyqt td, table.pyqt th, table.hot td, table.hot th{ font-size:9.2pt; vertical-align:top; }
+table.hot td:first-child, table.hot td:nth-child(2){ white-space:nowrap; }
+
+/* GS Paper I: travellers' accounts & books */
+.p1a{ --acc:#7c2d12; --accs:#fff1e6; } .p1b{ --acc:#0f766e; --accs:#e6f6f4; } .p1c{ --acc:#9f1239; --accs:#fff1f3; }
+.p1d{ --acc:#b45309; --accs:#fff4e5; } .p1e{ --acc:#4338ca; --accs:#eef0ff; } .p1f{ --acc:#15803d; --accs:#eaf7ee; }
+.p1g{ --acc:#6d28d9; --accs:#f1ebff; } .p1h{ --acc:#334155; --accs:#f1f5f9; }
+.cover.p1{ background: radial-gradient(circle at 85% 10%, #fbbf2455 0, transparent 35%),
+              radial-gradient(circle at 10% 90%, #2dd4bf44 0, transparent 40%),
+              linear-gradient(140deg,#3b1406 0%,#7c2d12 45%,#0f766e 100%); }
+.cover.p1 h1{ font-size:29pt; }
+.cover.p1 .chip{ padding:6px 10px; font-size:9.4pt; }
+.cover.p1 .chip b{ font-size:10.2pt; }
+.qid{ font-size:8pt; font-weight:700; border-radius:99px; padding:0 7px; font-family:Poppins; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1; }
+table.tqt td, table.tqt th{ font-size:9.2pt; vertical-align:top; }
+.cover .toc a, .cover .toc .secs a, .cover .toc .secs a b{ color:#fff; }
+.cover .toc .row{ border-color:#ffffff33; }
+.cover.p1 h1{ margin-top:9mm; }
+.cover.p1 .sub{ font-size:11.5pt; margin-top:5mm; }
+.cover.p1 .chips{ margin-top:7mm; gap:6px; }
+</style></head><body class="">
+<section class="cover p1">
+  <div><span class="tag">GS PAPER II · PART "A" · POINTS (ii), (iii), (iv), (vi), (vii) &nbsp;|&nbsp; <span class="hi">प्रश्नपत्र II · भाग "क"</span></span></div>
+  <h1>Predicted Questions &amp; Last Gaps <span class="hi">संभावित प्रश्न और अंतिम कमियाँ</span></h1>
+  <div class="sub">Every one of the 27 PYQs turned into the two most likely next questions, with answers and where to read them; then only the concepts that were in neither the Paper II Notes nor the Gap-Filler. 25 practice MCQs · 12 one-liners.<br><span class="hi">हर PYQ से दो सबसे संभावित अगले प्रश्न, उत्तर और कहाँ पढ़ें; फिर केवल वे कॉन्सेप्ट जो न मुख्य नोट्स में थे न गैप-फ़िलर में।</span></div>
+  <div class="levels-strip"><div style="background:var(--l1)">L1 · Beginner <span class="hi">प्रारंभिक</span></div><div style="background:var(--l2)">L2 · Intermediate <span class="hi">मध्यम</span></div><div style="background:var(--l3)">L3 · Advanced <span class="hi">उन्नत</span></div></div>
+  <div class="chips"><div class="chip"><b>1 · Predicted Questions from the 27 PYQs</b><span class="hi">27 PYQ से संभावित प्रश्न</span></div><div class="chip"><b>2 · The Last Gaps</b><span class="hi">अंतिम कमियाँ</span></div></div>
+  <div class="foot"><span>Made for Ashu Bhaiya · <span class="hi">आशु भैया के लिए</span></span><span>Updated: Dec 2026</span></div>
+</section>
+<section class="page-break u0">
+  <div class="unit" style="background:#7c2d12"><div class="no">START HERE · <span class="hi" style="display:inline;font-size:10pt">शुरुआत यहाँ से</span></div><h2>How to use these notes</h2><span class="hi">इन नोट्स का उपयोग कैसे करें</span></div>
+  <div class="box tip"><span class="lbl">How to use <span class="hi">· उपयोग कैसे करें</span></span>
+    <p class="en">Pass 1: the green Level 1 blocks of every chapter. Pass 2: amber Level 2. Pass 3: red Level 3 and the boxes. After each chapter, do its practice questions (the chip under the chapter title shows which). Boxes: yellow = tip, purple = memory trick, red = common trap, blue = Madhya Pradesh, chapter colour = asked in the paper. Sources follow the strategy video: wide, not deep; every syllabus line covered.</p>
+    <p class="hi">पहला चरण: हर अध्याय के हरे स्तर 1 भाग। दूसरा: पीले स्तर 2। तीसरा: लाल स्तर 3 और बॉक्स। हर अध्याय के बाद उसके अभ्यास प्रश्न करें। बॉक्स: पीला = टिप, बैंगनी = ट्रिक, लाल = आम गलती, नीला = मध्य प्रदेश, अध्याय रंग = पेपर में पूछा गया। रणनीति वीडियो के अनुसार: गहरा नहीं, चौड़ा; पाठ्यक्रम की हर पंक्ति कवर।</p></div>
+  <div class="box pyq"><span class="lbl">From the answer-sheet photos <span class="hi">· उत्तर-पत्रक की फ़ोटो से</span></span><p class="en">Re-audit against the syllabus: points (ii), (iii), (iv), (vi), (vii) are fully covered by the Paper II Notes and the Gap-Filler. About 90 concepts next to the 27 PYQs were checked; only about 20 were in neither PDF. Chapter 1 turns every PYQ into the two most likely next questions; chapter 2 explains only the missing 20.</p><p class="hi">पाठ्यक्रम से दोबारा ऑडिट: बिंदु (ii), (iii), (iv), (vi), (vii) मुख्य नोट्स और गैप-फ़िलर से पूरे कवर। 27 PYQ के आसपास ~90 कॉन्सेप्ट जाँचे; केवल ~20 किसी PDF में नहीं थे। अध्याय 1: हर PYQ से 2 संभावित प्रश्न; अध्याय 2: केवल वे 20।</p></div>
+  <h3 class="t"><span class="code">≡</span>Contents <span class="hi">· विषय-सूची</span></h3>
+  <div class="toc"><div class="row"><span class="pill p1e" style="background:var(--acc)">1</span><div><a href="#u-E1"><b>Predicted Questions from the 27 PYQs</b></a><br><span class="hi">27 PYQ से संभावित प्रश्न</span><div class="secs"><a href="#s-E1-A"><b>A</b> Point (ii): Science, technology and society</a><a href="#s-E1-B"><b>B</b> Point (iii): Computers, AI, robotics, nano, biotech, cyber</a><a href="#s-E1-C"><b>C</b> Points (iv), (vi), (vii): environment, tech applications, energy</a></div></div></div><div class="row"><span class="pill p1c" style="background:var(--acc)">2</span><div><a href="#u-E2"><b>The Last Gaps</b></a><br><span class="hi">अंतिम कमियाँ</span><div class="secs"><a href="#s-E2-A"><b>A</b> Point (ii)</a><a href="#s-E2-B"><b>B</b> Point (iii)</a><a href="#s-E2-C"><b>C</b> Points (iv), (vi), (vii)</a></div></div></div>
+    <div class="row"><span class="pill" style="background:#334155">★</span><div><a href="#tpractice"><b>Practice MCQs</b></a> · <a href="#toneliners"><b>One-liners</b></a><br><span class="hi">अभ्यास प्रश्न · वन-लाइनर</span></div></div>
+  </div>
+</section>
+<section class="page-break p1e" id="u-E1"><div class="unit"><div class="no">CHAPTER 1 <span class="hi" style="display:inline;font-size:inherit">· अध्याय 1</span></div><h2>Predicted Questions from the 27 PYQs</h2><span class="hi">27 PYQ से संभावित प्रश्न</span><div class="syl">For every PYQ, the two questions the examiner can most easily make next from the same concept, with the answer and where to read it. "Notes" = Paper II Notes PDF, "Gap" = Gap-Filler PDF, "Ch 2" = chapter 2 of this PDF <span class="hi">· हर PYQ से अगले दो सबसे संभावित प्रश्न, उत्तर और कहाँ पढ़ें</span></div></div>
+<div class="minitoc"><a href="#s-E1-A">A · Point (ii): Science, technology and society</a><a href="#s-E1-B">B · Point (iii): Computers, AI, robotics, nano, biotech, cyber</a><a href="#s-E1-C">C · Points (iv), (vi), (vii): environment, tech applications, energy</a></div>
+
+<h3 class="t" id="s-E1-A"><span class="code">A</span>Point (ii): Science, technology and society <span class="hi">· बिंदु (ii): विज्ञान, प्रौद्योगिकी और समाज</span></h3>
+<div class="lvl l2"><span class="pill">LEVEL 2 · INTERMEDIATE</span><span class="hi">स्तर 2 · मध्यम</span><span class="bar"></span></div>
+<table><tr><th>PYQ</th><th>Likely next question <span class="hi">· संभावित प्रश्न</span></th><th>Answer <span class="hi">· उत्तर</span></th><th>Read <span class="hi">· पढ़ें</span></th></tr>
+<tr><td>3 Digital divide<span class="hi">डिजिटल विभाजन</span></td><td>Using mobile phones without ever having landlines is called?<span class="hi">लैंडलाइन के बिना सीधे मोबाइल अपनाना?</span></td><td><b>Technological leapfrogging</b><span class="hi"><b>लीपफ़्रॉगिंग</b></span></td><td>Ch 2</td></tr>
+<tr><td>3 Digital divide<span class="hi">डिजिटल विभाजन</span></td><td>Which schemes attack the rural digital divide?<span class="hi">ग्रामीण डिजिटल विभाजन पर कौन-सी योजनाएँ?</span></td><td><b>BharatNet</b> (broadband to gram panchayats), <b>PMGDISHA</b> (digital literacy)<span class="hi"><b>भारतनेट</b>, <b>PMGDISHA</b></span></td><td>Ch 2</td></tr>
+<tr><td>6 Regulatory gap<span class="hi">नियामक अंतराल</span></td><td>"Early on, a technology is easy to control but its harms are unknown; later, harms are known but control is hard." This is?<span class="hi">यह दुविधा?</span></td><td><b>Collingridge dilemma</b><span class="hi"><b>कॉलिंगरिज दुविधा</b></span></td><td>Ch 2</td></tr>
+<tr><td>6 Regulatory gap<span class="hi">नियामक अंतराल</span></td><td>A tool that lets new fintech be tested live under relaxed rules?<span class="hi">नई तकनीक का ढीले नियमों में परीक्षण?</span></td><td><b>Regulatory sandbox</b> (RBI framework 2019)<span class="hi"><b>रेगुलेटरी सैंडबॉक्स</b></span></td><td>Notes ii-A</td></tr>
+<tr><td>13 Escape velocity<span class="hi">पलायन वेग</span></td><td>Does escape velocity depend on the mass of the object thrown?<span class="hi">क्या फेंकी वस्तु के द्रव्यमान पर निर्भर?</span></td><td><b>No</b>: only on the planet's M and R<span class="hi"><b>नहीं</b></span></td><td>Notes ii-B</td></tr>
+<tr><td>13 Escape velocity<span class="hi">पलायन वेग</span></td><td>Why has the Moon no atmosphere?<span class="hi">चंद्रमा पर वायुमंडल क्यों नहीं?</span></td><td>Low escape velocity (<b>about 2.4 km/s</b>), so gas molecules escape<span class="hi">कम पलायन वेग</span></td><td>Ch 2</td></tr>
+<tr><td>19 Optical fibre<span class="hi">प्रकाशीय तंतु</span></td><td>A diamond sparkles because of?<span class="hi">हीरा क्यों चमकता है?</span></td><td><b>Total internal reflection</b> (critical angle only about 24°)<span class="hi"><b>पूर्ण आंतरिक परावर्तन</b></span></td><td>Ch 2</td></tr>
+<tr><td>19 Optical fibre<span class="hi">प्रकाशीय तंतु</span></td><td>A mirage on a hot road is due to?<span class="hi">गर्म सड़क पर मरीचिका?</span></td><td>Refraction and <b>total internal reflection</b> in hot air layers<span class="hi"><b>पूर्ण आंतरिक परावर्तन</b></span></td><td>Ch 2</td></tr>
+<tr><td>26 Weightlessness<span class="hi">भारहीनता</span></td><td>In a lift falling freely, your weighing scale reads?<span class="hi">स्वतंत्र रूप से गिरती लिफ़्ट में भार?</span></td><td><b>Zero</b> (apparent weight); more than normal when the lift accelerates up<span class="hi"><b>शून्य</b></span></td><td>Ch 2</td></tr>
+<tr><td>26 Weightlessness<span class="hi">भारहीनता</span></td><td>How can a space station create artificial gravity?<span class="hi">कृत्रिम गुरुत्व कैसे?</span></td><td>By <b>rotating</b>; the floor pushes you towards the centre (centripetal force)<span class="hi"><b>घूर्णन</b> से</span></td><td>Ch 2</td></tr>
+</table>
+<h3 class="t" id="s-E1-B"><span class="code">B</span>Point (iii): Computers, AI, robotics, nano, biotech, cyber <span class="hi">· बिंदु (iii): कंप्यूटर, एआई, रोबोटिक्स, नैनो, जैव, साइबर</span></h3>
+<div class="lvl l2"><span class="pill">LEVEL 2 · INTERMEDIATE</span><span class="hi">स्तर 2 · मध्यम</span><span class="bar"></span></div>
+<table><tr><th>PYQ</th><th>Likely next question <span class="hi">· संभावित प्रश्न</span></th><th>Answer <span class="hi">· उत्तर</span></th><th>Read <span class="hi">· पढ़ें</span></th></tr>
+<tr><td>1 Cyber actors<span class="hi">साइबर एक्टर</span></td><td>An actor attacking for a political or social cause?<span class="hi">राजनीतिक/सामाजिक कारण से हमला?</span></td><td><b>Hacktivist</b><span class="hi"><b>हैक्टिविस्ट</b></span></td><td>Notes iii-B</td></tr>
+<tr><td>1 Cyber actors<span class="hi">साइबर एक्टर</span></td><td>Malware stealing data through a public USB charging port?<span class="hi">सार्वजनिक USB चार्जिंग से डेटा चोरी?</span></td><td><b>Juice jacking</b><span class="hi"><b>जूस जैकिंग</b></span></td><td>Ch 2</td></tr>
+<tr><td>2 Nano friction<span class="hi">नैनो घर्षण</span></td><td>Why do nanoparticles melt at a lower temperature than bulk?<span class="hi">नैनोकण कम ताप पर क्यों पिघलते?</span></td><td>Many surface atoms with fewer bonds (high surface-to-volume)<span class="hi">सतही परमाणु अधिक</span></td><td>Notes iii-E</td></tr>
+<tr><td>2 Nano friction<span class="hi">नैनो घर्षण</span></td><td>Why does colloidal gold look red, not yellow?<span class="hi">सोने के नैनोकण लाल क्यों?</span></td><td><b>Surface plasmon resonance</b>: optical properties change with size<span class="hi"><b>सरफ़ेस प्लाज़्मॉन अनुनाद</b></span></td><td>Notes iii-E</td></tr>
+<tr><td>4 AI agent<span class="hi">एआई एजेंट</span></td><td>An agent acting only on the current percept by condition–action rules?<span class="hi">केवल वर्तमान अनुभूति पर नियम?</span></td><td><b>Simple reflex agent</b><span class="hi"><b>साधारण प्रतिवर्त एजेंट</b></span></td><td>Notes iii-C</td></tr>
+<tr><td>4 AI agent<span class="hi">एआई एजेंट</span></td><td>The framework of states, actions, rewards and transition probabilities?<span class="hi">अवस्था, क्रिया, पुरस्कार ढाँचा?</span></td><td><b>Markov decision process</b> (used in reinforcement learning)<span class="hi"><b>मार्कोव निर्णय प्रक्रिया</b></span></td><td>Ch 2</td></tr>
+<tr><td>8, 12 Restriction enzymes<span class="hi">प्रतिबंधन एंज़ाइम</span></td><td>Restriction enzymes recognise which kind of sequence?<span class="hi">कैसा अनुक्रम पहचानते?</span></td><td><b>Palindromic</b> (reads the same on both strands, 5′→3′)<span class="hi"><b>पैलिंड्रोमिक</b></span></td><td>Notes iii-F</td></tr>
+<tr><td>8, 12 Restriction enzymes<span class="hi">प्रतिबंधन एंज़ाइम</span></td><td>Which enzyme joins the cut DNA fragments?<span class="hi">कटे टुकड़े कौन जोड़ता?</span></td><td><b>DNA ligase</b> ("molecular glue")<span class="hi"><b>DNA लाइगेज़</b></span></td><td>Notes iii-F</td></tr>
+<tr><td>9 Selectable marker<span class="hi">चयन चिह्नक</span></td><td>In blue–white screening, recombinant colonies are?<span class="hi">नीली-सफ़ेद जाँच में पुनर्योगज कॉलोनी?</span></td><td><b>White</b> (lacZ gene inactivated)<span class="hi"><b>सफ़ेद</b></span></td><td>Notes iii-F</td></tr>
+<tr><td>10 CRISPR<span class="hi">क्रिस्पर</span></td><td>Who won the 2020 Chemistry Nobel for CRISPR?<span class="hi">2020 रसायन नोबेल?</span></td><td><b>Charpentier and Doudna</b><span class="hi"><b>शार्पेंटिए, डाउडना</b></span></td><td>Notes iii-F</td></tr>
+<tr><td>10 CRISPR<span class="hi">क्रिस्पर</span></td><td>India's first genome-edited crop varieties (2025) were of?<span class="hi">भारत की पहली जीनोम-संपादित किस्में?</span></td><td><b>Rice</b>: DRR Dhan 100 (Kamala) and Pusa DST Rice 1 (ICAR, May 2025)<span class="hi"><b>चावल</b></span></td><td>Ch 2</td></tr>
+<tr><td>14 Two's complement<span class="hi">टूज़ कॉम्प्लीमेंट</span></td><td>8-bit 11110110 in two's complement equals?<span class="hi">11110110 का मान?</span></td><td><b>−10</b> (246 − 256)<span class="hi"><b>−10</b></span></td><td>Gap ch. 3</td></tr>
+<tr><td>14 Two's complement<span class="hi">टूज़ कॉम्प्लीमेंट</span></td><td>Storing the most significant byte at the lowest address is?<span class="hi">सबसे महत्वपूर्ण बाइट सबसे निचले पते पर?</span></td><td><b>Big-endian</b> (little-endian stores the least significant byte first)<span class="hi"><b>बिग-एंडियन</b></span></td><td>Ch 2</td></tr>
+<tr><td>18 Dijkstra<span class="hi">डाइक्स्ट्रा</span></td><td>Cheapest way to connect all nodes (not a path)?<span class="hi">सभी नोड सबसे सस्ते में जोड़ना?</span></td><td><b>Minimum spanning tree</b>: Kruskal's or Prim's<span class="hi"><b>न्यूनतम स्पैनिंग ट्री</b></span></td><td>Notes iii-D</td></tr>
+<tr><td>18 Dijkstra<span class="hi">डाइक्स्ट्रा</span></td><td>Shortest path when some edges are negative?<span class="hi">ऋणात्मक भार वाले किनारे?</span></td><td><b>Bellman–Ford</b> (Dijkstra fails)<span class="hi"><b>बेलमैन–फ़ोर्ड</b></span></td><td>Notes iii-D</td></tr>
+<tr><td>20 Plasmids<span class="hi">प्लास्मिड</span></td><td>The plasmid used to put genes into plants?<span class="hi">पौधों में जीन डालने का प्लास्मिड?</span></td><td><b>Ti plasmid</b> of <i>Agrobacterium tumefaciens</i><span class="hi"><b>Ti प्लास्मिड</b></span></td><td>Notes iii-F</td></tr>
+<tr><td>20 Plasmids<span class="hi">प्लास्मिड</span></td><td>Who made the first recombinant DNA (1972–73)?<span class="hi">पहला पुनर्योगज DNA किसने बनाया?</span></td><td><b>Stanley Cohen and Herbert Boyer</b><span class="hi"><b>कोहेन और बॉयर</b></span></td><td>Ch 2</td></tr>
+<tr><td>21 Normalization<span class="hi">नॉर्मलाइज़ेशन</span></td><td>Which normal form removes transitive dependency?<span class="hi">कौन-सा NF संक्रमी निर्भरता हटाता?</span></td><td><b>3NF</b> (2NF removes partial dependency)<span class="hi"><b>3NF</b></span></td><td>Notes iii-A</td></tr>
+<tr><td>21 Normalization<span class="hi">नॉर्मलाइज़ेशन</span></td><td>Adding redundancy on purpose to make reads faster is?<span class="hi">पढ़ना तेज़ करने हेतु जानबूझकर दोहराव?</span></td><td><b>Denormalization</b><span class="hi"><b>डीनॉर्मलाइज़ेशन</b></span></td><td>Notes iii-A</td></tr>
+<tr><td>24 Nano drug delivery<span class="hi">नैनो दवा वितरण</span></td><td>Why do nanoparticles collect in tumours on their own?<span class="hi">नैनोकण ट्यूमर में क्यों जमा होते?</span></td><td><b>EPR effect</b> (leaky tumour vessels, poor drainage)<span class="hi"><b>EPR प्रभाव</b></span></td><td>Ch 2</td></tr>
+<tr><td>25 Lithography<span class="hi">लिथोग्राफ़ी</span></td><td>Lithography and ball milling are which approach?<span class="hi">लिथोग्राफ़ी, बॉल मिलिंग कौन-सी विधि?</span></td><td><b>Top-down</b> (sol-gel, CVD, self-assembly are bottom-up)<span class="hi"><b>टॉप-डाउन</b></span></td><td>Notes iii-E</td></tr>
+<tr><td>27 Jacobian<span class="hi">जैकोबियन</span></td><td>A pose where the Jacobian's determinant is zero is?<span class="hi">जैकोबियन सारणिक शून्य?</span></td><td><b>Singularity</b><span class="hi"><b>सिंगुलैरिटी</b></span></td><td>Gap ch. 3</td></tr>
+<tr><td>27 Jacobian<span class="hi">जैकोबियन</span></td><td>The point a walking humanoid keeps inside its foot area to stay balanced?<span class="hi">ह्यूमनॉइड संतुलन बिंदु?</span></td><td><b>Zero moment point (ZMP)</b><span class="hi"><b>ज़ीरो मोमेंट पॉइंट</b></span></td><td>Ch 2</td></tr>
+</table>
+<h3 class="t" id="s-E1-C"><span class="code">C</span>Points (iv), (vi), (vii): environment, tech applications, energy <span class="hi">· बिंदु (iv), (vi), (vii)</span></h3>
+<div class="lvl l2"><span class="pill">LEVEL 2 · INTERMEDIATE</span><span class="hi">स्तर 2 · मध्यम</span><span class="bar"></span></div>
+<table><tr><th>PYQ</th><th>Likely next question <span class="hi">· संभावित प्रश्न</span></th><th>Answer <span class="hi">· उत्तर</span></th><th>Read <span class="hi">· पढ़ें</span></th></tr>
+<tr><td>5 Zero liquid discharge<span class="hi">शून्य तरल निर्वहन</span></td><td>Which units finally recover water from the reject after RO in ZLD?<span class="hi">RO के बाद अवशेष से पानी?</span></td><td><b>Evaporators and crystallisers</b> (salts left as solid)<span class="hi"><b>वाष्पित्र, क्रिस्टलाइज़र</b></span></td><td>Notes iv-C</td></tr>
+<tr><td>5 Zero liquid discharge<span class="hi">शून्य तरल निर्वहन</span></td><td>Reusing wastes inside the economy instead of dumping is?<span class="hi">अपशिष्ट का पुनः उपयोग?</span></td><td><b>Circular economy</b><span class="hi"><b>चक्रीय अर्थव्यवस्था</b></span></td><td>Notes iv-F</td></tr>
+<tr><td>7 Eutrophication<span class="hi">सुपोषण</span></td><td>Algal bloom → bacteria use up oxygen → fish die. The low-oxygen zone is?<span class="hi">ऑक्सीजन-विहीन क्षेत्र?</span></td><td><b>Hypoxic "dead zone"</b><span class="hi"><b>मृत क्षेत्र</b></span></td><td>Notes iv-C</td></tr>
+<tr><td>7 Eutrophication<span class="hi">सुपोषण</span></td><td>Using plants to remove pollutants from soil and water is?<span class="hi">पौधों से प्रदूषक हटाना?</span></td><td><b>Phytoremediation</b> (e.g., water hyacinth, vetiver)<span class="hi"><b>पादप-उपचार</b></span></td><td>Ch 2</td></tr>
+<tr><td>15 Data centres<span class="hi">डेटा केंद्र</span></td><td>The data-centre efficiency ratio (ideal 1.0)?<span class="hi">डेटा केंद्र दक्षता अनुपात?</span></td><td><b>PUE</b> = total facility energy ÷ IT energy<span class="hi"><b>PUE</b></span></td><td>Ch 2</td></tr>
+<tr><td>15 Data centres<span class="hi">डेटा केंद्र</span></td><td>Ethereum cut its energy use about 99.9% in 2022 by moving to?<span class="hi">एथेरियम ने ऊर्जा कैसे घटाई?</span></td><td><b>Proof-of-Stake</b> (from Proof-of-Work)<span class="hi"><b>प्रूफ़-ऑफ़-स्टेक</b></span></td><td>Notes iv-E</td></tr>
+<tr><td>16 Social media<span class="hi">सोशल मीडिया</span></td><td>Which IT Act section lets the Centre block online content?<span class="hi">कौन-सी धारा ब्लॉक करने देती?</span></td><td><b>Section 69A</b><span class="hi"><b>धारा 69A</b></span></td><td>Notes iii-B</td></tr>
+<tr><td>17 Watershed<span class="hi">जलग्रहण</span></td><td>Watershed treatment should start from?<span class="hi">उपचार कहाँ से शुरू?</span></td><td><b>Ridge to valley</b><span class="hi"><b>शिखर से घाटी</b></span></td><td>Notes iv-F</td></tr>
+<tr><td>17 Watershed<span class="hi">जलग्रहण</span></td><td>Natural wetlands built to clean sewage (like East Kolkata)?<span class="hi">सीवेज साफ़ करने वाली आर्द्रभूमि?</span></td><td><b>Constructed wetlands</b><span class="hi"><b>निर्मित आर्द्रभूमि</b></span></td><td>Ch 2</td></tr>
+<tr><td>23 EIA<span class="hi">EIA</span></td><td>The EIA step that fixes the terms of reference?<span class="hi">संदर्भ शर्तें तय करने का चरण?</span></td><td><b>Scoping</b> (after screening; then public consultation, appraisal)<span class="hi"><b>स्कोपिंग</b></span></td><td>Ch 2</td></tr>
+<tr><td>22 GPS segments<span class="hi">GPS खंड</span></td><td>Minimum satellites for a 3-D position fix?<span class="hi">3-D स्थिति हेतु न्यूनतम उपग्रह?</span></td><td><b>Four</b> (three for position, one for the clock error)<span class="hi"><b>चार</b></span></td><td>Notes vi-C</td></tr>
+<tr><td>22 GPS segments<span class="hi">GPS खंड</span></td><td>The reference ellipsoid/datum used by GPS?<span class="hi">GPS का संदर्भ डेटम?</span></td><td><b>WGS-84</b><span class="hi"><b>WGS-84</b></span></td><td>Ch 2</td></tr>
+<tr><td>11 Green hydrogen<span class="hi">हरित हाइड्रोजन</span></td><td>Why is green ammonia discussed with green hydrogen?<span class="hi">हरित अमोनिया क्यों?</span></td><td>It <b>stores and ships hydrogen</b> easily and makes fertiliser without fossil gas<span class="hi">हाइड्रोजन वाहक, उर्वरक</span></td><td>Notes vii-D</td></tr>
+<tr><td>11 Green hydrogen<span class="hi">हरित हाइड्रोजन</span></td><td>Hydrogen's biggest everyday-use hurdle?<span class="hi">सबसे बड़ी बाधा?</span></td><td><b>Storage and transport</b> (very low density; needs high pressure or −253 °C)<span class="hi"><b>भंडारण व परिवहन</b></span></td><td>Notes vii-D</td></tr>
+</table>
+<div class="box tip"><span class="lbl">How to use this chapter <span class="hi">· कैसे उपयोग करें</span></span>
+<ul class="bl">
+<li><span class="en">Cover the "Answer" column and answer each row aloud. If a row with "Notes" or "Gap" feels weak, open that section; rows marked "Ch 2" are explained on the next pages.</span><span class="hi">"उत्तर" कॉलम ढककर बोलकर उत्तर दें; कमज़ोर पंक्ति का अनुभाग खोलें; "Ch 2" वाली अगले पेज पर।</span></li>
+</ul>
+</div>
+</section>
+<section class="page-break p1c" id="u-E2"><div class="unit"><div class="no">CHAPTER 2 <span class="hi" style="display:inline;font-size:inherit">· अध्याय 2</span></div><h2>The Last Gaps</h2><span class="hi">अंतिम कमियाँ</span><div class="syl">Only the concepts next to the PYQs that were in neither the Paper II Notes nor the Gap-Filler <span class="hi">· केवल वे कॉन्सेप्ट जो न मुख्य नोट्स में थे न गैप-फ़िलर में</span></div></div>
+<div class="minitoc"><a href="#s-E2-A">A · Point (ii)</a><a href="#s-E2-B">B · Point (iii)</a><a href="#s-E2-C">C · Points (iv), (vi), (vii)</a></div>
+<div class="asked"><span class="lab">PRACTICE <span class="hi">· अभ्यास</span></span><a class="pyqref" href="#tp-1" style="background:#fffbea;color:#92400e">Practice Q1–25 <span class="hi">· अभ्यास</span></a></div>
+<h3 class="t" id="s-E2-A"><span class="code">A</span>Point (ii) <span class="hi">· बिंदु (ii)</span></h3>
+<div class="lvl l2"><span class="pill">LEVEL 2 · INTERMEDIATE</span><span class="hi">स्तर 2 · मध्यम</span><span class="bar"></span></div>
+<ul class="bl">
+<li><span class="en"><b>Collingridge dilemma</b> (David Collingridge, 1980): when a technology is new it is easy to change but its effects are unknown; once the effects are clear it is entrenched and hard to change. This is the theory behind the "regulatory gap" PYQ. Responses: regulatory sandboxes, the precautionary principle, adaptive regulation.</span><span class="hi"><b>कॉलिंगरिज दुविधा (1980):</b> नई तकनीक बदलना आसान पर प्रभाव अज्ञात; प्रभाव स्पष्ट होने तक वह जम चुकी होती। "नियामक अंतराल" PYQ का सिद्धांत। उपाय: सैंडबॉक्स, एहतियाती सिद्धांत।</span></li>
+<li><span class="en"><b>Technological leapfrogging:</b> skipping a stage of technology (mobile phones without landlines, UPI without cards). <b>Bridging the divide:</b> <b>BharatNet</b> (optical-fibre broadband to gram panchayats), <b>PMGDISHA</b> (rural digital literacy), Common Service Centres.</span><span class="hi"><b>लीपफ़्रॉगिंग:</b> बीच का चरण छोड़ना (लैंडलाइन बिना मोबाइल)। <b>भारतनेट</b> (ग्राम पंचायतों तक ब्रॉडबैंड), <b>PMGDISHA</b> (डिजिटल साक्षरता), CSC।</span></li>
+<li><span class="en"><b>Apparent weight in a lift:</b> going up with acceleration a: weight = m(g + a), heavier; going down: m(g − a), lighter; falling freely (a = g): <b>zero</b>. Astronauts in orbit are weightless because they are in continuous free fall, not because gravity is absent. <b>Artificial gravity:</b> a rotating station pushes people towards the centre; the floor's push feels like weight.</span><span class="hi"><b>लिफ़्ट में आभासी भार:</b> ऊपर त्वरण m(g + a), नीचे m(g − a), मुक्त पतन <b>शून्य</b>। <b>कृत्रिम गुरुत्व:</b> घूमता स्टेशन।</span></li>
+<li><span class="en"><b>Moon:</b> escape velocity about <b>2.4 km/s</b> (Earth 11.2), so it cannot hold an atmosphere. <b>Diamond</b> sparkles because its critical angle is very small (about 24°), so light is totally reflected many times inside it; a <b>mirage</b> is the same effect in hot air near the ground.</span><span class="hi"><b>चंद्रमा</b> पलायन वेग ~2.4 km/s, वायुमंडल नहीं। <b>हीरे</b> का क्रांतिक कोण ~24°, बार-बार पूर्ण आंतरिक परावर्तन; <b>मरीचिका</b> भी।</span></li>
+</ul>
+<h3 class="t" id="s-E2-B"><span class="code">B</span>Point (iii) <span class="hi">· बिंदु (iii)</span></h3>
+<div class="lvl l2"><span class="pill">LEVEL 2 · INTERMEDIATE</span><span class="hi">स्तर 2 · मध्यम</span><span class="bar"></span></div>
+<ul class="bl">
+<li><span class="en"><b>Expected utility:</b> a rational agent picks the action with the highest Σ (probability × utility) over outcomes. Example: action A wins 100 with p = 0.3 (EU 30); action B wins 40 with p = 0.9 (EU 36): choose <b>B</b>.</span><span class="hi"><b>अपेक्षित उपयोगिता:</b> Σ (प्रायिकता × उपयोगिता) सबसे अधिक वाला कार्य। उदाहरण: A = 30, B = 36 → <b>B</b>।</span></li>
+<li><span class="en"><b>Markov decision process (MDP):</b> states, actions, transition probabilities, rewards; the "Markov" property = the next state depends only on the present state. A <b>policy</b> maps states to actions; reinforcement learning finds the best policy.</span><span class="hi"><b>MDP:</b> अवस्था, क्रिया, संक्रमण प्रायिकता, पुरस्कार; अगली अवस्था केवल वर्तमान पर निर्भर; <b>नीति</b> = अवस्था → क्रिया।</span></li>
+<li><span class="en"><b>AI risks to know:</b> <b>prompt injection</b> (hidden instructions in text or web pages hijack an AI assistant), hallucination, deepfakes. <b>BharatGen</b> (2024) is the government-funded initiative led by IIT Bombay to build multilingual Indian AI models.</span><span class="hi"><b>प्रॉम्प्ट इंजेक्शन</b> (छिपे निर्देश एआई को भटकाते)। <b>भारतजेन</b> (2024, IIT बॉम्बे): भारतीय भाषाओं के एआई मॉडल।</span></li>
+<li><span class="en"><b>Cyber words:</b> <b>juice jacking</b> (data theft or malware through public USB charging ports: use your own adapter or a USB data-blocker); <b>pharming</b> (DNS or hosts-file poisoning sends you to a fake site even when you type the right address); <b>vishing/smishing</b> (voice/SMS phishing).</span><span class="hi"><b>जूस जैकिंग</b> (सार्वजनिक USB चार्जिंग से चोरी); <b>फ़ार्मिंग</b> (सही पता टाइप करने पर भी नकली साइट); <b>विशिंग/स्मिशिंग</b>।</span></li>
+<li><span class="en"><b>Endianness:</b> big-endian stores the most significant byte at the lowest address (network byte order); little-endian stores the least significant byte first (x86 PCs).</span><span class="hi"><b>एंडियननेस:</b> बिग-एंडियन (नेटवर्क क्रम), लिटिल-एंडियन (x86)।</span></li>
+<li><span class="en"><b>Robotics words:</b> <b>zero moment point (ZMP)</b>: a walking humanoid stays balanced while this point stays inside its foot-support area; <b>teleoperation</b>: a human drives the robot remotely (da Vinci surgical robot, DRDO's Daksh bomb-disposal robot); <b>haptics</b>: touch and force feedback to the operator; <b>uncanny valley</b> (Masahiro Mori, 1970): near-human robots feel eerie.</span><span class="hi"><b>ZMP</b> (ह्यूमनॉइड संतुलन), <b>टेलीऑपरेशन</b> (दूर से संचालन: दा विंची, दक्ष), <b>हैप्टिक्स</b> (स्पर्श प्रतिक्रिया), <b>अनकैनी वैली</b> (मोरी 1970)।</span></li>
+<li><span class="en"><b>Biotech history and news:</b> <b>Cohen and Boyer (1972–73)</b> made the first recombinant DNA by putting an antibiotic-resistance gene into an <i>E. coli</i> plasmid; <b>Rosie (1997)</b>, the first transgenic cow, gave milk with human alpha-lactalbumin; <b>May 2025</b>: ICAR released India's first <b>genome-edited rice</b> varieties, <b>DRR Dhan 100 (Kamala)</b> and <b>Pusa DST Rice 1</b> (no foreign DNA, so outside GM rules). <b>EPR effect:</b> tumours have leaky blood vessels and poor lymph drainage, so nanoparticles build up there passively.</span><span class="hi"><b>कोहेन–बॉयर (1972–73)</b> पहला पुनर्योगज DNA; <b>रोज़ी (1997)</b> पहली ट्रांसजेनिक गाय; <b>मई 2025</b> पहली <b>जीनोम-संपादित चावल</b> किस्में (कमला, पूसा DST राइस 1); <b>EPR प्रभाव</b> से नैनोकण ट्यूमर में जमा।</span></li>
+</ul>
+<h3 class="t" id="s-E2-C"><span class="code">C</span>Points (iv), (vi), (vii) <span class="hi">· बिंदु (iv), (vi), (vii)</span></h3>
+<div class="lvl l2"><span class="pill">LEVEL 2 · INTERMEDIATE</span><span class="hi">स्तर 2 · मध्यम</span><span class="bar"></span></div>
+<ul class="bl">
+<li><span class="en"><b>EIA stages</b> (EIA Notification 2006): <b>screening</b> (does the project need EIA; category A or B) → <b>scoping</b> (terms of reference: what to study) → <b>public consultation</b> (public hearing + written comments) → <b>appraisal</b> (expert committee recommends) → decision → post-clearance monitoring.</span><span class="hi"><b>EIA चरण:</b> <b>स्क्रीनिंग</b> → <b>स्कोपिंग</b> (संदर्भ शर्तें) → <b>जन परामर्श</b> → <b>मूल्यांकन</b> → निर्णय → निगरानी।</span></li>
+<li><span class="en"><b>Phytoremediation:</b> plants absorb or break down pollutants (water hyacinth for heavy metals, vetiver grass, sunflowers at Chernobyl). <b>Constructed wetlands:</b> man-made marshes that clean sewage naturally; the <b>East Kolkata Wetlands</b> (a Ramsar site) treat much of Kolkata's sewage while growing fish.</span><span class="hi"><b>पादप-उपचार</b> (जलकुंभी, वेटिवर); <b>निर्मित आर्द्रभूमि</b> (पूर्वी कोलकाता आर्द्रभूमि, रामसर)।</span></li>
+<li><span class="en"><b>Water footprint / virtual water:</b> the total fresh water used to produce a good (about 2,500–2,700 litres for one cotton T-shirt, on common estimates); exporting rice or cotton means exporting "virtual water". <b>Data centres:</b> <b>PUE</b> (power usage effectiveness) = total facility energy ÷ IT equipment energy, ideal 1.0; they also use large amounts of cooling water.</span><span class="hi"><b>जल पदचिह्न / आभासी जल</b>; <b>PUE</b> = कुल ऊर्जा ÷ IT ऊर्जा (आदर्श 1.0); डेटा केंद्र पानी भी खपाते।</span></li>
+<li><span class="en"><b>Datum:</b> GPS positions are given on the <b>WGS-84</b> reference ellipsoid; a map made on a different datum can show the same place shifted by tens to hundreds of metres.</span><span class="hi"><b>डेटम:</b> GPS <b>WGS-84</b> पर; अलग डेटम पर स्थान खिसका दिखता।</span></li>
+</ul>
+</section>
+<section class="page-break u0" id="tpractice"><div class="unit" style="background:linear-gradient(120deg,#7c2d12,#4338ca)"><div class="no">PRACTICE · 25 MCQs <span class="hi" style="display:inline;font-size:10pt">· अभ्यास प्रश्न</span></div><h2>Practice questions, chapter by chapter</h2><span class="hi">अध्यायवार अभ्यास प्रश्न</span><div class="syl">Level 1: 6 · Level 2: 17 · Level 3: 2. <a href="#tkey" style="text-decoration:underline">Answer key →</a></div></div>
+<h3 class="t p1c"><span class="code">2</span>The Last Gaps <span class="hi">· अंतिम कमियाँ</span></h3>
+<div class="bq" id="tp-1"><div class="meta"><a class="num" href="#ta-1">1</a><span class="tagl l1">L1</span></div><div class="qe">Many Indians began using mobile phones without ever having a landline. This is an example of:</div><div class="qh hi">अनेक भारतीयों ने लैंडलाइन के बिना सीधे मोबाइल अपनाया। यह उदाहरण है:</div><div class="opts2"><div>(A) Planned obsolescence</div><div>(B) Technological leapfrogging</div><div>(C) Digital divide</div><div>(D) Technological lock-in</div></div></div>
+<div class="bq" id="tp-2"><div class="meta"><a class="num" href="#ta-2">2</a><span class="tagl l1">L1</span></div><div class="qe">BharatNet aims to:</div><div class="qh hi">भारतनेट का उद्देश्य:</div><div class="opts2 one"><div>(A) Build a national power grid</div><div>(B) Launch Indian navigation satellites</div><div>(C) Provide broadband connectivity to gram panchayats</div><div>(D) Link all police stations to CCTNS</div></div></div>
+<div class="bq" id="tp-3"><div class="meta"><a class="num" href="#ta-3">3</a><span class="tagl l1">L1</span></div><div class="qe">The sparkle of a diamond is mainly due to:</div><div class="qh hi">हीरे की चमक मुख्यतः किस कारण?</div><div class="opts2"><div>(A) Diffraction</div><div>(B) Interference</div><div>(C) Polarisation</div><div>(D) Total internal reflection</div></div></div>
+<div class="bq" id="tp-4"><div class="meta"><a class="num" href="#ta-4">4</a><span class="tagl l1">L1</span></div><div class="qe">Stealing data or installing malware through a public USB charging port is called:</div><div class="qh hi">सार्वजनिक USB चार्जिंग पोर्ट से डेटा चोरी कहलाती है:</div><div class="opts2"><div>(A) Juice jacking</div><div>(B) Pharming</div><div>(C) Whaling</div><div>(D) Cryptojacking</div></div></div>
+<div class="bq" id="tp-5"><div class="meta"><a class="num" href="#ta-5">5</a><span class="tagl l1">L1</span></div><div class="qe">DRDO's Daksh is a remotely operated robot used for:</div><div class="qh hi">DRDO का दक्ष रिमोट-संचालित रोबोट किस काम आता है?</div><div class="opts2"><div>(A) Handling and disposing of explosives</div><div>(B) Robotic surgery</div><div>(C) Farm harvesting</div><div>(D) Mapping the Moon</div></div></div>
+<div class="bq" id="tp-6"><div class="meta"><a class="num" href="#ta-6">6</a><span class="tagl l1">L1</span></div><div class="qe">Using plants such as water hyacinth to remove heavy metals from water is:</div><div class="qh hi">जलकुंभी जैसे पौधों से जल से भारी धातुएँ हटाना:</div><div class="opts2"><div>(A) Phytoremediation</div><div>(B) Biomagnification</div><div>(C) Eutrophication</div><div>(D) Desalination</div></div></div>
+<div class="bq" id="tp-7"><div class="meta"><a class="num" href="#ta-7">7</a><span class="tagl l2">L2</span></div><div class="qe">The dilemma that a new technology is easy to control but its harms are unknown, while later its harms are known but it is hard to control, is called:</div><div class="qh hi">नई तकनीक नियंत्रित करना आसान पर हानियाँ अज्ञात, बाद में हानियाँ ज्ञात पर नियंत्रण कठिन। यह दुविधा कहलाती है:</div><div class="opts2"><div>(A) Jevons paradox</div><div>(B) Tragedy of the commons</div><div>(C) Moore's law</div><div>(D) Collingridge dilemma</div></div></div>
+<div class="bq" id="tp-8"><div class="meta"><a class="num" href="#ta-8">8</a><span class="tagl l2">L2</span></div><div class="qe">A person stands on a weighing scale in a lift that is falling freely. The scale reads:</div><div class="qh hi">स्वतंत्र रूप से गिरती लिफ़्ट में तराज़ू पर व्यक्ति का पाठ्यांक:</div><div class="opts2"><div>(A) Double the true weight</div><div>(B) The true weight</div><div>(C) Zero</div><div>(D) Half the true weight</div></div></div>
+<div class="bq" id="tp-9"><div class="meta"><a class="num" href="#ta-9">9</a><span class="tagl l2">L2</span></div><div class="qe">A lift accelerates upwards. The apparent weight of a person in it is:</div><div class="qh hi">लिफ़्ट ऊपर त्वरित हो रही है। व्यक्ति का आभासी भार:</div><div class="opts2"><div>(A) Equal to the true weight</div><div>(B) Less than the true weight</div><div>(C) Zero</div><div>(D) More than the true weight</div></div></div>
+<div class="bq" id="tp-10"><div class="meta"><a class="num" href="#ta-10">10</a><span class="tagl l2">L2</span></div><div class="qe">Astronauts in the International Space Station feel weightless because:</div><div class="qh hi">अंतरिक्ष स्टेशन में यात्री भारहीन क्यों महसूस करते हैं?</div><div class="opts2 one"><div>(A) There is no air in space</div><div>(B) The Moon's gravity cancels Earth's</div><div>(C) Gravity is zero at that height</div><div>(D) They and the station are in continuous free fall around Earth</div></div></div>
+<div class="bq" id="tp-11"><div class="meta"><a class="num" href="#ta-11">11</a><span class="tagl l2">L2</span></div><div class="qe">The Moon has no atmosphere mainly because:</div><div class="qh hi">चंद्रमा पर वायुमंडल न होने का मुख्य कारण:</div><div class="opts2 one"><div>(A) It has no magnetic field</div><div>(B) Its escape velocity is low (about 2.4 km/s)</div><div>(C) It is too far from the Sun</div><div>(D) It does not rotate</div></div></div>
+<div class="bq" id="tp-12"><div class="meta"><a class="num" href="#ta-12">12</a><span class="tagl l2">L2</span></div><div class="qe">Action A gives 100 points with probability 0.3; action B gives 40 points with probability 0.9. A rational (expected-utility) agent chooses:</div><div class="qh hi">क्रिया A: 100 अंक, प्रायिकता 0.3; क्रिया B: 40 अंक, प्रायिकता 0.9। तर्कसंगत एजेंट चुनेगा:</div><div class="opts2 one"><div>(A) Neither, as both are risky</div><div>(B) Either, as both are equal</div><div>(C) B, because its expected utility is 36 against 30</div><div>(D) A, because its reward is larger</div></div></div>
+<div class="bq" id="tp-13"><div class="meta"><a class="num" href="#ta-13">13</a><span class="tagl l2">L2</span></div><div class="qe">In a Markov decision process, the 'Markov property' means:</div><div class="qh hi">मार्कोव निर्णय प्रक्रिया में 'मार्कोव गुण' का अर्थ:</div><div class="opts2 one"><div>(A) The agent never explores</div><div>(B) The next state depends only on the present state and action</div><div>(C) All past states are equally important</div><div>(D) Rewards are always positive</div></div></div>
+<div class="bq" id="tp-14"><div class="meta"><a class="num" href="#ta-14">14</a><span class="tagl l2">L2</span></div><div class="qe">Hidden instructions placed in a web page that make an AI assistant ignore its user's request are an example of:</div><div class="qh hi">वेब पेज में छिपे निर्देश जो एआई सहायक को भटका दें, उदाहरण हैं:</div><div class="opts2"><div>(A) Data normalisation</div><div>(B) Prompt injection</div><div>(C) Phishing kit</div><div>(D) Overfitting</div></div></div>
+<div class="bq" id="tp-15"><div class="meta"><a class="num" href="#ta-15">15</a><span class="tagl l2">L2</span></div><div class="qe">An attack that sends you to a fake website even when you type the correct address, by poisoning DNS, is:</div><div class="qh hi">DNS विषाक्त कर सही पता टाइप करने पर भी नकली साइट पर भेजना:</div><div class="opts2"><div>(A) Smishing</div><div>(B) Pharming</div><div>(C) Juice jacking</div><div>(D) Phishing by email</div></div></div>
+<div class="bq" id="tp-16"><div class="meta"><a class="num" href="#ta-16">16</a><span class="tagl l2">L2</span></div><div class="qe">Storing the most significant byte of a number at the lowest memory address is called:</div><div class="qh hi">संख्या की सबसे महत्वपूर्ण बाइट सबसे निचले पते पर रखना:</div><div class="opts2"><div>(A) Parity bit</div><div>(B) Little-endian</div><div>(C) Big-endian</div><div>(D) Two's complement</div></div></div>
+<div class="bq" id="tp-17"><div class="meta"><a class="num" href="#ta-17">17</a><span class="tagl l2">L2</span></div><div class="qe">The 'uncanny valley' idea, that near-human robots feel eerie, was proposed by:</div><div class="qh hi">'अनकैनी वैली' विचार किसने दिया?</div><div class="opts2"><div>(A) Joseph Engelberger</div><div>(B) Rodney Brooks</div><div>(C) Masahiro Mori</div><div>(D) Isaac Asimov</div></div></div>
+<div class="bq" id="tp-18"><div class="meta"><a class="num" href="#ta-18">18</a><span class="tagl l2">L2</span></div><div class="qe">The first recombinant DNA molecule (1972–73) was made by:</div><div class="qh hi">पहला पुनर्योगज DNA (1972–73) किसने बनाया?</div><div class="opts2"><div>(A) Watson and Crick</div><div>(B) Charpentier and Doudna</div><div>(C) Kary Mullis</div><div>(D) Stanley Cohen and Herbert Boyer</div></div></div>
+<div class="bq" id="tp-19"><div class="meta"><a class="num" href="#ta-19">19</a><span class="tagl l2">L2</span></div><div class="qe">India's first genome-edited crop varieties, released by ICAR in May 2025, were of:</div><div class="qh hi">ICAR द्वारा मई 2025 में जारी भारत की पहली जीनोम-संपादित किस्में किस फ़सल की?</div><div class="opts2"><div>(A) Rice</div><div>(B) Cotton</div><div>(C) Brinjal</div><div>(D) Mustard</div></div></div>
+<div class="bq" id="tp-20"><div class="meta"><a class="num" href="#ta-20">20</a><span class="tagl l2">L2</span></div><div class="qe">In an EIA, the stage that fixes the terms of reference (what must be studied) is:</div><div class="qh hi">EIA में संदर्भ शर्तें तय करने वाला चरण:</div><div class="opts2"><div>(A) Public hearing</div><div>(B) Scoping</div><div>(C) Appraisal</div><div>(D) Screening</div></div></div>
+<div class="bq" id="tp-21"><div class="meta"><a class="num" href="#ta-21">21</a><span class="tagl l2">L2</span></div><div class="qe">The East Kolkata Wetlands are best known for:</div><div class="qh hi">पूर्वी कोलकाता आर्द्रभूमि किसके लिए प्रसिद्ध?</div><div class="opts2 one"><div>(A) Salt production</div><div>(B) Treating city sewage naturally while supporting fisheries</div><div>(C) A tiger reserve inside a city</div><div>(D) India's largest mangrove forest</div></div></div>
+<div class="bq" id="tp-22"><div class="meta"><a class="num" href="#ta-22">22</a><span class="tagl l2">L2</span></div><div class="qe">Power usage effectiveness (PUE) of a data centre is:</div><div class="qh hi">डेटा केंद्र का PUE है:</div><div class="opts2 one"><div>(A) Servers per square metre</div><div>(B) Renewable share of its power</div><div>(C) Total facility energy divided by IT equipment energy</div><div>(D) IT energy divided by total energy</div></div></div>
+<div class="bq" id="tp-23"><div class="meta"><a class="num" href="#ta-23">23</a><span class="tagl l2">L2</span></div><div class="qe">GPS coordinates are given on which reference datum?</div><div class="qh hi">GPS निर्देशांक किस संदर्भ डेटम पर?</div><div class="opts2"><div>(A) Everest 1830</div><div>(B) ITRF-2000 only</div><div>(C) WGS-84</div><div>(D) Survey of India 1962</div></div></div>
+<div class="bq" id="tp-24"><div class="meta"><a class="num" href="#ta-24">24</a><span class="tagl l3">L3</span></div><div class="qe">For a walking humanoid robot to stay balanced, which point must stay inside its foot-support area?</div><div class="qh hi">चलते ह्यूमनॉइड रोबोट के संतुलन हेतु कौन-सा बिंदु पैर के आधार क्षेत्र में रहना चाहिए?</div><div class="opts2"><div>(A) Centre of the Jacobian</div><div>(B) Zero moment point (ZMP)</div><div>(C) Tool centre point</div><div>(D) Singular point</div></div></div>
+<div class="bq" id="tp-25"><div class="meta"><a class="num" href="#ta-25">25</a><span class="tagl l3">L3</span><span class="tagk">Statements <span class="hi">· कथन</span></span></div><div class="qe">Consider the following about nanoparticles in cancer treatment:<br>1. The EPR effect lets nanoparticles collect in tumours because tumour blood vessels are leaky.<br>2. Tumours drain fluid through lymph faster than normal tissue.<br>Which of the statements given above is/are correct?</div><div class="qh hi">कैंसर उपचार में नैनोकणों के बारे में विचार कीजिए:<br>1. EPR प्रभाव से नैनोकण ट्यूमर में जमा होते क्योंकि वहाँ की रक्त वाहिकाएँ रिसावदार हैं।<br>2. ट्यूमर सामान्य ऊतक से तेज़ लसीका निकासी करते हैं।<br>उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?</div><div class="opts2 one"><div>(A) 1 only <span class="hi">· केवल 1</span></div><div>(B) 2 only <span class="hi">· केवल 2</span></div><div>(C) Both 1 and 2 <span class="hi">· 1 और 2 दोनों</span></div><div>(D) Neither 1 nor 2 <span class="hi">· न 1, न 2</span></div></div></div>
+<div class="page-break" id="tkey"></div><h3 class="t"><span class="code">✔</span>Answer key <span class="hi">· उत्तर कुंजी</span></h3><table class="key"><tr><td><a href="#ta-1">1<b>B</b></a></td><td><a href="#ta-2">2<b>C</b></a></td><td><a href="#ta-3">3<b>D</b></a></td><td><a href="#ta-4">4<b>A</b></a></td><td><a href="#ta-5">5<b>A</b></a></td><td><a href="#ta-6">6<b>A</b></a></td><td><a href="#ta-7">7<b>D</b></a></td><td><a href="#ta-8">8<b>C</b></a></td><td><a href="#ta-9">9<b>D</b></a></td><td><a href="#ta-10">10<b>D</b></a></td></tr><tr><td><a href="#ta-11">11<b>B</b></a></td><td><a href="#ta-12">12<b>C</b></a></td><td><a href="#ta-13">13<b>B</b></a></td><td><a href="#ta-14">14<b>B</b></a></td><td><a href="#ta-15">15<b>B</b></a></td><td><a href="#ta-16">16<b>C</b></a></td><td><a href="#ta-17">17<b>C</b></a></td><td><a href="#ta-18">18<b>D</b></a></td><td><a href="#ta-19">19<b>A</b></a></td><td><a href="#ta-20">20<b>B</b></a></td></tr><tr><td><a href="#ta-21">21<b>B</b></a></td><td><a href="#ta-22">22<b>C</b></a></td><td><a href="#ta-23">23<b>C</b></a></td><td><a href="#ta-24">24<b>B</b></a></td><td><a href="#ta-25">25<b>A</b></a></td></tr></table><div class="score">Score <span class="hi">· अंक</span>: &nbsp; L1 ____ / 6 &nbsp;·&nbsp; L2 ____ / 17 &nbsp;·&nbsp; L3 ____ / 2 &nbsp;·&nbsp; <b>Total ____ / 25</b></div><h3 class="t"><span class="code">?</span>Explanations <span class="hi">· व्याख्या</span></h3><div class="exl">
+<div class="ex" id="ta-1"><a class="num" href="#tp-1">1</a> <b class="k">(B) Technological leapfrogging</b> — Skipping an intermediate stage of technology. <span class="hi">बीच का चरण छोड़ना।</span> <a class="secref" href="#s-E2-A">§ E2-A Point (ii)</a></div>
+<div class="ex" id="ta-2"><a class="num" href="#tp-2">2</a> <b class="k">(C) Provide broadband connectivity to gram panchayats</b> — PMGDISHA handles rural digital literacy. <span class="hi">PMGDISHA डिजिटल साक्षरता।</span> <a class="secref" href="#s-E2-A">§ E2-A Point (ii)</a></div>
+<div class="ex" id="ta-3"><a class="num" href="#tp-3">3</a> <b class="k">(D) Total internal reflection</b> — Its critical angle is only about 24°. <span class="hi">क्रांतिक कोण ~24°।</span> <a class="secref" href="#s-E2-A">§ E2-A Point (ii)</a></div>
+<div class="ex" id="ta-4"><a class="num" href="#tp-4">4</a> <b class="k">(A) Juice jacking</b> — Use your own adapter or a USB data-blocker. <span class="hi">अपना एडाप्टर उपयोग करें।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-5"><a class="num" href="#tp-5">5</a> <b class="k">(A) Handling and disposing of explosives</b> — A teleoperated robot. <span class="hi">टेलीऑपरेटेड रोबोट।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-6"><a class="num" href="#tp-6">6</a> <b class="k">(A) Phytoremediation</b> — A low-cost clean-up method. <span class="hi">कम लागत उपचार।</span> <a class="secref" href="#s-E2-C">§ E2-C Points (iv), (vi), (vii)</a></div>
+<div class="ex" id="ta-7"><a class="num" href="#tp-7">7</a> <b class="k">(D) Collingridge dilemma</b> — Proposed by David Collingridge (1980); the theory behind the 'regulatory gap' PYQ. <span class="hi">कॉलिंगरिज (1980); नियामक अंतराल PYQ।</span> <a class="secref" href="#s-E2-A">§ E2-A Point (ii)</a></div>
+<div class="ex" id="ta-8"><a class="num" href="#tp-8">8</a> <b class="k">(C) Zero</b> — Apparent weight = m(g − a) and a = g. <span class="hi">m(g − a), a = g।</span> <a class="secref" href="#s-E2-A">§ E2-A Point (ii)</a></div>
+<div class="ex" id="ta-9"><a class="num" href="#tp-9">9</a> <b class="k">(D) More than the true weight</b> — m(g + a). <span class="hi">m(g + a)।</span> <a class="secref" href="#s-E2-A">§ E2-A Point (ii)</a></div>
+<div class="ex" id="ta-10"><a class="num" href="#tp-10">10</a> <b class="k">(D) They and the station are in continuous free fall around Earth</b> — Gravity there is still about 90% of the surface value. <span class="hi">वहाँ गुरुत्व ~90% है।</span> <a class="secref" href="#s-E2-A">§ E2-A Point (ii)</a></div>
+<div class="ex" id="ta-11"><a class="num" href="#tp-11">11</a> <b class="k">(B) Its escape velocity is low (about 2.4 km/s)</b> — Gas molecules easily exceed that speed. <span class="hi">गैस अणु आसानी से निकल जाते।</span> <a class="secref" href="#s-E2-A">§ E2-A Point (ii)</a></div>
+<div class="ex" id="ta-12"><a class="num" href="#tp-12">12</a> <b class="k">(C) B, because its expected utility is 36 against 30</b> — EU(A) = 30, EU(B) = 36. <span class="hi">EU(A) = 30, EU(B) = 36।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-13"><a class="num" href="#tp-13">13</a> <b class="k">(B) The next state depends only on the present state and action</b> — The basis of reinforcement learning. <span class="hi">रीइन्फ़ोर्समेंट लर्निंग का आधार।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-14"><a class="num" href="#tp-14">14</a> <b class="k">(B) Prompt injection</b> — A key security risk for AI agents. <span class="hi">एआई एजेंटों का सुरक्षा जोखिम।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-15"><a class="num" href="#tp-15">15</a> <b class="k">(B) Pharming</b> — Phishing needs you to click a bad link; pharming does not. <span class="hi">फ़िशिंग में लिंक क्लिक ज़रूरी, फ़ार्मिंग में नहीं।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-16"><a class="num" href="#tp-16">16</a> <b class="k">(C) Big-endian</b> — Network byte order is big-endian; x86 PCs are little-endian. <span class="hi">नेटवर्क क्रम बिग-एंडियन।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-17"><a class="num" href="#tp-17">17</a> <b class="k">(C) Masahiro Mori</b> — In 1970; Asimov gave the Three Laws of Robotics. <span class="hi">1970; असिमोव ने तीन नियम।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-18"><a class="num" href="#tp-18">18</a> <b class="k">(D) Stanley Cohen and Herbert Boyer</b> — They joined an antibiotic-resistance gene to an E. coli plasmid. <span class="hi">E. coli प्लास्मिड में जीन जोड़ा।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-19"><a class="num" href="#tp-19">19</a> <b class="k">(A) Rice</b> — DRR Dhan 100 (Kamala) and Pusa DST Rice 1. <span class="hi">कमला, पूसा DST राइस 1।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-20"><a class="num" href="#tp-20">20</a> <b class="k">(B) Scoping</b> — Order: screening → scoping → public consultation → appraisal. <span class="hi">क्रम: स्क्रीनिंग → स्कोपिंग → जन परामर्श → मूल्यांकन।</span> <a class="secref" href="#s-E2-C">§ E2-C Points (iv), (vi), (vii)</a></div>
+<div class="ex" id="ta-21"><a class="num" href="#tp-21">21</a> <b class="k">(B) Treating city sewage naturally while supporting fisheries</b> — A Ramsar site; a model of constructed and natural wetland treatment. <span class="hi">रामसर स्थल।</span> <a class="secref" href="#s-E2-C">§ E2-C Points (iv), (vi), (vii)</a></div>
+<div class="ex" id="ta-22"><a class="num" href="#tp-22">22</a> <b class="k">(C) Total facility energy divided by IT equipment energy</b> — The ideal value is 1.0. <span class="hi">आदर्श 1.0।</span> <a class="secref" href="#s-E2-C">§ E2-C Points (iv), (vi), (vii)</a></div>
+<div class="ex" id="ta-23"><a class="num" href="#tp-23">23</a> <b class="k">(C) WGS-84</b> — Older Indian maps used the Everest datum, so positions can shift. <span class="hi">पुराने भारतीय नक्शे एवरेस्ट डेटम।</span> <a class="secref" href="#s-E2-C">§ E2-C Points (iv), (vi), (vii)</a></div>
+<div class="ex" id="ta-24"><a class="num" href="#tp-24">24</a> <b class="k">(B) Zero moment point (ZMP)</b> — The standard balance criterion for biped robots. <span class="hi">द्विपाद रोबोट का संतुलन मानदंड।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+<div class="ex" id="ta-25"><a class="num" href="#tp-25">25</a> <b class="k">(A) 1 only</b> — Poor lymphatic drainage is what keeps the particles there (enhanced permeability and retention). <span class="hi">निकासी कमज़ोर, इसलिए कण रुकते।</span> <a class="secref" href="#s-E2-B">§ E2-B Point (iii)</a></div>
+</div></section>
+<section class="page-break u0" id="toneliners"><div class="unit" style="background:linear-gradient(120deg,#0f766e,#7c2d12)"><div class="no">LAST-DAY REVISION · <span class="hi" style="display:inline;font-size:10pt">अंतिम दिन का रिवीज़न</span></div><h2>12 one-liners</h2><span class="hi">याद रखने योग्य वन-लाइनर</span></div><ol class="oneliners"><li><span class="en">Collingridge dilemma (1980): early = easy to control, harms unknown; later = harms known, hard to control.</span><span class="hi">कॉलिंगरिज दुविधा।</span></li><li><span class="en">Leapfrogging = skipping a technology stage; BharatNet = panchayat broadband; PMGDISHA = rural digital literacy.</span><span class="hi">लीपफ़्रॉगिंग।</span></li><li><span class="en">Lift: up m(g + a), down m(g − a), free fall zero; ISS astronauts are in free fall, not in zero gravity.</span><span class="hi">लिफ़्ट भार।</span></li><li><span class="en">Moon escape velocity ~2.4 km/s (no atmosphere); diamond critical angle ~24° (sparkle).</span><span class="hi">चंद्रमा, हीरा।</span></li><li><span class="en">Expected utility = Σ p × u; MDP = states, actions, transitions, rewards; Markov = next depends only on now.</span><span class="hi">एआई।</span></li><li><span class="en">Prompt injection hijacks AI assistants; juice jacking = USB charging theft; pharming = DNS poisoning to fake site.</span><span class="hi">जोखिम।</span></li><li><span class="en">Big-endian = most significant byte first (network order); little-endian = x86.</span><span class="hi">एंडियन।</span></li><li><span class="en">ZMP = humanoid balance; Daksh = DRDO bomb-disposal robot; uncanny valley = Mori 1970; haptics = touch feedback.</span><span class="hi">रोबोटिक्स।</span></li><li><span class="en">Cohen–Boyer 1972–73 first rDNA; Rosie 1997 transgenic cow; genome-edited rice May 2025 (Kamala, Pusa DST Rice 1).</span><span class="hi">जैव।</span></li><li><span class="en">EPR effect: leaky tumour vessels + poor drainage → nanoparticles collect in tumours.</span><span class="hi">EPR।</span></li><li><span class="en">EIA: screening → scoping → public consultation → appraisal.</span><span class="hi">EIA चरण।</span></li><li><span class="en">Phytoremediation = plants clean pollutants; East Kolkata Wetlands treat sewage; PUE ideal 1.0; GPS datum WGS-84.</span><span class="hi">अन्य।</span></li></ol></section></body></html>
