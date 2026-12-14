@@ -1,0 +1,146 @@
+@unit G1 | p1h | The Audit: Are the Notes Enough? | ऑडिट: क्या नोट्स पर्याप्त हैं? | Points (ii), (iii), (iv), (vi) and (vii) of Paper II Part A checked against the official syllabus, all 27 PYQs and about 300 standard sub-topics :: प्रश्नपत्र II भाग क के बिंदु (ii), (iii), (iv), (vi), (vii) को आधिकारिक पाठ्यक्रम, सभी 27 PYQ और लगभग 300 मानक उप-टॉपिक से जाँचा गया
+
+# =====================================================================
+@section A | What was checked and the verdict | क्या जाँचा गया और निष्कर्ष
+@level 1
+- **Syllabus:** every word of points (ii), (iii), (iv), (vi) and (vii) in the official notification photo has a section in the Paper II Notes PDF. No syllabus line is missing. :: **पाठ्यक्रम:** आधिकारिक अधिसूचना की फ़ोटो में बिंदु (ii), (iii), (iv), (vi), (vii) के हर शब्द का Paper II Notes PDF में अनुभाग है। कोई पंक्ति छूटी नहीं।
+- **PYQs:** all **27 of 27** questions from the 26-page PYQ PDF are answered in the notes, each linked to its section; the 8 current-affairs PYQs are in the Current Affairs PDF. :: **PYQ:** 26 पेज की PYQ PDF के **सभी 27** प्रश्न नोट्स में हल हैं; करेंट अफ़ेयर्स के 8 PYQ अलग PDF में।
+- **Sub-topics:** about 300 standard topics were searched in the notes. Almost all are there. The few gaps are **breadth gaps** (school science basics, numericals, Madhya Pradesh facts, a few deeper concepts), not missing units. This PDF fills exactly those. :: **उप-टॉपिक:** लगभग 300 मानक टॉपिक खोजे गए; लगभग सभी मौजूद। कमियाँ **चौड़ाई की** हैं (स्कूल विज्ञान की मूल बातें, संख्यात्मक प्रश्न, मप्र तथ्य, कुछ गहरे कॉन्सेप्ट), कोई इकाई गायब नहीं। यह PDF वही भरती है।
+@table Point · बिंदु | PYQs (2025 cycle) · PYQ | Main notes · मुख्य नोट्स | Verdict · निष्कर्ष | Filled here · यहाँ भरा गया
+| (ii) Science in daily life :: दैनिक जीवन में विज्ञान | 5 | Section ii A–F + 100 MCQs | Good, but school PCB is huge :: अच्छा, पर स्कूल PCB बहुत बड़ा | Ch. 2: motion, numericals, reactions, body systems, genetics :: अध्याय 2 |
+| (iii) IT, AI, robotics, nano, bio, space, IPR :: आईटी, एआई, रोबोटिक्स, नैनो, जैव, अंतरिक्ष, IPR | **15** | Sections iii A–H + 100 MCQs | Strong; the riskiest point (55% of PYQs, engineering-level) :: मज़बूत; सबसे जोखिम वाला | Ch. 3: memory, number systems, networks, OS, DH and dynamics, AI worked examples, vaccine platforms :: अध्याय 3 |
+| (iv) Environment, EIA :: पर्यावरण, EIA | 5 | Section iv A–G + 100 MCQs | Strong; almost no MP facts :: मज़बूत; मप्र तथ्य लगभग नहीं | Ch. 4: MP forests, tiger reserves, Ramsar, cheetahs, heat island, fly ash, confused pairs :: अध्याय 4 |
+| (vi) Tech in policing, transport, planning, home, sports :: पुलिसिंग आदि में तकनीक | 1 | Section vi A–G + 100 MCQs | Good :: अच्छा | Ch. 5: e-Sakshya, CEIR, I4C tools, investigation methods, MP Dial-112, transport schemes :: अध्याय 5 |
+| (vii) Energy :: ऊर्जा | 1 | Section vii A–E + 100 MCQs | Good; no MP energy map :: अच्छा; मप्र ऊर्जा नक्शा नहीं | Ch. 6: MP power projects, Panchamrit, star labels, energy pairs :: अध्याय 6 |
+@endtable
+@box tip | Honest answer: can these notes crack these points? · सच्चा उत्तर
+- **Yes, at the level the paper asked in 2025.** With the main notes, the 500-MCQ bank and this gap PDF, every question of the 2025 paper on these points is covered. A realistic target is **7–8 correct out of 10**; the rest depends on revision and on the examiner picking a brand-new deep concept, which no notes can fully rule out. :: **हाँ, 2025 के पेपर के स्तर पर।** मुख्य नोट्स, 500 MCQ और यह गैप PDF मिलाकर इन बिंदुओं का हर प्रश्न कवर है। यथार्थवादी लक्ष्य **10 में 7–8 सही**; शेष रिवीज़न और किसी नए गहरे कॉन्सेप्ट पर निर्भर।
+- With **1/3 negative marking**, attempt a question when you can cut two options; skip pure guesses. :: **1/3 नेगेटिव मार्किंग** में, दो विकल्प हटा सकें तो प्रयास करें; अंधा अनुमान न लगाएँ।
+@endbox
+
+# =====================================================================
+@section B | How the 2025 paper asked, and how to use this PDF | 2025 का पेपर कैसे पूछता है, और यह PDF कैसे पढ़ें
+@level 1
+- **Concept, not fact:** most PYQs ask *why* or *how* (why friction matters more in nanodevices, what a Jacobian relates, why plasmids are vectors). So this PDF gives reasons and worked examples, not lists. :: **कॉन्सेप्ट, तथ्य नहीं:** अधिकतर PYQ *क्यों* और *कैसे* पूछते हैं। इसलिए यह PDF कारण और हल उदाहरण देती है, केवल सूचियाँ नहीं।
+- **One numerical per paper:** the escape-velocity PYQ needed only a ratio. Chapter 2 has a ratio toolkit and 10 solved examples. :: **हर पेपर में एक संख्यात्मक:** पलायन वेग का PYQ केवल अनुपात से हल। अध्याय 2 में अनुपात टूलकिट और 10 हल उदाहरण।
+- **Statement questions:** commonly confused pairs are collected in tables (chapters 4 and 6), because statement questions are built on them. :: **कथन प्रश्न:** भ्रमित करने वाले जोड़े तालिकाओं में (अध्याय 4, 6), क्योंकि कथन प्रश्न इन्हीं पर बनते हैं।
+@level 2
+- **Plan:** read this PDF after the main notes, one chapter a day (5 days), then do its practice MCQs. It is short on purpose: only what the main notes do not already have. :: **योजना:** मुख्य नोट्स के बाद, रोज़ एक अध्याय (5 दिन), फिर उसके अभ्यास प्रश्न। यह जानबूझकर छोटी है: केवल वही जो मुख्य नोट्स में नहीं।
+- **Not in this PDF:** points (i), (v), (viii)–(xiii) (current affairs has its own PDF; economy, police and internal security come later) and Part B reasoning. :: **इस PDF में नहीं:** बिंदु (i), (v), (viii)–(xiii) और भाग ख तर्कशक्ति; ये अलग से।
+
+# #####################################################################
+@unit G2 | p1b | Point (ii): Science Gaps | बिंदु (ii): विज्ञान की कमियाँ | Motion and energy, a numericals toolkit, sound and electricity extras, chemical reactions and atoms, human body systems and genetics :: गति व ऊर्जा, संख्यात्मक टूलकिट, ध्वनि व विद्युत, रासायनिक अभिक्रियाएँ व परमाणु, मानव तंत्र व आनुवंशिकी
+
+# =====================================================================
+@section A | Motion, force and energy | गति, बल और ऊर्जा
+@level 1
+- **Distance** is a scalar (only size); **displacement** is a vector (size + direction). Same for **speed** and **velocity**. After one full lap of a circular track, displacement = 0 but distance = circumference. :: **दूरी** अदिश, **विस्थापन** सदिश। **चाल** और **वेग** भी ऐसे ही। वृत्ताकार ट्रैक का एक पूरा चक्कर: विस्थापन 0, दूरी = परिधि।
+@formula v = u + at · s = ut + ½at² · v² = u² + 2as (u = initial velocity, v = final, a = acceleration, s = displacement)
+- **Free fall:** every body falls with the same acceleration **g ≈ 9.8 m/s²** in vacuum (Galileo); a feather falls slower in air only because of air resistance. :: **मुक्त पतन:** निर्वात में सब समान त्वरण **g ≈ 9.8 m/s²** से गिरते हैं (गैलीलियो); हवा में पंख धीमा केवल वायु प्रतिरोध से।
+- **Newton's laws:** (1) **inertia**: a body keeps its state unless a force acts (passengers jerk forward when a bus brakes; dust leaves a beaten carpet); (2) **F = ma** (force = rate of change of momentum); (3) **every action has an equal and opposite reaction** (rocket, recoil of a gun, swimming, walking). :: **न्यूटन के नियम:** (1) **जड़त्व** (बस ब्रेक पर यात्री आगे झुकते हैं); (2) **F = ma**; (3) **क्रिया-प्रतिक्रिया** (रॉकेट, बंदूक का पीछे हटना, तैरना)।
+@level 2
+- **Momentum** p = mv. **Impulse** = force × time = change in momentum. Increasing the time of impact lowers the force: a fielder pulls the hands back, airbags, sand in the long-jump pit, shock absorbers. :: **संवेग** p = mv। **आवेग** = बल × समय। समय बढ़ाने से बल घटता है: क्षेत्ररक्षक हाथ पीछे खींचता है, एयरबैग, लंबी कूद का रेत गड्ढा।
+- **Work** W = F × s × cosθ, unit joule. **No work** when force is perpendicular to motion: a coolie carrying a load on a level road, a satellite in a circular orbit (gravity ⟂ motion). :: **कार्य** W = F × s × cosθ, जूल। बल गति के लंबवत हो तो **कार्य शून्य**: समतल सड़क पर बोझ ढोता कुली, वृत्ताकार कक्षा में उपग्रह।
+- **Kinetic energy** KE = ½mv²: double the speed → **4×** the energy → about 4× the braking distance. **Potential energy** PE = mgh. **Power** = work/time, watt; **1 hp = 746 W**; **1 kWh = 3.6 × 10⁶ J** (one "unit" of electricity). :: **गतिज ऊर्जा** ½mv²: चाल दोगुनी → ऊर्जा **4 गुना**। **स्थितिज** mgh। **शक्ति** = कार्य/समय; **1 hp = 746 W**; **1 kWh = 3.6 × 10⁶ J**।
+- **Projectile:** the horizontal velocity stays constant, the vertical one changes under gravity, so the path is a **parabola**. **Maximum range at 45°**; angles θ and (90° − θ), such as 30° and 60°, give the **same range**. :: **प्रक्षेप्य:** क्षैतिज वेग स्थिर, ऊर्ध्वाधर गुरुत्व से बदलता; पथ **परवलय**। **45° पर अधिकतम परास**; 30° और 60° पर **समान परास**।
+@formula Range R = u² sin2θ / g · Maximum height H = u² sin²θ / 2g · Time of flight T = 2u sinθ / g
+- **Circular motion:** the **centripetal** force mv²/r points to the centre (string tension, friction on tyres, gravity for satellites). The outward "centrifugal" force is only felt inside the rotating frame (washing-machine dryer, cream separator). :: **वृत्तीय गति:** **अभिकेंद्र** बल mv²/r केंद्र की ओर। "अपकेंद्री" बल घूमते फ़्रेम में महसूस होता है (वॉशिंग मशीन ड्रायर, क्रीम सेपरेटर)।
+@level 3
+@table SI base quantity · मूल राशि | Unit · मात्रक | Derived units worth knowing · व्युत्पन्न मात्रक
+| Length :: लंबाई | metre (m) | newton N (force), pascal Pa (pressure), joule J (energy) |
+| Mass :: द्रव्यमान | kilogram (kg) | watt W (power), hertz Hz (frequency) |
+| Time :: समय | second (s) | coulomb C (charge), volt V, ohm Ω |
+| Electric current :: विद्युत धारा | ampere (A) | tesla T (magnetic field), weber Wb (flux) |
+| Temperature :: ताप | kelvin (K) | becquerel Bq (radioactivity) |
+| Amount of substance :: पदार्थ की मात्रा | mole (mol) | dioptre D (power of a lens) |
+| Luminous intensity :: ज्योति तीव्रता | candela (cd) | lumen (light flux), lux (illuminance) |
+@endtable
+- **Odd units:** light-year = distance (9.46 × 10¹⁵ m), parsec = 3.26 light-years, astronomical unit ≈ 1.5 × 10⁸ km, angstrom = 10⁻¹⁰ m, fermi = 10⁻¹⁵ m, nautical mile = 1.852 km, knot = speed (nautical mile per hour), carat = 200 mg (gems), decibel = sound level. :: **विशेष मात्रक:** प्रकाश-वर्ष = दूरी, पारसेक = 3.26 प्रकाश-वर्ष, खगोलीय इकाई ≈ 15 करोड़ किमी, एंगस्ट्रॉम 10⁻¹⁰ m, फ़र्मी 10⁻¹⁵ m, नॉटिकल मील 1.852 किमी, नॉट = चाल, कैरेट = 200 mg, डेसीबल = ध्वनि स्तर।
+
+# =====================================================================
+@section B | Numericals toolkit: the ratio method | संख्यात्मक प्रश्न: अनुपात विधि
+@level 1
+- The 2025 PYQ (planet mass ×4, radius same → escape velocity?) needed **no calculation**, only how a quantity scales. Method: write the formula, keep what changes, cancel the rest. :: 2025 का PYQ (द्रव्यमान ×4, त्रिज्या समान → पलायन वेग?) **बिना गणना** हल: सूत्र लिखें, जो बदला उसे रखें, बाकी काटें।
+@table Quantity · राशि | Formula · सूत्र | Scales as · अनुपात | Example · उदाहरण
+| g at the surface :: पृष्ठ पर g | g = GM/R² | M, 1/R² | same M, R halved → g ×4 |
+| Escape velocity :: पलायन वेग | vₑ = √(2GM/R) = √(2gR) | √M, 1/√R | M ×4 → vₑ ×2 (the PYQ) |
+| Orbital velocity :: कक्षीय वेग | vₒ = √(GM/R) | √M, 1/√R | vₑ = √2 × vₒ; Earth 11.2 vs 7.9 km/s |
+| Orbit period :: परिक्रमण काल | T² ∝ r³ (Kepler III) | r^1.5 | r ×4 → T ×8 |
+| Kinetic energy :: गतिज ऊर्जा | ½mv² | v² | v ×2 → KE ×4 |
+| Electric power :: विद्युत शक्ति | P = VI = I²R = V²/R | 1/R at fixed V | same V, R halved → P ×2 |
+| Resistors :: प्रतिरोध | series R₁ + R₂; parallel 1/R = 1/R₁ + 1/R₂ | | two equal R in parallel = R/2 |
+| Lens :: लेंस | 1/f = 1/v − 1/u; P = 1/f (f in metres) | | f = +50 cm → P = +2 D (convex) |
+| Wave :: तरंग | v = f × λ | λ ∝ 1/f | f doubles, same v → λ halves |
+| Heat :: ऊष्मा | Q = m × c × ΔT | | water has a very high c (4186 J/kg·K) |
+| Pressure :: दाब | P = F/A; in a liquid P = hρg | 1/A | sharp knife, wide bag straps, dam wall thicker at the bottom |
+@endtable
+@level 2
+@h Ten solved examples | दस हल उदाहरण
+- **1.** Same mass, radius halved: vₑ ∝ 1/√R → vₑ becomes **√2 times**. :: समान द्रव्यमान, त्रिज्या आधी: vₑ **√2 गुना**।
+- **2.** A satellite's orbit radius is made 4 times: T ∝ r^1.5 = 4^1.5 = **8 times** the period. :: कक्षा त्रिज्या 4 गुना: काल **8 गुना**।
+- **3.** A car goes from 36 km/h to 72 km/h: speed ×2 → KE ×4 → braking distance about **4 times**. (36 km/h = 10 m/s; multiply km/h by 5/18.) :: 36 से 72 km/h: KE ×4 → ब्रेकिंग दूरी लगभग **4 गुना**।
+- **4.** A 1,000 W heater runs 2 h a day for 30 days: 1 kW × 60 h = **60 units** (kWh). :: 1000 W हीटर, 2 घंटे × 30 दिन = **60 यूनिट**।
+- **5.** A stone is dropped from 20 m (g = 10): t = √(2h/g) = √4 = **2 s**; it lands at v = gt = **20 m/s**. :: 20 m से गिरा पत्थर: **2 s**, **20 m/s**।
+- **6.** A lens of power −2.5 D: f = 1/P = −0.4 m = **−40 cm**, a **concave** lens (corrects myopia). :: −2.5 D: f = **−40 cm**, **अवतल** (निकट-दृष्टि)।
+- **7.** An echo returns after 2 s, sound speed 340 m/s: distance = 340 × 2 ÷ 2 = **340 m** (sound goes and comes back). :: प्रतिध्वनि 2 s में: दूरी **340 m** (आना-जाना)।
+- **8.** Two 6 Ω resistors: series **12 Ω**, parallel **3 Ω**. :: दो 6 Ω: श्रेणी **12 Ω**, समांतर **3 Ω**।
+- **9.** Half-life 5 days; after 15 days (3 half-lives), **1/8** of the sample remains. :: अर्ध-आयु 5 दिन; 15 दिन बाद **1/8** शेष।
+- **10.** A 60 kg person on the Moon: **mass stays 60 kg**; weight becomes about 1/6 (≈ 100 N instead of 600 N). :: चंद्रमा पर 60 kg व्यक्ति: **द्रव्यमान 60 kg ही**; भार लगभग 1/6।
+@box trick | Unit tricks · मात्रक ट्रिक
+- km/h → m/s: × 5/18 · 1 unit = 1 kWh = 3.6 MJ · °F = (9/5)°C + 32, and **−40° is the same on both scales** · K = °C + 273 · normal body temperature 37 °C = 98.6 °F. :: km/h → m/s: × 5/18 · 1 यूनिट = 1 kWh · **−40° दोनों पैमानों पर समान** · K = °C + 273 · शरीर ताप 37 °C = 98.6 °F।
+@endbox
+
+# =====================================================================
+@section C | Sound and electricity: the small gaps | ध्वनि और विद्युत: छोटी कमियाँ
+@level 1
+- **Resonance:** when a body is forced to vibrate at its own natural frequency, the amplitude becomes very large. Soldiers break step on a bridge; tuning a radio is electrical resonance. :: **अनुनाद:** प्राकृतिक आवृत्ति पर कंपन से आयाम बहुत बढ़ता है। सैनिक पुल पर कदम तोड़ते हैं; रेडियो ट्यूनिंग भी अनुनाद।
+- **Frequency ranges:** infrasound below 20 Hz (elephants, whales, earthquakes); audible 20–20,000 Hz; ultrasound above 20 kHz (bats, dolphins, SONAR, sonography). **Speed of sound:** solids > liquids > gases; about 343 m/s in air at 20 °C; it rises with temperature and humidity; no sound in vacuum. :: **आवृत्ति:** अवश्रव्य < 20 Hz (हाथी, भूकंप); श्रव्य 20–20,000 Hz; पराश्रव्य > 20 kHz (चमगादड़, सोनार)। **ध्वनि चाल:** ठोस > द्रव > गैस; हवा में ~343 m/s; निर्वात में ध्वनि नहीं।
+@level 2
+- **Electric motor:** a current-carrying coil in a magnetic field feels a force (**Fleming's left-hand rule**): electrical → mechanical (fans, mixers, EVs). **Generator/dynamo:** a coil rotated in a magnetic field produces current by **electromagnetic induction** (Faraday; **Fleming's right-hand rule**): mechanical → electrical. :: **मोटर:** चुंबकीय क्षेत्र में धारावाही कुंडली पर बल (**फ्लेमिंग बायाँ हाथ**): विद्युत → यांत्रिक। **जनित्र:** **विद्युत-चुंबकीय प्रेरण** (फैराडे; **दायाँ हाथ**): यांत्रिक → विद्युत।
+- **Household wiring in India:** AC **220–230 V, 50 Hz**; live wire red/brown, neutral black/blue, **earth green**; appliances are connected in **parallel** (each gets full voltage, one can be switched off alone); **fuse** (low-melting alloy, in series with the live wire) or **MCB** cuts off overload; **earthing** saves you from shocks when a metal body leaks current. :: **घरेलू वायरिंग:** AC **220–230 V, 50 Hz**; जीवित लाल/भूरा, उदासीन काला/नीला, **भू-तार हरा**; उपकरण **समांतर** में; **फ्यूज़** (श्रेणी में) या **MCB**; **अर्थिंग** झटके से बचाती है।
+- **AC vs DC:** AC can be stepped up or down by transformers, so power is sent at very high voltage to cut I²R losses; DC comes from batteries and solar panels; very long lines use **HVDC**. :: **AC बनाम DC:** AC ट्रांसफ़ॉर्मर से बदली जा सकती है, इसलिए उच्च वोल्टेज पर संचरण (I²R हानि कम); DC बैटरी, सौर पैनल; लंबी लाइनें **HVDC**।
+
+# =====================================================================
+@section D | Chemistry: reactions and atoms | रसायन: अभिक्रियाएँ और परमाणु
+@level 1
+@table Reaction · अभिक्रिया | What happens · क्या होता है | Daily-life example · उदाहरण
+| Combination :: संयोजन | A + B → AB | quicklime + water → slaked lime (whitewash), gives heat :: बिना बुझा चूना + पानी → बुझा चूना |
+| Decomposition :: वियोजन | AB → A + B | electrolysis of water; silver chloride turns grey in sunlight (photography); heating limestone :: जल का विद्युत-अपघटन |
+| Displacement :: विस्थापन | a more reactive metal pushes out a less reactive one | iron nail in blue copper sulphate turns brown :: लोहे की कील पर ताँबा |
+| Double displacement :: द्विविस्थापन | ions swap, often a precipitate forms | barium chloride + sodium sulphate → white barium sulphate :: सफ़ेद अवक्षेप |
+| Neutralisation :: उदासीनीकरण | acid + base → salt + water | antacid for acidity; lime for acidic soil :: एंटासिड, अम्लीय मिट्टी में चूना |
+| Redox :: अपचयोपचय | oxidation and reduction together | burning, respiration, rusting, extracting metals :: दहन, श्वसन, जंग |
+@endtable
+- **Oxidation** = gain of oxygen, loss of hydrogen, or **loss of electrons**; **reduction** is the opposite. Memory: **OIL RIG** (Oxidation Is Loss, Reduction Is Gain of electrons). :: **ऑक्सीकरण** = ऑक्सीजन जुड़ना / हाइड्रोजन हटना / **इलेक्ट्रॉन खोना**; **अपचयन** उल्टा। ट्रिक: **OIL RIG**।
+- **Exothermic** (heat given out): burning, respiration, quicklime + water. **Endothermic** (heat taken in): photosynthesis, decomposition of limestone, dissolving ammonium chloride. **Rancidity:** oils and fats oxidise and smell bad; chips packets are filled with **nitrogen** to stop it. :: **ऊष्माक्षेपी:** दहन, श्वसन। **ऊष्माशोषी:** प्रकाश-संश्लेषण, चूना-पत्थर का वियोजन। **विकृतगंधिता:** वसा का ऑक्सीकरण; चिप्स पैकेट में **नाइट्रोजन**।
+@level 2
+- **Atom:** electron (J.J. Thomson, 1897), nucleus (Rutherford's gold-foil experiment, 1911), neutron (Chadwick, 1932). **Atomic number Z** = protons; **mass number A** = protons + neutrons. The modern periodic table (Moseley) is ordered by atomic number: 18 groups, 7 periods, 118 elements. :: **परमाणु:** इलेक्ट्रॉन (थॉमसन 1897), नाभिक (रदरफोर्ड 1911), न्यूट्रॉन (चैडविक 1932)। **Z** = प्रोटॉन; **A** = प्रोटॉन + न्यूट्रॉन। आधुनिक आवर्त सारणी परमाणु क्रमांक पर: 18 समूह, 7 आवर्त।
+- **Isotopes** (same Z, different A): hydrogen's protium, deuterium, tritium; C-12 and C-14; U-235 and U-238. **Isobars** (same A, different Z): argon-40 and calcium-40. **Uses:** cobalt-60 (cancer therapy), iodine-131 (thyroid), carbon-14 (dating), uranium-235 (reactor fuel). :: **समस्थानिक** (Z समान, A भिन्न); **समभारिक** (A समान, Z भिन्न)। **उपयोग:** कोबाल्ट-60 कैंसर, आयोडीन-131 थायरॉइड, कार्बन-14 डेटिंग, U-235 ईंधन।
+- **Trends:** across a period, atoms get smaller and less metallic; down a group, bigger and more metallic. **Noble gases** have full shells and do not react easily (argon in bulbs, helium in balloons, neon in signs). :: **प्रवृत्तियाँ:** आवर्त में आगे परमाणु छोटे, कम धात्विक; समूह में नीचे बड़े। **उत्कृष्ट गैसें** निष्क्रिय (बल्ब में आर्गन, गुब्बारे में हीलियम)।
+
+# =====================================================================
+@section E | Human body systems and genetics | मानव तंत्र और आनुवंशिकी
+@level 1
+@table System · तंत्र | Key organ · मुख्य अंग | Facts the paper likes · पेपर के पसंदीदा तथ्य
+| Digestive :: पाचन | small intestine :: छोटी आँत | Starch digestion starts in the mouth (salivary amylase); stomach HCl + pepsin digest proteins; **bile** (made in the liver, stored in the gall bladder) emulsifies fats but has **no enzyme**; most digestion and absorption in the small intestine (villi); the large intestine absorbs water :: मुँह में स्टार्च पाचन; आमाशय में पेप्सिन; **पित्त में एंज़ाइम नहीं**; अवशोषण छोटी आँत में |
+| Circulatory :: परिसंचरण | heart :: हृदय | 4 chambers, double circulation; arteries carry blood away from the heart (the **pulmonary artery carries deoxygenated** blood), veins towards it (the pulmonary vein is oxygenated); normal BP **120/80 mm Hg**; the natural pacemaker is the **SA node** :: 4 कक्ष; **फुफ्फुसीय धमनी में अशुद्ध रक्त**; BP 120/80; SA नोड |
+| Respiratory :: श्वसन | lungs :: फेफड़े | Gas exchange in alveoli; haemoglobin carries O₂; **carbon monoxide binds haemoglobin far more strongly** than O₂ (closed-room heaters are deadly); muscles respire anaerobically → lactic acid → cramps :: कूपिकाएँ; **CO हीमोग्लोबिन से मज़बूती से जुड़ता**; लैक्टिक अम्ल से ऐंठन |
+| Excretory :: उत्सर्जन | kidneys :: वृक्क | The **nephron** is the unit (about a million per kidney); urea is made in the liver and removed by the kidneys; **dialysis** = artificial kidney; most kidney stones are calcium oxalate :: इकाई **नेफ्रॉन**; यूरिया यकृत में बनता; डायलिसिस |
+| Nervous :: तंत्रिका | brain :: मस्तिष्क | The **neuron** is the unit; **cerebrum** (thinking, memory), **cerebellum** (balance, posture), **medulla** (heartbeat, breathing); a **reflex** goes through the spinal cord, not the brain :: **प्रमस्तिष्क** सोच; **अनुमस्तिष्क** संतुलन; **मेडुला** धड़कन; प्रतिवर्त मेरुरज्जु से |
+@endtable
+@table Gland · ग्रंथि | Hormone · हार्मोन | Effect or disorder · प्रभाव/रोग
+| Pituitary ("master gland") :: पीयूष | growth hormone | excess → gigantism; deficiency → dwarfism :: अधिकता → भीमकायता |
+| Thyroid :: थायरॉइड | thyroxine (needs **iodine**) | controls metabolism; iodine deficiency → goitre :: घेंघा |
+| Pancreas (islets of Langerhans) :: अग्न्याशय | **insulin** (lowers blood sugar), glucagon (raises it) | too little insulin or insulin not working → diabetes :: मधुमेह |
+| Adrenal :: अधिवृक्क | adrenaline | "fight or flight" emergency hormone :: आपात हार्मोन |
+| Pineal :: पीनियल | melatonin | sleep–wake cycle :: नींद-जागरण चक्र |
+| Testes, ovaries :: वृषण, अंडाशय | testosterone; oestrogen, progesterone | changes at puberty :: यौवन परिवर्तन |
+@endtable
+@level 2
+- **Mendel** (pea plants, published 1866): laws of **dominance**, **segregation** and **independent assortment**. Monohybrid cross F₂: **3:1** phenotype (1:2:1 genotype); dihybrid F₂: **9:3:3:1**. :: **मेंडल** (मटर): **प्रभाविता**, **पृथक्करण**, **स्वतंत्र अपव्यूहन**। एकसंकर F₂ **3:1** (जीनोटाइप 1:2:1); द्विसंकर **9:3:3:1**।
+- **Sex of a child:** the mother always gives an X; the father gives X or Y, so **the father's sperm decides** the sex (XX girl, XY boy). :: **संतान का लिंग:** माँ सदा X; पिता X या Y, इसलिए **पिता का शुक्राणु तय करता है**।
+- **Genetic disorders:** **haemophilia** (blood does not clot) and **colour blindness** are X-linked recessive, so far commoner in males; **sickle-cell anaemia** (autosomal recessive; carriers resist malaria); **Down syndrome** = trisomy 21; Turner = XO female; Klinefelter = XXY male. :: **आनुवंशिक रोग:** **हीमोफ़ीलिया**, **वर्णांधता** X-लिंक्ड, पुरुषों में अधिक; **सिकल-सेल**; **डाउन सिंड्रोम** = ट्राइसोमी 21; टर्नर XO; क्लाइनफ़ेल्टर XXY।
+- **Rh factor:** an Rh-negative mother carrying an Rh-positive baby can make antibodies that harm a later Rh-positive baby (erythroblastosis fetalis); an anti-D injection prevents it. :: **Rh कारक:** Rh-ऋणात्मक माँ और Rh-धनात्मक शिशु: अगले शिशु को खतरा; एंटी-D इंजेक्शन से बचाव।
+@box ca | Madhya Pradesh link · मध्य प्रदेश संबंध
+- The **National Sickle Cell Anaemia Elimination Mission** (goal: eliminate it as a public-health problem by **2047**) was launched by the Prime Minister at **Shahdol, MP, on 1 July 2023**; MP's tribal districts carry a high burden. :: **राष्ट्रीय सिकल सेल एनीमिया उन्मूलन मिशन** (लक्ष्य **2047**) **1 जुलाई 2023 को शहडोल, मप्र** से शुरू; जनजातीय ज़िलों में अधिक भार।
+@endbox

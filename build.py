@@ -27,6 +27,7 @@ PLAN_FILES = ["plan/plan.txt"]                                                  
 PA_FILES = ["pa/a1-2.txt", "pa/a3-4.txt", "pa/a5-6.txt", "pa/a7-8.txt"]          # Paper I Part A: modern India & society
 PB_FILES = ["pb/b1-2.txt", "pb/b3-4.txt", "pb/b5-6.txt"]                         # Paper I Part B: constitution & social justice
 PC_FILES = ["pc/c1-2.txt", "pc/c3-4.txt", "pc/c5-6.txt"]                         # Paper I Part A: ancient & medieval India
+PD_FILES = ["pd/g1-2.txt", "pd/g3-4.txt", "pd/g5-6.txt"]                         # Paper II Part A: gap-filler for points ii, iii, iv, vi, vii
 LEVEL = {1: ("LEVEL 1 · BEGINNER", "स्तर 1 · प्रारंभिक"),
          2: ("LEVEL 2 · INTERMEDIATE", "स्तर 2 · मध्यम"),
          3: ("LEVEL 3 · ADVANCED", "स्तर 3 · उन्नत")}
@@ -86,8 +87,8 @@ UNIT_META = {}         # "iii" -> dict
 UNIT_SECS = {}         # "iii" -> [sec ids]
 cur = None
 DOC_OF = {**{f: "p2" for f in UNIT_FILES}, **{f: "p1" for f in P1_FILES}, **{f: "p3" for f in PLAN_FILES},
-          **{f: "pa" for f in PA_FILES}, **{f: "pb" for f in PB_FILES}, **{f: "pc" for f in PC_FILES}}
-for fn in UNIT_FILES + P1_FILES + PLAN_FILES + PA_FILES + PB_FILES + PC_FILES:
+          **{f: "pa" for f in PA_FILES}, **{f: "pb" for f in PB_FILES}, **{f: "pc" for f in PC_FILES}, **{f: "pd" for f in PD_FILES}}
+for fn in UNIT_FILES + P1_FILES + PLAN_FILES + PA_FILES + PB_FILES + PC_FILES + PD_FILES:
     for line in (C / fn).read_text(encoding="utf-8").splitlines():
         if line.startswith("@unit "):
             uid, cls, en, hi, syl = [x.strip() for x in line[6:].split("|", 4)]
@@ -105,6 +106,7 @@ P3U = [u for u, m in UNIT_META.items() if m["doc"] == "p3"]    # plan parts (S1,
 PAU = [u for u, m in UNIT_META.items() if m["doc"] == "pa"]    # Paper I Part A chapters (A1, …)
 PBU = [u for u, m in UNIT_META.items() if m["doc"] == "pb"]    # Paper I Part B chapters (B1, …)
 PCU = [u for u, m in UNIT_META.items() if m["doc"] == "pc"]    # Paper I ancient & medieval chapters (C1, …)
+PDU = [u for u, m in UNIT_META.items() if m["doc"] == "pd"]    # Paper II gap-filler chapters (G1, …)
 
 # ------------------------------------------------------------------ question bank (100 per unit)
 sys.path.insert(0, str(C / "qbank"))
@@ -149,9 +151,17 @@ _seen = Counter(q["qe"] for q in P1Q)
 errors += [f"duplicate p1 practice question: {t[:50]}" for t, c in _seen.items() if c > 1]
 
 
+HI_GLOSS = re.compile(r" · [^·]*[\u0900-\u097F][^·]*$")
+
+
 def _load_qs(path, units, prefix):
     m = runpy.run_path(str(path))
     qs = m["QUESTIONS"]
+    for q in qs:   # if only some options carry a " · हिंदी" gloss (usually just the right one), drop them all so the answer is not given away
+        if q["kind"] == "mcq":
+            has = [bool(HI_GLOSS.search(o)) for o in q["opts"]]
+            if any(has) and not all(has):
+                q["opts"] = [HI_GLOSS.sub("", o) for o in q["opts"]]
     bad = [q for q in qs if q["sec"] not in SECTIONS or not q["sec"].startswith(prefix)]
     errors.extend(f"{path.name}: unknown section {q['sec']}: {q['qe'][:40]}" for q in bad)
     order = {u: i for i, u in enumerate(units)}
@@ -163,7 +173,8 @@ def _load_qs(path, units, prefix):
 PAQ, PA_ONE, PA_PYQ = _load_qs(C / "pa" / "practice.py", PAU, "A")
 PBQ, PB_ONE, PB_PYQ = _load_qs(C / "pb" / "practice.py", PBU, "B")
 PCQ, PC_ONE, PC_PYQ = _load_qs(C / "pc" / "practice.py", PCU, "C")
-DOC_Q = {"p1": P1Q, "pa": PAQ, "pb": PBQ, "pc": PCQ}
+PDQ, PD_ONE, PD_PYQ = _load_qs(C / "pd" / "practice.py", PDU, "G")
+DOC_Q = {"p1": P1Q, "pa": PAQ, "pb": PBQ, "pc": PCQ, "pd": PDQ}
 
 CTX = {"anchor": None, "label": None, "doc": "p2"}   # doc: which paper's glossary [[terms]] may link to
 LINKS = {"on": True}   # False while rendering the separate Question Bank PDF (no glossary/sections inside it)
@@ -322,7 +333,7 @@ def render_units(files=UNIT_FILES, doc="p2"):
                     CTX["anchor"], CTX["label"] = f"u-{uid}", f"Unit {uid}"
                     syl_en, _, syl_hi = m["syl"].partition("::")
                     _ch = f'CHAPTER {uid[1:]} <span class="hi" style="display:inline;font-size:inherit">· अध्याय {uid[1:]}</span>'
-                    lab = {"p1": _ch, "pa": _ch, "pb": _ch, "pc": _ch,
+                    lab = {"p1": _ch, "pa": _ch, "pb": _ch, "pc": _ch, "pd": _ch,
                            "p3": f'PART {uid[1:]} <span class="hi" style="display:inline;font-size:inherit">· भाग {uid[1:]}</span>'}.get(
                         doc, f'POINT {uid} <span class="hi" style="display:inline;font-size:inherit">· बिंदु {uid}</span>')
                     out.append(f'<section class="page-break {m["cls"]}" id="u-{uid}">'
@@ -982,6 +993,11 @@ pc_body = simple_doc("pc", PC_FILES, PCU, PCQ, PC_ONE, PC_PYQ,
                      "Ancient &amp; Medieval India", "प्राचीन एवं मध्यकालीन भारत",
                      "The remaining history topics of point (i): the Harappan civilisation, the Mauryan empire, the Guptas and Harsha, Bhakti and Sufi traditions, the Vijayanagara empire and the Mughal empire, with Madhya Pradesh links. Travellers and books are in the separate Travellers PDF.",
                      "बिंदु (i) के शेष इतिहास टॉपिक: हड़प्पा सभ्यता, मौर्य साम्राज्य, गुप्त व हर्ष, भक्ति–सूफ़ी परंपराएँ, विजयनगर और मुग़ल साम्राज्य, मध्य प्रदेश संबंधों सहित।")
+pd_body = simple_doc("pd", PD_FILES, PDU, PDQ, PD_ONE, PD_PYQ,
+                     'GS PAPER II · PART "A" · POINTS (ii), (iii), (iv), (vi), (vii) &nbsp;|&nbsp; <span class="hi">प्रश्नपत्र II · भाग "क"</span>',
+                     "Gap-Filler: Science, Technology, Environment &amp; Energy", "गैप-फ़िलर: विज्ञान, प्रौद्योगिकी, पर्यावरण व ऊर्जा",
+                     "The audit of the Paper II notes against the syllabus and all 27 PYQs, and only what was missing: motion and numericals, reactions and body systems, deeper computer, robotics, AI and biotech concepts, Madhya Pradesh environment, police and energy facts, and the confused pairs behind statement questions.",
+                     "पाठ्यक्रम और सभी 27 PYQ से Paper II नोट्स का ऑडिट, और केवल वही जो छूटा था: गति व संख्यात्मक, अभिक्रियाएँ व शरीर तंत्र, गहरे कंप्यूटर-रोबोटिक्स-एआई-जैव कॉन्सेप्ट, मप्र पर्यावरण-पुलिस-ऊर्जा तथ्य, भ्रमित जोड़े।")
 pb_body = simple_doc("pb", PB_FILES, PBU, PBQ, PB_ONE, PB_PYQ,
                      'GS PAPER I · PART "B" &nbsp;|&nbsp; <span class="hi">प्रश्नपत्र I · भाग "ख"</span>',
                      "Constitution, Polity &amp; Social Justice", "संविधान, राजव्यवस्था एवं सामाजिक न्याय",
@@ -1008,6 +1024,8 @@ for stem, title, body, name, body_cls, foot in [
         ("GS_Paper2_Question_Bank", "GS Paper II Question Bank", bank_body, "English", "en-only", "GS Paper II · Question Bank (English)"),
         ("GS_Paper2_Current_Affairs", "Current Affairs 2025-26", ca_body, "Bilingual", "", "Current Affairs 2025–26 · करेंट अफ़ेयर्स प्रश्न बैंक"),
         ("GS_Paper2_Current_Affairs", "Current Affairs 2025-26", ca_body, "English", "en-only", "Current Affairs 2025–26 · Question Bank (English)"),
+        ("GS_Paper2_Gap_Filler", "Paper II Gap-Filler", pd_body, "Bilingual", "", "GS Paper II · Part A · Gap-Filler · गैप-फ़िलर"),
+        ("GS_Paper2_Gap_Filler", "Paper II Gap-Filler", pd_body, "English", "en-only", "GS Paper II · Part A · Gap-Filler (English)"),
         ("GS_Paper1_Travellers", "Travellers and Books", p1_body, "Bilingual", "", "GS Paper I · Travellers' Accounts &amp; Books · यात्री व ग्रंथ"),
         ("GS_Paper1_Travellers", "Travellers and Books", p1_body, "English", "en-only", "GS Paper I · Travellers' Accounts &amp; Books (English)"),
         ("GS_Paper1_PartA_Notes", "Modern India and Indian Society", pa_body, "Bilingual", "", "GS Paper I · Part A · Modern India &amp; Society · आधुनिक भारत व समाज"),

@@ -1,0 +1,123 @@
+@unit G3 | p1e | Point (iii): IT, AI, Robotics and Biotech Gaps | बिंदु (iii): आईटी, एआई, रोबोटिक्स, जैव-प्रौद्योगिकी की कमियाँ | The deeper concepts the next paper can pick: memory and number systems, Boolean logic, databases, networks, operating systems, robot DH parameters and dynamics, AI worked examples, vaccine platforms :: अगला पेपर जो गहरे कॉन्सेप्ट चुन सकता है
+
+# =====================================================================
+@section A | Computer concepts: memory, numbers, logic, data, networks | कंप्यूटर: मेमोरी, संख्या, तर्क, डेटा, नेटवर्क
+@level 1
+- **Memory hierarchy** (fastest and costliest first): **registers → cache (L1, L2, L3) → RAM → SSD → hard disk → optical/tape**. RAM is **volatile** (lost when power goes). ROM family: PROM (write once), EPROM (erased by UV light), **EEPROM/flash** (erased electrically: pen drives, BIOS chips). :: **मेमोरी पदानुक्रम** (सबसे तेज़ पहले): **रजिस्टर → कैश → RAM → SSD → हार्ड डिस्क**। RAM **अस्थायी**। ROM: PROM, EPROM (UV से मिटे), **EEPROM/फ़्लैश**।
+- **Units:** bit → nibble (4 bits) → byte (8 bits); 1 KB = 1,024 bytes; then MB, GB, TB, PB, EB, ZB, YB, each 1,024 times the previous. :: **मात्रक:** बिट → निबल (4) → बाइट (8); 1 KB = 1024 बाइट; फिर MB, GB, TB, PB…
+- **Conversions:** 45 (decimal) = 32 + 8 + 4 + 1 = **101101** (binary); binary 11111111 = **255** = **FF** (hex). Hex uses 0–9 and A–F; octal uses 0–7. :: **रूपांतरण:** 45 = **101101**; 11111111 = **255** = **FF**। हेक्स 0–9, A–F; ऑक्टल 0–7।
+- **8-bit ranges:** unsigned **0 to 255**; signed two's complement **−128 to +127**; in general n bits signed: −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1. One's complement has **two zeros** (+0 and −0); two's complement has one, which is why computers use it (the PYQ concept). :: **8-बिट:** अचिह्नित **0–255**; चिह्नित **−128 से +127**। वन्स कॉम्प्लीमेंट में **दो शून्य**; टूज़ में एक, इसलिए कंप्यूटर इसे अपनाते हैं।
+@level 2
+- **Boolean logic:** **De Morgan's laws**: NOT(A AND B) = (NOT A) OR (NOT B); NOT(A OR B) = (NOT A) AND (NOT B). **NAND and NOR are universal gates** (any circuit can be built from either). **XOR** gives 1 when the inputs differ (adders, parity checks). A **half adder**: sum = A XOR B, carry = A AND B. :: **डी-मॉर्गन नियम**; **NAND, NOR सार्वभौमिक गेट**; **XOR** भिन्न इनपुट पर 1; **हाफ़ ऐडर**: योग = XOR, कैरी = AND।
+- **Character codes:** **ASCII** is 7-bit (128 characters; 'A' = 65, 'a' = 97); **Unicode (UTF-8)** covers every script, including Devanagari. :: **ASCII** 7-बिट ('A' = 65); **यूनिकोड** हर लिपि, देवनागरी सहित।
+- **Database keys and SQL:** **primary key** (unique, never null), candidate key, **foreign key** (links two tables; referential integrity). SQL families: **DDL** (CREATE, ALTER, DROP), **DML** (SELECT, INSERT, UPDATE, DELETE), **DCL** (GRANT, REVOKE), **TCL** (COMMIT, ROLLBACK). Transactions follow **ACID**: Atomicity, Consistency, Isolation, Durability. :: **कुंजियाँ:** **प्राथमिक**, **विदेशी** (तालिकाएँ जोड़े)। SQL: **DDL, DML, DCL, TCL**। लेन-देन **ACID**।
+- **Network numbers:** IPv4 = **32-bit** (about 4.3 billion addresses), IPv6 = **128-bit**, MAC address = **48-bit**; ports: HTTP 80, **HTTPS 443**, FTP 20/21, SSH 22, SMTP 25, DNS 53. **TCP** is reliable and connection-oriented (web, email); **UDP** is fast with no delivery guarantee (video calls, gaming, DNS). :: IPv4 **32-बिट**, IPv6 **128-बिट**, MAC **48-बिट**; पोर्ट HTTPS 443, DNS 53। **TCP** विश्वसनीय; **UDP** तेज़।
+- **Devices:** hub (sends to everyone), **switch** (to the right device by MAC; layer 2), **router** (between networks by IP; layer 3), modem (digital ↔ analog), gateway (between different protocols). **Topologies:** bus, **star** (most LANs), ring, **mesh** (most reliable), tree. :: **उपकरण:** हब, **स्विच** (MAC, परत 2), **राउटर** (IP, परत 3), मॉडेम, गेटवे। **टोपोलॉजी:** **स्टार** आम, **मेश** सबसे विश्वसनीय।
+@level 3
+- **Operating system:** process states: new → ready → running → waiting → terminated. **Scheduling:** FCFS (simple; one long job delays all: convoy effect), **SJF** (least average waiting time; long jobs may starve), **Round Robin** (fixed time slice; used for time-sharing), priority. :: **OS:** प्रक्रिया अवस्थाएँ; **शेड्यूलिंग:** FCFS (कॉन्वॉय प्रभाव), **SJF** (न्यूनतम प्रतीक्षा), **राउंड रॉबिन** (टाइम-स्लाइस)।
+- **Deadlock** needs **four conditions together** (Coffman): mutual exclusion, hold and wait, no pre-emption, circular wait; break any one and deadlock cannot happen. **Thrashing:** the system spends more time swapping pages than working. :: **डेडलॉक** के **चार शर्तें एक साथ**: परस्पर अपवर्जन, पकड़ो-और-रुको, पूर्व-छूट नहीं, वृत्तीय प्रतीक्षा; कोई एक तोड़ें। **थ्रैशिंग:** पेज अदला-बदली में समय नष्ट।
+- **Complexity ladder:** O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ). Binary search is O(log n) but needs **sorted** data. **Stack (LIFO)** runs function calls and recursion; **queue (FIFO)** runs CPU and printer queues. :: **जटिलता क्रम**; बाइनरी सर्च को **क्रमबद्ध** डेटा चाहिए; **स्टैक** फ़ंक्शन कॉल; **क्यू** प्रिंटर।
+
+# =====================================================================
+@section B | Robotics in depth: DH parameters, dynamics, specifications | रोबोटिक्स गहराई से: DH पैरामीटर, गतिकी, विशिष्टताएँ
+@level 2
+- **Forward kinematics:** joint angles → position of the end-effector (always one answer). **Inverse kinematics:** desired position → joint angles (none, one or many answers; harder). :: **अग्र गतिकी:** जोड़ कोण → स्थिति (एक उत्तर)। **व्युत्क्रम:** स्थिति → कोण (शून्य, एक या अनेक; कठिन)।
+- **Denavit–Hartenberg (DH) convention:** each link-to-link step is described by **four parameters**: **θ** (joint angle), **d** (link offset), **a** (link length), **α** (link twist). For a **revolute** joint θ varies; for a **prismatic** (sliding) joint d varies. Each link gives a 4 × 4 homogeneous transformation matrix; multiplying them gives the end-effector's pose. :: **DH पद्धति:** हर कड़ी के **चार पैरामीटर**: **θ** (जोड़ कोण), **d** (ऑफ़सेट), **a** (लंबाई), **α** (ट्विस्ट)। **घूर्णी** जोड़ में θ, **प्रिज़्मीय** में d बदलता। 4 × 4 मैट्रिक्स गुणा कर अंतिम स्थिति।
+- **Jacobian (the PYQ):** relates joint velocities to end-effector velocities. A **singularity** is a pose where its determinant is zero and the arm loses a direction of motion (for example, a fully stretched arm). :: **जैकोबियन (PYQ):** जोड़ वेग ↔ अंतिम सिरे का वेग। **सिंगुलैरिटी:** सारणिक शून्य, भुजा एक दिशा खो देती (पूरी तनी भुजा)।
+- **Kinematics vs dynamics:** kinematics studies motion **without** forces; **dynamics** links joint **torques** to motion, using mass, inertia, gravity and friction. Two methods: **Newton–Euler** (forces, recursive, fast) and **Lagrange–Euler** (energy: L = KE − PE). :: **गतिकी बनाम गतिविज्ञान:** काइनेमैटिक्स बल **बिना**; **डायनेमिक्स** बल-आघूर्ण से गति। विधियाँ: **न्यूटन–यूलर**, **लैग्रांज–यूलर** (L = KE − PE)।
+- **Degrees of freedom:** a free body in space has **6** (3 translations + 3 rotations), so a general industrial arm has 6 joints; more than 6 makes it **redundant** (the human arm has 7). :: **स्वातंत्र्य कोटि:** मुक्त वस्तु की **6**; औद्योगिक भुजा में 6 जोड़; अधिक हों तो **अतिरिक्त** (मानव भुजा 7)।
+@level 3
+@table Term · शब्द | Meaning · अर्थ
+| Workspace (work envelope) :: कार्यक्षेत्र | all points the end-effector can reach :: जहाँ तक सिरा पहुँच सके |
+| Payload :: भार क्षमता | the maximum load carried at rated speed :: अधिकतम भार |
+| Repeatability vs accuracy :: पुनरावृत्ति बनाम सटीकता | returning to the same point every time vs reaching the commanded point; industrial robots are more repeatable than accurate :: औद्योगिक रोबोट सटीक से अधिक पुनरावर्ती |
+| Actuators :: एक्चुएटर | electric (servo with feedback, stepper in fixed steps, DC motor), **hydraulic** (heavy loads), **pneumatic** (fast, light grippers) :: विद्युत, **हाइड्रोलिक** भारी, **न्यूमैटिक** तेज़ |
+| Sensors :: सेंसर | **proprioceptive** = internal state (encoders, IMU) vs **exteroceptive** = surroundings (camera, LiDAR, ultrasonic, touch) :: आंतरिक बनाम बाहरी |
+| Control :: नियंत्रण | open loop (no feedback) vs closed loop (feedback); **PID**: P reacts to the present error, I removes the leftover error (past), D damps overshoot (future) :: PID: P वर्तमान, I भूत, D भविष्य |
+| End-effector :: अंतिम प्रभावक | the robot's "hand": mechanical, vacuum or magnetic gripper, or a tool (welding torch, spray gun) :: रोबोट का "हाथ" |
+| Cobot :: कोबोट | a collaborative robot built to work safely beside people :: मनुष्य के साथ सुरक्षित काम |
+@endtable
+- **Path planning recap:** **Dijkstra** (shortest path in a weighted graph; the PYQ), **A&#42;** (Dijkstra + a heuristic, faster), **BFS** (shortest path when all steps cost the same), **RRT** (random trees for many-joint arms), **potential fields** (goal attracts, obstacles repel; can get stuck in a local minimum). :: **पथ योजना:** **डाइक्स्ट्रा** (PYQ), **A&#42;** (ह्यूरिस्टिक सहित), **BFS**, **RRT**, **पोटेंशियल फ़ील्ड** (स्थानीय न्यूनतम में अटक सकता)।
+
+# =====================================================================
+@section C | Artificial intelligence: worked examples | कृत्रिम बुद्धिमत्ता: हल उदाहरण
+@level 2
+@h Confusion matrix in one example | एक उदाहरण में कन्फ़्यूज़न मैट्रिक्स
+- 100 emails, 25 really spam. A filter flags 20 as spam, of which 15 are truly spam. So **TP = 15, FP = 5, FN = 10, TN = 70**. :: 100 ईमेल, 25 सच में स्पैम; फ़िल्टर 20 को स्पैम कहता, 15 सही। **TP 15, FP 5, FN 10, TN 70**।
+@formula Precision = TP/(TP+FP) = 15/20 = 75% · Recall = TP/(TP+FN) = 15/25 = 60% · Accuracy = (TP+TN)/all = 85% · F1 = 2PR/(P+R) ≈ 66.7%
+- **Which to prefer:** **recall** when missing a positive is costly (disease screening, fraud); **precision** when a false alarm is costly (a spam filter must not block real mail). Accuracy misleads when classes are unbalanced. :: **रिकॉल** जब पॉज़िटिव छूटना महँगा (रोग जाँच); **प्रिसिज़न** जब झूठा अलार्म महँगा (स्पैम फ़िल्टर)। असंतुलित डेटा में एक्यूरेसी भ्रामक।
+- **Search:** uninformed: **BFS** (complete; optimal when steps cost the same; memory-hungry), **DFS** (little memory; may miss the best answer). Informed: greedy best-first (uses only h), **A&#42;** (uses g + h; optimal if the heuristic is **admissible**, never overestimating). :: **खोज:** **BFS** (पूर्ण, अधिक मेमोरी), **DFS** (कम मेमोरी); **A&#42;** (g + h; **स्वीकार्य** ह्यूरिस्टिक हो तो इष्टतम)।
+- **Agent design (PEAS):** Performance, Environment, Actuators, Sensors. Self-driving car: safety and time / roads and traffic / steering, brakes / cameras, LiDAR, GPS. Environments are fully or partially observable, deterministic or stochastic, static or dynamic. :: **PEAS:** प्रदर्शन, पर्यावरण, एक्चुएटर, सेंसर (स्व-चालित कार उदाहरण)।
+- **Turing test (1950)** checks if a machine's replies are indistinguishable from a human's; Searle's **Chinese Room (1980)** argues that passing it does not prove understanding. **Overfitting** fixes: more data, regularisation, cross-validation, dropout, early stopping. :: **ट्यूरिंग टेस्ट (1950)**; सर्ल का **चाइनीज़ रूम (1980)**: पास होना समझ का प्रमाण नहीं। **ओवरफ़िटिंग** उपाय: अधिक डेटा, रेगुलराइज़ेशन, ड्रॉपआउट।
+
+# =====================================================================
+@section D | Biotechnology extras: vaccines, blots, therapies | जैव-प्रौद्योगिकी: टीके, ब्लॉट, उपचार
+@level 1
+@table Vaccine platform · टीका प्रकार | How it works · कैसे | Examples · उदाहरण
+| Inactivated (killed) :: निष्क्रिय | whole killed pathogen :: मृत रोगाणु | **Covaxin** (Bharat Biotech) |
+| Live attenuated :: जीवित क्षीण | weakened live pathogen :: कमज़ोर जीवित | oral polio (OPV), BCG, MMR |
+| Protein subunit :: प्रोटीन उप-इकाई | only a piece of the pathogen :: केवल एक प्रोटीन | **Corbevax**, hepatitis B |
+| Viral vector :: वायरल वेक्टर | a harmless virus carries the gene :: हानिरहित वायरस जीन ले जाता | **Covishield** (Oxford–AstraZeneca, made by SII) |
+| mRNA :: mRNA | mRNA tells our cells to make the antigen :: कोशिकाएँ एंटीजन बनाती | Pfizer, Moderna; Gennova's GEMCOVAC (India) |
+| DNA :: DNA | plasmid DNA carries the gene :: प्लास्मिड DNA | **ZyCoV-D** (Zydus): the **world's first DNA vaccine for humans**, approved 20 Aug 2021; needle-free, 3 doses :: **विश्व का पहला मानव DNA टीका** |
+| Intranasal :: नाक से | sprayed into the nose :: नाक में बूँदें | **iNCOVACC** (Bharat Biotech), approved 2022 |
+| Toxoid :: टॉक्सॉइड | inactivated toxin :: निष्क्रिय विष | tetanus, diphtheria |
+@endtable
+@level 2
+- **Blotting:** **Southern** blot detects **DNA** (named after Edwin Southern, 1975), **Northern** detects **RNA**, **Western** detects **protein** (with antibodies). Memory: **SNoW DRoP** (Southern–DNA, Northern–RNA, Western–Protein). :: **ब्लॉटिंग:** **सदर्न = DNA**, **नॉर्दर्न = RNA**, **वेस्टर्न = प्रोटीन**। ट्रिक **SNoW DRoP**।
+- **Biosimilar:** a near-copy of a biological medicine (insulin, monoclonal antibodies) made after the patent expires; unlike a generic chemical drug it cannot be identical, so it needs more testing. :: **बायोसिमिलर:** जैविक दवा की लगभग-प्रति; जेनेरिक की तरह हूबहू नहीं, अधिक परीक्षण।
+- **CAR-T therapy:** a patient's own T-cells are engineered to attack cancer; India's first, **NexCAR19** (IIT Bombay and Tata Memorial, through ImmunoACT), was approved in 2023. :: **CAR-T:** मरीज़ की T-कोशिकाएँ कैंसर पर हमला करें; भारत की पहली **NexCAR19** (IIT बॉम्बे, टाटा मेमोरियल), 2023।
+- **GM crops in India:** **Bt cotton** (2002) is the only GM crop grown commercially; GEAC approved environmental release of **GM mustard DMH-11** in 2022. :: **GM फ़सलें:** **Bt कपास** (2002) ही व्यावसायिक; **GM सरसों DMH-11** को 2022 में GEAC मंज़ूरी।
+- **Stem cells:** **totipotent** (zygote: can form a whole organism), **pluripotent** (embryonic and **iPS** cells, Yamanaka, Nobel 2012), **multipotent** (adult, such as bone marrow). :: **स्टेम कोशिकाएँ:** **टोटीपोटेंट** (युग्मज), **प्लुरिपोटेंट** (भ्रूणीय, **iPS**, यामानाका नोबेल 2012), **मल्टीपोटेंट** (अस्थि-मज्जा)।
+
+# #####################################################################
+@unit G4 | p1f | Point (iv): Environment Gaps | बिंदु (iv): पर्यावरण की कमियाँ | Madhya Pradesh's forests, tiger reserves, wetlands, biosphere reserves and cheetahs; urban heat islands, fly ash and smog; the confused pairs behind statement questions :: मप्र के वन, बाघ अभयारण्य, आर्द्रभूमि, बायोस्फ़ीयर रिज़र्व, चीता; शहरी ऊष्मा द्वीप, फ़्लाई ऐश, स्मॉग; कथन प्रश्नों के भ्रमित जोड़े
+
+# =====================================================================
+@section A | Madhya Pradesh: the environment facts | मध्य प्रदेश: पर्यावरण तथ्य
+@level 1
+- **Largest forest cover in India:** **77,073 sq km** (India State of Forest Report 2023), and also the largest forest + tree cover (85,724 sq km). The same report shows MP had the **largest decrease** in forest cover since 2021 (about 612 sq km). :: **देश में सबसे अधिक वनावरण:** **77,073 वर्ग किमी** (ISFR 2023); वन + वृक्ष आवरण भी सबसे अधिक। पर 2021 से **सबसे बड़ी कमी** (~612 वर्ग किमी) भी मप्र में।
+- **"Tiger State":** the most tigers of any state (**785** in the 2022 estimation); also the most leopards (**3,907**, 2022). :: **"टाइगर स्टेट":** सबसे अधिक बाघ (**785**, 2022); तेंदुए भी सबसे अधिक (**3,907**)।
+@table Tiger reserve · बाघ अभयारण्य | Districts · ज़िले | Remember · याद रखें
+| **Kanha** :: कान्हा | Mandla, Balaghat | **barasingha** (hard-ground swamp deer, the state animal) saved here; mascot "Bhoorsingh" :: **बारहसिंगा** (राज्य पशु) |
+| **Bandhavgarh** :: बांधवगढ़ | Umaria | very high tiger density; the white-tiger story of the Rewa region :: उच्च बाघ घनत्व |
+| **Pench** :: पेंच | Seoni, Chhindwara | the landscape of Kipling's *The Jungle Book* :: जंगल बुक |
+| **Panna** :: पन्ना | Panna, Chhatarpur | lost all its tigers by 2009, revived by reintroduction; Ken–Betwa link concern :: 2009 में बाघ शून्य, पुनर्स्थापन |
+| **Satpura** :: सतपुड़ा | Narmadapuram | includes Pachmarhi :: पचमढ़ी |
+| Sanjay–Dubri :: संजय-दुबरी | Sidhi, Shahdol | — |
+| **Veerangana Durgavati** :: वीरांगना दुर्गावती | Sagar, Damoh, Narsinghpur | 7th (2023), from Nauradehi and Durgavati sanctuaries :: 7वाँ (2023) |
+| **Ratapani** :: रातापानी | Raisen, Sehore (near Bhopal) | **8th (Dec 2024)** :: **8वाँ** |
+| **Madhav** :: माधव | Shivpuri | **9th (March 2025)**; India's 58th :: **9वाँ**, देश का 58वाँ |
+@endtable
+@level 2
+- **Ramsar wetlands (5):** **Bhoj Wetland** (Bhopal, 2002, the first), **Sakhya Sagar** (Shivpuri, 2022), **Sirpur** (Indore, 2022), **Yashwant Sagar** (Indore, 2022), **Tawa Reservoir** (Narmadapuram, 2024). :: **रामसर स्थल (5):** **भोज वेटलैंड** (भोपाल, 2002, पहला), **सख्य सागर** (शिवपुरी), **सिरपुर** व **यशवंत सागर** (इंदौर, 2022), **तवा जलाशय** (नर्मदापुरम, 2024)।
+- **Biosphere reserves:** **Pachmarhi** (1999; UNESCO list 2009), **Achanakmar–Amarkantak** (2005, shared with Chhattisgarh; UNESCO 2012), **Panna** (2011; UNESCO 2020). :: **बायोस्फ़ीयर रिज़र्व:** **पचमढ़ी**, **अचानकमार–अमरकंटक** (छत्तीसगढ़ के साथ), **पन्ना** (यूनेस्को 2020)।
+- **Project Cheetah:** **Kuno National Park** (Sheopur) received 8 cheetahs from **Namibia on 17 Sep 2022** and 12 from South Africa in Feb 2023: the first intercontinental move of a large carnivore. **Gandhi Sagar Sanctuary** (Mandsaur–Neemuch) became the second home in **April 2025**. The four-year review (Sep 2026) counted **52 cheetahs, 32 born in India**. Reports say Veerangana Durgavati received cheetahs in Oct 2026 as a third site. :: **चीता परियोजना:** **कूनो** (श्योपुर) में **17 सितंबर 2022** को नामीबिया से 8, फ़रवरी 2023 में द. अफ़्रीका से 12; **गांधी सागर** (मंदसौर–नीमच) **अप्रैल 2025** से दूसरा घर; सितंबर 2026 समीक्षा: **52 चीते, 32 भारत में जन्मे**।
+- **Other MP wildlife:** **National Chambal Sanctuary** (gharial, Gangetic dolphin; MP–Rajasthan–UP); Ken and Son gharial sanctuaries; **Sailana and Sardarpur** (lesser florican, "kharmor"); **Van Vihar** (Bhopal, a national park with a zoo); fossil parks: **Ghughua** plant fossils (Mandla) and the **Dinosaur Fossil National Park** at Bagh (Dhar). :: **अन्य:** **राष्ट्रीय चंबल अभयारण्य** (घड़ियाल, डॉल्फ़िन); **सैलाना, सरदारपुर** (खरमोर); **वन विहार** (भोपाल); **घुघुआ** जीवाश्म (मंडला), **डायनासोर जीवाश्म उद्यान** (बाग, धार)।
+- **State symbols:** animal **barasingha**, bird **dudhraj** (Indian paradise flycatcher), tree **banyan**, fish **mahseer**. :: **राज्य प्रतीक:** पशु **बारहसिंगा**, पक्षी **दूधराज**, वृक्ष **बरगद**, मछली **महाशीर**।
+@box trap | Common trap · आम गलती
+- Kuno and Madhav are both in the Gwalior–Chambal region, but **Kuno = cheetahs (national park)** and **Madhav = tiger reserve (9th)**. Ratapani is the 8th, near Bhopal. :: कूनो और माधव दोनों ग्वालियर–चंबल में, पर **कूनो = चीता**, **माधव = बाघ अभयारण्य (9वाँ)**; रातापानी 8वाँ, भोपाल के पास।
+@endbox
+
+# =====================================================================
+@section B | Urban and industrial environment | शहरी और औद्योगिक पर्यावरण
+@level 1
+- **Urban heat island:** a city is warmer than the countryside around it because concrete and asphalt soak up heat, there is little vegetation and water, tall buildings trap heat, and vehicles and ACs add waste heat. **Remedies:** cool or white roofs, green roofs, urban forests (Miyawaki method), water bodies, reflective pavements and city **Heat Action Plans** (Ahmedabad's, 2013, was South Asia's first). :: **शहरी ऊष्मा द्वीप:** कंक्रीट-डामर ऊष्मा सोखते, हरियाली कम, AC व वाहनों की ऊष्मा। **उपाय:** सफ़ेद/हरी छतें, मियावाकी वन, जलाशय, **हीट एक्शन प्लान** (अहमदाबाद 2013 पहला)।
+- **Fly ash:** the fine ash left after coal burns in thermal plants (silica, alumina, iron oxide, traces of heavy metals). **Uses:** Portland pozzolana cement, fly-ash bricks, road embankments, filling mines. The rules require plants to use **100%** of their ash; the Singrauli belt of MP and UP is a major fly-ash hotspot. :: **फ़्लाई ऐश:** थर्मल संयंत्र की राख। **उपयोग:** सीमेंट, ईंटें, सड़क, खदान भराई; **100%** उपयोग अनिवार्य; **सिंगरौली** क्षेत्र प्रमुख समस्या।
+@level 2
+- **Two kinds of smog:** **classical (London) smog** = smoke + fog + SO₂, cold humid winters, chemically reducing; **photochemical (Los Angeles) smog** = NOₓ + hydrocarbons + sunlight → ground-level ozone and PAN, warm sunny afternoons, oxidising. Delhi's winter smog mixes both. :: **दो प्रकार:** **लंदन स्मॉग** = धुआँ + कोहरा + SO₂, सर्दी, अपचायी; **प्रकाश-रासायनिक स्मॉग** = NOₓ + हाइड्रोकार्बन + धूप → ओज़ोन, PAN, ऑक्सीकारक।
+- **Indore:** India's cleanest city in Swachh Survekshan **seven years in a row (2017–2023)**; in the 2024–25 survey it was placed in the new **Super Swachh League**. :: **इंदौर:** स्वच्छ सर्वेक्षण में **लगातार 7 बार (2017–2023)** सबसे स्वच्छ; 2024–25 में **सुपर स्वच्छ लीग**।
+
+# =====================================================================
+@section C | Commonly confused pairs | भ्रमित करने वाले जोड़े
+@level 2
+@table Pair · जोड़ा | Remember · याद रखें
+| BOD vs COD :: BOD बनाम COD | BOD = oxygen microbes use to break down organic matter; COD = oxygen to oxidise everything chemically; **COD ≥ BOD**; higher BOD = dirtier water :: **COD ≥ BOD**; अधिक BOD = अधिक प्रदूषण |
+| Good vs bad ozone :: अच्छी बनाम बुरी ओज़ोन | stratosphere: shields us from UV-B; ground level: a pollutant in smog :: समतापमंडल रक्षक; धरातल पर प्रदूषक |
+| Global warming vs ozone hole :: तापन बनाम ओज़ोन छिद्र | CO₂, CH₄, N₂O trap heat; CFCs and halons destroy ozone; CFCs do both :: CFC दोनों करते |
+| Biomagnification vs bioaccumulation :: जैव-आवर्धन बनाम संचयन | concentration rises up the food chain (DDT, mercury in top predators) vs build-up inside one organism over its life :: खाद्य शृंखला में बढ़ना बनाम एक जीव में जमा होना |
+| National park vs sanctuary :: राष्ट्रीय उद्यान बनाम अभयारण्य | park: no grazing or private rights; sanctuary: some activities allowed :: उद्यान में चराई नहीं |
+| In-situ vs ex-situ :: स्व-स्थाने बनाम बाह्य-स्थाने | in the natural home (parks, biosphere reserves, sacred groves) vs outside it (zoos, seed and gene banks, botanical gardens) :: प्राकृतिक आवास में बनाम बाहर |
+| Primary vs secondary pollutant :: प्राथमिक बनाम द्वितीयक | emitted directly (SO₂, CO, soot) vs formed in the air (ozone, PAN, acid rain) :: सीधे उत्सर्जित बनाम हवा में बने |
+| Point vs non-point source :: बिंदु बनाम गैर-बिंदु स्रोत | one outlet (a factory pipe) vs spread out (farm run-off, the root of eutrophication in the PYQ) :: खेत का बहाव = सुपोषण की जड़ |
+@endtable

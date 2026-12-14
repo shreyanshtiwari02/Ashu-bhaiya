@@ -1,0 +1,85 @@
+@unit G5 | p1d | Point (vi): Policing, Transport and Planning Gaps | बिंदु (vi): पुलिसिंग, परिवहन, नियोजन की कमियाँ | The digital tools that came with the new criminal laws, national cyber-crime tools, investigation techniques, MP's Dial-112, and new transport schemes :: नए आपराधिक कानूनों के डिजिटल उपकरण, साइबर अपराध उपकरण, जाँच तकनीकें, मप्र डायल-112, परिवहन योजनाएँ
+
+# =====================================================================
+@section A | Digital tools for police and cyber-crime | पुलिस और साइबर अपराध के डिजिटल उपकरण
+@level 1
+@table Tool · उपकरण | What it does · क्या करता है
+| **e-Sakshya** :: ई-साक्ष्य | NIC mobile app: police video-record the crime scene, search and seizure with time-stamp and location, uploaded to a secure government cloud. **BNSS s. 105** makes **videography of search and seizure** mandatory; **s. 176(3)** requires a forensic team to visit and video-record the scene for offences punishable with 7 years or more :: ई-साक्ष्य ऐप: तलाशी-ज़ब्ती की वीडियोग्राफ़ी; **BNSS धारा 105** में अनिवार्य; **176(3)**: 7 वर्ष+ अपराधों में फ़ॉरेंसिक दौरा |
+| **e-FIR, Zero FIR, e-summons** :: ई-एफ़आईआर | under BNSS an FIR can be filed electronically and at any police station regardless of area (Zero FIR); summons can be served electronically :: इलेक्ट्रॉनिक FIR, ज़ीरो FIR, ई-समन |
+| **BSA s. 63** :: BSA धारा 63 | the certificate for electronic records under the Bharatiya Sakshya Adhiniyam 2023 (replaced s. 65B of the Evidence Act) :: इलेक्ट्रॉनिक अभिलेख का प्रमाणपत्र (पुरानी 65B) |
+| **CEIR / Sanchar Saathi** :: CEIR / संचार साथी | DoT's Central Equipment Identity Register blocks a lost or stolen phone by its **IMEI** across India (nationwide 2023); the Sanchar Saathi portal and app also let you report suspected fraud calls and messages (**Chakshu**) and see all mobile connections in your name :: खोया फ़ोन **IMEI** से ब्लॉक; **चक्षु** पर फ़्रॉड कॉल रिपोर्ट |
+| **1930 and cybercrime.gov.in** :: 1930 | the National Cyber Crime Reporting Portal and helpline of **I4C** (Indian Cyber Crime Coordination Centre, MHA); quick reporting lets banks freeze defrauded money :: राष्ट्रीय साइबर अपराध पोर्टल व हेल्पलाइन **1930** (I4C) |
+| **CyTrain** :: साइट्रेन | I4C's online training portal for police, prosecutors and judges on cyber investigation and forensics :: I4C का ऑनलाइन प्रशिक्षण पोर्टल |
+| **Sahyog** :: सहयोग | I4C portal (2024) that sends notices to online platforms to remove unlawful content (IT Act s. 79(3)(b)) :: अवैध सामग्री हटाने के नोटिस |
+| **Pratibimb** :: प्रतिबिंब | I4C map-based module showing where mobile numbers used in cyber-crimes are active, to help police find hotspots :: साइबर अपराधियों के नंबरों का नक्शा |
+@endtable
+@level 2
+- **Investigation techniques:** **CDR** analysis (call detail records: who called whom, when, from which tower); **tower dump** (all numbers active on a tower at a given time); **geofencing** (a virtual boundary that alerts when a tracked device enters or leaves); **IMEI** (15 digits, identifies the handset) vs **IMSI** (identifies the SIM); IP tracing; **OSINT** (open-source intelligence from social media and public data). :: **जाँच तकनीकें:** **CDR**, **टावर डंप**, **जियोफ़ेंसिंग**, **IMEI** (हैंडसेट, 15 अंक) बनाम **IMSI** (सिम), IP ट्रेसिंग, **OSINT**।
+- **Digital forensics:** seize devices with a **write-blocker** so nothing changes; compute a **hash value** (MD5, SHA-256) to prove the copy is identical to the original; keep the **chain of custody** record; produce the BSA s. 63 certificate in court. :: **डिजिटल फ़ॉरेंसिक:** **राइट-ब्लॉकर**, **हैश मान** से प्रमाण कि प्रति अपरिवर्तित, **चेन ऑफ़ कस्टडी**, BSA 63 प्रमाणपत्र।
+- **Drones:** under the Drone Rules 2021 the airspace map has **green** zones (no permission up to 400 ft), **yellow** (permission from air-traffic control) and **red** (only with central government permission); registration on the **Digital Sky** platform. :: **ड्रोन नियम 2021:** **हरा** क्षेत्र (400 फ़ीट तक अनुमति नहीं), **पीला** (ATC अनुमति), **लाल** (केंद्र की अनुमति); **डिजिटल स्काई**।
+
+# =====================================================================
+@section B | Madhya Pradesh police technology | मध्य प्रदेश पुलिस तकनीक
+@level 1
+- **Dial-100 (1 Nov 2015):** India's **first centralised, state-wide police emergency response system**, with GPS-tracked vehicles dispatched from a control room in Bhopal. :: **डायल-100 (1 नवंबर 2015):** देश की **पहली केंद्रीकृत राज्यव्यापी पुलिस आपात सेवा**, भोपाल नियंत्रण कक्ष से GPS वाहन।
+- **Dial-112 (launched 14 Aug 2025, Bhopal):** replaced Dial-100; Chief Minister Mohan Yadav flagged off about **1,200 new First Response Vehicles**; the single number 112 is to gradually bring police (100), fire (101) and ambulance services under one call, in line with the national ERSS-112. :: **डायल-112 (14 अगस्त 2025):** डायल-100 का स्थान; **~1,200 नए FRV**; पुलिस, अग्निशमन, एंबुलेंस एक नंबर पर।
+@box ca | Why this matters for MP SI · मप्र एसआई के लिए क्यों
+- Questions on point (vi) can take a Madhya Pradesh example: "India's first centralised state police emergency service" (Dial-100, MP) or "the single emergency number" (112). Pair this with CCTNS, ICJS and NAFIS in the main notes. :: बिंदु (vi) में मप्र उदाहरण आ सकता है: "पहली केंद्रीकृत राज्य पुलिस आपात सेवा" (डायल-100) या "एकल आपात नंबर" (112)।
+@endbox
+
+# =====================================================================
+@section C | Transport and spatial planning: the new schemes | परिवहन और स्थानिक नियोजन: नई योजनाएँ
+@level 1
+- **Bharat NCAP** (launched Aug 2023, in force from 1 Oct 2023): India's own **car crash-test star rating** for passenger cars up to 3.5 tonnes; voluntary for makers. :: **भारत NCAP** (अगस्त 2023): कारों की **क्रैश-टेस्ट स्टार रेटिंग** (3.5 टन तक), स्वैच्छिक।
+- **PM E-DRIVE** (Sept 2024, ₹10,900 crore) succeeded **FAME-II**: support for electric two- and three-wheelers, e-buses, e-ambulances, e-trucks and charging stations. **PM-eBus Sewa** (2023) funds 10,000 electric buses for cities. :: **PM ई-ड्राइव** (सितंबर 2024, ₹10,900 करोड़) **FAME-II** के बाद: ई-वाहन व चार्जिंग स्टेशन; **PM-eBus सेवा**: 10,000 ई-बसें।
+@level 2
+- **Road-safety data:** **iRAD/e-DAR** (Integrated Road Accident Database, MoRTH with IIT Madras): police record accident details on a mobile app so black spots can be found and fixed. :: **iRAD/e-DAR:** पुलिस ऐप पर दुर्घटना विवरण; ब्लैक स्पॉट पहचान।
+- **Planning tools:** **digital twin** (a live 3D virtual model of a city used to test flood, traffic and growth plans), **cadastral maps** (land-parcel maps), **geotagging** (attaching coordinates to photos or assets, used for MGNREGA works and PM Awas houses). :: **डिजिटल ट्विन** (शहर का जीवंत 3D मॉडल), **कैडस्ट्रल नक्शे** (भूखंड), **जियोटैगिंग** (मनरेगा कार्य, आवास)।
+
+# #####################################################################
+@unit G6 | p1c | Point (vii): Energy Gaps | बिंदु (vii): ऊर्जा की कमियाँ | Madhya Pradesh's power map, India's Panchamrit and the 50% milestone, star labels and energy units, and the technology pairs behind statement questions :: मप्र का बिजली नक्शा, पंचामृत और 50% उपलब्धि, स्टार लेबल व ऊर्जा मात्रक, कथन प्रश्नों के तकनीकी जोड़े
+
+# =====================================================================
+@section A | Madhya Pradesh's energy map | मध्य प्रदेश का ऊर्जा नक्शा
+@level 1
+@table Project · परियोजना | Type · प्रकार | Key fact · मुख्य तथ्य
+| **Vindhyachal** (Singrauli) :: विंध्याचल | coal, NTPC :: कोयला | **4,760 MW**, among India's largest thermal stations; Singrauli is called India's "energy capital" :: सिंगरौली = "ऊर्जा राजधानी" |
+| **Sasan UMPP** (Singrauli) :: सासन | coal, pit-head :: कोयला | 3,960 MW ultra mega power project (Reliance Power) :: अल्ट्रा मेगा |
+| Satpura (Sarni, Betul), Sanjay Gandhi (Birsinghpur, Umaria), Amarkantak (Chachai, Anuppur), Shri Singaji (Khandwa) :: सारणी, बिरसिंहपुर, चचाई, सिंगाजी | coal, MP Genco :: राज्य ताप विद्युत | the state's own thermal plants :: राज्य संयंत्र |
+| **Indira Sagar** (Khandwa) :: इंदिरा सागर | hydro, Narmada :: जल | **1,000 MW**, MP's largest hydro plant :: मप्र का सबसे बड़ा जल-विद्युत |
+| Omkareshwar (Khandwa) :: ओंकारेश्वर | hydro :: जल | 520 MW :: — |
+| Sardar Sarovar (dam in Gujarat) :: सरदार सरोवर | hydro :: जल | **MP gets 57%** of its power :: **मप्र को 57%** |
+| Gandhi Sagar, Bargi, Tawa, Bansagar :: गांधी सागर, बरगी, तवा, बाणसागर | hydro / multipurpose :: बहुउद्देशीय | on the Chambal, Narmada, Tawa and Son :: चंबल, नर्मदा, तवा, सोन |
+| **Rewa Ultra Mega Solar** (Gurh) :: रीवा सौर | solar :: सौर | **750 MW**; first-year tariff **₹2.97/unit** (2017) broke the grid-parity barrier; Delhi Metro buys part of its power (first inter-state institutional buyer) :: **₹2.97** टैरिफ़; दिल्ली मेट्रो खरीदार |
+| **Omkareshwar floating solar** :: ओंकारेश्वर तैरता सौर | floating solar :: तैरता सौर | 600 MW planned; first phase **278 MW** completed (2024), among India's largest floating plants :: पहला चरण 278 MW |
+| **Neemuch** (500 MW), **Shajapur** (450 MW), Agar (550 MW, being built) :: नीमच, शाजापुर, आगर | solar parks :: सौर पार्क | Neemuch and Shajapur inaugurated June 2026; tariffs about ₹2.14–2.35/unit :: जून 2026 उद्घाटन |
+| **Morena** :: मुरैना | solar + storage :: सौर + भंडारण | 440 MW; power purchase agreement June 2026, MP's **first solar-plus-storage** project :: मप्र की **पहली सौर+भंडारण** |
+| **Chutka** (Mandla) :: चुटका | nuclear (PHWR) :: परमाणु | **2 × 700 MW** planned by NPCIL; delayed for years by land and rehabilitation protests; land acquisition moving in 2025–26 :: **2 × 700 MW**, विस्थापन विरोध से विलंब |
+@endtable
+- **Wind:** MP's wind farms are on the Malwa plateau (Ratlam, Mandsaur, Dewas, Shajapur, Agar). :: **पवन:** मालवा पठार (रतलाम, मंदसौर, देवास)।
+@box trap | Common trap · आम गलती
+- **Sardar Sarovar** dam stands in **Gujarat**, but **MP gets the largest share (57%)** of its electricity; the biggest hydro plant **inside** MP is **Indira Sagar** (1,000 MW). :: **सरदार सरोवर** बाँध **गुजरात** में, पर बिजली में **मप्र का हिस्सा सबसे अधिक (57%)**; मप्र **के भीतर** सबसे बड़ा **इंदिरा सागर**।
+@endbox
+
+# =====================================================================
+@section B | National energy numbers to remember | याद रखने योग्य राष्ट्रीय ऊर्जा आँकड़े
+@level 1
+- **Panchamrit** (India at COP26, Glasgow, 2021): (1) **500 GW** non-fossil capacity by 2030; (2) **50%** of energy requirements from renewables by 2030; (3) cut **1 billion tonnes** of projected emissions by 2030; (4) cut the economy's carbon intensity by **45%** by 2030 (from 2005); (5) **net zero by 2070**. :: **पंचामृत** (COP26, 2021): **500 GW** गैर-जीवाश्म, **50%** ऊर्जा नवीकरणीय से, **1 अरब टन** कटौती, **45%** कार्बन तीव्रता कमी (2030 तक), **2070 तक नेट ज़ीरो**।
+- **Milestone:** India reached **50% of installed power capacity from non-fossil sources in June 2025**, five years ahead of its 2030 NDC goal (about 243 GW of about 485 GW: renewables about 185 GW, large hydro 49 GW, nuclear 8.8 GW). :: **उपलब्धि:** **जून 2025** में स्थापित क्षमता का **50% गैर-जीवाश्म**, लक्ष्य से 5 वर्ष पहले।
+@level 2
+- **Standards & Labelling (BEE, 2006):** 1 to 5 **star labels**; more stars = more efficient; mandatory for ACs, refrigerators, tube lights, TVs and more. BEE works under the Ministry of Power, set up by the **Energy Conservation Act 2001**. :: **स्टार लेबल (BEE, 2006):** 1–5 स्टार; अधिक स्टार = अधिक दक्ष; **ऊर्जा संरक्षण अधिनियम 2001**।
+- **Units:** **MW** measures capacity (power); **MWh** measures energy produced. 1 unit = 1 kWh. **Capacity utilisation factor (CUF)** = actual output ÷ maximum possible: roughly solar 18–25%, wind 25–35%, coal 60–70%, nuclear 80%+. So 1 MW of solar makes far less energy in a year than 1 MW of coal or nuclear. :: **MW** = क्षमता, **MWh** = ऊर्जा; 1 यूनिट = 1 kWh। **CUF:** सौर ~18–25%, पवन ~25–35%, कोयला ~60–70%, परमाणु 80%+।
+- **Energy conversions:** solar cell light → electrical; **fuel cell chemical → electrical**; generator mechanical → electrical; motor electrical → mechanical; charging a battery electrical → chemical; photosynthesis light → chemical; microphone sound → electrical; loudspeaker electrical → sound. :: **ऊर्जा रूपांतरण:** सौर सेल प्रकाश → विद्युत; **ईंधन सेल रासायनिक → विद्युत**; जनित्र यांत्रिक → विद्युत; मोटर विद्युत → यांत्रिक; प्रकाश-संश्लेषण प्रकाश → रासायनिक।
+
+# =====================================================================
+@section C | Technology pairs and traps | तकनीकी जोड़े और जाल
+@level 2
+@table Pair · जोड़ा | Remember · याद रखें
+| PHWR vs fast breeder :: PHWR बनाम फ़ास्ट ब्रीडर | natural uranium + heavy water (Stage 1) vs plutonium fuel with a U-238 blanket that breeds more fuel than it burns (Stage 2, PFBR Kalpakkam) :: चरण 1 बनाम चरण 2 (कलपक्कम) |
+| Fission vs fusion :: विखंडन बनाम संलयन | splitting heavy nuclei (all power plants today) vs joining light nuclei (the Sun; ITER, of which India is a member) :: सभी संयंत्र विखंडन; सूर्य संलयन |
+| Grey, blue, green hydrogen :: धूसर, नीला, हरा हाइड्रोजन | from natural gas with CO₂ released / the same with carbon capture / electrolysis of water using renewable power :: हरा = नवीकरणीय बिजली से विद्युत-अपघटन |
+| Battery vs fuel cell :: बैटरी बनाम ईंधन सेल | stores energy inside and is recharged vs needs a continuous fuel supply (hydrogen) and gives only water as a by-product :: ईंधन सेल को लगातार ईंधन, उप-उत्पाद केवल जल |
+| Mono vs poly vs thin-film solar :: सौर पैनल प्रकार | monocrystalline: most efficient, costly; polycrystalline: cheaper, a little less efficient; thin-film: flexible, least efficient :: मोनो सबसे दक्ष |
+| On-grid vs off-grid solar :: ऑन-ग्रिड बनाम ऑफ़-ग्रिड | sells surplus through **net metering** vs runs on its own with batteries :: **नेट मीटरिंग** बनाम बैटरी |
+| Pumped storage :: पंप्ड स्टोरेज | pumps water uphill when power is cheap and generates at peak demand; the largest grid-storage technology in the world :: सबसे बड़ा ग्रिड भंडारण |
+@endtable
