@@ -545,7 +545,18 @@ def _optlen(o):
     return len(re.sub(r"<[^>]+>", "", o.split(" · ")[0]))
 
 
-def bank_doc():
+HOWTO_KEY = """    <li><span class="en">Each unit has <b>100 questions sorted Level 1 → Level 3</b>, followed by an <b>answer key</b> and <b>explanations</b>. Attempt a block without looking, then check.</span>
+        <span class="hi">हर इकाई में <b>स्तर 1 → स्तर 3 क्रम में 100 प्रश्न</b>, फिर <b>उत्तर कुंजी</b> और <b>व्याख्या</b>। पहले बिना देखे हल करें, फिर जाँचें।</span></li>
+    <li><span class="en">Click a <b>question number</b> to jump to its explanation, and the number in the explanation to jump back.</span>
+        <span class="hi">प्रश्न संख्या पर क्लिक कर उसकी व्याख्या पर जाएँ; व्याख्या की संख्या से वापस आएँ।</span></li>
+"""
+HOWTO_ANS = """    <li><span class="en">Each unit has <b>100 questions sorted Level 1 → Level 3</b>. The <b>green line under every question</b> gives its answer and explanation. Cover it with a strip of paper while you solve, then slide it down to check.</span>
+        <span class="hi">हर इकाई में <b>स्तर 1 → स्तर 3 क्रम में 100 प्रश्न</b>। <b>हर प्रश्न के नीचे हरी पंक्ति</b> में उत्तर और व्याख्या है। हल करते समय उसे कागज़ की पट्टी से ढकें, फिर खिसकाकर जाँचें।</span></li>
+"""
+
+
+def bank_doc(with_ans=False):
+    """with_ans=True puts the answer and explanation right under each question (no key or explanation block)."""
     LINKS["on"] = False
     CTX["anchor"] = None
     units = P2U
@@ -564,8 +575,8 @@ def bank_doc():
 <section class="cover">
   <div><span class="tag">GENERAL STUDIES · PAPER II · PART "A" &nbsp;|&nbsp; <span class="hi">सामान्य अध्ययन · प्रश्नपत्र II · भाग "क"</span></span></div>
   <h1>Question Bank <span class="hi">प्रश्न बैंक</span></h1>
-  <div class="sub">{total} MCQs: 100 for each of points ii, iii, iv, vi &amp; vii. Beginner → Advanced, in the style of the previous-year paper, with answer keys and explanations.<br>
-    <span class="hi">{total} बहुविकल्पीय प्रश्न: बिंदु ii, iii, iv, vi व vii में से प्रत्येक के 100। प्रारंभिक → उन्नत, पिछले प्रश्नपत्र की शैली में, उत्तर कुंजी व व्याख्या सहित।</span></div>
+  <div class="sub">{total} MCQs: 100 for each of points ii, iii, iv, vi &amp; vii. Beginner → Advanced, in the style of the previous-year paper, {"with the answer and explanation under every question" if with_ans else "with answer keys and explanations"}.<br>
+    <span class="hi">{total} बहुविकल्पीय प्रश्न: बिंदु ii, iii, iv, vi व vii में से प्रत्येक के 100। प्रारंभिक → उन्नत, पिछले प्रश्नपत्र की शैली में, {"हर प्रश्न के नीचे उत्तर व व्याख्या सहित" if with_ans else "उत्तर कुंजी व व्याख्या सहित"}।</span></div>
   <div class="levels-strip"><div style="background:var(--l1)">L1 · Beginner <span class="hi">प्रारंभिक</span></div><div style="background:var(--l2)">L2 · Intermediate <span class="hi">मध्यम</span></div><div style="background:var(--l3)">L3 · Advanced <span class="hi">उन्नत</span></div></div>
   <div class="chips">{chips}</div>
   <div class="foot"><span>Companion to the GS Paper II Notes · <span class="hi">नोट्स का साथी</span></span><span>Updated: Nov 2026</span></div>
@@ -573,11 +584,7 @@ def bank_doc():
 <section class="page-break u0">
   <div class="unit" style="background:#334155"><div class="no">START HERE · <span class="hi" style="display:inline;font-size:10pt">शुरुआत यहाँ से</span></div><h2>How to use this question bank</h2><span class="hi">इस प्रश्न बैंक का उपयोग कैसे करें</span></div>
   <ul class="bl">
-    <li><span class="en">Each unit has <b>100 questions sorted Level 1 → Level 3</b>, followed by an <b>answer key</b> and <b>explanations</b>. Attempt a block without looking, then check.</span>
-        <span class="hi">हर इकाई में <b>स्तर 1 → स्तर 3 क्रम में 100 प्रश्न</b>, फिर <b>उत्तर कुंजी</b> और <b>व्याख्या</b>। पहले बिना देखे हल करें, फिर जाँचें।</span></li>
-    <li><span class="en">Click a <b>question number</b> to jump to its explanation, and the number in the explanation to jump back.</span>
-        <span class="hi">प्रश्न संख्या पर क्लिक कर उसकी व्याख्या पर जाएँ; व्याख्या की संख्या से वापस आएँ।</span></li>
-    <li><span class="en">Each explanation ends with a <b>§ chip</b> (e.g., § iii-F). It names the section of the <b>Notes PDF</b> to revise if you got it wrong.</span>
+{HOWTO_ANS if with_ans else HOWTO_KEY}    <li><span class="en">Each explanation ends with a <b>§ chip</b> (e.g., § iii-F). It names the section of the <b>Notes PDF</b> to revise if you got it wrong.</span>
         <span class="hi">हर व्याख्या के अंत में <b>§ चिह्न</b> (जैसे § iii-F) बताता है कि गलत होने पर <b>नोट्स PDF</b> का कौन-सा खंड दोहराना है।</span></li>
     <li><span class="en">Question types match the real paper: direct, "which is NOT", <b>statement-based</b> ("which is/are correct") and <b>assertion–reason</b>.</span>
         <span class="hi">प्रश्नों के प्रकार वास्तविक प्रश्नपत्र जैसे: सीधे, "कौन-सा नहीं", <b>कथन-आधारित</b> और <b>अभिकथन–कारण</b>।</span></li>
@@ -594,7 +601,7 @@ def bank_doc():
         lv = Counter(q["level"] for q in qs)
         out.append(f'<section class="page-break {m["cls"]}" id="bank-{u}"><div class="unit"><div class="no">UNIT {u} · 100 QUESTIONS '
                    f'<span class="hi" style="display:inline;font-size:inherit">· इकाई {u} · 100 प्रश्न</span></div><h2>{m["en"]}</h2><span class="hi">{m["hi"]}</span>'
-                   f'<div class="syl">Level 1: {lv[1]} · Level 2: {lv[2]} · Level 3: {lv[3]} · <a href="#key-{u}" style="text-decoration:underline">Answer key →</a></div></div>')
+                   f'<div class="syl">Level 1: {lv[1]} · Level 2: {lv[2]} · Level 3: {lv[3]}' + ("" if with_ans else f' · <a href="#key-{u}" style="text-decoration:underline">Answer key →</a>') + '</div></div>')
         cur = None
         for n, q in enumerate(qs, 1):
             if q["level"] != cur:
@@ -605,9 +612,20 @@ def bank_doc():
             ktag = f'<span class="tagk">{kind[0]} <span class="hi">· {kind[1]}</span></span>' if kind else ""
             one = q["kind"] in ("stmt", "ar") or max(_optlen(o) for o in q["opts"]) > 38
             opts = "".join(f"<div>({'ABCD'[k]}) {inline(o)}</div>" for k, o in enumerate(q["opts"]))
+            if with_ans:
+                ans = re.sub(r" · [^·]*$", "", q["opts"][q["ci"]]) if q["kind"] in ("stmt", "ar") else q["opts"][q["ci"]]
+                out.append(f'<div class="bq" id="q-{u}-{n}"><div class="meta"><span class="num">{n}</span>{level_pill(q["level"])}{ktag}</div>'
+                           f'<div class="qe">{inline(q["qe"])}</div><div class="qh hi">{inline(q["qh"])}</div>'
+                           f'<div class="opts2{" one" if one else ""}">{opts}</div>'
+                           f'<div class="bqa"><b class="k">✔ ({"ABCD"[q["ci"]]}) {inline(ans)}</b> — {inline(q["we"])}'
+                           + (f' <span class="hi">{inline(q["wh"])}</span>' if q.get("wh") else "") + f' {seclink(q["sec"], True)}</div></div>')
+                continue
             out.append(f'<div class="bq" id="q-{u}-{n}"><div class="meta"><a class="num" href="#a-{u}-{n}">{n}</a>{level_pill(q["level"])}{ktag}</div>'
                        f'<div class="qe">{inline(q["qe"])}</div><div class="qh hi">{inline(q["qh"])}</div>'
                        f'<div class="opts2{" one" if one else ""}">{opts}</div></div>')
+        if with_ans:
+            out.append("</section>")
+            continue
         # answer key grid
         cells = "".join(
             ("<tr>" if i % 10 == 0 else "") + f'<td><a href="#a-{u}-{i + 1}">{i + 1}<b>{"ABCD"[q["ci"]]}</b></a></td>' + ("</tr>" if i % 10 == 9 else "")
@@ -1012,6 +1030,7 @@ pb_body = simple_doc("pb", PB_FILES, PBU, PBQ, PB_ONE, PB_PYQ,
                      "Article by article, as the paper asks: the Constitution's basics, rights and duties, the Union and the States, judiciary, emergency and amendments, Panchayati Raj and municipalities, constitutional bodies, pressure groups, and welfare of vulnerable sections with MP schemes, poverty and hunger.",
                      "अनुच्छेदवार, जैसा पेपर पूछता है: संविधान की मूल बातें, अधिकार व कर्तव्य, संघ व राज्य, न्यायपालिका, आपात व संशोधन, पंचायत व नगरपालिका, संवैधानिक निकाय, दबाव समूह, कमज़ोर वर्ग, मप्र योजनाएँ, गरीबी व भूख।")
 bank_body = bank_doc()
+bank_ans_body = bank_doc(with_ans=True)
 ca_body = ca_doc()
 
 if errors:
@@ -1030,6 +1049,8 @@ for stem, title, body, name, body_cls, foot in [
         ("GS_Paper2_Notes", "GS Paper II Notes", notes_body, "English", "en-only", "GS Paper II · Part A · Notes (English)"),
         ("GS_Paper2_Question_Bank", "GS Paper II Question Bank", bank_body, "Bilingual", "", "GS Paper II · Question Bank · प्रश्न बैंक"),
         ("GS_Paper2_Question_Bank", "GS Paper II Question Bank", bank_body, "English", "en-only", "GS Paper II · Question Bank (English)"),
+        ("GS_Paper2_Question_Bank_With_Answers", "GS Paper II Question Bank with Answers", bank_ans_body, "Bilingual", "", "GS Paper II · Question Bank with Answers · उत्तर सहित प्रश्न बैंक"),
+        ("GS_Paper2_Question_Bank_With_Answers", "GS Paper II Question Bank with Answers", bank_ans_body, "English", "en-only", "GS Paper II · Question Bank with Answers (English)"),
         ("GS_Paper2_Current_Affairs", "Current Affairs 2025-26", ca_body, "Bilingual", "", "Current Affairs 2025–26 · करेंट अफ़ेयर्स प्रश्न बैंक"),
         ("GS_Paper2_Current_Affairs", "Current Affairs 2025-26", ca_body, "English", "en-only", "Current Affairs 2025–26 · Question Bank (English)"),
         ("GS_Paper2_Gap_Filler", "Paper II Gap-Filler", pd_body, "Bilingual", "", "GS Paper II · Part A · Gap-Filler · गैप-फ़िलर"),

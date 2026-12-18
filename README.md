@@ -10,6 +10,7 @@
 | `GS_Paper2_Notes_English.pdf` | The same notes, English only |
 | `GS_Paper2_Question_Bank_Bilingual.pdf` | 500 MCQs (100 per unit) with answer keys and explanations |
 | `GS_Paper2_Question_Bank_English.pdf` | The same question bank, English only |
+| `GS_Paper2_Question_Bank_With_Answers_Bilingual.pdf` / `_English.pdf` | The same 500 MCQs with the answer and explanation right under every question |
 | `GS_Paper2_Current_Affairs_Bilingual.pdf` | **Current Affairs 2025–26**: 300 MCQs (Jan 2025 – Nov 2026) in 10 areas, the solved current-affairs PYQs of the 2026 paper, a "last four months" revision page and a watch-list |
 | `GS_Paper2_Current_Affairs_English.pdf` | The same current-affairs bank, English only |
 | `GS_Paper1_Travellers_Bilingual.pdf` | **Paper I: travellers' accounts and history books.** 8 chapters (big picture and master timeline; before the 11th c.; Al-Biruni and Al-Idrisi; Marco Polo, the friars and Ibn Battuta; Vijayanagara and Bahmani visitors; Mughal-era travellers and colonial surveyors; books and authors; theme-wise revision with MP links), the 8 solved traveller/book PYQs, 136 practice MCQs, one-liners and a glossary |
